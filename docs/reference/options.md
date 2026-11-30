@@ -4,6 +4,11 @@
 
 ## A machine's configuration
 
+### agent
+
+- `agent.allow`: a list of items that are each a table, default []. Who may use the agent, and for what. Nobody may by default.
+- `agent.enable`: a boolean, default false. Whether it's on.
+
 ### base
 
 - `audio.enable`: a boolean, default false. Run PipeWire for users.
@@ -314,6 +319,22 @@
 - `services.ssh.password_authentication`: a boolean, default false. Also let people log in with a password.
 - `services.ssh.port`: an integer from 1 to 65535, default 22.
 - `users.<name>.authorized_keys`: a list of items that are each a string, default []. Public keys that can log in as this user over SSH.
+
+### starmole
+
+- `services.starmole.allow`: a list of items that are each a table, default []. What members may do here.
+- `services.starmole.boot_health`: a boolean, default false. A boot counts as good only once this service runs, so a generation where it doesn't come up goes back to the last good one.
+- `services.starmole.enable`: a boolean, default false. Whether it's on.
+- `services.starmole.network.address_lookup`: a boolean, default true. Publish and look up addresses. Without it, peers need `addrs`.
+- `services.starmole.network.id`: a string, optional. What `starmole net init` printed.
+- `services.starmole.network.issuer`: a string, optional. The node id that renews this machine's certificate.
+- `services.starmole.network.port`: an integer from 1 to 65535, optional. UDP port to listen on.
+- `services.starmole.network.relays`: a list of items that are each a string, default ["default"]. `default` for the public relays, or URLs of your own. Empty turns relaying off.
+- `services.starmole.open_firewall`: a boolean, default true. Open `network.port`.
+- `services.starmole.operators`: a list of items that are each a string, optional. Who may use the daemon besides root. Defaults to the users in `wheel`.
+- `services.starmole.peers`: a list of items that are each a table, default []. Machines known by node id, without certificates.
+- `services.starmole.services.<name>.connect`: a string, required. `IP:PORT` or a Unix socket's path.
+- `services.starmole.services.<name>.identity`: a boolean, default false.
 
 ### state
 

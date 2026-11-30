@@ -1,0 +1,10 @@
+[Unit]
+Description=wrath agent
+
+[Socket]
+Accept=yes
+ListenStream=/run/wrath-agent.sock
+SocketMode=0600
+
+[Install]
+WantedBy=sockets.target

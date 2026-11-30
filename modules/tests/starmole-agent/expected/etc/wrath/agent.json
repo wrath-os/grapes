@@ -1,0 +1,10 @@
+{
+  "allow": [
+    {
+      "from": "tag:admin",
+      "verbs": [
+        "*"
+      ]
+    }
+  ]
+}

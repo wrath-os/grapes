@@ -1,0 +1,9 @@
+[Unit]
+Description=wrath agent for a caller
+X-RestartIfChanged=false
+
+[Service]
+ExecStart=/run/system/bin/wrath agent --front starmole
+StandardError=journal
+StandardInput=socket
+StandardOutput=socket

@@ -1,0 +1,12 @@
+# A mesh of machines that reach each other by name, with per-machine rules for what each may
+# do, from shells to forwards to named services.
+[[package]]
+id = "starmole"
+version = "0.1.0"
+scope = "runtime"
+sources = [{ url = "git+https://github.com/starmole-dev/starmole#8e567de2367debf19a44eb0ae0ead8d5c3234a61" }]
+smoke = ["bin/starmole --help"]
+
+[package.cargo]
+packages = ["starmole-cli", "starmole-verify-ssh"]
+programs = ["starmole", "starmole-verify-ssh"]

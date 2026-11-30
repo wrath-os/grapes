@@ -1,0 +1,17 @@
+[[allow]]
+caps = ["service:wrath"]
+from = ["tag:admin"]
+
+[daemon]
+operators = ["john"]
+
+[network]
+address_lookup = true
+firewall = false
+id = "9a41c7f2b0e6d3a8c5f1b7e4d2a9c6f3b8e5d1a7c4f2b9e6d3a8c5f1b7e4d2a9"
+port = 7777
+relays = ["default"]
+
+[services.wrath]
+connect = "/run/wrath-agent.sock"
+identity = true

@@ -1,0 +1,13 @@
+[Unit]
+After=network-online.target
+Description=starmole daemon
+Wants=network-online.target
+
+[Service]
+ExecStart=/run/system/bin/starmole daemon
+ExecStartPre=/run/system/bin/starmole init
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
