@@ -219,6 +219,7 @@
 
 ### nginx
 
+- `services.nginx.<name>.boot_health`: a boolean, default false. A boot counts as good only once this service runs, so a generation where it doesn't come up goes back to the last good one.
 - `services.nginx.<name>.enable`: a boolean, default false.
 - `services.nginx.<name>.open_firewall`: a boolean, default false.
 - `services.nginx.<name>.port`: an integer from 1 to 65535, default 80.
@@ -307,6 +308,7 @@
 
 ### ssh
 
+- `services.ssh.boot_health`: a boolean, default false. A boot counts as good only once this service runs, so a generation where it doesn't come up goes back to the last good one.
 - `services.ssh.enable`: a boolean, default false. Whether it's on.
 - `services.ssh.open_firewall`: a boolean, default true.
 - `services.ssh.password_authentication`: a boolean, default false. Also let people log in with a password.
@@ -345,6 +347,7 @@
 
 ### tailscale
 
+- `services.tailscale.boot_health`: a boolean, default false. A boot counts as good only once this service runs, so a generation where it doesn't come up goes back to the last good one.
 - `services.tailscale.enable`: a boolean, default false. Whether it's on.
 - `services.tailscale.flags`: a list of items that are each a string, default []. More flags for tailscaled.
 - `services.tailscale.interface`: a string, default "tailscale0".

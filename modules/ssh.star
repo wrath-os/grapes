@@ -1,6 +1,7 @@
 # The SSH server. It logs people in with their keys: those in
 # `authorized_keys`, and any in their own ~/.ssh/authorized_keys.
 
+load("lib/boot_health.star", "boot_health", "gate_boot")
 load("lib/pam.star", "unix_stacks")
 
 HOST_KEY = "/etc/ssh/ssh_host_ed25519_key"
@@ -8,6 +9,7 @@ CONFIG = "/etc/ssh/sshd_config"
 
 def render(ctx: Context) -> None:
     cfg = ctx.read("services.ssh")
+    gate_boot(ctx, cfg, "sshd.service")
     for user, u in ctx.read("users").items():
         if u["authorized_keys"]:
             ctx.file("/etc/ssh/authorized_keys.d/" + user, lines(u["authorized_keys"]))
@@ -53,6 +55,7 @@ module(
                 doc = "Also let people log in with a password.",
             ),
             open_firewall = option(types.bool, default = True),
+            boot_health = boot_health(),
         ),
     },
     user_options = {

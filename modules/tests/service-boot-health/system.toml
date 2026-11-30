@@ -1,0 +1,18 @@
+# Services that have to come up for a boot to count as good, beside a check of its own.
+[system]
+hostname = "box"
+
+[services.ssh]
+enable = true
+boot_health = true
+
+[services.tailscale]
+enable = true
+boot_health = true
+
+[services.nginx.web]
+enable = true
+boot_health = true
+
+[boot.health]
+checks = ["postgresql.service"]

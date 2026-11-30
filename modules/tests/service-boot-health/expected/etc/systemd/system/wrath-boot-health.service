@@ -1,0 +1,17 @@
+[Unit]
+After=nginx-web.service
+After=postgresql.service
+After=sshd.service
+After=tailscaled.service
+Before=boot-complete.target
+Description=Check this boot is good before the boot loader counts it
+Wants=nginx-web.service
+Wants=postgresql.service
+Wants=sshd.service
+Wants=tailscaled.service
+
+[Service]
+ExecStart=/bin/sh /etc/wrath/boot-health.sh 900 /etc/wrath/boot-health.json
+RemainAfterExit=yes
+TimeoutStartSec=infinity
+Type=oneshot

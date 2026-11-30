@@ -1,8 +1,11 @@
 # The Tailscale node agent. Logging in stays manual (`tailscale up`), since the login is state
 # on the machine rather than configuration.
 
+load("lib/boot_health.star", "boot_health", "gate_boot")
+
 def render(ctx: Context) -> None:
     cfg = ctx.read("services.tailscale")
+    gate_boot(ctx, cfg, "tailscaled.service")
     interface = cfg["interface"]
     ctx.package("tailscale")
     # The agent checks kernel modules and lists processes.
@@ -62,6 +65,7 @@ module(
                 doc = "Accept all traffic arriving over the tailnet.",
             ),
             flags = option(types.list(types.str), doc = "More flags for tailscaled."),
+            boot_health = boot_health(),
         ),
     },
     enable = False,

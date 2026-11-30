@@ -1,0 +1,18 @@
+[
+  {
+    "kind": "unit",
+    "target": "nginx-web.service"
+  },
+  {
+    "kind": "unit",
+    "target": "postgresql.service"
+  },
+  {
+    "kind": "unit",
+    "target": "sshd.service"
+  },
+  {
+    "kind": "unit",
+    "target": "tailscaled.service"
+  }
+]

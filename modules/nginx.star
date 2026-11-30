@@ -1,5 +1,7 @@
 # nginx instances, each with its own config file and unit. Sites become server blocks.
 
+load("lib/boot_health.star", "boot_health", "gate_boot")
+
 site = types.record(
     domains = option(types.set(types.str)),
     root = option(types.path, optional = True),
@@ -10,6 +12,7 @@ instance = types.record(
     enable = option(types.bool, default = False),
     port = option(types.port, default = 80),
     open_firewall = option(types.bool, default = False),
+    boot_health = boot_health(),
     sites = types.map(site),
 )
 
@@ -31,6 +34,7 @@ def render(ctx: Context) -> None:
     for name, cfg in ctx.read("services.nginx").items():
         if not cfg["enable"]:
             continue
+        gate_boot(ctx, cfg, "nginx-%s.service" % name)
         servers = [server(cfg["port"], s) for s in cfg["sites"].values()]
         path = "/etc/nginx/%s.conf" % name
         ctx.package("nginx")
