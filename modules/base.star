@@ -51,11 +51,16 @@ def kernel_params(ctx: Context, boot: dict[str, typing.Any]) -> list[str]:
 
 def render(ctx: Context) -> None:
     boot = ctx.read("boot")
-    ctx.base("boot", {
+    settings = {
         "loader": boot["loader"],
         "kernel_params": kernel_params(ctx, boot),
         "secure_boot": boot["secure_boot"],
-    })
+    }
+    if "tries" in boot:
+        if boot["tries"] < 1:
+            ctx.error("boot.tries", "at least one try, or the generation never boots")
+        settings["tries"] = boot["tries"]
+    ctx.base("boot", settings)
     if boot["secure_boot"]:
         # The switch decrypts the machine's Secure Boot keys with it.
         ctx.package("age")
@@ -87,6 +92,12 @@ module(
                 default = False,
                 doc = "Sign what the machine boots with its own keys, which `wrath secret machine` " +
                       "makes, and enroll them when its firmware is in setup mode.",
+            ),
+            tries = option(
+                types.int,
+                optional = True,
+                doc = "How many times the boot loader starts a new generation that doesn't " +
+                      "boot well before it starts the last good one instead. 3 without it.",
             ),
             health = option(health, default = {}),
             watchdog = option(

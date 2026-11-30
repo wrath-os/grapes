@@ -18,6 +18,7 @@
 - `boot.loader`: one of "systemd-boot", default "systemd-boot".
 - `boot.reboot_after_panic`: a string, default "10s". Reboot this long after a kernel panic, so the boot uses up a try. Empty to wait.
 - `boot.secure_boot`: a boolean, default false. Sign what the machine boots with its own keys, which `wrath secret machine` makes, and enroll them when its firmware is in setup mode.
+- `boot.tries`: an integer, optional. How many times the boot loader starts a new generation that doesn't boot well before it starts the last good one instead. 3 without it.
 - `boot.watchdog`: a string, optional. Have the hardware watchdog reset a machine that hangs this long, such as `30s`.
 - `desktop.autologin`: a string, optional. Start the session for this user at boot without a login.
 - `desktop.session`: one of "niri", optional. The graphical session greetd starts.
