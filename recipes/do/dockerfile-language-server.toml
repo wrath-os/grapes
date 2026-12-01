@@ -1,0 +1,6 @@
+[[package]]
+id = "dockerfile-language-server"
+version = "0.15.0"
+scope = "runtime"
+sources = [{ url = "https://github.com/rcjsuen/dockerfile-language-server/archive/v{version}/dockerfile-language-server-{version}.tar.gz" }]
+smoke = ["sh: test -f $OUT/lib/dockerfile-language-server/lib/server.js"]

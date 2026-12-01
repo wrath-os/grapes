@@ -1,0 +1,897 @@
+[dockerfile-language-server]
+style = "npm"
+record = "e7bbfec079a0d7a3aeaab98f4ef58c29ba4c05cdb096cf680e3117c3bf83704e"
+from = "b3c736a2665d01287a2d44a3f78656532112f075af2650fb71d0c38c05b7d9ec"
+deps = ["node"]
+
+[[dockerfile-language-server.sources]]
+url = "https://github.com/rcjsuen/dockerfile-language-server/archive/v0.15.0/dockerfile-language-server-0.15.0.tar.gz"
+hash = "dae801059b43a259d13585dfc71368550c6b10ed005a433698b0f79db225e483"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@ampproject/remapping/-/remapping-2.3.0.tgz"
+hash = "f8bf712008656c5abc83dd859463cba3193c76f4cd1fe8ad3637f7ae18bfd368"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/code-frame/-/code-frame-7.26.2.tgz"
+hash = "c2732d536186e5df4ba14829476c9f668df26d647f3b847cc70892c8e65ac202"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/compat-data/-/compat-data-7.24.7.tgz"
+hash = "9efa6c3588f9c0a7abf3f974178de244d1e2ea6d6133d82613daf6289afffbb8"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/core/-/core-7.24.7.tgz"
+hash = "372976673f12462532d43e97d3e11bce6d2f2e66193c469a280766d3b1bd9c8f"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/generator/-/generator-7.24.7.tgz"
+hash = "2012fd3ef41582b8ee22332763d59b03e88b1616aa382d2222d827ff0e2a4cd2"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/helper-compilation-targets/-/helper-compilation-targets-7.24.7.tgz"
+hash = "d8ad07e60940ec5a81e4d277c5c98d0ede03f79b4af44529b66a3e212fc7c102"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/helper-environment-visitor/-/helper-environment-visitor-7.24.7.tgz"
+hash = "48bd6526dcdf9898dedb2c67741f4f92a297dc999c4402e7987c0ba72b89c25b"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/helper-function-name/-/helper-function-name-7.24.7.tgz"
+hash = "7187746e9c9ec26f5b6eca4996f45b7e1fe0878e7386fe3faba434a5614a4506"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/helper-hoist-variables/-/helper-hoist-variables-7.24.7.tgz"
+hash = "3b79150be8d81f0006c936971c5a91e64626dc79792c13e9de57abf00bee6700"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/helper-module-imports/-/helper-module-imports-7.24.7.tgz"
+hash = "84a09e1cb3d848f66a4ef5b15da0d2553292c0583990c17c267d002dce2dce1c"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/helper-module-transforms/-/helper-module-transforms-7.24.7.tgz"
+hash = "0217fd2dd2db054bdddaacdef706996d7449be844e743f9570efc2e079bce6ee"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/helper-simple-access/-/helper-simple-access-7.24.7.tgz"
+hash = "12727ba960c12b8fa079dfa4256af1c94034e3b83b9ef21bc8f45624e57bea97"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/helper-split-export-declaration/-/helper-split-export-declaration-7.24.7.tgz"
+hash = "b42622e18dfb0c70c0df7e8958c96c7af04777d72fe9028f7eeabca596a4e0d5"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.25.9.tgz"
+hash = "be5ac83308998c202c5a628b5ff03c9294f3b5f90b1f2ab716e10e6abcf77678"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.25.9.tgz"
+hash = "a53702eacfd985275ae6977ec569999a43f47d4f78a6b2537311dde89837b134"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/helper-validator-option/-/helper-validator-option-7.24.7.tgz"
+hash = "c31c8c6de85da271f5c356c44bf4d34ee6bfc34e6db07081aeb9971770732e8c"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/helpers/-/helpers-7.27.0.tgz"
+hash = "2b997c4cbb4caacdaa05d72a18fc46c23054cb67afbf0c0dda288a096582ad16"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/parser/-/parser-7.27.0.tgz"
+hash = "d7d9916ae2a40b0529b2ab85020cc1119b5d765912990ebaab85bf9aece42f6f"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/template/-/template-7.27.0.tgz"
+hash = "588546538e7eb90db0c9d5558ef64e8da42a30e13b1638adb46ff6d4bd33bee3"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/traverse/-/traverse-7.24.7.tgz"
+hash = "c710e7c937b3deb5eee9e3428bac1202cd84ffd4089e065e3ca121dd4348cb64"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/types/-/types-7.27.0.tgz"
+hash = "818d867f7fd9a243da006302437bed984953cc175e9b5050b2265340e2e29d23"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@isaacs/cliui/-/cliui-8.0.2.tgz"
+hash = "35ae3c68fc09db09a73c223c9c96e742818a85cb3e9ae6574876b1577740e4c2"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@istanbuljs/load-nyc-config/-/load-nyc-config-1.0.0.tgz"
+hash = "6a28a322eba82cba84701aad104d7fe0e316fd58911ea1dbf02c91859c8163d0"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@istanbuljs/schema/-/schema-0.1.3.tgz"
+hash = "1d7cba774f9a37f770cb5e5f56727342c98ab5ee517b6862d56aa2df82b6e5e0"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.5.tgz"
+hash = "25c46a88ee35f8480c4b3762c4ba4efae0d13a0d623703fa856c712e108a0c6b"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz"
+hash = "db52f9f62558baab13353dd39e3200750fc33e6a129a575b46226f493776e230"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@jridgewell/set-array/-/set-array-1.2.1.tgz"
+hash = "6fa2237de1ac707fb3e93152272ca5478319db7f97ed301821963a3780bf0648"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.4.15.tgz"
+hash = "af5949ce222369b73c60f6767ae567c020376fa7616940c58eea74fc354caaa9"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.25.tgz"
+hash = "fff09d294a0cffa226f658d6b7c2ca897b57b80f54cc6eeac545ab11574241ed"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@pkgjs/parseargs/-/parseargs-0.11.0.tgz"
+hash = "56b159ed7f5c2bc0df8516522fdea4966cb8708a017fbfa3e148cd9fc3367425"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@types/mocha/-/mocha-10.0.10.tgz"
+hash = "d68e73035d26211722e9259b06eba260859c8349cee8175cc1543b2232488a1a"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/@types/node/-/node-6.0.78.tgz"
+hash = "e2d6965b8cbb64ffa25d9fd62f4af795357ae9f4fad4d385c883673ef0dbe817"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/aggregate-error/-/aggregate-error-3.0.1.tgz"
+hash = "6a4c63818bae96c2b538a49ffc5a15f78515d0efc0e34a8d5d709b9000d47c90"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/ansi-colors/-/ansi-colors-4.1.3.tgz"
+hash = "8e8874d92e1805e62ae3e17846521c70c68eaf16d2c977ba9c8d3e2cebbd8931"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/ansi-regex/-/ansi-regex-5.0.1.tgz"
+hash = "0e0eadcdaada805db5d85b53ad5cdca0760b996ee199ec9658e7b34aa6c8e0d9"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/ansi-regex/-/ansi-regex-6.1.0.tgz"
+hash = "046f6fe17602b686aa522de193d6046a75e557933365ba51e3e3d8e1fa694f3c"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/ansi-styles/-/ansi-styles-4.3.0.tgz"
+hash = "2c539a46d85ab6033183997434d2d9a5ca2ceefc12b4db9022f564784cd7987f"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/ansi-styles/-/ansi-styles-6.2.1.tgz"
+hash = "68f0e73d3f2e9b794a388dc7f4e9a198270273a0bca48cd68dcf9e08cf3c5d18"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/anymatch/-/anymatch-3.1.2.tgz"
+hash = "ca680b3cae7eef97d0c5b95156587a30cd082941e9ce43d2bdf264573eea5b14"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/append-transform/-/append-transform-2.0.0.tgz"
+hash = "4d56be51c38f3dff577e6160df3dd080d710b58eaa62de66534f504d11da9e43"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/archy/-/archy-1.0.0.tgz"
+hash = "1659a980f11d9df11cd89bfda2e21db3a7e1ed821c96a0d88d4ff0fad5370c26"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/argparse/-/argparse-1.0.10.tgz"
+hash = "7faa149cd7811b7e11fc8353dc6e4e9c4de68a02f8221aa8f7dc22108315ac0d"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/argparse/-/argparse-2.0.1.tgz"
+hash = "27903847fc8215e6fc5a33e81490f7baba66403f8aade33771b988cca097728c"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/balanced-match/-/balanced-match-1.0.0.tgz"
+hash = "2896602c12d3cef566bfbed7ccdef79232f4f1e00622fc5c9b40737465baffad"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/binary-extensions/-/binary-extensions-2.2.0.tgz"
+hash = "0f81fa2208e48444f1314a44320e6a50e5786ffe35bf5e377854120204c7d623"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/brace-expansion/-/brace-expansion-1.1.12.tgz"
+hash = "95d2bea840be54653d22a096256d86ccd9f7d8191e4d9b9c5ae23e6df53bcac8"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/brace-expansion/-/brace-expansion-2.0.2.tgz"
+hash = "e363c68e40fc83ab1c4a58b7954ac089534a8054d0dbfac2a1fc577cd387ae75"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/braces/-/braces-3.0.3.tgz"
+hash = "1cd18e862c8640b4568b1425a7df4ee030ff201d45b2da8f9f222d2987494ffc"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/browser-stdout/-/browser-stdout-1.3.1.tgz"
+hash = "bf7534c1382579f4e8856acc39b3e34c49a1ce94171ad1eaabfab320369bb111"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/browserslist/-/browserslist-4.23.1.tgz"
+hash = "3ee512b88125cabdb341b92048a46216306bd49d89470845f43c9d78053fa2c4"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/caching-transform/-/caching-transform-4.0.0.tgz"
+hash = "9734acc0e8f17d4261eb9bd13f3edd6cc7941e3ddfa15626a5259786dc478d44"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/camelcase/-/camelcase-5.3.1.tgz"
+hash = "c609324ab889515f2f7354ddcc319b6080c9b76f2ac1441c03da031c85458696"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/camelcase/-/camelcase-6.2.0.tgz"
+hash = "9dfc3c357fa433155ae8ba795e98ac6fa6ae63acd929403e1a0ecf8c5aa8a844"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001636.tgz"
+hash = "a4823488eb33fedb78cf4f0888bd0ba763d71f1c9c4b43f88c8753abae7773ce"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/chalk/-/chalk-4.1.2.tgz"
+hash = "e84c643aa53e87ace6c3d368b3cddda24a2d1434a06b6dfbdb628ad2107df90a"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/chokidar/-/chokidar-3.5.3.tgz"
+hash = "2ecbd23217998661de76f061e65e01263882c5a88bffb28f362323b185935c1a"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/clean-stack/-/clean-stack-2.2.0.tgz"
+hash = "056c37660ab8c6ff60e5b25b883241c335478fee9c1ab1ec4c15bf891cf55655"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/cliui/-/cliui-6.0.0.tgz"
+hash = "538bfc9753338f8eb816c46e7e541b3bbada18446cf8b5149cfaaafff01acbd8"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/cliui/-/cliui-8.0.1.tgz"
+hash = "defad1e25e8a349ea9cdd1066abf5e1e762f7f909de72bdca67bb35f77468c8d"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/color-convert/-/color-convert-2.0.1.tgz"
+hash = "920fa43538c019a085dbbf04cb6f72cc337624e5f5217519f0e7b2ef784e7ce1"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/color-name/-/color-name-1.1.4.tgz"
+hash = "507b7c4461e8eb941355af9a59e9a7e02cd0e7c6176b48d1809766344f3f1708"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/commondir/-/commondir-1.0.1.tgz"
+hash = "5b89851be4f799923e48320a13165883d2ffcb8cd4ec71023263255497c251b0"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/concat-map/-/concat-map-0.0.1.tgz"
+hash = "35902dd620cf0058c49ea614120f18a889d984269a90381b7622e79c2cfe4261"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/convert-source-map/-/convert-source-map-1.9.0.tgz"
+hash = "a172b9522f91c4235340ba56caa05014c21cf8c9ee9158f87cc237e416d2b050"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/convert-source-map/-/convert-source-map-2.0.0.tgz"
+hash = "17f7253ec7e4e09f68371192fded2b5241a5cf85e610e5059b1d49e878fe1898"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz"
+hash = "188c320cdc413adfec03098fda72af7a9b02152ba13d3a8f87f172d93ced38ea"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/debug/-/debug-4.4.0.tgz"
+hash = "fd9c4f0ca9acd1103099f038754eb21f94497456fb9b195b18fd582fa6982d1c"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/decamelize/-/decamelize-1.2.0.tgz"
+hash = "b4adeff510e38c3a02703bcba72ffbe3c65b591f13c78c6a459b5e801a3e2864"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/decamelize/-/decamelize-4.0.0.tgz"
+hash = "e4533ffad5fe578500b72f12bea96e226251ed6034162af1fb99bff93416f59f"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/default-require-extensions/-/default-require-extensions-3.0.0.tgz"
+hash = "ea5eeead2e3b0bd77faad8b6d9bfa30bd65cc6943e1779be958c872065fb62ba"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/diff/-/diff-5.2.0.tgz"
+hash = "4cced39dc1819e21760df2f12fd4885b104227ef90537cc65cbf526dffa9b26a"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/dockerfile-ast/-/dockerfile-ast-0.7.1.tgz"
+hash = "86d5054eaeacc5917c0e693a6e18480041a09ee2176a9cc2257c119fbc178b29"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/dockerfile-language-service/-/dockerfile-language-service-0.16.1.tgz"
+hash = "64ad381981cb216d5fc9e1d37f3862541c2ff6a92daf6396e3f0e839a89d890f"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/dockerfile-utils/-/dockerfile-utils-0.16.3.tgz"
+hash = "bde68b44c874c61b1adcdb5a29d7ab38153c58647e5a1a106ca5c6f839974593"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/eastasianwidth/-/eastasianwidth-0.2.0.tgz"
+hash = "eccfa12bbda71f9f8e09de7ad1a4e554369a6b4d43d7f86085e85055a8694c27"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/electron-to-chromium/-/electron-to-chromium-1.4.805.tgz"
+hash = "7c16d6f348a7f083f46f1e8580ef2929c463339e00878d10c4a7c5cc8a785a75"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/emoji-regex/-/emoji-regex-8.0.0.tgz"
+hash = "b5ccd9fbfb08098eefbeb6b6b4b40db6db3acf9243e327e039925aa8661cb107"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/emoji-regex/-/emoji-regex-9.2.2.tgz"
+hash = "1dc78dfa80b23abd0ca36501eaa3241ce1440c2478b2a9da20718a26bc67ae7e"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/es6-error/-/es6-error-4.1.1.tgz"
+hash = "e10aaeb70548afb2f3e50eb92d4411bdf4a73b2b366b75b32d7c7fdf9985997a"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/escalade/-/escalade-3.1.2.tgz"
+hash = "13c0500cc142cf7d5e84aaff91baaff2dc73ed42ad7ee2367bbb541313f22396"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/escape-string-regexp/-/escape-string-regexp-4.0.0.tgz"
+hash = "4b44a14da6987a3c0585c2ff16b3800425732ff35cad710c65e72d7f8e33b11b"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/esprima/-/esprima-4.0.1.tgz"
+hash = "d8a1910e9cbecc95b4c5df75376c46a7a9261859c294ef91505c1442e093cc74"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/fill-range/-/fill-range-7.1.1.tgz"
+hash = "1a6c3a3446cb1d693cf6b62785e2f6d8f9596305aff474dd2b31b2d8d427593c"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/find-cache-dir/-/find-cache-dir-3.2.0.tgz"
+hash = "217682a8b9f1ef9d1435dfd72a870617596e6604ed569c798b23d3a2048a71e2"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/find-up/-/find-up-4.1.0.tgz"
+hash = "33a9b0535306d2e05e0a27088b68344b52ac767d576ef60b7ab173aa0d5a26eb"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/find-up/-/find-up-5.0.0.tgz"
+hash = "f4a64efb583769c09638d81963fd3f7aa883b632f9992a256de3fbe962ca75b4"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/flat/-/flat-5.0.2.tgz"
+hash = "d772de42fa0c5e2b3d940c351873743d9149e5d343f11523dcfb6619f8feed42"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/foreground-child/-/foreground-child-2.0.0.tgz"
+hash = "142a7ad241b5dbd9cc55a3194b217953cc08d2cbeb5bfe8ad9f8127b9a724e3c"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/foreground-child/-/foreground-child-3.3.1.tgz"
+hash = "af9cca5bb050049cadc01bf4a01af51bf0bc09aa209aa6c4458b45cb55c1673e"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/fromentries/-/fromentries-1.2.0.tgz"
+hash = "60fa9c66bba9a72ec10ef146035a83121f71e21ed8bccc12a39ea4329680c3d8"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/fs.realpath/-/fs.realpath-1.0.0.tgz"
+hash = "9e80cb8713125aa53df81a29626f7b81f26a9be1cd41840b3ccdcae4d52e8f9c"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/gensync/-/gensync-1.0.0-beta.2.tgz"
+hash = "df9f92ef26a35d4f92cb8a73415dfea8dadaf294a03e60e4d176df82f38d17c9"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/get-caller-file/-/get-caller-file-2.0.5.tgz"
+hash = "7b13e1c81949ff4c1baae4ac4e34990492d5e8a86dab7e3b90027b1f5126935f"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/get-package-type/-/get-package-type-0.1.0.tgz"
+hash = "f1c3619acfbbbb090e054336310cf1cdb7761a0a843733e77b1d5b877f72b210"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/glob-parent/-/glob-parent-5.1.2.tgz"
+hash = "9616afebd18b93592a79d48cce6a841604593ae90563f0ec5554a07b6952d6d5"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/glob/-/glob-10.4.5.tgz"
+hash = "b4a4164c6817e1fdb03f306f5b30cb5ad2f466d71075b1e8e25ebd23b9e62809"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/glob/-/glob-7.2.0.tgz"
+hash = "f6ee73de2fedc6931cbe3df9f8a7d8fd34e8a869ca2e8c8b624e9ea2647a051b"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/globals/-/globals-11.12.0.tgz"
+hash = "38a58c45c2857fdca4db807682e46ad9da6b59ed2080c308b84bcfbdf7eb5af6"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.3.tgz"
+hash = "982d3ba32bb6c9bcf4868bba575d5bb7360ba1de2d2b9adb78589d6b9f7ac778"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/has-flag/-/has-flag-4.0.0.tgz"
+hash = "77a7eb1411d927bb8a5ca7069dbe168886d63c88f446f0b81500a2cf23ddb5b1"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/hasha/-/hasha-5.1.0.tgz"
+hash = "8f3da5d7d76a26f2a3122ed2251b5e19216f86556df3d23b86e19debf963cdfd"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/he/-/he-1.2.0.tgz"
+hash = "777a7c030c1b6c0bbe8638136dcc5cedbb36b1082f821b06648de5d7d11c1b68"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/html-escaper/-/html-escaper-2.0.2.tgz"
+hash = "8ab75514cf8515cf43f7b69fef645b952c6577026554eb306cc4c17b37c6fad7"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/imurmurhash/-/imurmurhash-0.1.4.tgz"
+hash = "ac23a031966a7371d192e35c7852ab31c772b7d4e468ddd886ad3c014372cb60"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/indent-string/-/indent-string-4.0.0.tgz"
+hash = "bc6b74d3d74eb341c8b590c697c7fcd259c6fd1223c4b44dbfb11887ce9842a0"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/inflight/-/inflight-1.0.6.tgz"
+hash = "5a9fdcf59874af6ad3b413b6815d5afaaea34939a3bee20e1e50f7830031889b"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/inherits/-/inherits-2.0.3.tgz"
+hash = "7f5f58e9b54e87e264786e7e84d9e078aaf68c1003de9fa68945101e02356cdf"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/is-binary-path/-/is-binary-path-2.1.0.tgz"
+hash = "a076b203c5bd01082c17de903fd872d282d223aca47830047183228010c64def"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/is-extglob/-/is-extglob-2.1.1.tgz"
+hash = "8c5d4286146ad62fc1096981700ce1c22a167708926fca01f9ca74f9bb50bc19"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/is-fullwidth-code-point/-/is-fullwidth-code-point-3.0.0.tgz"
+hash = "6f415dae5dc6070f1b42daee6165eab941a97101982305facc8bafdaf300bc4a"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/is-glob/-/is-glob-4.0.3.tgz"
+hash = "3fe453fb193bb58f6f0505dfb1151230935380b5b55e1f9864261c2aafc1bec6"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/is-number/-/is-number-7.0.0.tgz"
+hash = "7b75c1057198cf97696909a9bee176c9c5e9bcb5b03bf3ecef2f484defadd51e"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/is-plain-obj/-/is-plain-obj-2.1.0.tgz"
+hash = "6b6423e1b1aa7427594b9d5a69d430ab309d47ed71a31cfc0306f2b47e070fb5"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/is-stream/-/is-stream-2.0.0.tgz"
+hash = "d6412611e731caafb1796ca17f9aa3104e8ae72517d122c2b313bcf2bb43de54"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/is-typedarray/-/is-typedarray-1.0.0.tgz"
+hash = "0d5c97ab733832aa006929b933decd71af74d92dcc857637840cb47496c83845"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/is-unicode-supported/-/is-unicode-supported-0.1.0.tgz"
+hash = "7c15fefe222c2ec445ebf1d1b7c9ceb6e9513ce6195b002b7b8c3280ca9ecabe"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/is-windows/-/is-windows-1.0.2.tgz"
+hash = "7b1128270d2aafc5a03af6e5cc5336eab331dd7cfbae805f76da6867fe8731a2"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/isexe/-/isexe-2.0.0.tgz"
+hash = "47cfe872e088e28c53b736fef305324b57cc1cfc9f72a9b0f769f92731cb8359"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/istanbul-lib-coverage/-/istanbul-lib-coverage-3.2.2.tgz"
+hash = "55807e4747867e8a34d54d0900fab3a5bba7d44230f796fcc7dc62be2efecc8e"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/istanbul-lib-hook/-/istanbul-lib-hook-3.0.0.tgz"
+hash = "b1409b73f51457d3cb29de5a6d5568c3bf19d1654cc1584bb3f0269398b3539c"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/istanbul-lib-instrument/-/istanbul-lib-instrument-6.0.2.tgz"
+hash = "7e8d35f7e01033a394f1653144212dfe7684e814b5ac62b261bff8b40bd3397a"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/istanbul-lib-processinfo/-/istanbul-lib-processinfo-2.0.2.tgz"
+hash = "7e529f7767219df1b357ae5b65949760f40516c6fd3743218c6b05b7ca86dd81"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/istanbul-lib-report/-/istanbul-lib-report-3.0.0.tgz"
+hash = "0c3149f3222df87e1980647ec9904bb4452b996772e62b3827d4399b831cae3a"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/istanbul-lib-source-maps/-/istanbul-lib-source-maps-4.0.0.tgz"
+hash = "001db60e8967172df66953d5377a521fa02f167d8bdf3c25a748d8eb896f7fd8"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/istanbul-reports/-/istanbul-reports-3.0.2.tgz"
+hash = "ac20ddc4f84e2135f064d94014e190d9a2d4f4b73e2f6b4513b896409d1bc1db"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/jackspeak/-/jackspeak-3.4.3.tgz"
+hash = "ddade8215fc0433854670b8eb38fa421a159725e169edeed055b349ba4442e4c"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0.tgz"
+hash = "d884c7a2d8adb5568c1272d92b4f9c62707f4226cf9e7b22e7b957c7361e3c53"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/js-yaml/-/js-yaml-3.13.1.tgz"
+hash = "662e32319bdd378e91f67578e56a34954b0a2e33aca11d70ab9f4826af24b941"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/js-yaml/-/js-yaml-4.1.0.tgz"
+hash = "0dae332559cf22b21c26ea70e732afd8303ff99412f9c3d9d209faa8882cf2ca"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/jsesc/-/jsesc-2.5.2.tgz"
+hash = "ae5a2bdb55e44862273f1e08c3692f8da70ced96f0a4bb8294aa488ca58c258b"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/json5/-/json5-2.2.3.tgz"
+hash = "08afb33db600d11fc89b98fac4054f19d5d3e0fe527063116150e1ecc2d2377b"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/locate-path/-/locate-path-5.0.0.tgz"
+hash = "ae3d1b9360a435840a81a8c7da29f59630dd793c3f39a08f15f73fd3894053b7"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/locate-path/-/locate-path-6.0.0.tgz"
+hash = "71d20b2743581b997191a760edc54df51dcea7c53b12c613cabc360f636d832a"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/lodash.flattendeep/-/lodash.flattendeep-4.4.0.tgz"
+hash = "02cd21eeeb3f2713b129c76333e861657ed74a6a83f3c4dc0e5dacebcd9b21c8"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/log-symbols/-/log-symbols-4.1.0.tgz"
+hash = "32e706aac11b2ba4c0e9647a3a6738bcd9eb6615bf8ad9f157282e8ed9701323"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/lru-cache/-/lru-cache-10.4.3.tgz"
+hash = "0ea17b527beaaaac504ea7a7aaab90db0581dc9a2e117bfbdba44789f15496ed"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/lru-cache/-/lru-cache-5.1.1.tgz"
+hash = "b11e78819544a6606e3317647a5593c102ea38d3c5afae62cd63f9c2c369485a"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/make-dir/-/make-dir-3.0.0.tgz"
+hash = "1b7be0c13834c1cac3d267cb8547955a973cc7930799ca9f06804995bbf05f04"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/minimatch/-/minimatch-3.1.2.tgz"
+hash = "13964b10b60a3b66dd6eec90a2d39af28590721b8c9d1df8ff754f90b081a34d"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/minimatch/-/minimatch-5.1.6.tgz"
+hash = "4e8d3c2bceb6473f5c64d40e3876458244bdbc1ebd4a0639c7645c24433049f2"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/minimatch/-/minimatch-9.0.5.tgz"
+hash = "17d107a4b13e2dd4f4b7deacf22f97df984f8d70da985fdd80642b14b1045f8d"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/minipass/-/minipass-7.1.2.tgz"
+hash = "548f561a19434971254f09f21484c6bf9d1b9d037cdac62310616b351c44d516"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/mocha/-/mocha-11.1.0.tgz"
+hash = "78fbb301cba604bba2b500217b47935b664cd954c5831c86c8b3835d9ff435ba"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/ms/-/ms-2.1.3.tgz"
+hash = "f6616e15e530ed552f9daa2d3ce71963947c6bc7c98c9b64fd3e673fd02622c6"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/node-preload/-/node-preload-0.2.1.tgz"
+hash = "a8fb3ae5af7dda060ad407826c101393134b25d040996e6586b9a77722563cb6"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/node-releases/-/node-releases-2.0.14.tgz"
+hash = "ac9ec0287a87e8912e2b04007ca22b4f8b385a5c87ed8f338a92e1b1e8a89e5c"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/normalize-path/-/normalize-path-3.0.0.tgz"
+hash = "0b983cca55c555cdc0e919ed5ecd0e4648f6e303f9dffeb449f1ad760d4f84fe"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/nyc/-/nyc-17.0.0.tgz"
+hash = "583e4733dd02206e2389949b41ab457d099363521b16a7208c162b06d97bddfe"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/once/-/once-1.4.0.tgz"
+hash = "cf51460ba370c698f68b976e514d113497339ba018b6003e8e8eb569c6fccfcf"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/p-limit/-/p-limit-2.2.2.tgz"
+hash = "8ba50c5a3aeeb7189a0fd61f7801bd544b851bb6db9de3a3311535695df82359"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/p-limit/-/p-limit-3.1.0.tgz"
+hash = "36e6519736cafaa158dc1bca8137683f5bf1bc1c476d40519028b3f3a96bc9e0"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/p-locate/-/p-locate-4.1.0.tgz"
+hash = "d95a6ae462e3d967deb0c250bda1c3bbebfe86a58832d27b204c7b74a76fa5f0"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/p-locate/-/p-locate-5.0.0.tgz"
+hash = "2ec11480a90965a753b141be5432d24f4ca98860b844fd1b10cab0a1023423fc"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/p-map/-/p-map-3.0.0.tgz"
+hash = "79f172094ebdfe97403e3f80ed8cc1bb10e533213a6fbe458ef79004c5aab296"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/p-try/-/p-try-2.2.0.tgz"
+hash = "a390b2b89899df950afc0304eaba7cd1f5e3746b2e370758a9b50f177e713790"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/package-hash/-/package-hash-4.0.0.tgz"
+hash = "35f3408c1370c166c2b8197656437bce5f47e505074fcf288e492919694a15e6"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/package-json-from-dist/-/package-json-from-dist-1.0.1.tgz"
+hash = "135c483e43689d0e17b1c56dd5e2dfea63a4d4afc749dc7ed6b66b97f7bc4e20"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/path-exists/-/path-exists-4.0.0.tgz"
+hash = "dbb535c9302ce9b3f777ece3ff055cc8d88890a1e1deddc045340aef76fb775c"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/path-is-absolute/-/path-is-absolute-1.0.1.tgz"
+hash = "6e6d709f1a56942514e4e2c2709b30c7b1ffa46fbed70e714904a3d63b01f75c"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/path-key/-/path-key-3.1.1.tgz"
+hash = "4b8999acb914830edcd3c5b8fec632b32c6bc759ac3edc86336f5a9e08ba7b92"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/path-scurry/-/path-scurry-1.11.1.tgz"
+hash = "fdce381cd08b307896f76fc2a915e39acbbe8669e9c2526a33c04c2379243409"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/picocolors/-/picocolors-1.0.1.tgz"
+hash = "1e7d04092154fd87ab8711ae66871e5a82e3fd929bce328e7550b92e4f108874"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/picomatch/-/picomatch-2.3.1.tgz"
+hash = "1b14ee9ec867c090d7b52c77193d83e77910553b3d18b2f86dd2b7b55e82c11f"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/pkg-dir/-/pkg-dir-4.2.0.tgz"
+hash = "a7f4456094d571d70d29f32aa5fa1c738cb8c7087034661078b8678f0153224d"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/process-on-spawn/-/process-on-spawn-1.0.0.tgz"
+hash = "d3ce9515289d5350cdfa10cff7bb163650d4713ea72ad99cffe0a99b075bea03"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/randombytes/-/randombytes-2.1.0.tgz"
+hash = "b8a6d3e6532817912ad3dacbb0e64be75026941a5167549aa1d7fecbafd1bcaa"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/readdirp/-/readdirp-3.6.0.tgz"
+hash = "f1d3b6f146a9f11a0f07827b9bbfa3017d7fb1a420d37acd321ef56ba77099ca"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/release-zalgo/-/release-zalgo-1.0.0.tgz"
+hash = "3f586b2c471263a7b7f304267b550de0c3f0236336dd8c509c9e8585928234a3"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/require-directory/-/require-directory-2.1.1.tgz"
+hash = "703bee0844360383fe4a8792d4a5a562647426a053e7597a1d272ac554f386c8"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/require-main-filename/-/require-main-filename-2.0.0.tgz"
+hash = "c5bb566318fb6091c7c2ac7c0aba6eeb7b332ffcfafad2268a2dc12a4d428e00"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/resolve-from/-/resolve-from-5.0.0.tgz"
+hash = "fdf7cffeccad13cf433fe9399b291c5437de4b43c83ea0d535294e1b3d4f25e3"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/rimraf/-/rimraf-3.0.2.tgz"
+hash = "5876c20fd84707b7056ec61ccee1a71e80fec1657650010bd4dac828bb977f52"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/safe-buffer/-/safe-buffer-5.2.1.tgz"
+hash = "5d181804516c4a693a384272a7bd0e42d17e0d4b301ccfbe408669ccafdcb3e8"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/semver/-/semver-6.3.1.tgz"
+hash = "3c9b042a38e099cbd00a9bd792042aefb62a70b3f0f1ba1a3cbddf07e5eb1230"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/semver/-/semver-7.6.2.tgz"
+hash = "def1e6490ac0c7810b0b815fe6542f3213d44c95b068059dcac2f81e2c2237a4"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/serialize-javascript/-/serialize-javascript-6.0.2.tgz"
+hash = "2f292f35c62f85997a1e1e21473406b512b440609cfd359d7a26995c1b431ae2"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/set-blocking/-/set-blocking-2.0.0.tgz"
+hash = "d934aee7db9e09da09e87724743315ffe888130aa6e04fbbdecac985f6ae693d"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/shebang-command/-/shebang-command-2.0.0.tgz"
+hash = "9acba5bd18a51e9cdf5898380e4df63f803e1844def64ae1a46f88cff86d556e"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/shebang-regex/-/shebang-regex-3.0.0.tgz"
+hash = "fedbabaa6db26c6be0183f82777dfa852d59a62f8885de93bd32ebc28758958f"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/signal-exit/-/signal-exit-3.0.2.tgz"
+hash = "d8900ed050db9f8e5c27529d43c025d0bbbb16737ca199d86bd50fdc8c5bd2d8"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/signal-exit/-/signal-exit-4.1.0.tgz"
+hash = "9d3b58a811ecf6a641537387289274cd14f5bb912a27e4f1f2a74182bca8b795"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/source-map/-/source-map-0.6.1.tgz"
+hash = "bdbca10d17ff5a5802d5acfc7b2f22f9f9bf587632a95650d3c5f513c7092b86"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/spawn-wrap/-/spawn-wrap-2.0.0.tgz"
+hash = "839a710cd6d6ca7bcd2788208e51436b27558548015c073ff278ce546d0b5748"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/sprintf-js/-/sprintf-js-1.0.3.tgz"
+hash = "3afb26bcc328dc90f516515acf2783ad35b08dbfe9e0ada18264c3c4ddaa1a83"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/string-width/-/string-width-4.2.3.tgz"
+hash = "adbb4fb1b26e8069af99adff0079369c93f17cf887b91086691d671ddbd52934"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/string-width/-/string-width-5.1.2.tgz"
+hash = "410911a1bdcb8aa0825dce92f74bf749fc08ddaa95b9be7dcbe795436014f437"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/strip-ansi/-/strip-ansi-6.0.1.tgz"
+hash = "9bdb75d0bff49f156dd8c3bcb0e06b3fa96c3d88ddd4c342a4345866a40c08ca"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/strip-ansi/-/strip-ansi-7.1.0.tgz"
+hash = "94c4a3094690558b1b06f5451bc380196d2d684b2895376335421c157ab39371"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/strip-bom/-/strip-bom-4.0.0.tgz"
+hash = "8880c5faaa4073b8236a50470b966eecf11ee63d5026299e4bb21e5147e3dcab"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/strip-json-comments/-/strip-json-comments-3.1.1.tgz"
+hash = "0213fe6b1c1c470cf5c60ffca0d362142117c8e303ffbcabbd9a4c4700b6ceed"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/supports-color/-/supports-color-7.2.0.tgz"
+hash = "f16acafd1634624e60c24a5538004c4e168c82607f10dbe28395e9df3e7d5e4a"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/supports-color/-/supports-color-8.1.1.tgz"
+hash = "ea69d9b5801e109932f9f12b5499c06de3fde936119a21c5941b2759d4364fb0"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/test-exclude/-/test-exclude-6.0.0.tgz"
+hash = "e77c50f9beeebe95b599dff7f94c539dad4ab2326ee4048e1f22105e4c15c66e"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/to-regex-range/-/to-regex-range-5.0.1.tgz"
+hash = "a63a255ec20a935c3a3334a6645f9245db36e2319ddf1eb6bc0eab2bfe5b42d7"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/type-fest/-/type-fest-0.8.1.tgz"
+hash = "9f196f4105285775fc89dc50afe583e8576cf2043e111430159c4c3dc8b2f5c7"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/typedarray-to-buffer/-/typedarray-to-buffer-3.1.5.tgz"
+hash = "2b264d84a680cb57b9ee9e6f0bf8a365c79465408509116a2c52461dcc1ff936"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/typescript/-/typescript-5.2.2.tgz"
+hash = "52e30f921a2fb921adb594c61904e18762174d668bbc159a112cda98ef6ada0c"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.0.16.tgz"
+hash = "0864dd2e469aa5aa2f05cf1c3ecf051c876a1bfab54ae32817a1fb893742e4fc"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/uuid/-/uuid-3.4.0.tgz"
+hash = "ba77c9306dbc34c7ae503e9eb142e284f98ea9ab609f416052c2fbbefb6df4dd"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/vscode-jsonrpc/-/vscode-jsonrpc-8.0.2.tgz"
+hash = "3a4dde1933438cf35131741ae1d246d3965606c5b121ee1c1c1df7f6f8e07203"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/vscode-languageserver-protocol/-/vscode-languageserver-protocol-3.17.2.tgz"
+hash = "bc7f157db8c1ac0de18ac38e0b67a588550e315f7541759fd28f9a9c468f32d3"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/vscode-languageserver-textdocument/-/vscode-languageserver-textdocument-1.0.8.tgz"
+hash = "07131cbc649a953b85d9b654b4301a2b1a9c450a23805666df8676c8a166a0d0"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/vscode-languageserver-types/-/vscode-languageserver-types-3.17.2.tgz"
+hash = "35b36dd9d84396a7e6e6dd2ea6058ba355e20f285b5aaf1c6a0ae1822cdbcfeb"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/vscode-languageserver-types/-/vscode-languageserver-types-3.17.3.tgz"
+hash = "e16078d54a14ff9f2793a5ab9915e0b442a6142321f0f2c78951f91618c529a5"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/vscode-languageserver/-/vscode-languageserver-8.0.2.tgz"
+hash = "1fc73dd591cd7cb09b775935c70493f98b94218bcd55d58e9318ed7dbc5326a1"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/which-module/-/which-module-2.0.0.tgz"
+hash = "4fbf12fbe1ebf9360acf140231a7ee2156298058b8166f53df1302109f1028ea"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/which/-/which-2.0.2.tgz"
+hash = "a13adf5fddeb769655edce551e81fbb11904b9c9be76d95e41da8c4c499d4edc"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/workerpool/-/workerpool-6.5.1.tgz"
+hash = "8ae70b6ecad10b2dbd002224db6aa0d0b37a2959d140082c5a08305f110fe12d"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/wrap-ansi/-/wrap-ansi-6.2.0.tgz"
+hash = "d46fc412f04d873700a557bc9686d42c0d6c7979e1825cefebf4279ca9d678f8"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/wrap-ansi/-/wrap-ansi-7.0.0.tgz"
+hash = "0795b3510bd2e938f6a415396de3d4f58fd76ef1f8249a07196444eaf85ca42f"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/wrap-ansi/-/wrap-ansi-8.1.0.tgz"
+hash = "f71b2b97bac28dec5d71ce0b7d205c2800ebd4b7f7f50eaee5cb79221eb4ac6d"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/wrappy/-/wrappy-1.0.2.tgz"
+hash = "aff3730d91b7b1e143822956d14608f563163cf11b9d0ae602df1fe1e430fdfb"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/write-file-atomic/-/write-file-atomic-3.0.1.tgz"
+hash = "25567271dda600721d7dc149dd7abd79ad8bf0dde2a322d925843fdae0239f2a"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/y18n/-/y18n-4.0.3.tgz"
+hash = "bc4970449801429ba77228a26f03e05ba7e9a5e98111edb44d6a0fc7b6660ecf"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/y18n/-/y18n-5.0.8.tgz"
+hash = "d43743bad3a7cb3af5d3b6bf70fd32fe3923ea86e4148109c6dd0126deada769"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/yallist/-/yallist-3.1.1.tgz"
+hash = "50f14ae6cfe8360cb2259ba3e93305e069036f13251d69d3cbee9e1d4775ca04"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/yargs-parser/-/yargs-parser-18.1.3.tgz"
+hash = "0c9135ee2330fd9cdc19fed11b8d9a7b292f5dd8ddf40c13b051340693ebbe58"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/yargs-parser/-/yargs-parser-21.1.1.tgz"
+hash = "342b7d527d4a72265b64f27711517349c3c05ee302ab3b8c7452f0bfbe709151"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/yargs-unparser/-/yargs-unparser-2.0.0.tgz"
+hash = "c9224d53839022b885216ed18127198abc15e38a242ced14d74b11fafc0ba97c"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/yargs/-/yargs-15.4.1.tgz"
+hash = "41abfec6a74cfb4fa330af2a33b867dfa06a9b2b439bb01244c4f47c585de535"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/yargs/-/yargs-17.7.2.tgz"
+hash = "48ec935f10b5d760620a2670fcb2e237a7dee58a1bd4a53f1908dd7dcb83aec9"
+
+[[dockerfile-language-server.sources]]
+url = "https://registry.npmjs.org/yocto-queue/-/yocto-queue-0.1.0.tgz"
+hash = "c772bceca58f20f0ea08ac6121ba385f55db715cd3c2c46b2b38d06d3c6129f1"
