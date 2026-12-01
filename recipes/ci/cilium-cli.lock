@@ -1,7 +1,7 @@
 [cilium-cli]
 style = "go"
 record = "2738a2e264b78a3db4ff992accc1af11abe93428bd8b69631ca03ab75646725b"
-from = "a522e589e0f4635778f2a3ff0ff982e0e8bd1f075412f267ae7c71d84522490e"
+from = "73b95e38172c901d4ade4d5a3e0f47d8a97ffea507a25c985aaef1a8d17ad02b"
 deps = ["go"]
 
 [[cilium-cli.sources]]

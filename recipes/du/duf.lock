@@ -1,7 +1,7 @@
 [duf]
 style = "go"
 record = "7b62b4b079e8f196b74c3f9892f894ee572f86dc0c98f2103fb6ef1fa25adf81"
-from = "3b03820a11437da97709a141bf795df758758bea2d2391efed9e9f077eb5009a"
+from = "385bb8755281440ff009c7fa4a34b3ee88f6ca1a2f85eb63df57e3627f2221e5"
 deps = ["go"]
 
 [[duf.sources]]

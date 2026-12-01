@@ -1,7 +1,7 @@
 [sops]
 style = "go"
 record = "649b5ae8bf95459c7d17d063dcf3abfec3ee30b51091e8e755ea49fa039716dd"
-from = "25dea65fc84ac602f381b3ecfd9751bba54c9553058651e76e060cc5a5dca9e5"
+from = "c4500e1d36189da9a25fb7c2ee195c59b367c82177aa32b8ebd5df4129e10b27"
 deps = ["go"]
 
 [[sops.sources]]

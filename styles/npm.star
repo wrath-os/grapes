@@ -66,7 +66,7 @@ def publishing(manifest: dict[str, typing.Any], runner: str) -> str:
 def from_npm(recipe: Recipe, options: dict[str, typing.Any], manifest: dict[str, typing.Any],
              cpu: str) -> tuple[typing.Any, ...]:
     """The script up to installing, and the sources, for a package-lock.json."""
-    lock = decode.json(recipe.read("package-lock.json"))
+    lock = decode.json(recipe.read(under(options, "package-lock.json")))
     if lock.get("lockfileVersion", 1) < 2:
         fail("package-lock.json version 1 doesn't say where each package goes; npm 7 writes 2")
     sources, links, dev = [], [], []
@@ -83,7 +83,7 @@ def from_npm(recipe: Recipe, options: dict[str, typing.Any], manifest: dict[str,
             # Bundled packages come inside the tarball of the one bundling them.
             sources.append({
                 "url": entry["resolved"],
-                "into": path,
+                "into": under(options, path),
                 "integrity": entry.get("integrity"),
             })
 
@@ -129,7 +129,7 @@ def from_pnpm(recipe: Recipe, options: dict[str, typing.Any], manifest: dict[str
             ))
         sources.append({
             "url": url,
-            "into": SERVED + "/" + url.removeprefix(REGISTRY),
+            "into": under(options, SERVED + "/" + url.removeprefix(REGISTRY)),
             "integrity": resolution.get("integrity"),
             "file": True,
         })
@@ -156,6 +156,10 @@ def from_pnpm(recipe: Recipe, options: dict[str, typing.Any], manifest: dict[str
         lines.append("cd /build/deployed")
     return lines, sources
 
+def under(options: dict[str, typing.Any], path: str) -> str:
+    """Where `path` of the project is in the source, which is `dir` below its top."""
+    return path if options["dir"] == "." else options["dir"] + "/" + path
+
 def copied(manifest: dict[str, typing.Any], app: str) -> str:
     """The line copying what npm would publish, as package.json's `files` lists it, with the
     installed packages; everything when it lists none, or excludes some with `!`."""
@@ -166,10 +170,10 @@ def copied(manifest: dict[str, typing.Any], app: str) -> str:
     return "cp -r --parents %s %s/" % (" ".join(names), app)
 
 def build(recipe: Recipe, options: dict[str, typing.Any]) -> dict[str, typing.Any]:
-    manifest = decode.json(recipe.read("package.json"))
+    manifest = decode.json(recipe.read(under(options, "package.json")))
     cpu = arch_names.get(recipe.arch, recipe.arch)
     member = options["package"]
-    pnpm_lock = recipe.read("pnpm-lock.yaml", default = None)
+    pnpm_lock = recipe.read(under(options, "pnpm-lock.yaml"), default = None)
     if pnpm_lock == None:
         if member != ".":
             fail("`package` names a member of a pnpm workspace, and this project locks with npm")
@@ -179,14 +183,20 @@ def build(recipe: Recipe, options: dict[str, typing.Any]) -> dict[str, typing.An
         lines, sources = from_pnpm(recipe, options, manifest, cpu, pnpm_lock)
         deps = ["node", "pnpm"]
         if member != ".":
-            manifest = decode.json(recipe.read(member + "/package.json"))
-    app = "$DEST$PREFIX/lib/" + recipe.id
-    lines.append("mkdir -p %s $DEST$PREFIX/bin" % app)
-    lines.append(copied(manifest, app))
-    for name, script in sorted(programs(manifest).items()):
-        script = script.removeprefix("./")
-        lines.append("chmod +x %s/%s" % (app, script))
-        lines.append("ln -s ../lib/%s/%s $DEST$PREFIX/bin/%s" % (recipe.id, script, name))
+            manifest = decode.json(recipe.read(under(options, member + "/package.json")))
+    if options["dir"] != ".":
+        lines.insert(0, "cd " + options["dir"])
+    if options["assets"]:
+        share = "$DEST$PREFIX/share/" + recipe.id
+        lines.append("mkdir -p %s && cp -r %s/. %s/" % (share, options["assets"], share))
+    else:
+        app = "$DEST$PREFIX/lib/" + recipe.id
+        lines.append("mkdir -p %s $DEST$PREFIX/bin" % app)
+        lines.append(copied(manifest, app))
+        for name, script in sorted(programs(manifest).items()):
+            script = script.removeprefix("./")
+            lines.append("chmod +x %s/%s" % (app, script))
+            lines.append("ln -s ../lib/%s/%s $DEST$PREFIX/bin/%s" % (recipe.id, script, name))
     return {
         "script": "\n".join(lines) + "\n" + options["install"],
         "deps": deps,
@@ -203,6 +213,18 @@ style(
             default = "",
             doc = "Shell lines that build the program once its packages are in place; by " +
                   "default, its `build` and then the scripts npm runs before publishing.",
+        ),
+        "dir": option(
+            types.str,
+            default = ".",
+            doc = "The project's directory in the source, such as `web/ui`, where its lock is " +
+                  "and the build runs.",
+        ),
+        "assets": option(
+            types.str,
+            default = "",
+            doc = "A directory the build makes, such as `static`, installed in `share/<id>` in " +
+                  "place of a program, for a web interface another package serves or embeds.",
         ),
         "package": option(
             types.str,

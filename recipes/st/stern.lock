@@ -1,7 +1,7 @@
 [stern]
 style = "go"
 record = "eb1648ebd8cdb26ce1775f6951dc53d0bec66a65fd2adf1e6feae2d8bd2d8156"
-from = "663319d8247722390dcb3fe335e1f86cd3914a14b222705edc6e14ba8b4faf6b"
+from = "252d43dcab67004113a03c8219cf44b67aa677940bcc86559db1ca80462e9a42"
 deps = ["go"]
 
 [[stern.sources]]

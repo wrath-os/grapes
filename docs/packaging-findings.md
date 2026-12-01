@@ -678,12 +678,17 @@ style (Starlark), the builder (Rust), or the recipe.
 - **Status:** worked around with `tags`.
 
 ### A UI built with npm isn't in the source
-- **Seen in:** alertmanager 0.35.1, whose `ui/app/dist` is now built by npm at release time,
-  so `go build` finds nothing to embed. Prometheus has the same shape.
-- **What we did:** left both out.
-- **What would prevent it:** an npm style, so the recipe builds the UI first.
-- **Belongs in:** the npm style.
-- **Status:** waiting.
+- **Seen in:** alertmanager 0.35.1 and prometheus 3.16.0, whose web interfaces are built at
+  release time, so `go build` finds nothing to embed.
+- **What we did:** `prometheus-web-ui` builds Prometheus's interface from the source's
+  `web/ui` pnpm lock with the npm style's `dir` and `assets`; prometheus copies it in with the
+  go style's `before` and runs the project's own `compress_assets.sh`. The `/usr` view is links,
+  which that script's `find -type f` skips, so the copy dereferences them. The old React
+  interface, with a lock of its own, is left out. Alertmanager's main interface is Elm, whose
+  compiler and packages come from neither npm nor a lock we read, so it's still left out.
+- **What would prevent it:** done for npm-built interfaces; Elm would need a style of its own.
+- **Belongs in:** the npm and go styles.
+- **Status:** prometheus built; alertmanager waiting on Elm.
 
 ### patchelf breaks node before 26
 - **Seen in:** nodejs.org's builds of node 24.23.0 and 22.23.5, which segfault at start once

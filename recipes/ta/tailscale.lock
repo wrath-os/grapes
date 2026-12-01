@@ -1,7 +1,7 @@
 [tailscale]
 style = "go"
 record = "ca7d507621144ead706d9c06573458abf3729e220393c86ca13903e5c0228fb8"
-from = "6eedd8e7dac56e417e591169a2d1fe2d7be890308d2c60b841b0aee5b563e9c2"
+from = "a0d474007bd0cb1c6dc5ebb25572e95cfc0bde31fa05c02cdc1e547e07af1a99"
 deps = []
 
 [[tailscale.sources]]

@@ -1,0 +1,2489 @@
+[prometheus-web-ui]
+style = "npm"
+record = "c2a0eac6b50734f45e02b3bcf9ea0dc14cb381f860df8e7dfd77cf7483866cd0"
+from = "ffab106dad0d366d6584a2dfb36f5d38288adb78f0735ca53ae810b1ebbaf979"
+deps = ["node", "pnpm"]
+
+[[prometheus-web-ui.sources]]
+url = "https://github.com/prometheus/prometheus/archive/v3.16.0/prometheus-3.16.0.tar.gz"
+hash = "2709a3bd43f9d15e0cecfc33ab473d011e2a69ab29265b91398cc1b8561403c0"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@adobe/css-tools/-/css-tools-4.5.0.tgz"
+hash = "e3fcb785c85d490882e866b885e570ed5d0ddbbea1149d4fa2d9a73c4f2247bc"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@asamuzakjp/css-color/-/css-color-7.1.5.tgz"
+hash = "c5edd4bb5e393df7fdb242735b7fa28636c28c04219cb27f65007af68118ee01"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@asamuzakjp/dom-selector/-/dom-selector-10.0.3.tgz"
+hash = "ad3a9dff571473487fd0c9294a12dc780f934ef088720b359013cf51a8a68d5d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/code-frame/-/code-frame-7.29.7.tgz"
+hash = "fa8b176fa0b5d1d72b41ad33443f1f4f75933157a45010dffb51719f40c19c67"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/compat-data/-/compat-data-7.29.7.tgz"
+hash = "0cf63b5ed704654bdc7574be035883b2eb3f8872c795a6b8dbb690cb7a3d54b9"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/core/-/core-7.29.7.tgz"
+hash = "46dd458b3d2bc29daa0e9e01f13b399ab544a8013f27ac6c51b56b831c8a0ed3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/generator/-/generator-7.29.7.tgz"
+hash = "d5fd7dacee3585eabc8e76ea69968f13c3ba04499b37bd0b09b6db40378f1abe"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/helper-compilation-targets/-/helper-compilation-targets-7.29.7.tgz"
+hash = "5b5446f3d32b10ba38cb308af5f65e76afcddaacd7b817e71055a6de6ab934e0"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/helper-globals/-/helper-globals-7.29.7.tgz"
+hash = "94fb962c489aae2c4e5581f1494721083dc76dddd7c703314dd4d7ff965d2a3f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/helper-module-imports/-/helper-module-imports-7.29.7.tgz"
+hash = "4bdf46cf597b875ce16770f151159ca34f96c20ba3c112dc8d7f6c6d6cce770c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/helper-module-transforms/-/helper-module-transforms-7.29.7.tgz"
+hash = "dbb3b9b10b0a2828f5af58a6317685b1a150464c6bd54995069c526aba45e6e4"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/helper-plugin-utils/-/helper-plugin-utils-7.29.7.tgz"
+hash = "00824ca9e3a146e73a071849b085668ae2012b7fff58056442ab9d33d1e357e8"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.29.7.tgz"
+hash = "124565ecd300d7187973060ba6b1d1c4f296e55f0489ddfd6af794f516fed127"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.7.tgz"
+hash = "7a31904bc45f1bb232d5e5dd797d12296f4a27fb4bf0f6d517827700f997dc1f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/helper-validator-option/-/helper-validator-option-7.29.7.tgz"
+hash = "e32d8ff2cc0455c5210f92f0844d2cb6e1d61b83ee17d7b328fe410f9021e4cd"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/helpers/-/helpers-7.29.7.tgz"
+hash = "87dcd8372e8f2d0225de852c9f810c23712616cc2681556f8f4292535b7e42c6"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/parser/-/parser-7.29.7.tgz"
+hash = "09acebe11cc4803acfc1d62700646d6e8ff81812f39999b1f5d91a5ad4c591db"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/plugin-syntax-async-generators/-/plugin-syntax-async-generators-7.8.4.tgz"
+hash = "341910e96d259bf18961c23710fdcfc3cea736c95e0b807d90bda6c2a2196e9c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/plugin-syntax-bigint/-/plugin-syntax-bigint-7.8.3.tgz"
+hash = "d00c321754d21d04c3041ab9384da8528e18fe2259712731b258d07953d600c2"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/plugin-syntax-class-properties/-/plugin-syntax-class-properties-7.12.13.tgz"
+hash = "1267793fe50d38301368f36e3fc8f4a53081719e8a34cd185809728058a83889"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/plugin-syntax-class-static-block/-/plugin-syntax-class-static-block-7.14.5.tgz"
+hash = "2b371f2859eb7e96c29e353ea48bf27d89f6897ace44852b54ff31625c651456"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/plugin-syntax-import-attributes/-/plugin-syntax-import-attributes-7.29.7.tgz"
+hash = "ccf92f7a64843ca0cd7488bf2f446c51a180a8c7c8b6bfea164d6a911ecb7eca"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/plugin-syntax-import-meta/-/plugin-syntax-import-meta-7.10.4.tgz"
+hash = "90b2683f050b61f6af0e7c5dd510f9486e0d43f0bbe1857b2499424a37ca2b91"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/plugin-syntax-json-strings/-/plugin-syntax-json-strings-7.8.3.tgz"
+hash = "4a1bcc95d7d5dd766f22ff6e4f4f3dcda6919fc73c886511793a775ad995f20d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/plugin-syntax-jsx/-/plugin-syntax-jsx-7.29.7.tgz"
+hash = "83b73bda742f06422c53deda112d3d8c5f4a6f207a2ca220fd2f4d1b2e5e39f4"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/plugin-syntax-logical-assignment-operators/-/plugin-syntax-logical-assignment-operators-7.10.4.tgz"
+hash = "8f8c2a568588c52a0a20609377b1ccedcadd430ca17d220d16c3f12fda1cd329"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/plugin-syntax-nullish-coalescing-operator/-/plugin-syntax-nullish-coalescing-operator-7.8.3.tgz"
+hash = "41f312da1c090ef6d092ddf773f040eebe8b65a162e2869f492f1d96257432e2"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/plugin-syntax-numeric-separator/-/plugin-syntax-numeric-separator-7.10.4.tgz"
+hash = "1a8cbb6069aa630efbd774c8e47ddeac8ca7718d330c82d5242eca4825209745"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/plugin-syntax-object-rest-spread/-/plugin-syntax-object-rest-spread-7.8.3.tgz"
+hash = "42270bd145c3ead5a167574cde7798958b5b31b138f10deced0c685bfcc86d32"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/plugin-syntax-optional-catch-binding/-/plugin-syntax-optional-catch-binding-7.8.3.tgz"
+hash = "948592c54b88d724dc50d80707ae13cfadc1ed053738776209aa43f7a558fba7"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/plugin-syntax-optional-chaining/-/plugin-syntax-optional-chaining-7.8.3.tgz"
+hash = "f597dcdf1d7ac372210e1f4b622f779f3bda962ec2ff6139b4633ee5be693ee4"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/plugin-syntax-private-property-in-object/-/plugin-syntax-private-property-in-object-7.14.5.tgz"
+hash = "2fe9a9047eba0a0cb8db7e068e53190ce6493352525ab9407909ddcfbcf954de"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/plugin-syntax-top-level-await/-/plugin-syntax-top-level-await-7.14.5.tgz"
+hash = "ce294cb0242b5a6cc88c87e027cac58d0391f4ccc9dfc76cc7ceedbcf327479a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/plugin-syntax-typescript/-/plugin-syntax-typescript-7.29.7.tgz"
+hash = "f5c774297c3a21e54c941c8407830d3c328c3741f96448aa424053efc40e230f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/runtime/-/runtime-7.29.7.tgz"
+hash = "4d7f1bd502a1a64d47625cc738d13284865f0666d2ed01f244de0adf05b69aa5"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/template/-/template-7.29.7.tgz"
+hash = "5e0ee28d5536e986cf5ff2da0f096fb84810d9136c2a64c6c78a6b495a0e7764"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/traverse/-/traverse-7.29.7.tgz"
+hash = "17c170c7116d89b68af3350f28a81c73999dbd1647fd002d310ec7acd2e266ad"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@babel/types/-/types-7.29.7.tgz"
+hash = "48a01897934d95c02459b200aa876aac5466816778fa8bda23adf86ef24b452c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@bcoe/v8-coverage/-/v8-coverage-0.2.3.tgz"
+hash = "079b22e91cebbe9b6d8b8b29286367c492de3579646c705d28fc556fd1fc8ed4"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@bramus/specificity/-/specificity-2.4.2.tgz"
+hash = "1d8f1edc5d3ed985ea71dfce73b28af075995b3a292fe0f63f813e57cccd8e20"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@cacheable/memory/-/memory-2.2.0.tgz"
+hash = "9dffad84622ba74be37dcec88ba7537cc9d168551e349588757add056f5289b9"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@cacheable/utils/-/utils-2.5.0.tgz"
+hash = "243841e7a895205b7984be00bfd162aab703423d878a4837367e617033689a02"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@codemirror/autocomplete/-/autocomplete-6.20.3.tgz"
+hash = "0060be265a063bfd1a35adf59937217c2b9d1560abde4d717e15c3d1ffaf98de"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@codemirror/commands/-/commands-6.11.1.tgz"
+hash = "f477f46d8c00278e1b387baebd53bd6556fd5f3c7401ebe2a05543600fcbff0f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@codemirror/language/-/language-6.13.1.tgz"
+hash = "e711ec28da046f6c163e777c5466d8ac805ee9ef5f51c511e8729c6789be7f83"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@codemirror/lint/-/lint-6.9.7.tgz"
+hash = "934a9dbd3dd10ea35e7dc3aa3a3cd0609edd53d040d4a44dac2cbf678592d691"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@codemirror/search/-/search-6.7.2.tgz"
+hash = "cea9bcf62e34f89f2a49bc5e37bcf6d4f32049892f5a0b1cbd0b8160094dec97"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@codemirror/state/-/state-6.7.6.tgz"
+hash = "91d75acc955ceeaf86af9396c11cda7694fe6222aac8427fa033d89eff5ac839"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@codemirror/streamparser/-/streamparser-6.0.0.tgz"
+hash = "b4888c5ab40350e7a1747d765948a8fa45cfd127c479dd4cdef8097046efe14a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@codemirror/theme-one-dark/-/theme-one-dark-6.1.3.tgz"
+hash = "0f2f0b19c8c9a4534ae19c6f1d954888c9ba7475cda2641877092882ee12574c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@codemirror/view/-/view-6.43.14.tgz"
+hash = "9afb18af93f3317f788523d0c556255d535544d5da29a0ba24daa9e8004a14e4"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@csstools/color-helpers/-/color-helpers-6.1.2.tgz"
+hash = "23fbce9d140e7611c37d3e92e862d2ed871731aa56ceba37c9e008588d5bf7b2"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@csstools/css-calc/-/css-calc-3.4.3.tgz"
+hash = "6de4a93bc8b000a510d4dc77acb85953dbf50a21fc46f5ab68e09a5d2206805f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@csstools/css-color-parser/-/css-color-parser-4.2.6.tgz"
+hash = "12f8b0b236e74b80cde06752bf4bbcdd2249794726a90634493e1de3ee4bfda6"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@csstools/css-parser-algorithms/-/css-parser-algorithms-4.0.2.tgz"
+hash = "18f8eaea8d271e281bdd93a3a0b3b1a313879f37147ae3170da3b5ef12a85eb6"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@csstools/css-syntax-patches-for-csstree/-/css-syntax-patches-for-csstree-1.1.15.tgz"
+hash = "47ec40a8a7bf32a5d22eb64477d2204c6e782b9ee5d4cfcfbc0c66c49036d07b"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@csstools/css-tokenizer/-/css-tokenizer-4.0.2.tgz"
+hash = "1af7c4bfb45888f31f014c606b858a75ca8f3b98c61859e27ca26d94dfc6a36f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@dual-bundle/import-meta-resolve/-/import-meta-resolve-4.2.1.tgz"
+hash = "49b42379de2656cbe21fa32c6c054686a7d48813be33b981b125731fa6dd9226"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@emnapi/core/-/core-1.10.0.tgz"
+hash = "6834612073231f703a67aae5fa0192cef09748d634ba3701abe478988c28a720"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.10.0.tgz"
+hash = "8c2e94821047dea035114ec42d094f8eb32f6e1af754c0a59b6180f7ec0700e8"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@emnapi/wasi-threads/-/wasi-threads-1.2.1.tgz"
+hash = "30e4e3be96d12edba357579ec9924b1e59333db18a18f49efdb63e531cea8bb9"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@eslint-community/eslint-utils/-/eslint-utils-4.10.1.tgz"
+hash = "23bf153cb8d21f3a21e79cbf2654a2b9bfec73d6ce1c5827b53f810d0590e1fc"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@eslint-community/regexpp/-/regexpp-4.12.2.tgz"
+hash = "b5cb22e604ad47f511e96b7aa57910995994f3e48744fbc507018da9efae0f12"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@eslint/compat/-/compat-2.1.1.tgz"
+hash = "29f446c5aaf474b0e12a3f4501c6dabea2d12c6cbc72d971aa25a178b2f2ea34"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@eslint/config-array/-/config-array-0.23.5.tgz"
+hash = "e94ae1cfacadb9b669cd7e4c862fe9b4f844d32e2c1b783a966617f912a5d0f8"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@eslint/config-helpers/-/config-helpers-0.7.0.tgz"
+hash = "a4186192e9463523090de29e3e5256f6963ccdd126216219c56a17b6ca9f17ca"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@eslint/core/-/core-1.2.1.tgz"
+hash = "77278a566a21ac718a07dbdd54a6138946ec19436359247edf446cbe99f20fe6"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@eslint/eslintrc/-/eslintrc-3.3.7.tgz"
+hash = "3a83591e61b3a84e2a35aad21b7e864e8ab4470d397f5e71a13dbbe9b1c17c47"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@eslint/js/-/js-10.0.1.tgz"
+hash = "8ecd352ee99b1c8291bee007f43d58356ae5057782de9635563aec2e604dcee2"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@eslint/object-schema/-/object-schema-3.0.5.tgz"
+hash = "2dc9c1afb534793f6beba1c23b27e5a84a5a0677ae9b300b2b46b8a99a3725d9"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@eslint/plugin-kit/-/plugin-kit-0.7.3.tgz"
+hash = "8bd10d0644bb4e2c62424eb4e213888121affbc644339912f2869858f079a2b5"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@exodus/bytes/-/bytes-1.16.0.tgz"
+hash = "bc5282c79f68d01e1516385aee4ffbe6ba955f023e685f3cf2fd3ffcb00c8841"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@floating-ui/core/-/core-1.8.0.tgz"
+hash = "c86371bdb19948a71591d36f23ec33d2b54e06503bd5c2e00a2dbbfa389622fd"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@floating-ui/dom/-/dom-1.8.0.tgz"
+hash = "b9511cc8fd8898c7c67143ff8dd93a3d427108632c801a546ae72ab1df3cd6a5"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@floating-ui/react-dom/-/react-dom-2.1.9.tgz"
+hash = "c60ae5915affc398222f7c24350069f2e4a3a18dd2ef641bc45ad6e0d4148739"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@floating-ui/react/-/react-0.27.20.tgz"
+hash = "0a915d22d562748f6ad64d768b5dc937c5345def5ba5a8fd43a6fea8eb34174e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@floating-ui/utils/-/utils-0.2.12.tgz"
+hash = "fe0800a3de3d9c819bf63e525bf26080ce692969dda400c715780141a187928f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@humanfs/core/-/core-0.19.2.tgz"
+hash = "4d87476af7eb8e64fb45afebe22f09babd734122a430e64d40cee064ab8caeae"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@humanfs/node/-/node-0.16.8.tgz"
+hash = "b7beb7c13d7cb80d5cf559973e89e24898414cc5ac2fb699341682e22540c6b6"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@humanfs/types/-/types-0.15.0.tgz"
+hash = "3c2942da7ba321f6ba27255a5faceee76eae502403129d8aa50d2dc8400a94d5"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@humanwhocodes/module-importer/-/module-importer-1.0.1.tgz"
+hash = "6916df30c976c50fb67af9d9693728b1d93e501f8fb4a46731b4ca3a0d1d0f1a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@humanwhocodes/retry/-/retry-0.4.3.tgz"
+hash = "7774adde8013a91e5502d550f071ab61b1077ce5cc3c4933fb853bba55a02280"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@isaacs/cliui/-/cliui-8.0.2.tgz"
+hash = "35ae3c68fc09db09a73c223c9c96e742818a85cb3e9ae6574876b1577740e4c2"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@istanbuljs/load-nyc-config/-/load-nyc-config-1.1.0.tgz"
+hash = "4ad534a19208b4f8ae1b7e659635c2a74933f1ee0061de7adf100c6e1128b39e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@istanbuljs/schema/-/schema-0.1.6.tgz"
+hash = "686e2155f59489709b36c324cc01ce179d9616a625349efa8cf1ba8ff4ae2456"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jest/console/-/console-30.5.2.tgz"
+hash = "de0664c4866ca2f9084237f570baf27f38e0c8ab337a54d70af29d97fb537f0d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jest/core/-/core-30.5.2.tgz"
+hash = "fbe9ba22ab856e41f46f683f1b0953c684e63a682073a89b3722b88d1d0e28cf"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jest/diff-sequences/-/diff-sequences-30.5.0.tgz"
+hash = "6dc2fa71ae511b8cd03ae6f51cfd326a88cc1e96163c6bf219a1d6c9968472d6"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jest/environment/-/environment-30.5.2.tgz"
+hash = "abcdc8beb146773c03f3568f78ecdb412612f32455294977d228acf42300db20"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jest/expect-utils/-/expect-utils-30.5.2.tgz"
+hash = "24d78d5cf96c2841607dc3342fe754f42f1f71cb8981ef42fa4c1f7e71b289d9"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jest/expect/-/expect-30.5.2.tgz"
+hash = "a5e965002e1b30f9cb991c23b4cc40bd3525986baa7c8b5ba2a47cd0d42612bb"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jest/fake-timers/-/fake-timers-30.5.2.tgz"
+hash = "28cbdfbd9ac6255281cf25781496962eec4155852e55d9753031c88a3e120eda"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jest/get-type/-/get-type-30.5.0.tgz"
+hash = "c121a2d60e9d34c428ca68da10888f2fc3b3d71628b6dbb45bddbffa69ac3cea"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jest/globals/-/globals-30.5.2.tgz"
+hash = "8400adfd4668fd9aa0bf78bf657869bdd1ca16e11f308b6c345a86c3040c8ae2"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jest/pattern/-/pattern-30.5.0.tgz"
+hash = "2ce5ec3bb5b16852112bd53d7d42407ae91cdb6ae1eb782536565403b7a8ecc0"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jest/reporters/-/reporters-30.5.2.tgz"
+hash = "9c053fd803ab9aa29c4246eae72c450ffb8c0e96be668fad71198dc2c7d2065a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jest/schemas/-/schemas-30.5.0.tgz"
+hash = "0417ae9bd4b770e2f71827e23c2b4ad98d1b3cdd2f24f3685221180486ecde9a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jest/snapshot-utils/-/snapshot-utils-30.5.1.tgz"
+hash = "c67bbe1d7cade0a236adc0bad5b4c86fbda1462f0403f56f483764d65754bf9c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jest/source-map/-/source-map-30.5.2.tgz"
+hash = "1349e89818579f63d7af5d28bc94a6f54acfb581c5ceb325715d45114c0ab119"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jest/test-result/-/test-result-30.5.2.tgz"
+hash = "ace4d791a7d6bf6d314c652b92782e5ea796eb0d71f167647ac1ae96c7b7b147"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jest/test-sequencer/-/test-sequencer-30.5.2.tgz"
+hash = "51895b47789c52b286d70cc99a846fbc3f62814beab10ecef728b9f1fff2f7c2"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jest/transform/-/transform-30.5.2.tgz"
+hash = "4cd48e62bf43f810662ffd3605f7d262de12bfdd428247537c482cb0db2c4c4e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jest/types/-/types-30.5.1.tgz"
+hash = "6eefce50098840d10b3e61fbf699728abc3f9a20aa6783765ad794ca129237ba"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz"
+hash = "bc16f658c1f6d63e0c8738ab881d03f49f1955d8f853cdcb8f7d315cf62f0082"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jridgewell/remapping/-/remapping-2.3.5.tgz"
+hash = "70b16782a39ad16672e47c33473559a25bff9640214df91cb9dd153005d71a02"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz"
+hash = "db52f9f62558baab13353dd39e3200750fc33e6a129a575b46226f493776e230"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.6.0.tgz"
+hash = "f30a35f6af8c347d01b8ff2f8662272f7d986cf21b916704d86c249a90b97e25"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz"
+hash = "c64c71a119630d5abe8246889edf334b2ca9ddad094e20d623332956b1453ccf"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@keyv/bigmap/-/bigmap-1.3.1.tgz"
+hash = "054607db65aa02c4f2d82d81a9a5c4d0d00386e2af77135893ea067a834ffb79"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@keyv/serialize/-/serialize-1.1.1.tgz"
+hash = "5730adf7d1edef7c84a7ce658c3a2915386529b4d795523265c30a2e94f91366"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@lezer/common/-/common-1.5.3.tgz"
+hash = "a8854639c04adabe5e72c26fa2876475116dc099ae5aa02250a5a938bb5ea4ae"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@lezer/generator/-/generator-1.8.1.tgz"
+hash = "0bf86b86f3149da92569273ee6390c907a66f54ce83425245830b4a633622e81"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@lezer/highlight/-/highlight-1.2.5.tgz"
+hash = "e349eec1ff4382439c1e6286ae937e0203a8349c5192e2e133863391775ac7ff"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@lezer/lr/-/lr-1.4.11.tgz"
+hash = "9499b81992aae73e3aef90396eb1469b143d35a37ec34ab9f3fe06300ab04e90"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@mantine/code-highlight/-/code-highlight-9.7.2.tgz"
+hash = "ecab2d001a827c5d0e52a4727da4451e162d57a7805ff25fabf14c0e9279ae18"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@mantine/core/-/core-9.7.2.tgz"
+hash = "c3d99d921b7dba7ea2bb59b1767962a9e18b2e3924742f03b41a4a1f1270a302"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@mantine/dates/-/dates-9.7.2.tgz"
+hash = "4664e2becaf9fa6a7a427a7f6950408c6b28bafb71b18cdd85efa290a1b7aa8c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@mantine/hooks/-/hooks-9.7.2.tgz"
+hash = "51578057073c6c32aa8d874f17fba129f892b5e74565ca4599fbae750e8b9c1f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@mantine/notifications/-/notifications-9.7.2.tgz"
+hash = "79f786ecaf3dab421ffadcead3ef70888e60a126bc4aefa22f08a4bcfeaec651"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@mantine/store/-/store-9.7.2.tgz"
+hash = "dc9ded61289c7111f7c6d7fc2fb59280e307bb6bac1f474b9c6fd2d6b3e1a6b3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@marijn/find-cluster-break/-/find-cluster-break-1.0.3.tgz"
+hash = "67ce176bcd59a9ccbb7f2cc392693a921d64029d6a3bcb749db090e93c284b9b"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@microsoft/fetch-event-source/-/fetch-event-source-2.0.1.tgz"
+hash = "86d544f5565bbbd4193d17d0f5a97ee531eb63fd322f1e1063733b47f1352fac"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@mswjs/interceptors/-/interceptors-0.41.9.tgz"
+hash = "3a3dac430219c67acef9c6ea0523531e67d3bc5d1e6714f06a0b4ebbb54e7ca8"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@napi-rs/lzma-linux-x64-gnu/-/lzma-linux-x64-gnu-1.5.1.tgz"
+hash = "e69ca2a96510be330953f5b04b1d74617e7ce5d4487db4876c4b02b8364ef7e7"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@napi-rs/wasm-runtime/-/wasm-runtime-1.1.6.tgz"
+hash = "7bb99f823660fbcb70ad0f44861cc5ab885cd17c7a0c746ae57632f8b9883322"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@nexucis/fuzzy/-/fuzzy-0.5.1.tgz"
+hash = "a2e3a9479c42c86db724d3452e0689c90c1e06329102f26a167ca3aafedee9eb"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@nexucis/kvsearch/-/kvsearch-0.9.1.tgz"
+hash = "70e8e4cdaed6974e088f92a49d1afcb0aaecae343a1e95f4df765633e0bf7823"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@open-draft/deferred-promise/-/deferred-promise-2.2.0.tgz"
+hash = "57f8d0cf303951c66dcdab2a10c2fe57194ad4cbb851880c604d4c3e521def2b"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@open-draft/logger/-/logger-0.3.0.tgz"
+hash = "e7db2f9e9633978045fe1dca1ad5e0ccecae706d7f15243e8f32443bfb1a5150"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@open-draft/until/-/until-2.1.0.tgz"
+hash = "12138328069b1734663199d6f4e49d530c5a70bcd80f3b23a764e53da73974fa"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@oxc-project/types/-/types-0.152.0.tgz"
+hash = "6ca2408f73d7d4549426d45b02e8aae7abbc35887a02f7f836cace7cb7f6979e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@parcel/watcher-linux-x64-glibc/-/watcher-linux-x64-glibc-2.6.0.tgz"
+hash = "71577edb66f1f63e7b8b9c47cb69347bb9724b2a2ce9c9a1bd47ea985a9777c9"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@parcel/watcher/-/watcher-2.6.0.tgz"
+hash = "ab42807be3df24a12d01e31568a7e61def1a4bee636a7c60a397319eff677e95"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@pkgjs/parseargs/-/parseargs-0.11.0.tgz"
+hash = "56b159ed7f5c2bc0df8516522fdea4966cb8708a017fbfa3e148cd9fc3367425"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@pkgr/core/-/core-0.3.6.tgz"
+hash = "e2e38238b7d1fb836f2fb59adb1aae9d82eefdbbd1285d5798d41df7f475e5e3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@reduxjs/toolkit/-/toolkit-2.13.0.tgz"
+hash = "e0df14df13e2f4ab687f21a1a4222b3a1b7c242741a501f2009fc06c9c6baa44"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@rolldown/binding-linux-x64-gnu/-/binding-linux-x64-gnu-1.2.12.tgz"
+hash = "18c402a07284684a098becb29e4ca95c9bc67ebc161c0d8acce477c02bc21207"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.0.1.tgz"
+hash = "13fcb3423d37f95a8e861c172e4b62fd24f22412be4e942087367242476e3400"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@rollup/plugin-node-resolve/-/plugin-node-resolve-16.0.3.tgz"
+hash = "7d25e2b297ecf73542673e8ce4ca150443c3caf40269406371b94d883e0a7ced"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@rollup/pluginutils/-/pluginutils-5.3.0.tgz"
+hash = "f5eb77e2ce3eb85dd206a575e02a17fcd1926e39062215e3fa99e55ddd75868d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.64.7.tgz"
+hash = "9208103931407af49e70526610ccc36b00970714d5914af6578e86bf0d0f5791"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@sinclair/typebox/-/typebox-0.34.49.tgz"
+hash = "faa40e41e5633f83126992c3638cf9f25ca35a7141744c2fac5ecc863798a9f4"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@sinonjs/commons/-/commons-3.0.1.tgz"
+hash = "3ffc6103e1f9205bdb7145153382fa3d40404574e7dd48ae688cec7483994c5f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@sinonjs/fake-timers/-/fake-timers-15.4.0.tgz"
+hash = "54291c0ac2706d7b4a8199720189edf62c837dc02a35cc3c85f1d2a1ebb33b41"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@standard-schema/spec/-/spec-1.1.0.tgz"
+hash = "a7cb7268be280ab518d450f8c3b07c86f23417225c0ab53691ed59b3067cceaf"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@standard-schema/utils/-/utils-0.3.0.tgz"
+hash = "b3dc5850b2debe2ef2eda131c6aa0e5c2528cb766130e144d72343298abe4adc"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@tabler/icons-react/-/icons-react-3.49.0.tgz"
+hash = "e54ca10394d65c96dc653a08909a48845c85a4a0dd9a054694bc2a0f0435795b"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@tabler/icons/-/icons-3.49.0.tgz"
+hash = "aa3042907eb0bdb079fd70733e2d75f785683d4726279128a0ca2343099f7074"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@tanstack/query-core/-/query-core-5.104.3.tgz"
+hash = "ae3b94e69e5b47dd8436ca9bddd7ae378a26982d5f6c98f38bb6a0965ca661a7"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@tanstack/react-query/-/react-query-5.104.3.tgz"
+hash = "b0bfa54294ef636c6be7ce350a79c65d42db0c69f7721bdd61e9d86f72457431"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@testing-library/dom/-/dom-10.4.1.tgz"
+hash = "599ea2ced1df2d2bd406fd9f262bcd48994ba5eac64729bbca7eb25b511ba742"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@testing-library/jest-dom/-/jest-dom-7.0.1.tgz"
+hash = "8545c1b16bcc0ed4a61954838f2c06c3ba81671f011d49409cec10422532b583"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@testing-library/react/-/react-16.3.3.tgz"
+hash = "a34993ab7ff75ff4492655a71b14a8a0d4634148a0e2f128a82cb34fc1308a4e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@tybys/wasm-util/-/wasm-util-0.10.3.tgz"
+hash = "509f6b8f8fca49118dbb2a7fd7726e5b6fe4b5a22344c9ce91eefdd8dcd34761"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/aria-query/-/aria-query-5.0.4.tgz"
+hash = "d454704bef5203e528f79d2f231b08baf415b151cbdb1ed70fb07a29b14ba6c8"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/babel__core/-/babel__core-7.20.5.tgz"
+hash = "1865223be6b834c44abf5ebedafb1707019b4941be8021469980c7ef4c2e1155"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/babel__generator/-/babel__generator-7.27.0.tgz"
+hash = "755508f0bb974706739e5cf3a94f546c5c8c149dbcd407c599f36cdd89056f9d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/babel__template/-/babel__template-7.4.4.tgz"
+hash = "a67c2c19e0281996d2f7ddcc41f561abff796ed1cb07276ebad6982dbb67a7c1"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/babel__traverse/-/babel__traverse-7.28.0.tgz"
+hash = "2cc7973029fb3b69f77cf55b42be307ff34f63a68e55a173872a9712253fbc90"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/chai/-/chai-5.2.3.tgz"
+hash = "5f0c52e34238e17d2d9a2d6e9b85530765afae645f265e0e14263ebeecdd7f94"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/deep-eql/-/deep-eql-4.0.2.tgz"
+hash = "b63d185ff2cd2223bd6962b12b10342df4c5a4c25fd20017d2d9f335c35f3607"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/esrecurse/-/esrecurse-4.3.1.tgz"
+hash = "cc338c6515fd66a157e553423d0b3d887d06763479fbc6c7fd9db64dc75aa1bf"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/estree/-/estree-1.0.9.tgz"
+hash = "ec8f3c0dfb21497db5a3480c45a6cf6f9b18d3b337b2ea4d03e3ef2a9c2bb358"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/istanbul-lib-coverage/-/istanbul-lib-coverage-2.0.6.tgz"
+hash = "9ad67574e057dafcd83d75dd9da044905ba67f56708a586f6c7f8868ea053b91"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/istanbul-lib-report/-/istanbul-lib-report-3.0.3.tgz"
+hash = "261bf1f720c2fcb3796ad9c7527050d70f9d9330fd28983f5a51b745cd3184d4"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/istanbul-reports/-/istanbul-reports-3.0.4.tgz"
+hash = "059ae73cab1d3418c9df3609409b1c27e777e014abfaa8b90b4a5679bec0b859"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/jest/-/jest-30.0.0.tgz"
+hash = "09a03abb94c276684a5609ff2226066633f46894c2e1500fd5ac8195e99ec53a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/json-schema/-/json-schema-7.0.15.tgz"
+hash = "12dcb1dcff7099bff0663fc220551ba53fcf23c136a22375e323bb6626d95724"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/lodash/-/lodash-4.17.26.tgz"
+hash = "ee2f2f1dabdca880d45f862dbf6ef22220ab030ea9f2da9cc2a6f96c1d8148db"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/node/-/node-26.0.1.tgz"
+hash = "f717b6a342803272f482e9ed2de729b092757a3cf15254be1b25cad5e857489e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/react-dom/-/react-dom-19.3.0.tgz"
+hash = "0782e1cd4af4a6a030843235a48e55dc690c36f9428b0b672dc53350806dcf21"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/react/-/react-19.3.0.tgz"
+hash = "ffa77ffdbdc82e5f67a0fd74d750990375a7dfd8685ec7f10a27c0db128f7766"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/resolve/-/resolve-1.20.2.tgz"
+hash = "d7ef981d611d08b7c7b3e203fab19d71168a27c6b8ce869a3ad49464f6de6a12"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/sanitize-html/-/sanitize-html-2.16.2.tgz"
+hash = "2113d5ddce4751a002ae63c9cd57c941d22528c81964608c0dffe1da540265c4"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/stack-utils/-/stack-utils-2.0.3.tgz"
+hash = "520394189609a15f8dc055ebbe9fc570830181a7c9638ecea8dd4d3ff7079812"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/use-sync-external-store/-/use-sync-external-store-0.0.6.tgz"
+hash = "cb5d9d0fdab3037ebb6a035f3de4f14376310e41449a5b519aff8a198eae5357"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/yargs-parser/-/yargs-parser-21.0.3.tgz"
+hash = "db762df1f459d7a9401ace02649c22d9edb52614d48d73ed3173fb1d8b4f5bc0"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@types/yargs/-/yargs-17.0.35.tgz"
+hash = "8ca571949467db8741f33f9c8658cc1ede25f1b036b25f7841aa3bd21dd87910"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@typescript-eslint/eslint-plugin/-/eslint-plugin-8.71.2.tgz"
+hash = "cb536013f8ce513197e1b79737af5b13bd8033c94833a039b41cbd0a48a26954"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@typescript-eslint/parser/-/parser-8.71.2.tgz"
+hash = "1725fc7bf8ba3133640f4c1eef3b1856f0680f9a36fce2c617251c812bb4e135"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@typescript-eslint/project-service/-/project-service-8.71.2.tgz"
+hash = "9af112d10a9fa1f53ea89e146b9d9a9b3b901356697841c25f99a19813850657"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@typescript-eslint/scope-manager/-/scope-manager-8.71.2.tgz"
+hash = "ac1957db9a8f1a474c7b8a6483175f8ab4d7b2ee452021862119cc327829b0ac"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@typescript-eslint/tsconfig-utils/-/tsconfig-utils-8.71.2.tgz"
+hash = "a67661ab2f21f4e01d27645e8d9a75b9626c5e8011902c812c7876adfb64a688"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@typescript-eslint/type-utils/-/type-utils-8.71.2.tgz"
+hash = "d6634333353f1b288fde8d49871b40ca3d6f7c6b78eea88c77f096db340c1dd3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@typescript-eslint/types/-/types-8.71.2.tgz"
+hash = "27d44f44dbc6fc30b0a0129c4572e9ec51f3bffd75935d7804af34d8867b1ec5"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@typescript-eslint/typescript-estree/-/typescript-estree-8.71.2.tgz"
+hash = "15c1d73cc904f0b31b6e818855fbc832bb31eb9e436d82aca29573fe2e3d2909"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@typescript-eslint/utils/-/utils-8.71.2.tgz"
+hash = "7a5178b27e2bbb0e1cb6b956857f14b37751abce784af6eea157c6b5684db2c4"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@typescript-eslint/visitor-keys/-/visitor-keys-8.71.2.tgz"
+hash = "81aa6e6ad9bb5afef89c1c93c5ab23eba708c0bdf08cfc26776687c90e389a3b"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@typescript/typescript-linux-x64/-/typescript-linux-x64-7.0.2.tgz"
+hash = "7ecad6f67377e831856367ab062ef394f21506a611405bf8ac0ff039348637d3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@typescript/typescript6/-/typescript6-6.0.2.tgz"
+hash = "bbc2f1a5b64771b59ab89c7a8c74d724a5bbe59b06af453e2a3aa9486e188ba7"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@uiw/codemirror-extensions-basic-setup/-/codemirror-extensions-basic-setup-4.25.12.tgz"
+hash = "480937acd1d5baa1943505fce99a3619bfe036a3dfb2ac7e1049892d5b2267f3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@uiw/react-codemirror/-/react-codemirror-4.25.12.tgz"
+hash = "1f7724b499158bdc39b44ead4017c26c3036303c3b703cd9101cd624b6215e76"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@ungap/structured-clone/-/structured-clone-1.3.2.tgz"
+hash = "38af78807621fdf3eaa8864a04973f724356399676b9886d558aa4efbd90417a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@unrs/resolver-binding-linux-x64-gnu/-/resolver-binding-linux-x64-gnu-1.12.2.tgz"
+hash = "672d429bbc0289aa88648784cf3240035b5d85c50edc9e62b3c7d9d5e733d3ba"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@vitejs/plugin-react/-/plugin-react-6.1.2.tgz"
+hash = "9f1049a369ebeb236b436a75843d80d4fbdcf74b17362bf452fbfe586753e0c3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@vitest/mocker/-/mocker-5.0.5.tgz"
+hash = "6d6f9820a553f65975eb13eec2b6a821aad7fbad41c502c48f53a0e751c574eb"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/@vitest/spy/-/spy-5.0.5.tgz"
+hash = "8d58b80b8a92300901c6c1ff992de8d70fa18363cac94b3aa48d615ef61bd683"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/acorn-jsx/-/acorn-jsx-5.3.2.tgz"
+hash = "d967b05e40c5396a56d70e0d3150477b969cb6cc1058d68bc2b95ab0159158cc"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/acorn/-/acorn-8.17.0.tgz"
+hash = "afa83fff751e6c9739eea552d84328414d3860408f98ce5c7f3cc7e2a3996424"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/ajv/-/ajv-6.15.0.tgz"
+hash = "f52192ad895dee468f1d1d5bf8972f7114e2459ff126632a1963e7bd2a38ed0a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/ansi-escapes/-/ansi-escapes-4.3.2.tgz"
+hash = "44280af12799a2ad1c4aa8109324bf597fdaa8f0ec594ca6d2760851ae7e0713"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/ansi-regex/-/ansi-regex-5.0.1.tgz"
+hash = "0e0eadcdaada805db5d85b53ad5cdca0760b996ee199ec9658e7b34aa6c8e0d9"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/ansi-regex/-/ansi-regex-6.2.2.tgz"
+hash = "e746bb8f5dd8805dc40c399b91a4a232db7d9f93fe2d83b771a9cace7b5231d7"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/ansi-styles/-/ansi-styles-4.3.0.tgz"
+hash = "2c539a46d85ab6033183997434d2d9a5ca2ceefc12b4db9022f564784cd7987f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/ansi-styles/-/ansi-styles-5.2.0.tgz"
+hash = "4ddd9360421279bb2c2c4ba91bc41a5515663223432d09158f9e3805f9d4a05f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/ansi-styles/-/ansi-styles-6.2.3.tgz"
+hash = "e939cf5138d7a5d4e34100acd0153577b2953305931157a1cfe9faa56383911b"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/anymatch/-/anymatch-3.1.3.tgz"
+hash = "bb629d6c832b73a127f1623867a2bf2f161fa0bb185dbecb632a878621b8f78f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/argparse/-/argparse-1.0.10.tgz"
+hash = "7faa149cd7811b7e11fc8353dc6e4e9c4de68a02f8221aa8f7dc22108315ac0d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/argparse/-/argparse-2.0.1.tgz"
+hash = "27903847fc8215e6fc5a33e81490f7baba66403f8aade33771b988cca097728c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/aria-query/-/aria-query-5.3.0.tgz"
+hash = "ca306d730a68a8402edebcb32d27069fee3142a9fbfabeba37e1b3558d235c92"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/aria-query/-/aria-query-5.3.2.tgz"
+hash = "62691953222d8acef97db2daa0e84adedc8eb6b074c33ec02367291a32e4ad37"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/array-find-index/-/array-find-index-1.0.2.tgz"
+hash = "05ea6cb80af8863ab910004a81179301357956f96a1f78151f348a4b19213bc6"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/assertion-error/-/assertion-error-2.0.1.tgz"
+hash = "73f4a5b3c9b38e4f3123188d4d85a7933ee5fe2f77f8ff04e8867b0938c20f56"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/babel-jest/-/babel-jest-30.5.2.tgz"
+hash = "f6f11cf68f953d00cb4fcaf67094848eeafc7c2c77ed68e979bafc49c5f63a93"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/babel-plugin-istanbul/-/babel-plugin-istanbul-8.0.0.tgz"
+hash = "a27eee9014ffa0d084817c7e16865ee4477440d45021394801c02439d2ffcc09"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/babel-plugin-jest-hoist/-/babel-plugin-jest-hoist-30.5.0.tgz"
+hash = "c287110d112951daca61f43cf12ef29c6a1cbff069c209c64bad73466374fa4a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/babel-preset-current-node-syntax/-/babel-preset-current-node-syntax-1.2.0.tgz"
+hash = "37aa71f9650db96e783dfbb734705529246859bbbb62468eabd52f5fe953c379"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/babel-preset-jest/-/babel-preset-jest-30.5.0.tgz"
+hash = "1671c3e41d0fde77186017e16149837577f9b9410494f1e30cd151cd62fac8e5"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/balanced-match/-/balanced-match-1.0.2.tgz"
+hash = "d854f7abdd0c7a8120cf381e0ad5f972cbd0255f5d987424bd672c8c4fcebcc1"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/balanced-match/-/balanced-match-4.0.4.tgz"
+hash = "9025508d9125eee531bbc49ce3ae560183975ad595f058c378bd56af4152fb16"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.10.40.tgz"
+hash = "e3c6e79829b5a1b606dc9d6f6ca42e10b889b5a1fbc724bd9d57171ef50682b5"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/bidi-js/-/bidi-js-1.1.0.tgz"
+hash = "8a89fce4e2b00c5141929ecde8336e955901e8fa2c7f01c6b5c9732639dd4175"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/brace-expansion/-/brace-expansion-1.1.15.tgz"
+hash = "33344b287c34ea898a7109639bcde513bb24d9ed9769f493072d0d50061ed834"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/brace-expansion/-/brace-expansion-2.1.1.tgz"
+hash = "e843ddcd319702ae08bf71e155c7db24e81f76d3772e320bef920771a64c10f1"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.9.tgz"
+hash = "5d06001fddd25cbee90c96db4dc5b7b57711b984c3141e28d10f143deb52dbaf"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/browserslist/-/browserslist-4.28.4.tgz"
+hash = "d4cbe35b6dabac1203d4fd7e435a4809c8d7c4e26eed3689e8a9f6d78ab9949b"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/bs-logger/-/bs-logger-0.2.6.tgz"
+hash = "e30c273494f18ca79fe933119288d9e01aadb915293559431a06b732be171ad3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/bser/-/bser-2.1.1.tgz"
+hash = "729d1b9694f6e4c58b340d52dead3bf24533e0b7a0d37ab5d8eaa2a4b36aee9e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/cacheable/-/cacheable-2.5.0.tgz"
+hash = "69a2c0e6d81c1a38c601bf34bf0935998823043a219a01401455d23e29377bab"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/callsites/-/callsites-3.1.0.tgz"
+hash = "170242bd32bf6e70c8521caeaa375209ce9585273d346ac6245aecbe84e3c89d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/camelcase-css/-/camelcase-css-2.0.1.tgz"
+hash = "68be6ee532d4abe6f97eb746c3ab8aac22bb60dc807146bdecb7ac7a1b33fc3d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/camelcase/-/camelcase-5.3.1.tgz"
+hash = "c609324ab889515f2f7354ddcc319b6080c9b76f2ac1441c03da031c85458696"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/camelcase/-/camelcase-6.3.0.tgz"
+hash = "2851fe487cf5607b5196895b13d6db4620200b225eec753897a9759f8912adb6"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001799.tgz"
+hash = "138d8d9fca1e8482047f6d40100bdddd6a527a30f9191021907bf89d14199211"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/chai/-/chai-6.3.0.tgz"
+hash = "ef5457b2ab9e011093f47f104fecc94e5b36ce729fdba6fbc8b0ce316c2e8f60"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/chalk/-/chalk-4.1.2.tgz"
+hash = "e84c643aa53e87ace6c3d368b3cddda24a2d1434a06b6dfbdb628ad2107df90a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/char-regex/-/char-regex-1.0.2.tgz"
+hash = "366fc94c4f6087985192b94fc7134601ddfc08ab5b7066c992c34956aa21ede1"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/ci-info/-/ci-info-4.4.0.tgz"
+hash = "90dc91404af2f0354fc8af1e6195eddc3df4a216b94aed7da602226b4cda591f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/cjs-module-lexer/-/cjs-module-lexer-2.2.0.tgz"
+hash = "49039ff119e870d768a1dcf2d64438ac5cd9487b235ade649b4d960b02527ff9"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/cliui/-/cliui-8.0.1.tgz"
+hash = "defad1e25e8a349ea9cdd1066abf5e1e762f7f909de72bdca67bb35f77468c8d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/clsx/-/clsx-2.1.1.tgz"
+hash = "6320104b491ca645120e8f99589ce663ff1fb337ba80066719a011bd95320303"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/co/-/co-4.6.0.tgz"
+hash = "21d4362a4a3822e68fe1852409381dd0be9851756eabfbf6d0723ef51e39cf98"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/codemirror/-/codemirror-6.0.2.tgz"
+hash = "d2fc839b12c48f9f7e1405c39f8c4488628c306bfbec728b81cf95802c224ac6"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/collect-v8-coverage/-/collect-v8-coverage-1.0.3.tgz"
+hash = "df5ce7bdcb01a5753b65ac6f04396a7b2c3d2d19c94827a2327e35666cb46fe9"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/color-convert/-/color-convert-2.0.1.tgz"
+hash = "920fa43538c019a085dbbf04cb6f72cc337624e5f5217519f0e7b2ef784e7ce1"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/color-name/-/color-name-1.1.4.tgz"
+hash = "507b7c4461e8eb941355af9a59e9a7e02cd0e7c6176b48d1809766344f3f1708"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/commenting/-/commenting-1.1.0.tgz"
+hash = "5c87aec6c474e1276ef97f4e82b7c91966c0d69f5877c5e19bed2bf53cd0ef15"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/concat-map/-/concat-map-0.0.1.tgz"
+hash = "35902dd620cf0058c49ea614120f18a889d984269a90381b7622e79c2cfe4261"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/convert-source-map/-/convert-source-map-2.0.0.tgz"
+hash = "17f7253ec7e4e09f68371192fded2b5241a5cf85e610e5059b1d49e878fe1898"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/cookie/-/cookie-1.1.1.tgz"
+hash = "0e9342b066986722098d9b108b238033862eae90b3d53ff90581538264d91b60"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/crelt/-/crelt-1.0.7.tgz"
+hash = "3542299c0278fdc26aceb2b13d31bffbcb89d7367706bbc457130e3fd103c03e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz"
+hash = "188c320cdc413adfec03098fda72af7a9b02152ba13d3a8f87f172d93ced38ea"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/css-tree/-/css-tree-3.2.1.tgz"
+hash = "4c06bfe733d006103a4c070dcf8e0a3b2eb6b6a83e20e21c32d2d3b9c3ffae0a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/css.escape/-/css.escape-1.5.1.tgz"
+hash = "e65c27021c84ff3339ce6fa82c29f0a972801ac23d60ad39a4fc5e3ac381e22e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/cssesc/-/cssesc-3.0.0.tgz"
+hash = "31a59523b764560845e79191632d9967d6f83514cc4c97394b0810287c101743"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz"
+hash = "f3501f8ee1c73f7568fecb22c11231162c0467e59262461da5579519307427a3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/data-urls/-/data-urls-8.0.0.tgz"
+hash = "8a63ac9cde6d1c8e207769473c4cc5d19d5623f320431864a683bd368652da20"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/dayjs/-/dayjs-1.11.23.tgz"
+hash = "7da0ff55ddb6d4050b91ea0a11a8e9d92c048305155039387373f20be080e594"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/debug/-/debug-4.4.3.tgz"
+hash = "89c1ac9c946ee8905a875837114528e97eeae35e03be3190584b2216af43e4a7"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/decimal.js/-/decimal.js-10.6.0.tgz"
+hash = "433210122e8149972f64054c54b0ce0872e5f15a3c5835aab57ff1a8e6d071b1"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/dedent/-/dedent-1.7.2.tgz"
+hash = "172d0d2e71a7e928e39578366dd52d130764b32896d9bf95f5a1716ea53a8076"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/deep-is/-/deep-is-0.1.4.tgz"
+hash = "0c03aa83c6bf68e7c2cc2c5b5a2d732c1879e7711b08011b0bc48df10d10bf3c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/deepmerge/-/deepmerge-4.3.1.tgz"
+hash = "4003a0a348276a95543fa969f561f6b5968629acbbb59d66018dd23e7b8f1d5c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/dequal/-/dequal-2.0.3.tgz"
+hash = "941d90d6629878167d10d2a05d8c6df8f8fa13acc826616abb49db63ac6a5c35"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz"
+hash = "270dec0fc06cff86481da8af2dd8f18dee6b602790b14ef0e1c2c18d7da39427"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/detect-newline/-/detect-newline-3.1.0.tgz"
+hash = "169e7d8cf483d073ed7c7613d9c5c47f54aeec57e7643f709ea4b3720c46f31d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/detect-node-es/-/detect-node-es-1.1.0.tgz"
+hash = "bc0bc6ee6c25bfd3db4e44dbaa210011dc5a1937a381bbbd92ad857bf5183678"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/dom-accessibility-api/-/dom-accessibility-api-0.5.16.tgz"
+hash = "ce667877c3a310462a9c43b1f75dba6c49c0f509a9f34f9546f15b91fa5bb828"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/dom-accessibility-api/-/dom-accessibility-api-0.6.3.tgz"
+hash = "90bce27325f3cfedad2acd0dc83b39b69989d437d2342d7b5419b49768a99031"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/dom-helpers/-/dom-helpers-5.2.1.tgz"
+hash = "8391d72aaa505137d4db8701c3331197cf0cb0e7346d0fab0750a7d55443c89a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/dom-serializer/-/dom-serializer-3.1.1.tgz"
+hash = "12272f96b8a76363d78b67d7695b73410f339171f56a6cc5793cb4bfc6b15aa0"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/domelementtype/-/domelementtype-3.0.0.tgz"
+hash = "078a496be3f33f3268f6749b3a5d45629f4b98beca1e53e3ef6d1ba2040811d5"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/domhandler/-/domhandler-6.0.1.tgz"
+hash = "c42bd0d96c5a10ebcfd938fa1fd97db12b9f592a485fb75d9aba5fa66e66d93b"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/domutils/-/domutils-4.0.2.tgz"
+hash = "64922a8f80c4c31a0d146e563ba054de86453c0d78e50fba66e4e8c8462a95ac"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/eastasianwidth/-/eastasianwidth-0.2.0.tgz"
+hash = "eccfa12bbda71f9f8e09de7ad1a4e554369a6b4d43d7f86085e85055a8694c27"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/electron-to-chromium/-/electron-to-chromium-1.5.380.tgz"
+hash = "c5326d5a7a08c719f77fb8ad1e50ff606dfaf39028f75a2ece78f51b1cddc20b"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/emittery/-/emittery-0.13.1.tgz"
+hash = "28c69a6b146f70bd65ea0e64622e364295ed28dfe367d8fdea435e393b4b54cd"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/emoji-regex/-/emoji-regex-8.0.0.tgz"
+hash = "b5ccd9fbfb08098eefbeb6b6b4b40db6db3acf9243e327e039925aa8661cb107"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/emoji-regex/-/emoji-regex-9.2.2.tgz"
+hash = "1dc78dfa80b23abd0ca36501eaa3241ce1440c2478b2a9da20718a26bc67ae7e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/entities/-/entities-8.0.0.tgz"
+hash = "8e8b16388e19c12fc80f9f75f518a0f83d99428be6765a38f04c264a078cc25b"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/error-ex/-/error-ex-1.3.4.tgz"
+hash = "89de5f53e74760dc7a6a943d0f6ef0fe823e0d833dc9604fb6793acdee734687"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz"
+hash = "d14dd1c35b4bd3b8aca3219fd3627eb7f3eb49cf6b4c8a7ca58b91fd7a190993"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/es-module-lexer/-/es-module-lexer-2.3.2.tgz"
+hash = "99b4da5f3bd7cc4483f3d892ee9037b10a1da26ac5bec374038cf0bd4a52e1a7"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz"
+hash = "ba2755afc0e6c6705326711fd218ebe107a527eccbd6485155fde98ed000bee7"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/escape-string-regexp/-/escape-string-regexp-2.0.0.tgz"
+hash = "75d8dbc1f697f51d8b0db4d480e8db4e825486531365c01d098279f3b4d33b16"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/escape-string-regexp/-/escape-string-regexp-4.0.0.tgz"
+hash = "4b44a14da6987a3c0585c2ff16b3800425732ff35cad710c65e72d7f8e33b11b"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/eslint-config-prettier/-/eslint-config-prettier-10.1.8.tgz"
+hash = "de290c23fe9e565adf2dfceb5929e98668d6570b7c25b8c5fe1af0fc401ebd8e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/eslint-plugin-prettier/-/eslint-plugin-prettier-5.5.7.tgz"
+hash = "16d04de0088e17946fa2faaf4bbf4e893d15c2bc2d5b6353f026a0b4e2da5855"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/eslint-plugin-react-hooks/-/eslint-plugin-react-hooks-7.1.1.tgz"
+hash = "fb92ecd0f8f216877c48283971879bc29041f1d0a39554ba5f0fe0b2fd85df53"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/eslint-plugin-react-refresh/-/eslint-plugin-react-refresh-0.5.7.tgz"
+hash = "dafbd891afe1cb4873fa1a430fe79c6b4221970e79da1bdca44cfcdd6313c41d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/eslint-scope/-/eslint-scope-9.1.2.tgz"
+hash = "16b004c4e056634c6b96c44821d453c268359d781a5db3652bddb191b3195dc3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/eslint-visitor-keys/-/eslint-visitor-keys-3.4.3.tgz"
+hash = "30ce592c610e46e141ffc5653545d33f24089e57316c1057e5a68d106841aaea"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/eslint-visitor-keys/-/eslint-visitor-keys-4.2.1.tgz"
+hash = "b77834169546330fa6ff3ea00a2d66c0cc15a0873f01e6dc4e7b2244d569d74f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/eslint-visitor-keys/-/eslint-visitor-keys-5.0.1.tgz"
+hash = "cc0945290fe3cc73aa7f04b03cdc0704ca7ac8d805ff19f43fa3f9e5e0b6728d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/eslint/-/eslint-10.13.0.tgz"
+hash = "05da899bc1602385a199570db5ad7cff488010fb103e659994065eed38f479f3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/espree/-/espree-10.4.0.tgz"
+hash = "4a5bbaef81b350ba5918fdd06e2081834401bbca14051d2276497caf200971d7"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/espree/-/espree-11.2.0.tgz"
+hash = "149c997f9e5e274feff3217785f0947507dd65d273a5274ea7ff620598bf91fd"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/esprima/-/esprima-4.0.1.tgz"
+hash = "d8a1910e9cbecc95b4c5df75376c46a7a9261859c294ef91505c1442e093cc74"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/esquery/-/esquery-1.7.0.tgz"
+hash = "19136a1e7ef183bc0f9757197de4a9539a380b70b930d1673ab2eb4097ba7aa5"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/esrecurse/-/esrecurse-4.3.0.tgz"
+hash = "3ecf9370d7296b47b570c88a11f70b35bb965af8d536536b259eb55f9b793b61"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/estraverse/-/estraverse-5.3.0.tgz"
+hash = "3e8d45da5b8085a4a8d51368ffead5b551a502c286978962a05d5c8e0d72fda6"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/estree-walker/-/estree-walker-2.0.2.tgz"
+hash = "302931e539a9c5568d56634119290c4df9a7bde64a2f2dbc646d6013e3b03c58"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/estree-walker/-/estree-walker-3.0.3.tgz"
+hash = "bbbdfdc16cd9ef099e474f55a4aa344103c01853727136a76ee165fa9d1c72b3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/esutils/-/esutils-2.0.3.tgz"
+hash = "c5adbd730a495a3c635bbae9ee5f693b95c7e13b395f7036efab8232c5f0640f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/execa/-/execa-5.1.1.tgz"
+hash = "6fdd821f7b8d62867017c9729c362de3992c607fb59bcf8c95d96bc9d0196cf3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/exit-x/-/exit-x-0.2.2.tgz"
+hash = "d5a07ffdda784b82c8dcd3fde27023f7f75728f8e24997cbbfec75f464ad9d45"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/expect-type/-/expect-type-1.4.0.tgz"
+hash = "c44b3fea7bcae8a4ce328b457da171e8debf553cbeb6a049817975b8e050e3a1"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/expect/-/expect-30.5.2.tgz"
+hash = "2dc1a86e60074fe252afb3c3aacc71d265d61b1ff3ae90791ef165e802d93732"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz"
+hash = "b019a0980f27638dc3f85836b0e478f188e00d7a6e5852c0819fa86f56e47b8f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/fast-diff/-/fast-diff-1.3.0.tgz"
+hash = "77f602d83366f68f4dfb5dd9ba636933dc0047502da4d48d914d1d361c517d4a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/fast-json-stable-stringify/-/fast-json-stable-stringify-2.1.0.tgz"
+hash = "1e2df822c43e0a2b448e5df79bf8e6d3e085c86e30456cd383a2f96215fd1687"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/fast-levenshtein/-/fast-levenshtein-2.0.6.tgz"
+hash = "bb4b50306b8b0f048475efddae11810e245937dca8ae85498ab4a171697bbf3c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/fb-watchman/-/fb-watchman-2.0.2.tgz"
+hash = "7e16260469e7b07d888a0daa07d798e0358a2180fae897da18c7679edbc26845"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz"
+hash = "241ddcd9f31e2a1fca405326017dbb8333ce174198e887f0f96387c29f0d365e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/file-entry-cache/-/file-entry-cache-11.1.5.tgz"
+hash = "941235c20a7060285e2d85777a03864d194b2f4bbe54b9730c8b026a62e2ace9"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/find-up/-/find-up-4.1.0.tgz"
+hash = "33a9b0535306d2e05e0a27088b68344b52ac767d576ef60b7ab173aa0d5a26eb"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/find-up/-/find-up-5.0.0.tgz"
+hash = "f4a64efb583769c09638d81963fd3f7aa883b632f9992a256de3fbe962ca75b4"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/flat-cache/-/flat-cache-6.1.23.tgz"
+hash = "e1abb7dc35422099057cc42348a136336f4ca5ab88b118404d16d39122f77105"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/flatted/-/flatted-3.4.2.tgz"
+hash = "f4daa3f36ec5b9e5d354fccbc9eeb876228c8bee3da6e279bf1fe98783fc8025"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/foreground-child/-/foreground-child-3.3.1.tgz"
+hash = "af9cca5bb050049cadc01bf4a01af51bf0bc09aa209aa6c4458b45cb55c1673e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz"
+hash = "704402651b02a1454f17d445fc7dd716efc282d059407126d58ef30a47e807aa"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/gensync/-/gensync-1.0.0-beta.2.tgz"
+hash = "df9f92ef26a35d4f92cb8a73415dfea8dadaf294a03e60e4d176df82f38d17c9"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/get-caller-file/-/get-caller-file-2.0.5.tgz"
+hash = "7b13e1c81949ff4c1baae4ac4e34990492d5e8a86dab7e3b90027b1f5126935f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/get-nonce/-/get-nonce-1.0.1.tgz"
+hash = "943112eb62102f2ef56bad6eb50a3fe12bc0b386da0893614d81c735baa05897"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/get-package-type/-/get-package-type-0.1.0.tgz"
+hash = "f1c3619acfbbbb090e054336310cf1cdb7761a0a843733e77b1d5b877f72b210"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/get-stream/-/get-stream-6.0.1.tgz"
+hash = "932b374872f6626198963d6fba7f93164bd6b4f12aad4ebcd16b49717be51622"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/glob-parent/-/glob-parent-6.0.2.tgz"
+hash = "345bb942f3be1fe234cab09ddc1df2c443cb2e84aaf5743c1862cf2b4e8d5066"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/glob/-/glob-10.5.0.tgz"
+hash = "18b75cb9c66c8c08bab5cacccd09013c31d3182f1e001c19d8815c5bb46e0802"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/glob/-/glob-13.0.6.tgz"
+hash = "020f184fa9c4e2905cf33c3d1dbba4b25a58e05f6f785f81cc931394e07b8970"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/globals/-/globals-14.0.0.tgz"
+hash = "fabbac02995dca1c432f08c675f3b40f871edd8d0609ac580a66cd7064f88e6a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/globals/-/globals-17.13.0.tgz"
+hash = "15936de26c4d05dd209f3ee5bd4a3303742a1634935b6286327fc86890550602"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.11.tgz"
+hash = "3961374aa161e6fed80d6f4b6aaf2fb7eafd2c9e5be34e865b375f0114dd099c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/handlebars/-/handlebars-4.7.10.tgz"
+hash = "14f356e6cadb5b064a156d2b39dd843abba8f4b1a38ee036935adecc1a13ad9f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/has-flag/-/has-flag-4.0.0.tgz"
+hash = "77a7eb1411d927bb8a5ca7069dbe168886d63c88f446f0b81500a2cf23ddb5b1"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/hashery/-/hashery-1.5.1.tgz"
+hash = "9a174c770b98d20b26e16a6563b37f79d53d3bcef6dadcf08507dd4993158d0f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/hasown/-/hasown-2.0.3.tgz"
+hash = "b0b3cede36255a17fd7945c280a31fd4cbba32e108c17b4a6e883db64c2791d0"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/hermes-estree/-/hermes-estree-0.25.1.tgz"
+hash = "49b0a9db41f743b59375e355aa9489a97c51ac9a655107de83140fc03be2f7cc"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/hermes-parser/-/hermes-parser-0.25.1.tgz"
+hash = "7409882d0f91dd29136253684981098674f39e8fcebde12f2559035518a43caa"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/highlight.js/-/highlight.js-11.12.0.tgz"
+hash = "accbfaaab745088609b4eea2bdca2ad62f1f1dd27304e0f8df65cfe0fe042143"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/hookified/-/hookified-1.15.1.tgz"
+hash = "7f96a9aa7ee1230008083deecaf2b512f9d2b9b8c08efe1a3252fccd09edca70"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/hookified/-/hookified-2.2.0.tgz"
+hash = "01aa4e32fec989b18ab2b7a6b593ec968efdd4db287d7fef94813678bc2b1564"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/html-encoding-sniffer/-/html-encoding-sniffer-7.0.0.tgz"
+hash = "eb8d28f85e3fff74434b29557c4fc66b6039f8f92d3e812492426a54c8368a7a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/html-escaper/-/html-escaper-2.0.2.tgz"
+hash = "8ab75514cf8515cf43f7b69fef645b952c6577026554eb306cc4c17b37c6fad7"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/htmlparser2/-/htmlparser2-12.0.0.tgz"
+hash = "bd21df686ef9b29b6786aac9aa75a9d20e1e884ad3f3089882db1d576dd4aaa0"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/human-signals/-/human-signals-2.1.0.tgz"
+hash = "bef9e69fde224e067907418f9e01218fda00bdea4101c33b05b56046f42936b8"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/ignore/-/ignore-5.3.2.tgz"
+hash = "8e9652205f5fca36dec78e11650ed998e639f5744600e1dbfc024cd627eed8bd"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/ignore/-/ignore-7.0.6.tgz"
+hash = "c47facddf618449cb90e606bbdd927120bf9613bc1579c168120de9b58c67d68"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/immer/-/immer-11.1.8.tgz"
+hash = "723854dc9650137abfea57da1d263eb7b760aa4a1ff71bf4360d1588469ba891"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/import-fresh/-/import-fresh-3.3.1.tgz"
+hash = "cd60f450e2b1a585d8f19c14307f0396f7920ecdc9f933b93d7c3473e6f74ff7"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/import-local/-/import-local-3.2.0.tgz"
+hash = "a8a83d33b55d95831ded0505259757f0667cac4a644be7ada97c7bad9aa958d0"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/imurmurhash/-/imurmurhash-0.1.4.tgz"
+hash = "ac23a031966a7371d192e35c7852ab31c772b7d4e468ddd886ad3c014372cb60"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/indent-string/-/indent-string-4.0.0.tgz"
+hash = "bc6b74d3d74eb341c8b590c697c7fcd259c6fd1223c4b44dbfb11887ce9842a0"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/is-arrayish/-/is-arrayish-0.2.1.tgz"
+hash = "848d15d93e447897263a654c114c8e45c340ce7fdc1bc86e7a44a4c44f27e38c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/is-core-module/-/is-core-module-2.16.2.tgz"
+hash = "e2f933640de144ca2e96d754b51b1fd6b96e2ad44e72eeffce17aa24436a41b3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/is-extglob/-/is-extglob-2.1.1.tgz"
+hash = "8c5d4286146ad62fc1096981700ce1c22a167708926fca01f9ca74f9bb50bc19"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/is-fullwidth-code-point/-/is-fullwidth-code-point-3.0.0.tgz"
+hash = "6f415dae5dc6070f1b42daee6165eab941a97101982305facc8bafdaf300bc4a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/is-generator-fn/-/is-generator-fn-2.1.0.tgz"
+hash = "85d9625027c15401a357e1406aeabc076f7914e471c356cd4545de88d26323ca"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/is-glob/-/is-glob-4.0.3.tgz"
+hash = "3fe453fb193bb58f6f0505dfb1151230935380b5b55e1f9864261c2aafc1bec6"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/is-module/-/is-module-1.0.0.tgz"
+hash = "22bf997e4deeb4a29682d4235c9abfea0b183810bbc9baab1edc858afbc2512c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/is-node-process/-/is-node-process-1.2.0.tgz"
+hash = "810d5c86ac247ffbfab3dcdee3cef95fb830e1f5eea9674858e8dcd6de4accba"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/is-plain-object/-/is-plain-object-5.1.0.tgz"
+hash = "20b7993414f0ec73f934e833fd06f0a2a90afa231d865361e5b9f5a7b83210df"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/is-potential-custom-element-name/-/is-potential-custom-element-name-1.0.1.tgz"
+hash = "b6e425bb136422af133754814046a640c1573349755c63130c424abcee398621"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/is-stream/-/is-stream-2.0.1.tgz"
+hash = "3501ff72a20b78f1a2170a4982d82d9a71d16b99a935bec9787f1c486d61b6d7"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/isexe/-/isexe-2.0.0.tgz"
+hash = "47cfe872e088e28c53b736fef305324b57cc1cfc9f72a9b0f769f92731cb8359"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/isomorphic-fetch/-/isomorphic-fetch-3.0.0.tgz"
+hash = "f26f27e0e07ea786beb3b71b099d490c8a873b34fcf60f349b6e6b72461bc442"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/istanbul-lib-coverage/-/istanbul-lib-coverage-3.2.2.tgz"
+hash = "55807e4747867e8a34d54d0900fab3a5bba7d44230f796fcc7dc62be2efecc8e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/istanbul-lib-instrument/-/istanbul-lib-instrument-6.0.3.tgz"
+hash = "96345674f0bc81bdab6cc34da20d891e870dc460aea06cf6d6af1d955bf1d20d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/istanbul-lib-report/-/istanbul-lib-report-3.0.1.tgz"
+hash = "5e76c0ef8344193fddd98a3c0da90f06d4a54b36110466a8b8538f538d470d3d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/istanbul-lib-source-maps/-/istanbul-lib-source-maps-5.0.6.tgz"
+hash = "edd298e71ebf12ef7dded4826ba2cb0cbb58c911db0bb7c50efaf27dc80e04b4"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/istanbul-reports/-/istanbul-reports-3.2.0.tgz"
+hash = "aa3efaadd88bd55d7bbccdad8751b87deb59ce726039e53008869f944564c957"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jackspeak/-/jackspeak-3.4.3.tgz"
+hash = "ddade8215fc0433854670b8eb38fa421a159725e169edeed055b349ba4442e4c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-changed-files/-/jest-changed-files-30.5.1.tgz"
+hash = "0b069419480ce316851c8ba24605fdfe4540a9e8312adba7133ed92b1808dad4"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-circus/-/jest-circus-30.5.2.tgz"
+hash = "7526b5af43017a3fe72a04cd6171e2a50b827713f746d1e8bd61293a8fb0aa40"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-cli/-/jest-cli-30.5.2.tgz"
+hash = "3c8e6ff2aa29b41f7b2f4caf12e2864d8b2d15d61498a6ceb76084369d53a2a5"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-config/-/jest-config-30.5.2.tgz"
+hash = "0bf4965e24b7a1fb84035480035642719189fcb0c29bfe66b5ca266c962706e4"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-diff/-/jest-diff-30.5.2.tgz"
+hash = "3a8dc902e3ad8f7283a50fbf438094043f2cec7509c3d9fe063a6f172abb1122"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-docblock/-/jest-docblock-30.5.0.tgz"
+hash = "c3258fe12ed2feb2d4339094f43366384297984467d97e6d1852b9f73f0fde0c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-each/-/jest-each-30.5.2.tgz"
+hash = "44a76cd50db2e839e0e24abb72c0372f0a258647b5b8f7ed27bc92a76719c4bf"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-environment-node/-/jest-environment-node-30.5.2.tgz"
+hash = "3274d3c1d1296d14c82d929c5feac3122a1413cb65618ab47491949c5a7176fc"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-haste-map/-/jest-haste-map-30.5.1.tgz"
+hash = "d2caf07914379a6f015399b683512b032d25e29e1f9db559e0ddc6b5cc5a76f5"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-leak-detector/-/jest-leak-detector-30.5.1.tgz"
+hash = "4583aacdf68c766164ab9dbf3280715e5da59ace1b26d1b1d2a5efd1b3c0a9b3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-matcher-utils/-/jest-matcher-utils-30.5.2.tgz"
+hash = "ec61ed30e2fc6b6ab0cc93210664fb0e1caad4c865bc3fa345e1168a50ec89dc"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-message-util/-/jest-message-util-30.5.1.tgz"
+hash = "d4bf4b0810ceb94ddf3a87c3155f4ce504be0d695524432220564de2094be2bc"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-mock/-/jest-mock-30.5.2.tgz"
+hash = "4fc409a64b06e734f6e337ef546855365265c8ce66976a7ad3e6720d8a8a06a3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-regex-util/-/jest-regex-util-30.5.0.tgz"
+hash = "07c262acc0a04d7cd23dcd87fa2562ec17e1e268fe38bf281f70778994abcfed"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-resolve-dependencies/-/jest-resolve-dependencies-30.5.2.tgz"
+hash = "f955bbb21d0ed99bfa028bb8b3327736e9fd1b0c50395617e22d5d629398daff"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-resolve/-/jest-resolve-30.5.1.tgz"
+hash = "81f367a248a09264e634f42ebcfec12a86fd50a3b35593f294384c149967147b"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-runner/-/jest-runner-30.5.2.tgz"
+hash = "dea2fc1aba7ac6c42f67c577800fa12501bbc8bf2e85067bf5dd033d85738f43"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-runtime/-/jest-runtime-30.5.2.tgz"
+hash = "c95b1065705ff193f14ae100ff194bcf81011477f0d6eb1ba5fa1390dd5b8c8f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-snapshot/-/jest-snapshot-30.5.2.tgz"
+hash = "480c27cd9b51c04327515d6a10732babd112d9c3793f96fa99f14e4e294f4041"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-util/-/jest-util-30.5.1.tgz"
+hash = "805131017a9d72fafa3924f4b4b93f4a1913c01c3a6cabc086e5c099080b86f7"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-validate/-/jest-validate-30.5.1.tgz"
+hash = "cdfb2eacddddcacd43cd6be183ee720bbadab91f6e9f7086e22c22a5dc179622"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-watcher/-/jest-watcher-30.5.2.tgz"
+hash = "03ded4cef0d0a665a72603827862836405d5b30683f78017cccb24dccd316237"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest-worker/-/jest-worker-30.5.1.tgz"
+hash = "4e36b5fa748e039d3481c889059799484920095a931cb0c1707fe9617b8351e8"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jest/-/jest-30.5.2.tgz"
+hash = "aa278879dd8634e13f3392d28a0e1310d87117bcb5a0c59beea7a530be24dd8c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/js-tokens/-/js-tokens-4.0.0.tgz"
+hash = "d884c7a2d8adb5568c1272d92b4f9c62707f4226cf9e7b22e7b957c7361e3c53"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/js-yaml/-/js-yaml-3.15.0.tgz"
+hash = "b3aab629b85784c5070c4dd6442d7ca4dc98ba644e2132a2f96f0d4f09364aa6"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/js-yaml/-/js-yaml-4.3.2.tgz"
+hash = "c7b241d2224cf9253ff53854aa4cee87da91bd889c4d0fa3a3ffd1041ecee5b1"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jsdom/-/jsdom-30.1.3.tgz"
+hash = "48dc5a26cec36bbc2fecf88aa95583af6e9e566a67006077a97b71f5b3a8dec1"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/jsesc/-/jsesc-3.1.0.tgz"
+hash = "0c712225ccca9a70bf83f2ac2f52a268c858c7df3b3df196f1623239d80d3c09"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/json-parse-even-better-errors/-/json-parse-even-better-errors-2.3.1.tgz"
+hash = "2a8777d261ab081cd4ccb41b79d26d48e877dba14ba4ae12dec2d4b6ef852569"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-0.4.1.tgz"
+hash = "f735add93641842e13096c8b3239f54e9b0b10e8ffd8a377400f4d61eabec065"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/json-stable-stringify-without-jsonify/-/json-stable-stringify-without-jsonify-1.0.1.tgz"
+hash = "5dbd60ac858b8eb9fb8219cd0dbe89cb866405749cbac90c2f8bc18acc77aeea"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/json-stringify-safe/-/json-stringify-safe-5.0.1.tgz"
+hash = "b7fbbf65c0bff6d47f516c98638229dff0e981d0edfffecbcf971d7fe361928a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/json5/-/json5-2.2.3.tgz"
+hash = "08afb33db600d11fc89b98fac4054f19d5d3e0fe527063116150e1ecc2d2377b"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/keyv/-/keyv-5.6.0.tgz"
+hash = "db982b7c83daadc135266141d1cb542443f26d42c72f25ee2d45644fc631e7e0"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/launder/-/launder-1.7.2.tgz"
+hash = "920cff3fe5789238d17543362e6c36a010976a8ee8def541cdc86b19be0c76d1"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/leven/-/leven-3.1.0.tgz"
+hash = "7883560bc4f2c96d054ab98603a0b56ddee55f99b9945569e27919b7013f6ecd"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/levn/-/levn-0.4.1.tgz"
+hash = "1f4457d4df0f93521899c0fdee0263de0f243ecb90ea6bc6d744fadd132067d1"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/lightningcss-linux-x64-gnu/-/lightningcss-linux-x64-gnu-1.33.0.tgz"
+hash = "fd485dfd57082c4ef864dd867fa87fd8e1a9b5d58ee85c2b76e28e42c8f3e1d3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/lightningcss/-/lightningcss-1.33.0.tgz"
+hash = "d492f4278bb7234ceaa3c2638ef944e108ea17a23db7c6a2367c14fa725598cf"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/lines-and-columns/-/lines-and-columns-1.2.4.tgz"
+hash = "471f92d12385192f3c12006295a25cef335a711b071f9a146047ffac53a29a9c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/locate-path/-/locate-path-5.0.0.tgz"
+hash = "ae3d1b9360a435840a81a8c7da29f59630dd793c3f39a08f15f73fd3894053b7"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/locate-path/-/locate-path-6.0.0.tgz"
+hash = "71d20b2743581b997191a760edc54df51dcea7c53b12c613cabc360f636d832a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/lodash.memoize/-/lodash.memoize-4.1.2.tgz"
+hash = "bb02b8b3d4372deaaae17caaa0acc5659cb93449c71a067666bf8c6ffa84b6c1"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/lodash/-/lodash-4.18.1.tgz"
+hash = "696942c2a488c9d7428e9ca5f12ccf03b52de01dcdbfe4d4751d392f0491ae16"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/loose-envify/-/loose-envify-1.4.0.tgz"
+hash = "1218830a93538a4f730d530138e945ea6a65b45e099ee7a9ea538a05141babdc"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/lru-cache/-/lru-cache-10.4.3.tgz"
+hash = "0ea17b527beaaaac504ea7a7aaab90db0581dc9a2e117bfbdba44789f15496ed"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/lru-cache/-/lru-cache-11.5.3.tgz"
+hash = "d18739bbd7d0091d30d2cca58e120c8b70ac09a5a21aa4b2b3e9afb2dc4084d8"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/lru-cache/-/lru-cache-5.1.1.tgz"
+hash = "b11e78819544a6606e3317647a5593c102ea38d3c5afae62cd63f9c2c369485a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/lz-string/-/lz-string-1.5.0.tgz"
+hash = "ad640cf79fc54bc8035a66edd33974f1334db9ba079c8b845f13e5d54c5e011b"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz"
+hash = "fa49762567dca44e8ccf327f365d250e04c482bf7a4ed0ae7d03659b09ac656f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/magic-string/-/magic-string-1.4.3.tgz"
+hash = "6c9d770ddb800796303481b4bdacd7c308dfe83edd0ff8fa5377438c03889d08"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/make-dir/-/make-dir-4.0.0.tgz"
+hash = "91497bdb7c98b5c3de4dd26111b1ca4a1bc74670e981ef3637d9c9d71ea6d962"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/make-error/-/make-error-1.3.6.tgz"
+hash = "6a1b1f4375e7d775be9443e8a4f7782ae8b6523eda3831fd25fc4da2f20fce1a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/mdn-data/-/mdn-data-2.27.1.tgz"
+hash = "63985bd4ce64e9a0142d70465c3a7f54c488f3ef6da3f9512d54a728cde46870"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/merge-stream/-/merge-stream-2.0.0.tgz"
+hash = "24c3be9bb27065e67519a480da43b251c8a0de6def1de79c3c22e96dd597764e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/mimic-fn/-/mimic-fn-2.1.0.tgz"
+hash = "ea705c261486c4ef2a8c936b159c86ad1d7451d7afc7b7f97cc2d1805c0466bf"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/min-indent/-/min-indent-1.0.1.tgz"
+hash = "e8a7c0aece6d8a4e5552a897057b0f9d58eac932eb2b0dfab559bbf9caca0767"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/minimatch/-/minimatch-10.2.6.tgz"
+hash = "5a3d2c8074a28229665727e47b8a1090941856a7962905efe05d20d3760355f8"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/minimatch/-/minimatch-3.1.5.tgz"
+hash = "d81817ecf72de3c8c5d3724407752d943c9e1a42af5c437d9cb923be8a72c648"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/minimatch/-/minimatch-9.0.9.tgz"
+hash = "7d28c9a3ef17ce542093c78ec191481503e2711d29db1bd1522062303ab40478"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/minimist/-/minimist-1.2.8.tgz"
+hash = "350a76c115b393c19d24654834261e5dc9f0e8cc5e08f3937fa80140f3e4ce83"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/minipass/-/minipass-7.1.3.tgz"
+hash = "52ac61be743755e3fdc98e560086d0d4a1e2c7fd3643387792db38e322d27d12"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/moment/-/moment-2.30.1.tgz"
+hash = "52219a9fee5e1faade4c72536c173c54cedd5e2619272dd0c251a30aeafcde8c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/ms/-/ms-2.1.3.tgz"
+hash = "f6616e15e530ed552f9daa2d3ce71963947c6bc7c98c9b64fd3e673fd02622c6"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz"
+hash = "5ae134779aa22c2c04b691d361bc1f3c004c354e81c7ee166ea1c6e848eedc4f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/napi-postinstall/-/napi-postinstall-0.3.4.tgz"
+hash = "3f577c1ffc2cf8a3374f6d060fe3486c1480688eba25547f9d1be3fa8796f588"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/natural-compare/-/natural-compare-1.4.0.tgz"
+hash = "5e5569ecd12064f73632a8c18a45b1d1de4a27b699a671864801f1c35ee779ee"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/neo-async/-/neo-async-2.6.2.tgz"
+hash = "43a1700df4178bbd3fe86336349830f25f9ce70d492ab1d45b716ceadaec6df4"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/nock/-/nock-14.0.17.tgz"
+hash = "8fa503dea4b9e976527cd94c3946ca391dfd6cbd2182109150ca2cef40c5617e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/node-addon-api/-/node-addon-api-7.1.1.tgz"
+hash = "b10455d15a977c0cd17a1cb0eb679e03d939f8ef8d4302eb33e1f78dacc71f82"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/node-fetch/-/node-fetch-2.7.0.tgz"
+hash = "a70348669b01db602faf140e984e61b01c4380f9b4bf5e460b7960902412832b"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/node-int64/-/node-int64-0.4.0.tgz"
+hash = "2502628937c895945e2ceea48ff453c4812b35c2a270a4efb93ff77a8c0f2257"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/node-releases/-/node-releases-2.0.50.tgz"
+hash = "c883003f72d0b18e9d06e994b3d1ddfc0f145eddab42569a1a8d496905c7240a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/normalize-path/-/normalize-path-3.0.0.tgz"
+hash = "0b983cca55c555cdc0e919ed5ecd0e4648f6e303f9dffeb449f1ad760d4f84fe"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/npm-run-path/-/npm-run-path-4.0.1.tgz"
+hash = "d2fc2934a397c337eacddb6f03e08255cd948bdd011fd473ef351cde4b8e1084"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/object-assign/-/object-assign-4.1.1.tgz"
+hash = "782d726a263ba7b26cced612af97b80035516df4b0cd788524e7b2cebc4e29ed"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/obug/-/obug-3.0.0.tgz"
+hash = "ecfec0c0318c048b6abde3c42f3a1c3fc35b3f69392a4b262b848aab76ff3d11"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/onetime/-/onetime-5.1.2.tgz"
+hash = "f059b2ea801cb7b253c4613f43d96cd56ae8dda56faa0999539aa1795725aacd"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/optionator/-/optionator-0.9.4.tgz"
+hash = "a772bbe141b4af2c1e65f7530353cd6e978f0349067ea3dc2b0aac2428c2826b"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/outvariant/-/outvariant-1.4.3.tgz"
+hash = "5250fe251f6c4ea1e96f44cb870ff6f82a27897306ac44220ea05f858847c503"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/p-limit/-/p-limit-2.3.0.tgz"
+hash = "384b452409cfeb5c6fa82dc68ebfa498b24717b74fb8d3fe6eb2bb89908db295"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/p-limit/-/p-limit-3.1.0.tgz"
+hash = "36e6519736cafaa158dc1bca8137683f5bf1bc1c476d40519028b3f3a96bc9e0"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/p-locate/-/p-locate-4.1.0.tgz"
+hash = "d95a6ae462e3d967deb0c250bda1c3bbebfe86a58832d27b204c7b74a76fa5f0"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/p-locate/-/p-locate-5.0.0.tgz"
+hash = "2ec11480a90965a753b141be5432d24f4ca98860b844fd1b10cab0a1023423fc"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/p-try/-/p-try-2.2.0.tgz"
+hash = "a390b2b89899df950afc0304eaba7cd1f5e3746b2e370758a9b50f177e713790"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/package-json-from-dist/-/package-json-from-dist-1.0.1.tgz"
+hash = "135c483e43689d0e17b1c56dd5e2dfea63a4d4afc749dc7ed6b66b97f7bc4e20"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/package-name-regex/-/package-name-regex-2.0.6.tgz"
+hash = "116e8b86cd0bcbada2227dc5c22d1a8dbf2ae687417cabfb8951083db0a46266"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/parent-module/-/parent-module-1.0.1.tgz"
+hash = "607e83127ea471fdf079c501148a17936cb4137ec779ce6ec52f083f149ae407"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/parse-json/-/parse-json-5.2.0.tgz"
+hash = "06b73684e0fdc2344daa6b718cdbeb3365339deab8ce8d0cc3cf3ff80d7b088d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/parse-srcset/-/parse-srcset-1.0.2.tgz"
+hash = "f7fde0ae73692c3b5ff6a204014c8fe4280d8aa3ff0e0849b652e126615f7359"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/parse5/-/parse5-8.0.1.tgz"
+hash = "d94ec8606e3cef24b8ec001ac121df5d7938f015be69615da27b53a082f86832"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/path-exists/-/path-exists-4.0.0.tgz"
+hash = "dbb535c9302ce9b3f777ece3ff055cc8d88890a1e1deddc045340aef76fb775c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/path-key/-/path-key-3.1.1.tgz"
+hash = "4b8999acb914830edcd3c5b8fec632b32c6bc759ac3edc86336f5a9e08ba7b92"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/path-parse/-/path-parse-1.0.7.tgz"
+hash = "a07a198ca727816296616928237bfab6571f211750d798030b3b7a3f4a5473a3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/path-scurry/-/path-scurry-1.11.1.tgz"
+hash = "fdce381cd08b307896f76fc2a915e39acbbe8669e9c2526a33c04c2379243409"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/path-scurry/-/path-scurry-2.0.2.tgz"
+hash = "dea3e3dab1c00c28fcb5871b1133b02050c7e110dde2dbe31e14067922c23ec1"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz"
+hash = "d3aedb2807967b7eb37fd11b03b7e3701e725af79c650d0812ff7213f8f882d9"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/picomatch/-/picomatch-2.3.2.tgz"
+hash = "4c843ba015bec815ac52116162559ab7b4b4efbd3b86f7fcf38f3d770decace6"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz"
+hash = "697b463be3cdbd9ffc8f4194fd5019a69ddf95875fb703d78b2b115cc9e740a8"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/pirates/-/pirates-4.0.7.tgz"
+hash = "958548738d4cf76a37f7e01e6a6974ea8a7f904ee05ede2424d6bf7be89eec17"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/pkg-dir/-/pkg-dir-4.2.0.tgz"
+hash = "a7f4456094d571d70d29f32aa5fa1c738cb8c7087034661078b8678f0153224d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/postcss-js/-/postcss-js-4.1.0.tgz"
+hash = "9658b37fe66794c3fb76b3605640a53dcfff4ef3b9e49af870142ff27f2e5a30"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/postcss-mixins/-/postcss-mixins-12.1.2.tgz"
+hash = "cdb657686c960785391fe6b5b84a7606b145de45b8e578d4601326523f2c6e3e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/postcss-nested/-/postcss-nested-7.0.2.tgz"
+hash = "4e219444a97d1e5c17edd8e04d2f8eb5b12e436d92acb149402b39d12a048a6f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/postcss-preset-mantine/-/postcss-preset-mantine-1.18.0.tgz"
+hash = "182bfa58ef72e58f2281700c0afffbaa4685026fd2f0149d62c1d26bebd5dcd5"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/postcss-selector-parser/-/postcss-selector-parser-7.1.1.tgz"
+hash = "bbb250660efcf91219dd86115665b3ae9f4775e6258536b76e224a305762caa8"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/postcss-simple-vars/-/postcss-simple-vars-7.0.1.tgz"
+hash = "c8d3ec8badabaadc8a5411a24e601bbc59d1857b63dec6d2bc8a0072568e7a02"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/postcss/-/postcss-8.5.30.tgz"
+hash = "495f29b8717b6afb646986cf8dbb92364de5139905c7651c1a5f5ef6181c42c1"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/prelude-ls/-/prelude-ls-1.2.1.tgz"
+hash = "14e8fc397f1f852ffda5bed29d012605add8866feff1790b388ad8f7abb8d291"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/prettier-linter-helpers/-/prettier-linter-helpers-1.0.1.tgz"
+hash = "fd79698bb27357e89f6335aecda86a9fb7b40464fb76c4dac44473c29cf0f2f5"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/prettier/-/prettier-3.9.10.tgz"
+hash = "9dc72045591793dff972432fb78722f7ab91aaa90a7fa8c1261ede55969246b7"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/pretty-format/-/pretty-format-27.5.1.tgz"
+hash = "f90be2c91dc52176e383b2fbf706f9c938bb6022f823ec7a45bdff3347a34103"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/pretty-format/-/pretty-format-30.5.1.tgz"
+hash = "3c905be3df1024123c4ca10c7e31af3b5311a56df46f8bdd22a6469571014d23"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/prop-types/-/prop-types-15.8.1.tgz"
+hash = "1c739eb05d8a462c286a4e9dd02f2ce5485c6fa3529244e9ff9b13a3671aa557"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/propagate/-/propagate-2.0.1.tgz"
+hash = "6690198a94016f2be25e5956c05d39e8375e35df1d1043ecdea589d7f3185e62"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/punycode/-/punycode-2.3.1.tgz"
+hash = "e4ce59f9fbac44349abab87279ab658f6b4614916bec5e088ae3be9323e193bb"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/pure-rand/-/pure-rand-7.0.1.tgz"
+hash = "cc0df51935704ee52470e1b6c051c3e282f09691a36ac9dc0fd872887769809e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/qified/-/qified-0.10.1.tgz"
+hash = "5acca41a42576ff888cf16cbcf505efbe3b0d4f55232edf3a931298a4b5ca662"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/react-dom/-/react-dom-19.3.1.tgz"
+hash = "8b49975821eec6311e00d2b3f4b8337923253c876517388a33f9839c61ab262e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/react-infinite-scroll-component/-/react-infinite-scroll-component-6.1.1.tgz"
+hash = "6c3e050c974e4d73e4f6e1f5355ea3cfb28b4fa2593888e6aeb21e24c14e5b7a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/react-is/-/react-is-16.13.1.tgz"
+hash = "0bdbb5d473ddc13e850987f3937666e261b6a3a8fcaffddd8195953ff0faee8f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/react-is/-/react-is-17.0.2.tgz"
+hash = "9b1850c05b4fc08e9b814a201281a103a7651ac46500dce7b6bedd0865963eb1"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/react-is/-/react-is-18.3.1.tgz"
+hash = "867a2bb62ef5277e6b2065cdd1332cda07cc92aa2979b22d05c86c89fb918552"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/react-is/-/react-is-19.2.7.tgz"
+hash = "70e0dac61c6782a508e77c70e0c459f8fbbbed82d5ab341921f2f85f8014f0e0"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/react-number-format/-/react-number-format-5.4.5.tgz"
+hash = "e3f7299bd5361770cdb5b132cee0308e379a8bdeea6dc08db859431134c6f75a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/react-redux/-/react-redux-9.3.0.tgz"
+hash = "947436d0e52a8f4fa348aaf5708eafc8ae8395b986229f0fce5c91c81011c805"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/react-remove-scroll-bar/-/react-remove-scroll-bar-2.3.8.tgz"
+hash = "ccc872d7a2dc007cbf9d755f30d56b8d80eabdbe22c44c95a709129bfdc46f01"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/react-remove-scroll/-/react-remove-scroll-2.7.2.tgz"
+hash = "b9c7cc76fbd5cfb209e03b668228d56e14a76afc922434e5964f2d2f36ccf1cc"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/react-router-dom/-/react-router-dom-7.18.4.tgz"
+hash = "3f8352715d12d307c1f9adc8d47a8a001642110958e85861afafe247c924d6a6"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/react-router/-/react-router-7.18.4.tgz"
+hash = "b94544d8041d1588f7f4b93861bfce5c6489c2cb26af0dd797137f2a54faba2d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/react-style-singleton/-/react-style-singleton-2.2.3.tgz"
+hash = "8cd3380ee25e0ac80060dcee138c61433862a992fc21d665da823efbfe43ff0f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/react-transition-group/-/react-transition-group-4.4.5.tgz"
+hash = "30a70dea3287ae9638e9d31974add118ff34011c3642d4f83d31e90c0a8a034a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/react/-/react-19.3.1.tgz"
+hash = "56936913918dcf1f7a6fe58784e79df54b18200a88655ce809cf5e9c4ef871aa"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/redent/-/redent-3.0.0.tgz"
+hash = "d8d324d73d21b0847b7b22936e23685a1b27e25ca1c1566861be00134f5f2896"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/redux-thunk/-/redux-thunk-3.1.0.tgz"
+hash = "7224bef7482f67d35985ebd0bc3cacb72d34c6489cf166498da7208cb3f935e6"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/redux/-/redux-5.0.1.tgz"
+hash = "adacd4f8a377e638a3feb568e45e8b8ff22c926516941db25b1acfc34d94398b"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/require-directory/-/require-directory-2.1.1.tgz"
+hash = "703bee0844360383fe4a8792d4a5a562647426a053e7597a1d272ac554f386c8"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz"
+hash = "cb694a4965908f7775a0c757f00cf4e624d193cd71d77988fbcca0f597b88d82"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/reselect/-/reselect-5.2.0.tgz"
+hash = "5bc689451f40937e96b1e0a807267e8836a4deb1e534a35f621f935584ad4721"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/resolve-cwd/-/resolve-cwd-3.0.0.tgz"
+hash = "a9d99831e70958349d753cff556d1efd10d818cb4affb1f32c1eacc013158ca6"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/resolve-from/-/resolve-from-4.0.0.tgz"
+hash = "244228f4c2bdeb058f2ceaac25e22124897145c400a7267aaa0da37fc10021dc"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/resolve-from/-/resolve-from-5.0.0.tgz"
+hash = "fdf7cffeccad13cf433fe9399b291c5437de4b43c83ea0d535294e1b3d4f25e3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/resolve/-/resolve-1.22.12.tgz"
+hash = "c6a29dbf1f4c0754a94387b379e699f5594216e16ef0d5ee17ccf9518f844dc1"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/rolldown/-/rolldown-1.2.12.tgz"
+hash = "b5ad810c24ba712b00c51d7c0af3c34b7b71448cc9637ee274fe472d07ccd724"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/rollup-plugin-license/-/rollup-plugin-license-3.7.1.tgz"
+hash = "8e00be9d88307b4f96f05a66e28262d4f3031311acf020e63f6844ecaa37a105"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/rollup/-/rollup-4.64.7.tgz"
+hash = "1a148eee0559cc608be36379055a764585a2c205a5f6b422b2080ffe5ef0d52d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/sanitize-html/-/sanitize-html-2.18.1.tgz"
+hash = "cb815d60aa11b887287e8572bb3d65fa404bac673002c138dfd4f50664a6734b"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/saxes/-/saxes-6.0.0.tgz"
+hash = "1cdf52fbbe1ccbd175c365d2b8e63f46e590e74aff23fa6a44a6ec51522e96db"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/scheduler/-/scheduler-0.28.0.tgz"
+hash = "302995d590e3c0a11eeb40d1d0f299c1df1800135d599d85cdd5faeb614f32d6"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/semver/-/semver-6.3.1.tgz"
+hash = "3c9b042a38e099cbd00a9bd792042aefb62a70b3f0f1ba1a3cbddf07e5eb1230"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/semver/-/semver-7.8.5.tgz"
+hash = "d85045d4300d7d57c891336b95df532e73f34c22ffcd222452b6d08b9d127d5d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/serialize-query-params/-/serialize-query-params-2.0.4.tgz"
+hash = "fd6fdd55d32f8f58a829234f02c8c96cee9bd9f345da7afb010d7cbf0a8c3e0c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/set-cookie-parser/-/set-cookie-parser-2.7.2.tgz"
+hash = "1fdf9181ca54f9cdbd4d6bcfc59d28d9f0495fc2743029169d8213987210596c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/shebang-command/-/shebang-command-2.0.0.tgz"
+hash = "9acba5bd18a51e9cdf5898380e4df63f803e1844def64ae1a46f88cff86d556e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/shebang-regex/-/shebang-regex-3.0.0.tgz"
+hash = "fedbabaa6db26c6be0183f82777dfa852d59a62f8885de93bd32ebc28758958f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/signal-exit/-/signal-exit-3.0.7.tgz"
+hash = "439623fa6aab91600615ec757eaa137fcab40d3b35dda38df7444c15678f20a8"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/signal-exit/-/signal-exit-4.1.0.tgz"
+hash = "9d3b58a811ecf6a641537387289274cd14f5bb912a27e4f1f2a74182bca8b795"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/slash/-/slash-3.0.0.tgz"
+hash = "f29a17d14b334511cf6f862bfe8a56b690a1d0291c2d264a25ca6f06b4a85d07"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.2.tgz"
+hash = "05c8cf8e7c3a6b56cada7668fe9342b10f4b625efc92aba9ba05b9e8fe4d71a3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/source-map/-/source-map-0.6.1.tgz"
+hash = "bdbca10d17ff5a5802d5acfc7b2f22f9f9bf587632a95650d3c5f513c7092b86"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/spdx-compare/-/spdx-compare-1.0.0.tgz"
+hash = "fe9d7298f3018f385da0e3454216b918731dfdd25279ae1705aa113e64b4968c"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/spdx-exceptions/-/spdx-exceptions-2.5.0.tgz"
+hash = "c5295dd22415e8b60a5af2560e7461954f660bcb591be7c5622e463956d33256"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/spdx-expression-parse/-/spdx-expression-parse-3.0.1.tgz"
+hash = "01a89e6a60412e344e74ed81f370fd7d33bbb658773f0cee6e2f15ea15449d1f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/spdx-expression-validate/-/spdx-expression-validate-2.0.0.tgz"
+hash = "21c3c83de3d1c451c6016b13aeb1fadac2b15863eb7051f466cd488a53ef868a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/spdx-license-ids/-/spdx-license-ids-3.0.23.tgz"
+hash = "fea7d95340e83a403c73463ea683cdde960029d956a86a023af6e283fd1e82fe"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/spdx-ranges/-/spdx-ranges-2.1.1.tgz"
+hash = "36ead10022f976dfafbf42171fceaeb421185c6a329c0f59565878c0b1365e05"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/spdx-satisfies/-/spdx-satisfies-5.0.1.tgz"
+hash = "5dd6356c58055b116069e297e273bb29f7b03325f02dfbefc515671f2ae22408"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/sprintf-js/-/sprintf-js-1.0.3.tgz"
+hash = "3afb26bcc328dc90f516515acf2783ad35b08dbfe9e0ada18264c3c4ddaa1a83"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/stack-utils/-/stack-utils-2.0.6.tgz"
+hash = "eb32a851ab380ea094d472d804e8416cdf0a43c7b1243cd27422c8d011292eff"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/std-env/-/std-env-4.3.0.tgz"
+hash = "472694210ae3770970a33826b283db03ecec5a0fcf3f6df76eccb48695459bf5"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/strict-event-emitter/-/strict-event-emitter-0.5.1.tgz"
+hash = "43c456f72612074a13e8399c29ffd59c8c277274924b633f6e4fa07342f63cab"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/string-length/-/string-length-4.0.2.tgz"
+hash = "da27dde093c18cc76e73c59fe371bc058f48353a70618d6feb8c3e341486a1ed"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/string-width/-/string-width-4.2.3.tgz"
+hash = "adbb4fb1b26e8069af99adff0079369c93f17cf887b91086691d671ddbd52934"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/string-width/-/string-width-5.1.2.tgz"
+hash = "410911a1bdcb8aa0825dce92f74bf749fc08ddaa95b9be7dcbe795436014f437"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/strip-ansi/-/strip-ansi-6.0.1.tgz"
+hash = "9bdb75d0bff49f156dd8c3bcb0e06b3fa96c3d88ddd4c342a4345866a40c08ca"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/strip-ansi/-/strip-ansi-7.2.0.tgz"
+hash = "2fa01de86a5022ef32773abbc4e84a53a1c5d31f5a5cbf03ed2575f10408543f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/strip-bom/-/strip-bom-4.0.0.tgz"
+hash = "8880c5faaa4073b8236a50470b966eecf11ee63d5026299e4bb21e5147e3dcab"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/strip-final-newline/-/strip-final-newline-2.0.0.tgz"
+hash = "691ffb2c808d6f64d02565f0e8e1e1cd25eace1e32c065e93d6c1aa24e2b0075"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/strip-indent/-/strip-indent-3.0.0.tgz"
+hash = "e5957205b9664935858a2d2e2049118bf577b3afa64a83d513b99184ee7c247f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/strip-json-comments/-/strip-json-comments-3.1.1.tgz"
+hash = "0213fe6b1c1c470cf5c60ffca0d362142117c8e303ffbcabbd9a4c4700b6ceed"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/style-mod/-/style-mod-4.1.3.tgz"
+hash = "ba71f2db530f3871fa0d435c7e9a6ddd829d8f8e0152098210979c1b397140fd"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/sugarss/-/sugarss-5.0.1.tgz"
+hash = "81ceaf8de175f01e320d6512356fe07e82b6dcbbbd848439d576735bb272aefa"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/supports-color/-/supports-color-7.2.0.tgz"
+hash = "f16acafd1634624e60c24a5538004c4e168c82607f10dbe28395e9df3e7d5e4a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/supports-color/-/supports-color-8.1.1.tgz"
+hash = "ea69d9b5801e109932f9f12b5499c06de3fde936119a21c5941b2759d4364fb0"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/supports-preserve-symlinks-flag/-/supports-preserve-symlinks-flag-1.0.0.tgz"
+hash = "97da1160af5344534182e72502978374d20875d32c6071cd2dae997be604f7f9"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/synckit/-/synckit-0.11.13.tgz"
+hash = "3e3ee301e44d9bea17a29dd936f9162bd9a5fd5ef8743466d5375cc3265fa96e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/synckit/-/synckit-0.12.3.tgz"
+hash = "49be708aa258096ab565f1db2ead9fd2fd14bfff351b79dc7f097b53e6e6ab0f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/tabbable/-/tabbable-6.5.0.tgz"
+hash = "4f017b2a4cf6395505f6cc5182a7053230e15afe27d6135c7e86794cd9c3e7f7"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/tagged-tag/-/tagged-tag-1.0.0.tgz"
+hash = "7da602a960bc17d09d3752a85466cf7241b4bc4a0909d25253632bbbc504eb66"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/test-exclude/-/test-exclude-7.0.2.tgz"
+hash = "ec1b661a6d045069d8b0ef88e0f729510df91ec3d9de6d4addd234cf199fb5c7"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/throttle-debounce/-/throttle-debounce-2.3.0.tgz"
+hash = "65550b2eb9bf1578008a63ad651328c716df5a2dc671a9c0d1df79394ea27609"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/tinybench/-/tinybench-6.2.2.tgz"
+hash = "5a12db6b7b7907ed8486fed0f8d5e66785e72beaa0993ca57dd665b3f9d0bff9"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/tinyexec/-/tinyexec-1.3.1.tgz"
+hash = "540b804f39c7716c232252085e4d43d9b10e2d89db39faaa1b31ed8cd93e2f1f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz"
+hash = "afb4afae9175f8b873ac13e1d21cea0997a0bcb40c3598613a834490058cb562"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/tldts-core/-/tldts-core-7.4.11.tgz"
+hash = "567007dc7241e86f8a685367d2d473b6c9798e3e92eef7c68bca10ec82c69c44"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/tldts/-/tldts-7.4.11.tgz"
+hash = "27817d877677c669605ae4f24b58145c200d582ac80ff69fc9e25430676c82df"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/tough-cookie/-/tough-cookie-6.0.2.tgz"
+hash = "9f8413255be6492501f0d9344034aa517d578afd5e7114ebb26627eee9a62670"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/tr46/-/tr46-0.0.3.tgz"
+hash = "164ae1eb32cea353551bbc7f9358dcaae4ffabbe65ec37a92ca464a9570a2a0a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/tr46/-/tr46-7.0.0.tgz"
+hash = "71ae6e18972e8cccfb5fe09a5e1a47ad2897e8e13c9c10029168e8fa4a03c71d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/ts-api-utils/-/ts-api-utils-2.5.0.tgz"
+hash = "9fd0819602af4103a593d6def4a09a26446ec4c644246a511dc1cb3513d87994"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/ts-jest/-/ts-jest-29.4.15.tgz"
+hash = "656f5d9c108f0330c050bd0cd8de7fd88d394b6e1c889042be703c355877f8ce"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/tslib/-/tslib-2.8.1.tgz"
+hash = "66f635d5eeabae44807534976913a102cf615b9a045368359c9f79ae6ee2119e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/type-check/-/type-check-0.4.0.tgz"
+hash = "8035d10cc48e2692358ac06cbadfa795279aaf6b3c04f29bd322f6df09513f8e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/type-detect/-/type-detect-4.0.8.tgz"
+hash = "3f9e101a7de731f94b59ee2d6087565d8b4dd79b3da65a3a2656e67428d19cf7"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/type-fest/-/type-fest-0.21.3.tgz"
+hash = "135cd7f1bb8c437aded44c9ebc3493bccf7a0d551c58d25172742eb107e9fdd1"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/type-fest/-/type-fest-4.41.0.tgz"
+hash = "7de169e0a6ddc9193052f165cc7e75848eb739c97e358578e93bf7f7fc478932"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/type-fest/-/type-fest-5.10.0.tgz"
+hash = "fa6130ea2af09b313a1d1636ed1bbfb62af88177a315d12043c2f728b4242acb"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/typescript/-/typescript-6.0.3.tgz"
+hash = "33cd0ee1beaa8c9e9d15a9da836c62ddea4c34a42d7c2d349dbc80d94165d22a"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/typescript/-/typescript-7.0.2.tgz"
+hash = "da2513f4b95176d6dde8b51aab7afe8a927656c9d277369793f77f7e59371c08"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/uglify-js/-/uglify-js-3.19.3.tgz"
+hash = "744d9f31fe424514dd44728daa3e562a703fca53b6627ddeb655f77c2aa88ab4"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/undici-types/-/undici-types-8.3.0.tgz"
+hash = "07a721cb2cd0dd798c24757de34d14e8b640ff8fddef85d662e00b392562a1f2"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/undici/-/undici-8.12.2.tgz"
+hash = "a765b5e63ab5c6b1b91a59072c88f7857b36f47b09c376762241d177279cdefd"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/unrs-resolver/-/unrs-resolver-1.12.2.tgz"
+hash = "22203fe39b7626e2679fa74d6c2e9985e52b5cbf79ed27f8dc0439b3255c9778"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.2.3.tgz"
+hash = "6bafda00d4356a4df5d0463b4e4ad45ebc9f438bfede793e218a9f9f7c6844c3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/uplot/-/uplot-1.6.32.tgz"
+hash = "4b8a8191e425658e3ea8c8c1314b0fc679c861ee3a1af2b20c7b16ba50b5133d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/uri-js/-/uri-js-4.4.1.tgz"
+hash = "5612de52afe83da73e66b519e83aa56aa81151c844b90bcf8e045df5ecec8d2d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/use-callback-ref/-/use-callback-ref-1.3.3.tgz"
+hash = "f1c0efff7a48011a8ad317c555fd043ef6e427c78b00ca2d438682958d880600"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/use-query-params/-/use-query-params-2.2.2.tgz"
+hash = "278906fa66b5ce4111453b2fba19350ef43f1c645d9b28191831e40e4d87e186"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/use-sidecar/-/use-sidecar-1.1.3.tgz"
+hash = "06e3040fe38ac958402bbda2cd640b556786048b6bd3d97900eec1d80702c0f8"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.6.0.tgz"
+hash = "4f003b4c39114ca6a6989033ae2013a583fbd4073ee40badb7dd9cbacc1af3ae"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/util-deprecate/-/util-deprecate-1.0.2.tgz"
+hash = "79a1de983c1b393180c47456d6b73caab278a00ea6e37d5c6675f2dcdec2a3e5"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/v8-to-istanbul/-/v8-to-istanbul-9.3.0.tgz"
+hash = "c5dc957adf26e86c0063e3dcc1b41741bc525a2a1b58210b5620fa352ff0d0b5"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/vite/-/vite-8.3.4.tgz"
+hash = "f8735b2c43d2e53678a994c11e914b76d9cd034b72aa7b9d59194a46b19b4de5"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/vitest/-/vitest-5.0.5.tgz"
+hash = "c66696882320ad7724b0c84f68f1e4ddcac561a928cc86715b72da167aedd9ef"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/w3c-keyname/-/w3c-keyname-2.2.8.tgz"
+hash = "05d21484026d1f2dd842c843181e391e66d60f1d5dff292d562c3f40302dab36"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/w3c-xmlserializer/-/w3c-xmlserializer-6.0.0.tgz"
+hash = "39f71a0e53077678990e1d339a1d9f18c5212737e349fbbd61da37c3e97286a1"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/webidl-conversions/-/webidl-conversions-3.0.1.tgz"
+hash = "e4dfc34b40947c2cf0038cd95fa6de21f4dac93224a7ad8e169205f5c2e22da8"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/webidl-conversions/-/webidl-conversions-8.0.1.tgz"
+hash = "016809c2063e0f2066d11deec4fa7d563455b454fab66c3563ab5b52cccbb9e9"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/whatwg-fetch/-/whatwg-fetch-3.6.20.tgz"
+hash = "a5c77df8df7e140794763c4558954d50f04b5ff7fa80b0a0eec6b95f15b021af"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/whatwg-mimetype/-/whatwg-mimetype-5.0.0.tgz"
+hash = "381cefd6ed7b22bff38372719eb71c037b7554ad798ab71b8fd605763c37aed8"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/whatwg-url/-/whatwg-url-17.3.0.tgz"
+hash = "e12439d177634a6570ac58b762bcb3e34fb7631ff4922a7b0a9628a8acf6d70b"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/whatwg-url/-/whatwg-url-5.0.0.tgz"
+hash = "b09dc471f573a876eeac3902b8c1da62af5cdbbca2c6fba4a06f119f89cb7ed3"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/which/-/which-2.0.2.tgz"
+hash = "a13adf5fddeb769655edce551e81fbb11904b9c9be76d95e41da8c4c499d4edc"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/why-is-node-running/-/why-is-node-running-3.2.1.tgz"
+hash = "825a38a4cfa575b28b587c7669d4ad184c3582b58eabf5374804f5dbc354fdd2"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/word-wrap/-/word-wrap-1.2.5.tgz"
+hash = "d0d7cc3b19863faa09d3822d1386b6b62ccc4551f7190ffaa25c792bbaf59dec"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/wordwrap/-/wordwrap-1.0.0.tgz"
+hash = "c381f669202164c6495d22e7c2ed92f04ce4742c2770e5043c296ab3de780838"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/wrap-ansi/-/wrap-ansi-7.0.0.tgz"
+hash = "0795b3510bd2e938f6a415396de3d4f58fd76ef1f8249a07196444eaf85ca42f"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/wrap-ansi/-/wrap-ansi-8.1.0.tgz"
+hash = "f71b2b97bac28dec5d71ce0b7d205c2800ebd4b7f7f50eaee5cb79221eb4ac6d"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/write-file-atomic/-/write-file-atomic-5.0.1.tgz"
+hash = "4630bff00f9a6cc4bde5ff769e049cab8f25d8364a27a3e869940577e4423be1"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/xml-name-validator/-/xml-name-validator-5.0.0.tgz"
+hash = "3d40b1428dae32a6328ea20543abaafb72101a2652a95f43ec8757fef213f0be"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/xmlchars/-/xmlchars-2.2.0.tgz"
+hash = "bdf900298963e4bd95b76aa95e96d29f05687e6ae662d617061778267b576da8"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/y18n/-/y18n-5.0.8.tgz"
+hash = "d43743bad3a7cb3af5d3b6bf70fd32fe3923ea86e4148109c6dd0126deada769"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/yallist/-/yallist-3.1.1.tgz"
+hash = "50f14ae6cfe8360cb2259ba3e93305e069036f13251d69d3cbee9e1d4775ca04"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/yargs-parser/-/yargs-parser-21.1.1.tgz"
+hash = "342b7d527d4a72265b64f27711517349c3c05ee302ab3b8c7452f0bfbe709151"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/yargs/-/yargs-17.7.3.tgz"
+hash = "76ac30834674f0d8da9c7bfedb175f6ada260420e6475edfdcc551c601f8717e"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/yocto-queue/-/yocto-queue-0.1.0.tgz"
+hash = "c772bceca58f20f0ea08ac6121ba385f55db715cd3c2c46b2b38d06d3c6129f1"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/zod-validation-error/-/zod-validation-error-4.0.2.tgz"
+hash = "ca7baa23b9af99d900af973a75a45f11c8762e1134327d74452a9b7790129eb2"
+
+[[prometheus-web-ui.sources]]
+url = "https://registry.npmjs.org/zod/-/zod-4.5.4.tgz"
+hash = "51f51d886af1428713bf52b4e795afa43e2b43956b8483c9a92590f4c5a7b296"

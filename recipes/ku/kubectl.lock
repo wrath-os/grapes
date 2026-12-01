@@ -1,7 +1,7 @@
 [kubectl]
 style = "go"
 record = "9922efac6c8fc2447ab9f137e5de5afa749d763e8775bed47e9fd464a9dde0e6"
-from = "71f3e5dd5e496640ff18ad9e2aa19884529945da492bd85d9c1ac6db39eda65d"
+from = "124ca10e0bae70f974a8ee8b1a8412b85e811ef2fb8d283187c9ac825a446b77"
 deps = ["go"]
 
 [[kubectl.sources]]
@@ -2063,7 +2063,7 @@ hash = "f354d6b20b5f35edaa3eb57ddbc9751725454a10ca8e6c2cf103c4053e5a5711"
 [kubelet]
 style = "go"
 record = "262e97b7b99ba18d530b3ffd3e6c5db0458edc8c0bc43ed85959f356fc4636ac"
-from = "4cefe937ce22d9ab3c33246d3c836b39570190dcba7f98ec7fa6e76c9076dca4"
+from = "977c51200cf14a43256e30c98f7248e0226ef1414efccce6293c86d32ef1c631"
 deps = ["go"]
 
 [[kubelet.sources]]

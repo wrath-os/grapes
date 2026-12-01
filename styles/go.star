@@ -47,6 +47,8 @@ def build(recipe: Recipe, options: dict[str, typing.Any]) -> dict[str, typing.An
     # A workspace would refuse `-mod=mod`; each module's own go.sum is what's fetched.
     if recipe.read("go.work", default = None) != None:
         lines.append("export GOWORK=off")
+    if options["before"]:
+        lines.append(options["before"].rstrip("\n"))
     if module != ".":
         lines.append("cd " + module)
     lines.append("go build -trimpath%s -o $DEST$PREFIX/bin/ %s" % (flags, packages))
@@ -82,6 +84,12 @@ style(
             doc = "Flags for the linker, such as `-X main.Version=v1.2.1`.",
         ),
         "env": option(types.map(types.str), doc = "Variables the build has."),
+        "before": option(
+            types.str,
+            default = "",
+            doc = "Shell lines run at the top of the source before the build, such as putting " +
+                  "assets where the program embeds them.",
+        ),
         "install": option(
             types.str,
             default = "",

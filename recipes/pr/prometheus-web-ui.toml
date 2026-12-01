@@ -1,0 +1,12 @@
+# Prometheus's web interface, which the server embeds; the old React one is left out.
+[[package]]
+id = "prometheus-web-ui"
+version = "3.16.0"
+scope = "tool"
+sources = [{ url = "https://github.com/prometheus/prometheus/archive/v{version}/prometheus-{version}.tar.gz" }]
+smoke = ["sh: test -f $OUT/share/prometheus-web-ui/mantine-ui/index.html"]
+
+[package.npm]
+dir = "web/ui"
+build = "bash build_ui.sh --mantine-ui"
+assets = "static"

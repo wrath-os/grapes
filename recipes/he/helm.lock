@@ -1,7 +1,7 @@
 [helm]
 style = "go"
 record = "648c4d5b945245ed96030a7bfaf4823a0069006dc325a17777b0f03a836bb731"
-from = "d2ac34e7a5d655484407397d7519285b7904961de8ddce7ec22d2ae7529a7b12"
+from = "7600e7a3d058ad58045c7fdd6d02025bb92ec598c2c4b455008b049ec89ac72e"
 deps = ["go"]
 
 [[helm.sources]]

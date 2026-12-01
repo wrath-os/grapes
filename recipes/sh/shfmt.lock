@@ -1,7 +1,7 @@
 [shfmt]
 style = "go"
 record = "95bc3249ae5ba57c43ed20ec2fd70a102d0b032ffa56a45bd6531c5e01b40db5"
-from = "4e50d02aa7f96b650102f9a3cc38e6c765e36bdb2c71da893ef1f156407856b6"
+from = "a60111efc2f36cca3870ba38862e974ac347afda69e675875efc8d9655e2219f"
 deps = ["go"]
 
 [[shfmt.sources]]

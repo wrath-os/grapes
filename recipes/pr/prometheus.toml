@@ -1,0 +1,17 @@
+[[package]]
+id = "prometheus"
+version = "3.16.0"
+scope = "runtime"
+deps = ["prometheus-web-ui"]
+sources = [{ url = "https://github.com/prometheus/prometheus/archive/v{version}/prometheus-{version}.tar.gz" }]
+smoke = ["bin/prometheus --version", "bin/promtool --version"]
+
+[package.go]
+packages = ["./cmd/prometheus", "./cmd/promtool"]
+tags = ["builtinassets"]
+ldflags = "-X github.com/prometheus/common/version.Version=3.16.0"
+# The web interface, built from this source by its own recipe, compressed where it's embedded.
+before = """
+mkdir -p web/ui/static && cp -rL /usr/share/prometheus-web-ui/. web/ui/static/
+bash scripts/compress_assets.sh
+"""
