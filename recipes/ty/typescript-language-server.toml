@@ -1,0 +1,6 @@
+[[package]]
+id = "typescript-language-server"
+version = "6.1.0"
+scope = "runtime"
+sources = [{ url = "https://github.com/typescript-language-server/typescript-language-server/archive/v{version}/typescript-language-server-{version}.tar.gz" }]
+smoke = ["bin/typescript-language-server --version"]

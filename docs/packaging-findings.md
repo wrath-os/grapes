@@ -752,6 +752,28 @@ style (Starlark), the builder (Rust), or the recipe.
 - **Belongs in:** styles.
 - **Status:** fixed.
 
+### pnpm reaches past its lock
+- **Seen in:** typescript-language-server 6.1.0. With a frozen lock, pnpm 12 still asked the
+  registry for metadata: the project's `minimumReleaseAge` needs publish times, and its
+  `packageManager` pin makes pnpm look up that pnpm. `pnpm run` then reinstalled from the public
+  registry, because settings given as flags to `install` weren't in its view.
+- **What we did:** the npm style serves the lock's tarballs on loopback and gives pnpm its
+  registry, store, a release age of 0 and no version switching through `pnpm_config_*`
+  variables, which every pnpm in the script sees. pnpm ignores `npm_config_registry`, and
+  `--config.manage-package-manager-versions` as a flag.
+- **What would prevent it:** done in the style.
+- **Belongs in:** the npm style.
+- **Status:** fixed.
+
+### `prepare` doesn't always build
+- **Seen in:** typescript-language-server, whose `prepare` only installs git hooks (husky) and
+  whose `build` makes `lib`; dockerfile-language-server builds in `prepublishOnly`.
+- **What we did:** the npm style runs `build`, then `prepare`, `prepack` and `prepublishOnly`,
+  whichever the project has.
+- **What would prevent it:** done in the style.
+- **Belongs in:** the npm style.
+- **Status:** fixed.
+
 ## Working on recipes
 
 - Don't edit a set while a build is running from it. Styles load once per process, so a build

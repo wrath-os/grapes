@@ -1,7 +1,11 @@
-# Programs in JavaScript, with every package their package-lock.json names: each tarball from the
-# registry checked against the lock's integrity and unpacked where the lock says it's installed,
-# so npm resolves nothing and fetches nothing. npm then only links programs and runs install
-# scripts, offline.
+# Programs in JavaScript, with every package their lock names, each tarball from the registry
+# checked against the lock's integrity.
+#
+# With a package-lock.json, each is unpacked where the lock says it's installed, so npm resolves
+# nothing and fetches nothing; npm then only links programs and runs install scripts, offline.
+#
+# A pnpm-lock.yaml doesn't say where packages go, as pnpm lays them out itself. The tarballs are
+# served to it from inside the build, at the registry's paths, and pnpm installs from the lock.
 
 # npm's names for the architectures recipes name.
 arch_names = {"x86_64": "x64", "aarch64": "arm64"}
@@ -11,8 +15,33 @@ export HOME=/build/home npm_config_cache=/build/npm-cache npm_config_offline=tru
 export npm_config_audit=false npm_config_fund=false npm_config_update_notifier=false
 """
 
+REGISTRY = "https://registry.npmjs.org/"
+
+# Where the tarballs wait in the source tree, and a server for them on loopback.
+SERVED = "_registry"
+SERVE = """# The registry, for the tarballs the lock names and nothing else.
+cat > /build/serve.js <<'SERVE'
+const fs = require("fs");
+require("http").createServer((request, response) => {
+  const path = process.cwd() + "/%s" + decodeURIComponent(request.url.split("?")[0]);
+  fs.createReadStream(path).on("error", () => {
+    response.statusCode = 404;
+    response.end();
+  }).pipe(response);
+}).listen(4873, "127.0.0.1", () => fs.writeFileSync("/build/serving", ""));
+SERVE
+# pnpm takes every version from the lock, so nothing needs a registry's publish times or another
+# pnpm. Its settings are in the environment, so every pnpm a script runs sees them.
+export pnpm_config_registry=http://127.0.0.1:4873/ pnpm_config_store_dir=/build/pnpm-store
+export pnpm_config_minimum_release_age=0 pnpm_config_manage_package_manager_versions=false
+node /build/serve.js &
+server=$!
+until [ -e /build/serving ]; do sleep 0.1; done
+""" % SERVED
+
 def fits(entry: dict[str, typing.Any], key: str, value: str) -> bool:
-    """Whether an entry's `os` or `cpu` list lets it install where `value` is the target's."""
+    """Whether an entry's `os`, `cpu` or `libc` list lets it install where `value` is the
+    target's."""
     allowed = entry.get(key, [])
     if not allowed:
         return True
@@ -27,21 +56,19 @@ def programs(manifest: dict[str, typing.Any]) -> dict[str, str]:
         return {manifest["name"].split("/")[-1]: bin}
     return bin
 
-def publishing(manifest: dict[str, typing.Any]) -> str:
-    """What npm runs before publishing, which builds what a package's users get; or its `build`
-    when it has none of those."""
+def publishing(manifest: dict[str, typing.Any], runner: str) -> str:
+    """What builds what a package's users get: its `build`, then what npm runs before publishing.
+    Projects build in either, and `prepare` may only set up git hooks."""
     scripts = manifest.get("scripts", {})
-    steps = [name for name in ["prepare", "prepack", "prepublishOnly"] if name in scripts]
-    if not steps and "build" in scripts:
-        steps = ["build"]
-    return "\n".join(["npm run " + name for name in steps])
+    steps = ["build", "prepare", "prepack", "prepublishOnly"]
+    return "\n".join(["%s run %s" % (runner, name) for name in steps if name in scripts])
 
-def build(recipe: Recipe, options: dict[str, typing.Any]) -> dict[str, typing.Any]:
+def from_npm(recipe: Recipe, options: dict[str, typing.Any], manifest: dict[str, typing.Any],
+             cpu: str) -> tuple[typing.Any, ...]:
+    """The script up to installing, and the sources, for a package-lock.json."""
     lock = decode.json(recipe.read("package-lock.json"))
-    manifest = decode.json(recipe.read("package.json"))
     if lock.get("lockfileVersion", 1) < 2:
         fail("package-lock.json version 1 doesn't say where each package goes; npm 7 writes 2")
-    cpu = arch_names.get(recipe.arch, recipe.arch)
     sources, links, dev = [], [], []
     for path, entry in sorted(lock["packages"].items()):
         if path == "" or not path.startswith("node_modules/") and not entry.get("link"):
@@ -64,32 +91,102 @@ def build(recipe: Recipe, options: dict[str, typing.Any]) -> dict[str, typing.An
     for path, target in links:
         lines.append("mkdir -p $(dirname %s) && ln -s $PWD/%s %s" % (path, target, path))
     lines.append("npm rebuild --foreground-scripts")
-    lines.append(options["build"] or publishing(manifest))
+    lines.append(options["build"] or publishing(manifest, "npm"))
     if dev and not options["keep_dev"]:
         lines.append("# What only the build needed.")
         lines.append("rm -rf " + " ".join(dev))
+    return lines, sources
+
+def from_pnpm(recipe: Recipe, options: dict[str, typing.Any], manifest: dict[str, typing.Any],
+              cpu: str, text: str) -> tuple[typing.Any, ...]:
+    """The script up to installing, and the sources, for a pnpm-lock.yaml."""
+    documents = decode.yaml(text)
+
+    # pnpm 11 puts its own pin in a document before the project's.
+    lock = documents[-1] if type(documents) == "list" else documents
+    if not str(lock.get("lockfileVersion", "")).startswith("9"):
+        fail("pnpm-lock.yaml is version %s, and pnpm 9 and later write 9" %
+             lock.get("lockfileVersion"))
+    sources = []
+    for key, entry in sorted(lock.get("packages", {}).items()):
+        if not fits(entry, "os", recipe.os) or not fits(entry, "cpu", cpu):
+            continue
+        if not fits(entry, "libc", "glibc"):
+            continue
+        name, version = key.rsplit("@", 1)
+        resolution = entry["resolution"]
+        url = resolution.get("tarball", "%s%s/-/%s-%s.tgz" % (
+            REGISTRY,
+            name,
+            name.split("/")[-1],
+            version,
+        ))
+        if "type" in resolution or not url.startswith(REGISTRY):
+            fail("%s comes from %s, and only packages from %s are served to pnpm" % (
+                key,
+                resolution.get("type", url),
+                REGISTRY,
+            ))
+        sources.append({
+            "url": url,
+            "into": SERVED + "/" + url.removeprefix(REGISTRY),
+            "integrity": resolution.get("integrity"),
+            "file": True,
+        })
+
+    lines = [
+        SETUP + SERVE,
+        "pnpm install --frozen-lockfile",
+        options["build"] or publishing(manifest, "pnpm"),
+    ]
+    if not options["keep_dev"]:
+        lines.append("# What only the build needed.")
+        lines.append("pnpm prune --prod")
+    lines += ["kill $server", "rm -rf " + SERVED]
+    return lines, sources
+
+def copied(manifest: dict[str, typing.Any], app: str) -> str:
+    """The line copying what npm would publish, as package.json's `files` lists it, with the
+    installed packages; everything when it lists none, or excludes some with `!`."""
+    files = manifest.get("files", [])
+    if not files or any([name.startswith("!") for name in files]):
+        return "cp -r . %s/" % app
+    names = ["package.json", "node_modules"] + [name.rstrip("/") for name in files]
+    return "cp -r --parents %s %s/" % (" ".join(names), app)
+
+def build(recipe: Recipe, options: dict[str, typing.Any]) -> dict[str, typing.Any]:
+    manifest = decode.json(recipe.read("package.json"))
+    cpu = arch_names.get(recipe.arch, recipe.arch)
+    pnpm_lock = recipe.read("pnpm-lock.yaml", default = None)
+    if pnpm_lock == None:
+        lines, sources = from_npm(recipe, options, manifest, cpu)
+        deps = ["node"]
+    else:
+        lines, sources = from_pnpm(recipe, options, manifest, cpu, pnpm_lock)
+        deps = ["node", "pnpm"]
     app = "$DEST$PREFIX/lib/" + recipe.id
-    lines += ["mkdir -p %s $DEST$PREFIX/bin" % app, "cp -r . %s/" % app]
+    lines.append("mkdir -p %s $DEST$PREFIX/bin" % app)
+    lines.append(copied(manifest, app))
     for name, script in sorted(programs(manifest).items()):
         script = script.removeprefix("./")
         lines.append("chmod +x %s/%s" % (app, script))
         lines.append("ln -s ../lib/%s/%s $DEST$PREFIX/bin/%s" % (recipe.id, script, name))
     return {
         "script": "\n".join(lines) + "\n" + options["install"],
-        "deps": ["node"],
+        "deps": deps,
         "sources": sources,
     }
 
 style(
     name = "npm",
-    locks = ["package-lock.json"],
+    locks = ["package-lock.json", "pnpm-lock.yaml"],
     files = ["package.json"],
     options = {
         "build": option(
             types.str,
             default = "",
             doc = "Shell lines that build the program once its packages are in place; by " +
-                  "default, the scripts npm runs before publishing, or else `build`.",
+                  "default, its `build` and then the scripts npm runs before publishing.",
         ),
         "keep_dev": option(
             types.bool,

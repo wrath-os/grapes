@@ -1,0 +1,677 @@
+[typescript-language-server]
+style = "npm"
+record = "ef160c7d57441f94915d607017510c6a982ca1cad634898d94ca9ac2d7ef30ea"
+from = "2edcaaef1020baa7ec4f26286dd42cca640aa6283b1a7f91165e0644ffab2c95"
+deps = ["node", "pnpm"]
+
+[[typescript-language-server.sources]]
+url = "https://github.com/typescript-language-server/typescript-language-server/archive/v6.1.0/typescript-language-server-6.1.0.tar.gz"
+hash = "6d02386bedfc0cc014a702ab6b176d44ac7a8eef84adb19a1661229178418797"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.29.13.tgz"
+hash = "cbe9427c271430de8c0748ada27eadda6f7f9ae31edc6ffc29692c6b26157d08"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.7.tgz"
+hash = "7a31904bc45f1bb232d5e5dd797d12296f4a27fb4bf0f6d517827700f997dc1f"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/parser/-/parser-7.29.13.tgz"
+hash = "845bd44d33962f77697dd7a50bba613cf6fc23f1991a10990aa8c89d3ad83f8a"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@babel/types/-/types-7.29.11.tgz"
+hash = "8b5f60bb490c0f306e9c01a51e1603442d04c666bb500e087e70dcfb1fbb0296"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@bcoe/v8-coverage/-/v8-coverage-1.0.2.tgz"
+hash = "7b7688046f3470b5f681184fe65a7372dc83c89889a2abd91e18cd546f469e8f"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@epic-web/invariant/-/invariant-1.0.0.tgz"
+hash = "6f8058357a552982fc190386b1792bde9d52802022f885e2404cd7fc1ce9862d"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.0.tgz"
+hash = "d8eab172188bcaa83b950160fcd7c0b9dc68f44f7c470660e5d7f4c8a437d658"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz"
+hash = "bc16f658c1f6d63e0c8738ab881d03f49f1955d8f853cdcb8f7d315cf62f0082"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz"
+hash = "db52f9f62558baab13353dd39e3200750fc33e6a129a575b46226f493776e230"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@jridgewell/source-map/-/source-map-0.3.11.tgz"
+hash = "002115a6e70a202b154333b911f30575aa0164e865a83fb1c766047a579d3ce5"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.6.0.tgz"
+hash = "f30a35f6af8c347d01b8ff2f8662272f7d986cf21b916704d86c249a90b97e25"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz"
+hash = "c64c71a119630d5abe8246889edf334b2ca9ddad094e20d623332956b1453ccf"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@oxc-project/types/-/types-0.156.0.tgz"
+hash = "9ea3e4ff27f4c9c7bc9b5a8feb7b7d4f2181dd2b1d90067d52f267b6c5897dbc"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@oxfmt/binding-linux-x64-gnu/-/binding-linux-x64-gnu-0.76.0.tgz"
+hash = "df47563edeee2be201bc1a0b7bf7e1d0242f3522477a90003b25ae6a3e62048b"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@oxlint-tsgolint/linux-x64/-/linux-x64-7.0.2006.tgz"
+hash = "85cfff1e15e5b209c904d3daef6c4595ee544ecc9a274c8fccb271a92177c155"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@oxlint/binding-linux-x64-gnu/-/binding-linux-x64-gnu-1.93.0.tgz"
+hash = "c89bca968c2e976afa52a7cbf08757f4911b9e1e7c4b2c6d2389842e844cd7c0"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@rolldown/binding-linux-x64-gnu/-/binding-linux-x64-gnu-1.2.18.tgz"
+hash = "b701286d57748c957331922925291e182ea997f18658226170881288efa93e4d"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@rolldown/pluginutils/-/pluginutils-1.1.0.tgz"
+hash = "bbdbe11938452086dde41efe8214b58dda5a1968badd583fe3ac7b32336a11f7"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@rollup/plugin-commonjs/-/plugin-commonjs-29.0.3.tgz"
+hash = "46277b79d3fc450844485095a9e4984934ba36675ea2c40b76abb65332fd9993"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@rollup/plugin-json/-/plugin-json-6.1.0.tgz"
+hash = "0ed90f4f94015d2d984dc83a9b13e5b988baf594004ad429b9649e0c28e2c128"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@rollup/plugin-node-resolve/-/plugin-node-resolve-16.0.3.tgz"
+hash = "7d25e2b297ecf73542673e8ce4ca150443c3caf40269406371b94d883e0a7ced"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@rollup/plugin-terser/-/plugin-terser-1.0.2.tgz"
+hash = "391719f87851851ee3bc582302b352fd67ec44f8ee65d5d67ac11ea7b4cde167"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@rollup/plugin-typescript/-/plugin-typescript-12.3.1.tgz"
+hash = "2493475d9ad853a0653f282bc36c2deb22c381757269a502e60d334356595cce"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@rollup/pluginutils/-/pluginutils-5.5.1.tgz"
+hash = "d824ded84fd09582654f477653341387c7234c574ac723e1686b548e35730cbe"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.68.2.tgz"
+hash = "ff721dfa610d6b81474e9a42b88b6dd8d134e2b6983e98dd9a501ca1847f9fa8"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@size-limit/file/-/file-14.3.0.tgz"
+hash = "ee97c679d892fa4e77e54240df76e8dc8bf6a52b2233ad07d0f007d8a3a4e771"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@types/chai/-/chai-5.2.3.tgz"
+hash = "5f0c52e34238e17d2d9a2d6e9b85530765afae645f265e0e14263ebeecdd7f94"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@types/deep-eql/-/deep-eql-4.0.2.tgz"
+hash = "b63d185ff2cd2223bd6962b12b10342df4c5a4c25fd20017d2d9f335c35f3607"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@types/estree/-/estree-1.0.10.tgz"
+hash = "1af423ac6ca779d55b6725c3573933337e3f6cba97a1ca18094766a9afa351f3"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@types/fs-extra/-/fs-extra-11.0.4.tgz"
+hash = "041020fee9eff18022e20c1e17a7375901dedffe0e5a5b4a03e45216bbdde9a3"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@types/jsonfile/-/jsonfile-6.1.4.tgz"
+hash = "47330a918f60bf6771bbbd8961a57c2a43203866c909973a9fe00581c8fc529a"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@types/node/-/node-22.20.5.tgz"
+hash = "1d382e6ea27221dcf02fc1cada5c5d396c4ca499552201323ca43713baa60012"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@types/react-dom/-/react-dom-19.3.0.tgz"
+hash = "0782e1cd4af4a6a030843235a48e55dc690c36f9428b0b672dc53350806dcf21"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@types/react/-/react-19.3.0.tgz"
+hash = "ffa77ffdbdc82e5f67a0fd74d750990375a7dfd8685ec7f10a27c0db128f7766"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@types/resolve/-/resolve-1.20.2.tgz"
+hash = "d7ef981d611d08b7c7b3e203fab19d71168a27c6b8ce869a3ad49464f6de6a12"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@types/semver/-/semver-7.8.0.tgz"
+hash = "0f63d46ba01bcfd915a9df03502107bc97b09864dafea2c618742b4e8e6987e8"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@types/which/-/which-3.0.4.tgz"
+hash = "7738a38c03a424b44f25cf2c5a2e981f01617d34531a5a0aed64a6417bf348a6"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@vitest/coverage-v8/-/coverage-v8-5.1.0.tgz"
+hash = "57cf0878fea917c96cfcfc9c7f918e37ce0d1a137e6be7e1fa2ccbd340e3ad05"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@vitest/istanbul-lib-coverage/-/istanbul-lib-coverage-2.1.0.tgz"
+hash = "0a166c57741b6e4f52aa5d6f15cedeb5abf3a688e292f4824ae3955e4bdf777a"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@vitest/istanbul-lib-report/-/istanbul-lib-report-2.1.0.tgz"
+hash = "9f79fee21c640919cc42093b52d6bfafe9681842928fa74893e69063d5a213c1"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@vitest/mocker/-/mocker-5.1.0.tgz"
+hash = "977abaf7daaefd34b23f2294e789f46378824c2d671196b757c7dd72659df41b"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/@vitest/spy/-/spy-5.1.0.tgz"
+hash = "3e13ed76267f9b63fdd9fcbe5209852752987cfc34209b07e8a1b5f0c8cdf9ee"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/acorn/-/acorn-8.19.0.tgz"
+hash = "c6fad21ffa1f2ba20338bf1dde1de911c2093c1aaf7b3af17c477661bd3bfaaf"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/ansi-regex/-/ansi-regex-6.6.0.tgz"
+hash = "dfb386fd02161f963368be90e9c6616277a66442ce186dd8b953799a91d30c3b"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/ansi-styles/-/ansi-styles-6.2.3.tgz"
+hash = "e939cf5138d7a5d4e34100acd0153577b2953305931157a1cfe9faa56383911b"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/assertion-error/-/assertion-error-2.0.1.tgz"
+hash = "73f4a5b3c9b38e4f3123188d4d85a7933ee5fe2f77f8ff04e8867b0938c20f56"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/ast-v8-to-istanbul/-/ast-v8-to-istanbul-1.0.8.tgz"
+hash = "bd6aa0903263a25bff883409530791f554b9bb2fb9ddad0bbf3bb3070855dea4"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/balanced-match/-/balanced-match-4.0.4.tgz"
+hash = "9025508d9125eee531bbc49ce3ae560183975ad595f058c378bd56af4152fb16"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.12.tgz"
+hash = "ef8448ec78f20b692f04fa6d01f39b5ab34c66404bea3429f5a39c6c9e0be8b4"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/buffer-from/-/buffer-from-1.1.2.tgz"
+hash = "9c2b03d59eca8f463a1927e07273ddaa87785fe3f61626c42b005540e962e343"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/chai/-/chai-6.3.0.tgz"
+hash = "ef5457b2ab9e011093f47f104fecc94e5b36ce729fdba6fbc8b0ce316c2e8f60"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/chalk/-/chalk-5.6.2.tgz"
+hash = "94957715a483aa3b9db60c8f22d5498227d8025c407f982eef81e34f37574ffd"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/cliui/-/cliui-9.0.1.tgz"
+hash = "26d72549682051eb3e6ae24514ab8d15d21e2d7a54f3a58b0ecb58fe4c5971cd"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/commander/-/commander-15.1.0.tgz"
+hash = "308f16a324f6d0c889c1a388858868d84e1b4eb4e2bf856caa001f01c1c55bdf"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/commander/-/commander-2.20.3.tgz"
+hash = "3c02903de017a98d4dc3fe2bed4900beb0d04cf7b679dca0915fd8c759652b55"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/commondir/-/commondir-1.0.1.tgz"
+hash = "5b89851be4f799923e48320a13165883d2ffcb8cd4ec71023263255497c251b0"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/concurrently/-/concurrently-10.0.7.tgz"
+hash = "bf9b9be812731e5a436a97d309167d76766f8503361a096d842e1e112e97b3b9"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/cross-env/-/cross-env-10.1.0.tgz"
+hash = "f6fa0919bb0deb7d4f1727d7f8b7c402f7dc9fd387af732bdd602d76897a90d8"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz"
+hash = "188c320cdc413adfec03098fda72af7a9b02152ba13d3a8f87f172d93ced38ea"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/crypto-random-string/-/crypto-random-string-4.0.0.tgz"
+hash = "00aa7b2fd21d408ca49d82c98e10d8ecde85459abb38c906559093a376b3fd76"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz"
+hash = "f3501f8ee1c73f7568fecb22c11231162c0467e59262461da5579519307427a3"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/deepmerge/-/deepmerge-4.3.1.tgz"
+hash = "4003a0a348276a95543fa969f561f6b5968629acbbb59d66018dd23e7b8f1d5c"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/detect-libc/-/detect-libc-2.1.2.tgz"
+hash = "270dec0fc06cff86481da8af2dd8f18dee6b602790b14ef0e1c2c18d7da39427"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/emoji-regex/-/emoji-regex-10.6.0.tgz"
+hash = "9f40e54c0586f30882ece0ee0d22654394b89321e89cb55e8faf12ed8ccff981"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/es-errors/-/es-errors-1.3.0.tgz"
+hash = "d14dd1c35b4bd3b8aca3219fd3627eb7f3eb49cf6b4c8a7ca58b91fd7a190993"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/es-module-lexer/-/es-module-lexer-2.3.2.tgz"
+hash = "99b4da5f3bd7cc4483f3d892ee9037b10a1da26ac5bec374038cf0bd4a52e1a7"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz"
+hash = "ba2755afc0e6c6705326711fd218ebe107a527eccbd6485155fde98ed000bee7"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/estree-walker/-/estree-walker-2.0.2.tgz"
+hash = "302931e539a9c5568d56634119290c4df9a7bde64a2f2dbc646d6013e3b03c58"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/estree-walker/-/estree-walker-3.0.3.tgz"
+hash = "bbbdfdc16cd9ef099e474f55a4aa344103c01853727136a76ee165fa9d1c72b3"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/expect-type/-/expect-type-1.4.0.tgz"
+hash = "c44b3fea7bcae8a4ce328b457da171e8debf553cbeb6a049817975b8e050e3a1"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz"
+hash = "241ddcd9f31e2a1fca405326017dbb8333ce174198e887f0f96387c29f0d365e"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/find-up-simple/-/find-up-simple-1.0.1.tgz"
+hash = "edf67adc979d65292865b0947a523eecc5dbf3ca7edd198c185e9f8abe59cfb9"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/fs-extra/-/fs-extra-11.4.1.tgz"
+hash = "6eee04ab29b3f37ce2fa75014fb3fd4836d8a24a2945edfae11e571409ffcbfa"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/function-bind/-/function-bind-1.1.2.tgz"
+hash = "704402651b02a1454f17d445fc7dd716efc282d059407126d58ef30a47e807aa"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/get-caller-file/-/get-caller-file-2.0.5.tgz"
+hash = "7b13e1c81949ff4c1baae4ac4e34990492d5e8a86dab7e3b90027b1f5126935f"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/get-east-asian-width/-/get-east-asian-width-1.7.0.tgz"
+hash = "371c7b094731ec5848025a7139eb05facc23cf18bd56ed8f755364e4b90ebd35"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/glob/-/glob-14.0.4.tgz"
+hash = "22a4f77acd57890859cf16aaa5412790b4fc1282a727034a7c9274dc4cc5690c"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.11.tgz"
+hash = "3961374aa161e6fed80d6f4b6aaf2fb7eafd2c9e5be34e865b375f0114dd099c"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/hasown/-/hasown-2.0.4.tgz"
+hash = "e9d2b03f95573600e1c13124ce618e3142ed2c538d164595bedcd4408b8a4e4c"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/husky/-/husky-9.1.7.tgz"
+hash = "720e354eba8b12afd32ac5844499753375916a721ee47ea7194e9b32ed44fe0c"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/is-core-module/-/is-core-module-2.18.0.tgz"
+hash = "7f807531763caf305ecbe55db831f0abb72a233b652aa92fc6f5c1a43c983c9b"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/is-module/-/is-module-1.0.0.tgz"
+hash = "22bf997e4deeb4a29682d4235c9abfea0b183810bbc9baab1edc858afbc2512c"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/is-reference/-/is-reference-1.2.1.tgz"
+hash = "64378adcaca033879d0a0172497bae4a73f9c07a0e57df1c9469db82f18fafd5"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/is-stream/-/is-stream-3.0.0.tgz"
+hash = "dd2f394069eca660f0138e340d6d93a3dd93a0fcad0a8bda0234088454f3b9f3"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/isexe/-/isexe-2.0.0.tgz"
+hash = "47cfe872e088e28c53b736fef305324b57cc1cfc9f72a9b0f769f92731cb8359"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/isexe/-/isexe-4.0.0.tgz"
+hash = "c33d5be3c3ae9b9932eb3192f00f754673341b0fd427be653834192620bb28a2"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/js-tokens/-/js-tokens-10.0.0.tgz"
+hash = "b6867f1af4cf2c6e46fd94871944bf49fcc32ab1730bc829807812a87960c9cd"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/jsonfile/-/jsonfile-6.2.1.tgz"
+hash = "6c1ae1dbfc6c518b10858d2e37c31d31e1fb39eaf32d77c10f1d84c573540d36"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/lightningcss-linux-x64-gnu/-/lightningcss-linux-x64-gnu-1.33.0.tgz"
+hash = "fd485dfd57082c4ef864dd867fa87fd8e1a9b5d58ee85c2b76e28e42c8f3e1d3"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/lightningcss/-/lightningcss-1.33.0.tgz"
+hash = "d492f4278bb7234ceaa3c2638ef944e108ea17a23db7c6a2367c14fa725598cf"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/lilconfig/-/lilconfig-3.1.4.tgz"
+hash = "68c06115e5092434dfd5ff2f87a6d119a38a480ffe2cf25a018b15d9c8b92213"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/lru-cache/-/lru-cache-11.5.3.tgz"
+hash = "d18739bbd7d0091d30d2cca58e120c8b70ac09a5a21aa4b2b3e9afb2dc4084d8"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz"
+hash = "fa49762567dca44e8ccf327f365d250e04c482bf7a4ed0ae7d03659b09ac656f"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/magic-string/-/magic-string-1.4.5.tgz"
+hash = "2e945a13692fa8ad6bbfa159874fe4f7a12d7e04b7e5c0df5fd29c97fe7022e0"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/magicast/-/magicast-0.5.5.tgz"
+hash = "5561d86abd904681f987e64f2a9ffc203da3d2067db88c174580864462c7dbec"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/minimatch/-/minimatch-11.0.5.tgz"
+hash = "13395bc4de3506f27bd162bf37213bb4b44b5c8dd0bd5d360652a8fb0a82febf"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/minipass/-/minipass-7.1.3.tgz"
+hash = "52ac61be743755e3fdc98e560086d0d4a1e2c7fd3643387792db38e322d27d12"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz"
+hash = "5ae134779aa22c2c04b691d361bc1f3c004c354e81c7ee166ea1c6e848eedc4f"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/nanospinner/-/nanospinner-1.2.2.tgz"
+hash = "3fed43abbe6bc4286a295a900d4ecb4d242546d677eadb9cab196c70265d438f"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/obug/-/obug-3.0.0.tgz"
+hash = "ecfec0c0318c048b6abde3c42f3a1c3fc35b3f69392a4b262b848aab76ff3d11"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/oxfmt/-/oxfmt-0.76.0.tgz"
+hash = "556c8448d162c48ed1ed22c50df01d2a8665f5096e15c1189cc968963119906b"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/oxlint-tsgolint/-/oxlint-tsgolint-7.0.2006.tgz"
+hash = "957ba5e0f4f3ea865ff87fde420cc5d58b47f7b56cdc45b03c227169c483027a"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/oxlint/-/oxlint-1.93.0.tgz"
+hash = "69c16b654d0aa8b62eeb1e1fef4c8997620f306bc872c7bec47a4d09276672b8"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/p-debounce/-/p-debounce-6.0.0.tgz"
+hash = "87ee745a3387cca20735f105c0b7ae6351974512dcc6be1eb5cea5b9ab7b26f6"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/package-json-from-dist/-/package-json-from-dist-1.0.1.tgz"
+hash = "135c483e43689d0e17b1c56dd5e2dfea63a4d4afc749dc7ed6b66b97f7bc4e20"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/package-up/-/package-up-5.0.0.tgz"
+hash = "b0dd2152c8b9ca6a361a20b44cd6efaa9c2cd69a568089aaa5e7fa0cb3e0d9dd"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/path-key/-/path-key-3.1.1.tgz"
+hash = "4b8999acb914830edcd3c5b8fec632b32c6bc759ac3edc86336f5a9e08ba7b92"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/path-parse/-/path-parse-1.0.7.tgz"
+hash = "a07a198ca727816296616928237bfab6571f211750d798030b3b7a3f4a5473a3"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/path-scurry/-/path-scurry-3.0.0.tgz"
+hash = "28d5862f70595973f00d63bb219083d6ed7a28488685a73a1c3340ba55688675"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/picocolors/-/picocolors-1.1.1.tgz"
+hash = "d3aedb2807967b7eb37fd11b03b7e3701e725af79c650d0812ff7213f8f882d9"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz"
+hash = "697b463be3cdbd9ffc8f4194fd5019a69ddf95875fb703d78b2b115cc9e740a8"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/postcss/-/postcss-8.5.32.tgz"
+hash = "8e8eb3453860bfc35cd0e51653a3565980a2d83e4ddcf93f8fa5455754cf9066"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/react-dom/-/react-dom-19.3.1.tgz"
+hash = "8b49975821eec6311e00d2b3f4b8337923253c876517388a33f9839c61ab262e"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/react/-/react-19.3.1.tgz"
+hash = "56936913918dcf1f7a6fe58784e79df54b18200a88655ce809cf5e9c4ef871aa"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/resolve/-/resolve-1.22.14.tgz"
+hash = "f8b335839e2960b80f9183891c56864ecd17d3e6bba8e8c0a463a4ffe3def7b2"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/rimraf/-/rimraf-6.1.4.tgz"
+hash = "a0d85772811c6ff771df415784de534ff2c2ed310b90a075ad1061c48a5bd381"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/rolldown/-/rolldown-1.2.18.tgz"
+hash = "249e637c26d5e996adb05b643e8008f1ceef511b56d2d48f6c42714566d2e24a"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/rollup/-/rollup-4.68.2.tgz"
+hash = "f08039f7cc75ec05aea1106e9deeb550e69509d228c7865a649cb4a2ad531120"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/rxjs/-/rxjs-7.8.2.tgz"
+hash = "2312f8ffd9726ffd7bd53ea12c5f13663d09a3dc3326f448c70b88f5ef6fac82"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/scheduler/-/scheduler-0.28.0.tgz"
+hash = "302995d590e3c0a11eeb40d1d0f299c1df1800135d599d85cdd5faeb614f32d6"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/semver/-/semver-7.8.6.tgz"
+hash = "c6584c324e8b1e5d0403c6c16ee2b25dd61567c13f0449a58820350c21cd71bf"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/serialize-javascript/-/serialize-javascript-7.1.4.tgz"
+hash = "3f0d20c26204656ae5804e37ebf0ae931c2e7a078321fbae1abb405f3db67276"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/shebang-command/-/shebang-command-2.0.0.tgz"
+hash = "9acba5bd18a51e9cdf5898380e4df63f803e1844def64ae1a46f88cff86d556e"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/shebang-regex/-/shebang-regex-3.0.0.tgz"
+hash = "fedbabaa6db26c6be0183f82777dfa852d59a62f8885de93bd32ebc28758958f"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/shell-quote/-/shell-quote-1.12.0.tgz"
+hash = "3cdb295c8aa0565ff782e8e3e482a83caba67110857ac3b74aad4312407898a6"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/size-limit/-/size-limit-14.3.0.tgz"
+hash = "c5802d920fa778c339b56f3064f15730924341c961858802b0941a3f43054580"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/smob/-/smob-1.6.2.tgz"
+hash = "cb895404ec7974707e719e34899f6dabbaea807982a0f6751dfab508fecd807c"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.2.tgz"
+hash = "05c8cf8e7c3a6b56cada7668fe9342b10f4b625efc92aba9ba05b9e8fe4d71a3"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/source-map-support/-/source-map-support-0.5.21.tgz"
+hash = "5d9b04ef3e6824fdcf91cfcc03ab427fae486bc6859735805593f51b3554f636"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/source-map/-/source-map-0.6.1.tgz"
+hash = "bdbca10d17ff5a5802d5acfc7b2f22f9f9bf587632a95650d3c5f513c7092b86"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/std-env/-/std-env-4.3.0.tgz"
+hash = "472694210ae3770970a33826b283db03ecec5a0fcf3f6df76eccb48695459bf5"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/string-width/-/string-width-7.2.0.tgz"
+hash = "3e90901a98cadef6986fe2953e6d181f49730d81c7855776a6337fef93bbf1f3"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/strip-ansi/-/strip-ansi-7.2.0.tgz"
+hash = "2fa01de86a5022ef32773abbc4e84a53a1c5d31f5a5cbf03ed2575f10408543f"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/supports-color/-/supports-color-10.2.2.tgz"
+hash = "adf493660d1efc7c69540b579f6c317070ba8e9f5d73d2b9067127ad3fe346b7"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/supports-preserve-symlinks-flag/-/supports-preserve-symlinks-flag-1.0.0.tgz"
+hash = "97da1160af5344534182e72502978374d20875d32c6071cd2dae997be604f7f9"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/temp-dir/-/temp-dir-3.0.0.tgz"
+hash = "549f9f593e6a78f745a23cf023eeacba51f80c23b10fb2ca8721d09f93f17907"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/tempy/-/tempy-3.2.0.tgz"
+hash = "cb939cc8d8e2a04402b6988c9e5637ebe34c0090d62877a0338f215335c0bbba"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/terser/-/terser-5.51.2.tgz"
+hash = "e861b3a42eef7477ba7df38483fd0b802b4954637d396ca04316f26e30996d89"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/tinybench/-/tinybench-6.2.3.tgz"
+hash = "3b347da46e12d5aa3c63763185cd708316c181c2fe2b8b331a880b6a9bf6b149"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/tinyexec/-/tinyexec-1.3.1.tgz"
+hash = "540b804f39c7716c232252085e4d43d9b10e2d89db39faaa1b31ed8cd93e2f1f"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz"
+hash = "afb4afae9175f8b873ac13e1d21cea0997a0bcb40c3598613a834490058cb562"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/tinypool/-/tinypool-2.2.0.tgz"
+hash = "d90cacf7c200834e15dd9b565195bb904a348221f8d66f6b67190c7ff0f9d695"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/tinyrainbow/-/tinyrainbow-3.2.0.tgz"
+hash = "97d53ca3a53834d45c68bd6ec2c8a64cc2e3282d744c8dc4ee0ed7e6e2913636"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/tree-kill/-/tree-kill-1.2.2.tgz"
+hash = "4a188633a6c3f39f12dca8b38bd682081e499459f6f07f362996d3e860e66061"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/tslib/-/tslib-2.9.1.tgz"
+hash = "8092ae46b512c361b086443cc1b6ae94bfe2587b75034663e4b89d24ba40670a"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/type-fest/-/type-fest-1.4.0.tgz"
+hash = "4dc43bc8819f79758cf51f93c63e4e18fd13f7b045306892ee5084a725d6a568"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/type-fest/-/type-fest-2.19.0.tgz"
+hash = "5d84c39cfa01071c543b53cab37ac228733c3e22180d0a6eba25b74d359f41ab"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/typescript/-/typescript-6.0.3.tgz"
+hash = "33cd0ee1beaa8c9e9d15a9da836c62ddea4c34a42d7c2d349dbc80d94165d22a"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/undici-types/-/undici-types-6.21.0.tgz"
+hash = "cfa1a9a5e18988850e548f4f6b629c58da32dc32bebb116e58ea301e516fd16d"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/unique-string/-/unique-string-3.0.0.tgz"
+hash = "4af072ac3ef82774d504eb3ad8af2b8f7f9d7577b02f0e6b51af4b6638b6eea1"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/universalify/-/universalify-2.0.1.tgz"
+hash = "7d07313bb61836a12f0ba5485e67673334a3ee955e7aefb3c4b3fc5a1b7b7865"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/vite/-/vite-8.3.7.tgz"
+hash = "88296b635f664eb07c07d593a3c4ea06ef295b05205c03adb43d2e381246c319"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/vitest/-/vitest-5.1.0.tgz"
+hash = "3a56217bdf139acc6514819b274de08c02350cc96e6df616a0bc5219f4c7edad"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/vscode-jsonrpc/-/vscode-jsonrpc-10.0.0.tgz"
+hash = "353d5e53a8ce960dfbddf9a6d8fa158bf9ad6432cdb4b185952c12a2826a3948"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/vscode-languageserver-protocol/-/vscode-languageserver-protocol-3.18.5.tgz"
+hash = "442093bf98c5e0f39430cf57af266bd5e399617680141e66c7c36de5911174bb"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/vscode-languageserver-textdocument/-/vscode-languageserver-textdocument-1.0.16.tgz"
+hash = "3d00e3f62041ffb10b220a14b057116a9812ee41e04cc7eef12a78ca46302599"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/vscode-languageserver-types/-/vscode-languageserver-types-3.18.5.tgz"
+hash = "4ee75756cdbe71ac014e9763714b4a3ef4b8de3cf7f96cf69c9cf3babe727a56"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/vscode-languageserver/-/vscode-languageserver-11.0.0.tgz"
+hash = "2902c0c2d7dd7041e6805fd74b946bebb6c4c9dc925f10b08fb2e20122eb6152"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/vscode-uri/-/vscode-uri-3.2.0.tgz"
+hash = "12fa4a47728ca404c3a679e351eda6c54030c8ed3dd9bc6762ab0be1bf04014b"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/which/-/which-2.0.2.tgz"
+hash = "a13adf5fddeb769655edce551e81fbb11904b9c9be76d95e41da8c4c499d4edc"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/which/-/which-7.0.0.tgz"
+hash = "a47e80e57446c37c6b81cb01dad85d46f0b7d456abfaedfa2a863ff3c06c2468"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/why-is-node-running/-/why-is-node-running-3.2.1.tgz"
+hash = "825a38a4cfa575b28b587c7669d4ad184c3582b58eabf5374804f5dbc354fdd2"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/why-is-node-running/-/why-is-node-running-3.2.3.tgz"
+hash = "65684716993a12108a42b53097f4c0eb1f7f88738e6b987fb324ebd52ef1a69a"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/wrap-ansi/-/wrap-ansi-9.0.2.tgz"
+hash = "0a42a5c5cee0936544691a75aa7aef11620971c961988473f99b5a6540f78e7e"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/y18n/-/y18n-5.0.8.tgz"
+hash = "d43743bad3a7cb3af5d3b6bf70fd32fe3923ea86e4148109c6dd0126deada769"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/yargs-parser/-/yargs-parser-22.0.0.tgz"
+hash = "2b640247b9ca6f540c708dfea99bafeae59a46db66f491fb5b6d55fce1614d65"
+
+[[typescript-language-server.sources]]
+url = "https://registry.npmjs.org/yargs/-/yargs-18.0.0.tgz"
+hash = "99800bd5af16c7d01de7040265eb60b9cb3cc8c92aaec96701568700b5853350"
