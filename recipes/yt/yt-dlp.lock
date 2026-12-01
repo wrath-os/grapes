@@ -1,0 +1,9 @@
+[yt-dlp]
+style = "python"
+record = "c3aa932d5a7b64916a1b0fc37a71cd19a63f989abb8a473ca2fcc8163915cbe7"
+from = "8a6d0a11d005831f0b744d23f0812805f6239ac31e468bb9223739c63c070509"
+deps = ["python3", "uv", "python-build-backends"]
+
+[[yt-dlp.sources]]
+url = "https://github.com/yt-dlp/yt-dlp/archive/2026.11.23/yt-dlp-2026.11.23.tar.gz"
+hash = "129f357ae3d81191a02bcd2c7af591d1c2c6b3346053e91ae041ab5a5c7877d8"

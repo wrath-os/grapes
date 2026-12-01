@@ -1,0 +1,15 @@
+# The build backends Python projects name most, for building packages published only as sources.
+[project]
+name = "python-build-backends"
+version = "1"
+requires-python = ">=3.13"
+dependencies = [
+    "setuptools",
+    "wheel",
+    "hatchling",
+    "hatch-vcs",
+    "setuptools-scm",
+    "flit-core",
+    "poetry-core",
+    "pdm-backend",
+]

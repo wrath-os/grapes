@@ -1,0 +1,10 @@
+# What builds a Python package published only as sources: the build backends projects name most,
+# pinned by the uv.lock beside this recipe.
+[[package]]
+id = "python-build-backends"
+version = "1"
+scope = "runtime"
+sources = [{ url = "tree:recipes/py/python-build-backends", include = ["pyproject.toml", "uv.lock"] }]
+smoke = [
+  "sh: test -d $OUT/lib/python-build-backends/site/hatchling -a -d $OUT/lib/python-build-backends/site/setuptools",
+]

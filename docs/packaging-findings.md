@@ -724,6 +724,34 @@ style (Starlark), the builder (Rust), or the recipe.
 - **Belongs in:** the fetcher.
 - **Status:** worked around in bun's recipe.
 
+### A Python program reads its own metadata
+- **Seen in:** posting 2.11.2, which asks `importlib.metadata` for its own version.
+- **What we did:** the python style builds and installs the project with uv, using
+  `python-build-backends`, instead of copying its modules, so it has its `dist-info`.
+- **What would prevent it:** done in the style: a project is installed the way its own tools
+  would install it.
+- **Belongs in:** the python style.
+- **Status:** fixed.
+
+### Our python lacks sqlite3 and curses
+- **Seen in:** posting 2.11.2, which needs `sqlite3`. python3 builds without `_sqlite3`, `_curses`
+  and `_gdbm`, as sqlite and ncurses aren't among its dependencies.
+- **What we did:** left posting out for now.
+- **What would prevent it:** a smoke check in python3's recipe importing every stdlib module it's
+  meant to have.
+- **Belongs in:** python3's recipe, with the next full rebuild.
+- **Status:** open.
+
+### A Starlark walk ran out of steps and said nothing
+- **Seen in:** the python style's walk of a lock's dependencies. Starlark has no while loop, and
+  a bound of one step per package ran out when packages were reached more than once, leaving
+  flit-core and hatch-vcs out.
+- **What we did:** each package and extra is queued once, the bound is the lock's dependency
+  edges, and the walk fails if work is left when the steps run out.
+- **What would prevent it:** done in the style.
+- **Belongs in:** styles.
+- **Status:** fixed.
+
 ## Working on recipes
 
 - Don't edit a set while a build is running from it. Styles load once per process, so a build
