@@ -1,0 +1,10 @@
+[[package]]
+id = "libfaketime"
+version = "0.9.14"
+scope = "runtime"
+sources = [{ url = "https://github.com/wolfcw/libfaketime/archive/v{version}/libfaketime-{version}.tar.gz" }]
+script = '''
+make -j$NPROC PREFIX=$PREFIX
+make install PREFIX=$PREFIX DESTDIR=$DEST
+'''
+smoke = ["sh: test \"$($OUT/bin/faketime '2000-01-01 12:00:00' date +%Y)\" = 2000"]

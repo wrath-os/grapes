@@ -1,0 +1,5 @@
+[libfaketime]
+
+[[libfaketime.sources]]
+url = "https://github.com/wolfcw/libfaketime/archive/v0.9.14/libfaketime-0.9.14.tar.gz"
+hash = "d6468957b11bae8e541524ad43f2cdf91e5d87c8996183897c0499856024c90c"
