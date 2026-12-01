@@ -1,0 +1,18 @@
+[[package]]
+id = "postgresql"
+version = "19.0"
+scope = "runtime"
+deps = [
+  "meson", "ninja", "pkgconf", "perl", "bison", "flex",
+  "readline", "zlib", "openssl", "lz4", "zstd", "systemd",
+]
+sources = [{ url = "https://ftp.postgresql.org/pub/source/v{version}/postgresql-{version}.tar.bz2" }]
+smoke = ["bin/postgres --version", "bin/psql --version", "bin/initdb --version"]
+
+# Without ICU, which nothing here packages yet: collations come from glibc.
+[package.meson]
+args = [
+  "-D ssl=openssl", "-D readline=enabled", "-D zlib=enabled", "-D lz4=enabled",
+  "-D zstd=enabled", "-D systemd=enabled", "-D icu=disabled", "-D libxml=disabled",
+  "-D docs=disabled",
+]

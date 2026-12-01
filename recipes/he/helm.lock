@@ -1,12 +1,16 @@
 [helm]
 style = "go"
-record = "6ff7b2b32bc1206699d9af62e64cb99153bb688159f6b133b41cd65f95e89895"
-from = "9089949db66aa8b1c39ce55d2fa16e4be564bb4071bccbbe475cedae5d914d51"
+record = "648c4d5b945245ed96030a7bfaf4823a0069006dc325a17777b0f03a836bb731"
+from = "d2ac34e7a5d655484407397d7519285b7904961de8ddce7ec22d2ae7529a7b12"
 deps = ["go"]
 
 [[helm.sources]]
 url = "https://github.com/helm/helm/archive/v4.3.1/helm-4.3.1.tar.gz"
 hash = "e7b803b6a248c18aea067dbccacaf651c29946db75d05fb23f318ff2f15961c6"
+
+[[helm.sources]]
+url = "https://github.com/helm/helm/archive/v4.3.2/helm-4.3.2.tar.gz"
+hash = "7d848fa8880cca40f9548e46255d38e3e25259847fe81775c5a09af0c3dda2e1"
 
 [[helm.sources]]
 url = "https://proxy.golang.org/dario.cat/mergo/@v/v1.0.1.mod"
@@ -293,6 +297,14 @@ url = "https://proxy.golang.org/github.com/distribution/distribution/v3/@v/v3.1.
 hash = "8152b8680b5198f2cce30294b50af3f5f9a4beba78071550ddaa8286e4583e60"
 
 [[helm.sources]]
+url = "https://proxy.golang.org/github.com/distribution/distribution/v3/@v/v3.1.2.mod"
+hash = "c64336f1d10d40af9c66bdc8cbc084dd9cdb56d5e2dd895713b3354a28466023"
+
+[[helm.sources]]
+url = "https://proxy.golang.org/github.com/distribution/distribution/v3/@v/v3.1.2.zip"
+hash = "7efc3614c2b71f190adbb06d4a48ce10ca5cf858c75da25eb319fe57b9a01347"
+
+[[helm.sources]]
 url = "https://proxy.golang.org/github.com/distribution/reference/@v/v0.6.0.mod"
 hash = "f58a3047216ff2a4dd996e6579a8444bc4de2de08b6cdec7429b9e3e649b9a75"
 
@@ -331,6 +343,14 @@ hash = "acb468959944a8629e9a857963ba6f68b1a64cc81c32b37706ea4a0342fd9c1a"
 [[helm.sources]]
 url = "https://proxy.golang.org/github.com/docker/go-metrics/@v/v0.0.1.zip"
 hash = "4efab3706215f5b2d29ba823d3991fd6e2f81c02ce45ef0c73c019ebc90e020b"
+
+[[helm.sources]]
+url = "https://proxy.golang.org/github.com/docker/go-metrics/@v/v0.1.0.mod"
+hash = "80cc360c4b96869d3a74ff746ad4411b81e05d48e18454d5219b32a0a9bdd578"
+
+[[helm.sources]]
+url = "https://proxy.golang.org/github.com/docker/go-metrics/@v/v0.1.0.zip"
+hash = "d4d26c467123c71bbf75a3766968f72a3e1a7fe9c1800aa1387da3b7bd244593"
 
 [[helm.sources]]
 url = "https://proxy.golang.org/github.com/dylibso/observe-sdk/go/@v/v0.0.0-20240819160327-2d926c5d788a.mod"
@@ -841,6 +861,14 @@ url = "https://proxy.golang.org/github.com/klauspost/compress/@v/v1.19.0.zip"
 hash = "2eaca328cea81dd4797b6eeadc0fe56cfe501e43fca5d1512f12b39d47e0d8f6"
 
 [[helm.sources]]
+url = "https://proxy.golang.org/github.com/klauspost/compress/@v/v1.20.3.mod"
+hash = "0d4e90d99acbc19eea5706e7390f8c925b26b1f5861385bb4f1321d454a1d48c"
+
+[[helm.sources]]
+url = "https://proxy.golang.org/github.com/klauspost/compress/@v/v1.20.3.zip"
+hash = "1eb710a814c44bf21332a512a19f496fb5c489ca8eb72244bb9c49f80900848f"
+
+[[helm.sources]]
 url = "https://proxy.golang.org/github.com/konsorten/go-windows-terminal-sequences/@v/v1.0.1.mod"
 hash = "6b69dafd3cf64d7b57e978848a7e271a2be0a04d9a2564dd2556491d27d0a034"
 
@@ -1263,6 +1291,14 @@ hash = "fc8a8e1fa14e49884ec9f962563a4ef51fa0a9bbfb7dbcb2ec8958e1f00988c9"
 [[helm.sources]]
 url = "https://proxy.golang.org/github.com/shopspring/decimal/@v/v1.4.0.zip"
 hash = "751d4cd3460984afc72973d2a0df56ed9b10499c5cd0508d7f2207245d9e3315"
+
+[[helm.sources]]
+url = "https://proxy.golang.org/github.com/sirupsen/logrus/@v/v1.10.2.mod"
+hash = "0ae1e8f2e690807fd54e3c2e3cb8326815baa54dbb2b0bf7798c73f3ec061c48"
+
+[[helm.sources]]
+url = "https://proxy.golang.org/github.com/sirupsen/logrus/@v/v1.10.2.zip"
+hash = "73a40737da86682dd536ec2c87dff0f589eeeed81873362b08ed009818747b52"
 
 [[helm.sources]]
 url = "https://proxy.golang.org/github.com/sirupsen/logrus/@v/v1.2.0.mod"
@@ -1741,6 +1777,14 @@ url = "https://proxy.golang.org/golang.org/x/net/@v/v0.60.0.zip"
 hash = "052e0453db47a96ae9567503e7c95ea925ab52682cb1cec31250541f7160107e"
 
 [[helm.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.62.0.mod"
+hash = "7bbcec6b6af859939ec01bbe5234e556c867bf80e171abc23ad16c2c8e3951fe"
+
+[[helm.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.62.0.zip"
+hash = "50e869800f4921e910eb6550369f937c7187d130a7f7f78a26ef9b589a7071a6"
+
+[[helm.sources]]
 url = "https://proxy.golang.org/golang.org/x/oauth2/@v/v0.36.0.mod"
 hash = "90ff0f4a036bc1c24e6c006fe18d97d6d11683431f8f197b7ad48a341da72682"
 
@@ -2009,6 +2053,14 @@ url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.83.1.zip"
 hash = "e6c3062accb0a2a0dbd6ab5ac8f25381c27ebe3378d34f52bb891f711c3d7a33"
 
 [[helm.sources]]
+url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.83.2.mod"
+hash = "60f5c004181e7c03fe84131876418d157be7eb4ebea3c598fc5e37b816436780"
+
+[[helm.sources]]
+url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.83.2.zip"
+hash = "84292905a694e17862d15abc123a6f7f7efa9e1e3a77e80120982ff95b2605ea"
+
+[[helm.sources]]
 url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.mod"
 hash = "a75c105a852fbd8da8d8cfac09c2eab9a206cfd27ed37c973737e23f632ca96e"
 
@@ -2081,12 +2133,28 @@ url = "https://proxy.golang.org/k8s.io/api/@v/v0.37.1.zip"
 hash = "a599830bb9480afbbbf0b8cdc0954d68a8f8271f9d8e31e9dc5c2a1fdb88406a"
 
 [[helm.sources]]
+url = "https://proxy.golang.org/k8s.io/api/@v/v0.37.2.mod"
+hash = "ffae43429a301cc96500fced3163ffdb0a604460dd8b820f44693b80923fde86"
+
+[[helm.sources]]
+url = "https://proxy.golang.org/k8s.io/api/@v/v0.37.2.zip"
+hash = "0ed015a8674e49bb21626ef5d9b465e047b9ad29bbd8e27f3d932bb0161a9fbd"
+
+[[helm.sources]]
 url = "https://proxy.golang.org/k8s.io/apiextensions-apiserver/@v/v0.37.1.mod"
 hash = "aaeed9e49e17bcb1448c1f36146cba018fcc16a9b2bb918170bd7babc82f7271"
 
 [[helm.sources]]
 url = "https://proxy.golang.org/k8s.io/apiextensions-apiserver/@v/v0.37.1.zip"
 hash = "5d5a0caa43a56e0660b0395cfb71db373d3bcb2a6f61764e1e4819e4937f664c"
+
+[[helm.sources]]
+url = "https://proxy.golang.org/k8s.io/apiextensions-apiserver/@v/v0.37.2.mod"
+hash = "c6bd2d1dd2e0fc17bae812763e00c8dcfc300d3c3e83d2214005da60fd930449"
+
+[[helm.sources]]
+url = "https://proxy.golang.org/k8s.io/apiextensions-apiserver/@v/v0.37.2.zip"
+hash = "6dbfa7e3d5631ce99dc7a1016afaac97bcd882fca2f53608a6c0e5316b313214"
 
 [[helm.sources]]
 url = "https://proxy.golang.org/k8s.io/apimachinery/@v/v0.37.1.mod"
@@ -2097,12 +2165,28 @@ url = "https://proxy.golang.org/k8s.io/apimachinery/@v/v0.37.1.zip"
 hash = "35ac0650a8182926b34823991f08d98b869a06720bdbe09cea79b3d6db0156e5"
 
 [[helm.sources]]
+url = "https://proxy.golang.org/k8s.io/apimachinery/@v/v0.37.2.mod"
+hash = "dc9a3c5dfdeb5ef1b5d35e03ae2033fed1b519374b21c32a45e2fe8cdaf3abc2"
+
+[[helm.sources]]
+url = "https://proxy.golang.org/k8s.io/apimachinery/@v/v0.37.2.zip"
+hash = "3d50f66b5a226c5c079af9eb49c4bfd94566ccfd728a32658c438f6df1c7bba5"
+
+[[helm.sources]]
 url = "https://proxy.golang.org/k8s.io/apiserver/@v/v0.37.1.mod"
 hash = "642ead4f1f5de4edf7601490d6aa34d8c3a7e0d886e18f9f713f9da5419d86f0"
 
 [[helm.sources]]
 url = "https://proxy.golang.org/k8s.io/apiserver/@v/v0.37.1.zip"
 hash = "2afd1b1772b594f7a8ac2838fd75e823885a3fe8e25af6b1497f9eb211b36c26"
+
+[[helm.sources]]
+url = "https://proxy.golang.org/k8s.io/apiserver/@v/v0.37.2.mod"
+hash = "76dd23738f296b00c68f40e6b633bed48c41bc06f8b56e0dedf153ef79f83943"
+
+[[helm.sources]]
+url = "https://proxy.golang.org/k8s.io/apiserver/@v/v0.37.2.zip"
+hash = "e577f09fccb0d3f8c0548a6d4993b58d998e56c533457bbbc4673bc75d6f0fca"
 
 [[helm.sources]]
 url = "https://proxy.golang.org/k8s.io/cli-runtime/@v/v0.37.1.mod"
@@ -2113,6 +2197,14 @@ url = "https://proxy.golang.org/k8s.io/cli-runtime/@v/v0.37.1.zip"
 hash = "53c981232b68f2686f64e221d2ccae30dd8c8bb64d53f832020a2de2579a3dfd"
 
 [[helm.sources]]
+url = "https://proxy.golang.org/k8s.io/cli-runtime/@v/v0.37.2.mod"
+hash = "2aa8066b3150dba29d194855d14c4278eb7a6be51c4d03c96f452b26ae141a2e"
+
+[[helm.sources]]
+url = "https://proxy.golang.org/k8s.io/cli-runtime/@v/v0.37.2.zip"
+hash = "115ebb9efa3a35fa76e7fe91507039439fc220947b1d4ab05ee6ef7b9691ee88"
+
+[[helm.sources]]
 url = "https://proxy.golang.org/k8s.io/client-go/@v/v0.37.1.mod"
 hash = "789557b996c444fd08886cca24245f4e29a55388dfe4261409a5e0e7ff118f70"
 
@@ -2121,12 +2213,28 @@ url = "https://proxy.golang.org/k8s.io/client-go/@v/v0.37.1.zip"
 hash = "6058950813d4923d7c56c5ea1551e45c6521a204d0fb2270a5efd67c82b8c3ce"
 
 [[helm.sources]]
+url = "https://proxy.golang.org/k8s.io/client-go/@v/v0.37.2.mod"
+hash = "e244b147c073aa3e978138ed86c18b1d7e0e44162263960713ce00c83e103cd5"
+
+[[helm.sources]]
+url = "https://proxy.golang.org/k8s.io/client-go/@v/v0.37.2.zip"
+hash = "00cb5490cbc296aee416dd6d9c8f5c8ffeeb8cbb5ff3c838f90559bdc8b31ac7"
+
+[[helm.sources]]
 url = "https://proxy.golang.org/k8s.io/component-base/@v/v0.37.1.mod"
 hash = "4f34989052cc99fad17d37d2d6e0b0a2e5600cf3d5ca7b7eb6cd87f3f8688a04"
 
 [[helm.sources]]
 url = "https://proxy.golang.org/k8s.io/component-base/@v/v0.37.1.zip"
 hash = "edbd6d2d2c119c70126d7b8cb50bfdb7826303901de7e1ad9a85a3d998a19095"
+
+[[helm.sources]]
+url = "https://proxy.golang.org/k8s.io/component-base/@v/v0.37.2.mod"
+hash = "735173dff08687757dfa56486b252a13ef1a71dfe10893b72921ccf80c32c3fd"
+
+[[helm.sources]]
+url = "https://proxy.golang.org/k8s.io/component-base/@v/v0.37.2.zip"
+hash = "ad866d8f0aab4982ea18271666f7b0efe76956df4bacb5cf1e1bec84e3f43f81"
 
 [[helm.sources]]
 url = "https://proxy.golang.org/k8s.io/klog/v2/@v/v2.140.0.mod"
@@ -2151,6 +2259,14 @@ hash = "d2423a7301fe78b38c09cab035baa9c86d70a65e3f130fa9e9fbea91d5e08e62"
 [[helm.sources]]
 url = "https://proxy.golang.org/k8s.io/kubectl/@v/v0.37.1.zip"
 hash = "1ba744e5c7665079211c669f89f45e49a32b49be0773f53ef6cdfd5410536346"
+
+[[helm.sources]]
+url = "https://proxy.golang.org/k8s.io/kubectl/@v/v0.37.2.mod"
+hash = "82a93669134ca67f09c9e0f8c9ee2a87e3609d86046a45a35ebe1da573d5a740"
+
+[[helm.sources]]
+url = "https://proxy.golang.org/k8s.io/kubectl/@v/v0.37.2.zip"
+hash = "1645c3fa4ca1b3a64889c0828f7e16eb6e87fca87922ef4594ec9df5b8369f5a"
 
 [[helm.sources]]
 url = "https://proxy.golang.org/k8s.io/utils/@v/v0.0.0-20260626114624-be93311217bd.mod"

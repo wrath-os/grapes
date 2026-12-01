@@ -1,0 +1,9 @@
+[postgresql]
+style = "meson"
+record = "a4f98547ff185000f3bc0b280334b09e475a1115b098e1d2e78c28c8b16f7ed3"
+from = "85272a39002dfaa915fb47ed507c071de0427d800db123298236726b9c780182"
+deps = []
+
+[[postgresql.sources]]
+url = "https://ftp.postgresql.org/pub/source/v19.0/postgresql-19.0.tar.bz2"
+hash = "a89fd70efbad6a08c7dbed8d4872e3af30170d9e5ca9dc7906523be95b4e692d"

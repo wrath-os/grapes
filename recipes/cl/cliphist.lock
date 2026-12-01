@@ -1,7 +1,7 @@
 [cliphist]
 style = "go"
 record = "108954aa2fff320b4710190885bf1902fd9cc0d7597b0648921d31d9afe3f80a"
-from = "6f4b8d2433d7ccd5e78e5c9a3cc29b985e97513323a3b256eaade087a133e33e"
+from = "e72a77acbfd9ab0cbf3f3237b4eaef1fe36cee54cec6e463c5b3e5134ec27ab0"
 deps = ["go"]
 
 [[cliphist.sources]]

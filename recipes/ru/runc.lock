@@ -1,0 +1,5 @@
+[runc]
+
+[[runc.sources]]
+url = "https://github.com/opencontainers/runc/releases/download/v1.6.0/runc.amd64"
+hash = "84da88622bbfa6dcccf52262ef52e81847ff5831190be71fdc7db1358bd199a4"

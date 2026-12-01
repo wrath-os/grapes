@@ -1,0 +1,1861 @@
+[containerd]
+style = "go"
+record = "865e69024e95e39bc52fd5776ccf8149a215ddc04bc95c13dbeb3a2a46454e1f"
+from = "6ae0062b009d1c5b780d85c90b32049f164a7a290ce63810d34b0e162b35d8e4"
+deps = ["go"]
+
+[[containerd.sources]]
+url = "https://github.com/containerd/containerd/archive/v2.4.2/containerd-2.4.2.tar.gz"
+hash = "02cbbecd0ef78a521d124afa791b843ba5458ef206e1f7f017999ff45c80c0b4"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/cyphar.com/go-pathrs/@v/v0.2.5.mod"
+hash = "77eba3c67c7d0691cc969be77dca27d3afbc4fce4933bb459cea8da00b8cdd3a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/cyphar.com/go-pathrs/@v/v0.2.5.zip"
+hash = "2b80f10c4c1ed1c2965873b484ece9298c30b49c59a6498ea4287fab5c2b4bf0"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/dario.cat/mergo/@v/v1.0.2.mod"
+hash = "d4c65d7a5f68051187d1385f0de39cc4a7f47a88dc37f45d2dfe494403e25ee2"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/dario.cat/mergo/@v/v1.0.2.zip"
+hash = "67d2e9d83ca57d3a8ce1a0e0e626a7c03753b3966b58b41b95e97ca4e7b2c640"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/!ada!logics/go-fuzz-headers/@v/v0.0.0-20240806141605-e8a1dd7889d6.mod"
+hash = "92f806956402ddfa00ac879314ef850a41ca9e23f6f8c6dd65b14001bef0d8a4"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/!ada!logics/go-fuzz-headers/@v/v0.0.0-20240806141605-e8a1dd7889d6.zip"
+hash = "2fc1bca9461db8f106c8b73652d51ab2b7f8a2620b2d453ffcb813bbadf587b6"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/!masterminds/semver/v3/@v/v3.4.0.mod"
+hash = "7462a48cd90958d6fc79f674abb7ec89fa477a1cf4f292994ecb72a043c57d03"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/!masterminds/semver/v3/@v/v3.4.0.zip"
+hash = "20cf1a0cf1820860c47cb87a0daa1422824e39ca15f47bb59a52b33bce31a239"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/!microsoft/go-winio/@v/v0.6.3-0.20251027160822-ad3df93bed29.mod"
+hash = "b270953ae7496b573136d5a2d8bc00cf9ecf15cc27f444e94379fef48532fdd1"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/!microsoft/go-winio/@v/v0.6.3-0.20251027160822-ad3df93bed29.zip"
+hash = "6507326885292057ef1bf96a9d6a9300b1695f88a49b34f77fcfdf2a219c276c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/!microsoft/hcsshim/@v/v0.15.0-rc.4.mod"
+hash = "f8cf854fccf649dbe60571543cc09336f9b2ba1497748a94913bf846e7d1a803"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/!microsoft/hcsshim/@v/v0.15.0-rc.4.zip"
+hash = "1a6d05fdeefddeb80e3e1823236bdd6b407ac5486532a1367d170c51973c355a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/!proton!mail/go-crypto/@v/v1.4.1.mod"
+hash = "54a615125cdd4e48ce23567071b5b8d2965d83c045d8ec32e5b700628c69b152"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/!proton!mail/go-crypto/@v/v1.4.1.zip"
+hash = "70bbdc0f9e926738193aed968f7901efab41493752277c4c94c9b751aa55c42a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/!stack!exchange/wmi/@v/v1.2.1.mod"
+hash = "a312f9a48a9fd7ed070fd00b14cd22564a00ccc80046f9561130eb0be704a540"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/!stack!exchange/wmi/@v/v1.2.1.zip"
+hash = "bdf4b500a9afb4f2da4c99663c86b9f6e860f60eb1d4c5c9d3c1aaef1a7897e4"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/armon/go-socks5/@v/v0.0.0-20160902184237-e75332964ef5.mod"
+hash = "787f5f98ab21174f71164cab8eea65125e60aa72f5d7517e12e08e7b8eecccd2"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/armon/go-socks5/@v/v0.0.0-20160902184237-e75332964ef5.zip"
+hash = "f473e6dce826a0552639833cf72cfaa8bc7141daa7b537622d7f78eacfd9dfb3"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/beorn7/perks/@v/v1.0.1.mod"
+hash = "c870b3fe50b6944fab095b06208d9c8898763e9173cb1eed3258c3d58309ba66"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/beorn7/perks/@v/v1.0.1.zip"
+hash = "25bd9e2d94aca770e6dbc1f53725f84f6af4432f631d35dd2c46f96ef0512f1a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/brianvoe/gofakeit/v7/@v/v7.12.1.mod"
+hash = "e2e713b97781e24006b35497906d5a8241178da5fb188f6e2f6a3f8d14ac090e"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/brianvoe/gofakeit/v7/@v/v7.12.1.zip"
+hash = "1300a91744c83e814b02a9c1fae6f149fe0f4c276281b397f7160ca179d6cb11"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/cenkalti/backoff/v5/@v/v5.0.3.mod"
+hash = "43ecf1255f004bf9e5e18749c275507326aa1f26b2b504185dd6db07efbbffc7"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/cenkalti/backoff/v5/@v/v5.0.3.zip"
+hash = "58e4d9014277bc1c5c7ab64539137923964cc3920303a4f771d02a532939bedb"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/cespare/xxhash/v2/@v/v2.3.0.mod"
+hash = "a090f8eaaf59cc2adf163299ebefe797e1dca3f6add2c8e88a6a3b90ba538b02"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/cespare/xxhash/v2/@v/v2.3.0.zip"
+hash = "145a26cdc7c49db566017b807c4989ee7f7ddeb569423e9cb99f995fac3621d3"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/checkpoint-restore/checkpointctl/@v/v1.6.0.mod"
+hash = "204bcb5528103d4ba2d1c037f5e7a5b29ac9f210c91716f61b25009da064a7fa"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/checkpoint-restore/checkpointctl/@v/v1.6.0.zip"
+hash = "313c63f9430be4343c3b9f7ed432961a94acc520742e4b2949a991cf2d22e519"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/checkpoint-restore/go-criu/v7/@v/v7.2.0.mod"
+hash = "ec9ab9a9a73ddda60c67b99e6f7fca109564b61b5a0afbf14304dbe4a4eb1ee2"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/checkpoint-restore/go-criu/v7/@v/v7.2.0.zip"
+hash = "6e88d29322c7665fdac2b5ed9c9a30b44fc2fb254e460241d9dee71d564c5ac3"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/cilium/ebpf/@v/v0.17.3.mod"
+hash = "c6703d57b7c3536935e7d6e589917564db13e7d9cbc222bd9a7055d3ee1251e2"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/cilium/ebpf/@v/v0.17.3.zip"
+hash = "0f36a302eb9f8c176b98991d699cc2d5594a49c3ec77c3063ecdfd3530c7a0b1"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/cloudflare/circl/@v/v1.6.3.mod"
+hash = "2eeb15c166c5960d63e47e44432e12b93f1ab5ec997d6d61a0deb73d989ab5e5"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/cloudflare/circl/@v/v1.6.3.zip"
+hash = "9aed6385d52ccd66e0a3b8cc093b5f0e7744640485405dd08c8ef89ef6bbeb06"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/btrfs/v2/@v/v2.0.0.mod"
+hash = "5826a479f60ed252de8385d73f558f86a0cdaac3752ca7a85b2e875c5696c131"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/btrfs/v2/@v/v2.0.0.zip"
+hash = "29bd45529487ddb38142956546c231d05301c20bafd20d3db0b317676e2b81fc"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/cgroups/v3/@v/v3.1.3.mod"
+hash = "d627e2ca22d4e95d20674835e502dbd3847301604d6455d4e3519496a390b396"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/cgroups/v3/@v/v3.1.3.zip"
+hash = "44f3fecb3be9b7ac3cd7b538dc47e19109607a1b56eb961506eef64c34597cf4"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/console/@v/v1.0.5.mod"
+hash = "371ec2acc7c06d5f2fa41f245ce83fc49fb0f9ddc4ef613e8a62ea49008aa958"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/console/@v/v1.0.5.zip"
+hash = "79f70820b6e0901d405fe742945743e561f9aa3c2ec435f2d18ed5633bd85662"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/containerd/api/@v/v1.12.0.mod"
+hash = "7e1807ddac2065d42ff79094b4c2384926abdb5bbfffcdcd6729c02e454d423c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/containerd/api/@v/v1.12.0.zip"
+hash = "4ab15ee9c8ffe50c31cdc50cd6ea02f4e761bc7ff7a913092e0a6c6199344a6c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/continuity/@v/v0.5.0.mod"
+hash = "96ea24b3db25c07d8ff4619341c296fbfdd9c658ff56166ed9ac8cafd336dbbe"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/continuity/@v/v0.5.0.zip"
+hash = "bc1857ce83f4d08781284557b9b3a31e2044b2c8143c83494ac55ab90cf61a07"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/errdefs/@v/v1.0.0.mod"
+hash = "a353bfe4f6beb16b6df0cd2245735c0ec94a92fc40e4846dd9191f9e166c9ce7"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/errdefs/@v/v1.0.0.zip"
+hash = "b4ef42c38d00f2c81cf3e69646549b7f5dc8fb72de9402d7b391963dc0ac9162"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/errdefs/pkg/@v/v0.3.0.mod"
+hash = "968b121c28414964a5156d18ea4546d92f8ff5674e8b346e7db9f3c350e849a4"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/errdefs/pkg/@v/v0.3.0.zip"
+hash = "593bf56f1991517e493510815d8fc6d344b8550fbfb3de56812f015096aab24f"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/fifo/@v/v1.1.0.mod"
+hash = "4f8f246b7e3460b25c7dc734af827eba201e97d7f03a9708319a736670b6e2d1"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/fifo/@v/v1.1.0.zip"
+hash = "b139b81b236b29613edffca908d29753b9f49a4d2e3ea472e16162b4bfdcdbc2"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/go-cni/@v/v1.1.14.mod"
+hash = "c02290603b511ae85ac08eb26e2e8f4e455ac455034f7a6ddc8face59241c00a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/go-cni/@v/v1.1.14.zip"
+hash = "63c4ce6307061e6a7e58bbeddf96b416e93ec1705f02e1c944f896f088092500"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/go-dmverity/@v/v0.1.0.mod"
+hash = "a58916b3bdd20714b9fac7c0d6fcc0c46ebec7df9e916a2f5485356bb7e1ca0a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/go-dmverity/@v/v0.1.0.zip"
+hash = "4b22870e5e033faa6b2cad742d1336b7061cf3a0c5465bfb4d339d1f6a9d5af7"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/go-runc/@v/v1.2.1.mod"
+hash = "120a8310f773a64eb95aadafc7b62bf37221c9618c8f229c1d008fa19762b333"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/go-runc/@v/v1.2.1.zip"
+hash = "f09a4f5721a5f43e5964ffb6dd8e0ff5c4f69a55c28eacf8771bb2419bf5fdf9"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/imgcrypt/v2/@v/v2.0.3.mod"
+hash = "ddd0067e5bba1991261f8726488eaa7408738a9669134055572f1b4dfb431fc9"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/imgcrypt/v2/@v/v2.0.3.zip"
+hash = "408a321c8a78b8ff58cefbfa1741e22d3019153ccf6f9eef4121ff426775cb4b"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/log/@v/v0.2.0.mod"
+hash = "18c74be23856a317e32a9e00667508cf9e26cda9b8f566616ee5e9fba747060b"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/log/@v/v0.2.0.zip"
+hash = "e12cd8035cf414f46e557a7e47e507780ed10e82e2e515c4f3eddd9c6b5839c2"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/log/otel/@v/v0.1.0.mod"
+hash = "696fc4efa9d8808c286d1028a0c73e8648cc940d1f383ad9ac7a58a1e6cfe768"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/log/otel/@v/v0.1.0.zip"
+hash = "42828dda674560656a7e60bec959137d7c8da97dbd106ed36d7ee9b3dec0b98a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/nri/@v/v0.12.3.mod"
+hash = "e11dd8c31b0763dda89b6810df0d814e4601cccdea3da68cdec62882c931d332"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/nri/@v/v0.12.3.zip"
+hash = "19bcfdafca79c174c69b90511ea94fd70ee81c93420b9f2f0585b2d5608e91d5"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/otelttrpc/@v/v0.1.0.mod"
+hash = "16b186284f1158b3aad0a96a347888b59c6878e0d00ef2dbfc06405097ba0989"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/otelttrpc/@v/v0.1.0.zip"
+hash = "9e4b5f0b05ab67bcc6e0cd9e47a9a5ddd49cc43e9b57ff5e7bd803313c900913"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/platforms/@v/v1.0.0-rc.5.mod"
+hash = "f6503bc7b49bea9a945c022494d2ace4eb1b2af34c3379b05b15e9b3bea80190"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/platforms/@v/v1.0.0-rc.5.zip"
+hash = "94a3ea9af1dc123c10a494884987e33cfac04b8ebc09d057a2aa90fc95654977"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/plugin/@v/v1.1.0.mod"
+hash = "edd1b78210e4b21ff1aa09956f54382a7107e6bc5b0b88d42a679b4e0ad3eb0b"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/plugin/@v/v1.1.0.zip"
+hash = "e1f803ef59e9194c5a092c37dd8d34a2e0c7a5c6c7afb6b04c4344b452b73c84"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/ttrpc/@v/v1.2.9.mod"
+hash = "c6780ad9e72e2341987a28892f545b0bacb1aaacbd9c280706253d3f6fff0862"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/ttrpc/@v/v1.2.9.zip"
+hash = "0165bf2ac92bb7344af6483542592032f10c53cda252bdc5cad68bcd96b5550a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/typeurl/v2/@v/v2.3.0.mod"
+hash = "9aea8924388c3e59fa7b68cb5717b79d6fbce217b06395f54e2fde970de27f05"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/typeurl/v2/@v/v2.3.0.zip"
+hash = "243aa4979ace10e7aff8300ccc32beb72460fb0afb1c9a51a72b79e0f4e1be22"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/zfs/v2/@v/v2.0.0.mod"
+hash = "c8477ad209e3ac8942d3cc9c12b15a8e5d0baca77a6be34945bd72f7b3274f08"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containerd/zfs/v2/@v/v2.0.0.zip"
+hash = "f9e6a71082554b9d9dd65d26050683f2594439a1d7c2e10b05e05df93e6670ff"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containernetworking/cni/@v/v1.3.1.mod"
+hash = "590c1624f811aff8f0a956844a1e8fe5f42603fe3fcba755f8282fad9d1a21ad"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containernetworking/cni/@v/v1.3.1.zip"
+hash = "cce35dcc9b71144532605a10f28a1f1cd1742afb71b444ff66ff56ccec715f86"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containernetworking/plugins/@v/v1.9.1.mod"
+hash = "b0c4514e74c27f6a0a86f98a9dacf4857b5392084688ad3aa75a0b3bc76a18e2"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containernetworking/plugins/@v/v1.9.1.zip"
+hash = "41ea04896a9994772229bf3e4a3495756ed370edebfa162bd8d6d94c67698ff6"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containers/ocicrypt/@v/v1.3.2.mod"
+hash = "5f5e887782e54ae67e9f708fc881daddabc67bd9b23ef5dd15e911d08bffc67c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/containers/ocicrypt/@v/v1.3.2.zip"
+hash = "8dbc30e0bb161c8369a5b77deafd9b947819f8f10d29dc2722f43380d85b0640"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/coreos/go-systemd/v22/@v/v22.7.0.mod"
+hash = "502642c96e9d9996d696fcb269ac99aa9f5ab9f3a4d98b21931230af69967140"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/coreos/go-systemd/v22/@v/v22.7.0.zip"
+hash = "25c78b5dae5afa61291a8559328007cc77e60dd6747454af5c83423c26cfdfba"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/cpuguy83/go-md2man/v2/@v/v2.0.7.mod"
+hash = "bb81a9e2d14d9a586f0591853bdaad230d8cdf0d8d6ffa71dddae249ad573cc9"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/cpuguy83/go-md2man/v2/@v/v2.0.7.zip"
+hash = "9ad5f2cbc644c0bb648a9b182d6b70f92e7ac4dfab5cf0ef746bbeef944fda59"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/cyphar/filepath-securejoin/@v/v0.7.0.mod"
+hash = "6c4b862cf5c5bbf854024d3357bfa909b0eb22a515917bdbaa5c0112d749a8fa"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/cyphar/filepath-securejoin/@v/v0.7.0.zip"
+hash = "601684f1d3cfc8391cbaf7e5973b0485db6a5037426d9cccf47935ca0a4d65dd"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.0.mod"
+hash = "bcb29393251237b79a17b6c19bf29134f43e8f438c3198988fcd461a1cdf05cc"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.1.mod"
+hash = "bcb29393251237b79a17b6c19bf29134f43e8f438c3198988fcd461a1cdf05cc"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.2-0.20180830191138-d8f796af33cc.mod"
+hash = "bcb29393251237b79a17b6c19bf29134f43e8f438c3198988fcd461a1cdf05cc"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.2-0.20180830191138-d8f796af33cc.zip"
+hash = "b4d0923b169b194f0016ec46f3df1ab0c68e27999743e43fe2de59ecb2484128"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/distribution/reference/@v/v0.6.0.mod"
+hash = "f58a3047216ff2a4dd996e6579a8444bc4de2de08b6cdec7429b9e3e649b9a75"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/distribution/reference/@v/v0.6.0.zip"
+hash = "08232852a7a908263599777daab50e4306bd877e2467df036206367496122bcc"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/docker/go-events/@v/v0.1.0.mod"
+hash = "7106fa2377cc617dc44b54fca2b8158828136014ca0e4ea36a61f114d84838b9"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/docker/go-events/@v/v0.1.0.zip"
+hash = "1e84f7c70df133143dce9518dd372bb7d3d8cd9274cddd927ab48ecb7f184c2a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/docker/go-metrics/@v/v0.1.0.mod"
+hash = "80cc360c4b96869d3a74ff746ad4411b81e05d48e18454d5219b32a0a9bdd578"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/docker/go-metrics/@v/v0.1.0.zip"
+hash = "d4d26c467123c71bbf75a3766968f72a3e1a7fe9c1800aa1387da3b7bd244593"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/docker/go-units/@v/v0.5.0.mod"
+hash = "ed45577dfb3562bc693dced91b172f710f1a9089c40808529f447348754e0c58"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/docker/go-units/@v/v0.5.0.zip"
+hash = "039d53ebe64af1aefa0be94ce42c621a17a3052c58ad15e5b3f357529beeaff6"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/emicklei/go-restful/v3/@v/v3.13.0.mod"
+hash = "de61515c41eaf0be524b2c8aa7a3f321b339f19788129ac44449af7e1278fd5e"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/emicklei/go-restful/v3/@v/v3.13.0.zip"
+hash = "06bd60484b324de0b8e4366d4ed326db2e1dc730459b46e19a5306a108439c77"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/erofs/go-erofs/@v/v0.3.1.mod"
+hash = "fa558029c6868bb3be2718acace696beeebcbc0629f0cee6160c3b6484613594"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/erofs/go-erofs/@v/v0.3.1.zip"
+hash = "163564f9c7f5a173a509b9deb647361ad5d0e540d303bd52e5bda8adccefe2b9"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/felixge/httpsnoop/@v/v1.1.0.mod"
+hash = "e6c8e044418c809ceea7acbc002c297bd433ea635e0ac9e4fc2019c9bf895b6e"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/felixge/httpsnoop/@v/v1.1.0.zip"
+hash = "e3405a361843f8e69f64e41b523512925cd50fd5ea108b7912534922c31b00e7"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/fsnotify/fsnotify/@v/v1.10.1.mod"
+hash = "7f66141649a948423ba88d648bf44b111bdf72f556cd55d01dea8a50fcbe287f"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/fsnotify/fsnotify/@v/v1.10.1.zip"
+hash = "b2c6a334e0d518da2e046066bdd9da34cb26bad6df9f17701802d3de522ab016"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/fxamacker/cbor/v2/@v/v2.9.4.mod"
+hash = "d7bbc7167a38275831838773356370c370d2ce3ed28c60486f52cdd5a799c92b"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/fxamacker/cbor/v2/@v/v2.9.4.zip"
+hash = "e7ed6a1be5e6d17bb123e20d5901fc72d2fc3a8ee384731fbbd697d4e7ce8022"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-jose/go-jose/v4/@v/v4.1.5.mod"
+hash = "e069e6002d29495b8c2dc6cf0d3b56a075ec5be7abb6c2eb1a1c0845cb66b8b3"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-jose/go-jose/v4/@v/v4.1.5.zip"
+hash = "0187ade1d4dd731fc0de8d972aeddd156f8f930e628f1f0badc252e5579db4c8"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/logr/@v/v1.2.2.mod"
+hash = "519b1d6da5eeef675b4a1857d628f05f110a2b8cb3c423b715fea80d0975a518"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/logr/@v/v1.4.4.mod"
+hash = "c496f30d700f02b49a1b50bc2486a27c2f74df3dce75d9db6d2d43975b381727"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/logr/@v/v1.4.4.zip"
+hash = "3ab107c1d280ce798eaa744efd595982fa709d4023f3f38d24189827483c1710"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/stdr/@v/v1.2.2.mod"
+hash = "0812160f77474d8dbf692b7caaee7fd5508448c705d9b54b5a3496ac44468c2c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/stdr/@v/v1.2.2.zip"
+hash = "9dd6893bf700198485ae699640b49bc1efbc6c73b37cb5792a0476e1fd8f7fef"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-ole/go-ole/@v/v1.2.5.mod"
+hash = "de7da59858d6121956da002ded711242cc14ecf597e932a8625246418fd3bbaa"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-ole/go-ole/@v/v1.3.0.mod"
+hash = "fcf0840f2ff50fbc3b5a54b9d4cb240c64d47003ab03e420aeff0057015a8953"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-ole/go-ole/@v/v1.3.0.zip"
+hash = "bbf5b3bfa227a5daa06eb16ecdecccc0b20e08749bf103afb523fd72764e727a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/jsonpointer/@v/v1.0.0.mod"
+hash = "99718351aaec019f59f73768dc790f08175880594df60df508d8ffc2c42fca38"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/jsonpointer/@v/v1.0.0.zip"
+hash = "403cc887595921a24880a173862ea95b7c46f0747725d7b75c31165e0647e157"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/jsonreference/@v/v1.0.0.mod"
+hash = "5b1fe7285e7a218123374db46a7cc2d2ece0940f0671fee7dc58a11aa503f890"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/jsonreference/@v/v1.0.0.zip"
+hash = "381714f9c672c76e573155e6e6fb38ab1ccceafba6163d672a52d4460a999f5b"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/@v/v0.28.0.mod"
+hash = "da10f2c2b36037a4c2d30fe6ac7f75358f0d85f62fa960bfb4036dbd9c94ab2a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/@v/v0.28.0.zip"
+hash = "3d8ca6e12ec2e0ca5e14be6f2688cfb3005878b799d42fbe3828e293d375dd5b"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/cmdutils/@v/v0.28.0.mod"
+hash = "5d7f7850b93cda7e6677fd07091f0925eeb6cfe15de595079182c5d2ba7f5ba4"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/cmdutils/@v/v0.28.0.zip"
+hash = "ec8d7c8093e697ab5aa09eb1c7644bc02f9bb48d2cd00278a1c851001c6f82c4"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/conv/@v/v0.28.0.mod"
+hash = "7d5764de2168520af9ccc24e5298ea1f8fd5d6f5c469c31576e20e2653124738"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/conv/@v/v0.28.0.zip"
+hash = "0869a899afe4cdc64843f06a45cc9fe4feddb47be187e223730ffe4b57de854b"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/fileutils/@v/v0.28.0.mod"
+hash = "99b8aeceb39266188bcd3e78692e07a0bde3af694bf7472e2f01d87b296fca51"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/fileutils/@v/v0.28.0.zip"
+hash = "282c501d0d2f2539c5ea0ae18fcd0b3b544d958b91b483404426717610ffcacb"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/jsonutils/@v/v0.28.0.mod"
+hash = "7461d600f598c6cfb812d078790a71c4bad7f7c45d351e420bca998bd1d93747"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/jsonutils/@v/v0.28.0.zip"
+hash = "9ec1021cfa869bcf862ec8a36b166c46ebbb47f736e2bb8fa2a6685b83170e34"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/loading/@v/v0.28.0.mod"
+hash = "25166206086a76877b98d1ab89bdfddadd3400e1497b34db34b03ef634148773"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/loading/@v/v0.28.0.zip"
+hash = "63c459ca5289190b2a231c05aff1d22710bab0f50c33a49fe5f0c6cb218612a0"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/mangling/@v/v0.28.0.mod"
+hash = "26566798d5fde5067aa46b8df8ac4316a486ca45c712f0e4d5df44c44b1d2164"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/mangling/@v/v0.28.0.zip"
+hash = "2d16f070918e2fd8714aaf356dfb9984e84daf7643689a8e25cc58d5ded54b70"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/netutils/@v/v0.28.0.mod"
+hash = "06ec2dd38c56224e4c28f83cf5a19f644cc9e337648cabecd2ec11cb8bf90ef8"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/netutils/@v/v0.28.0.zip"
+hash = "d7363cce443a04264c352c76d34d89d0993e7e299319b25c00854d7ab865672a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/pools/@v/v0.28.0.mod"
+hash = "a87f0b8df04b856635e539184142e3fcfdf2822053b7e8ef7a1f052adfec9f67"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/pools/@v/v0.28.0.zip"
+hash = "623705ee11fe884b4a998ca0e8305c4da03ada2f43c3b4c41e1f84486e627049"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/stringutils/@v/v0.28.0.mod"
+hash = "9185eaef13046d583adbf6c5b032ce36652845a1a76d35922dd48d37c1a0cb7b"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/stringutils/@v/v0.28.0.zip"
+hash = "e15348c48de427f551dc69583eb088a72510c257cf976f6ab382601ec602ab6c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/typeutils/@v/v0.28.0.mod"
+hash = "95bf7bf393f25816f6ee9c0a6abab246fef35ac0b07395ed91e49c6ccdcc1101"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/typeutils/@v/v0.28.0.zip"
+hash = "9256dec49a60a1efca39e0486107c7d86d15f7c52c962cfb9a04a720023e3e0d"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/yamlutils/@v/v0.28.0.mod"
+hash = "e4cd96108213313713962b6ce81f4aedfe6f993ecdb93f02ecc4577c4416fbd1"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/yamlutils/@v/v0.28.0.zip"
+hash = "66bffa6d57cfc00135695b8d873f08d11c6017f472aa00b777dd168b3ecec2c3"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-quicktest/qt/@v/v1.101.0.mod"
+hash = "426979baa4c0dfd12362f1e0b977a271e8f9bf1405ae65ba9cee91fcd52cfc2f"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-quicktest/qt/@v/v1.101.0.zip"
+hash = "9d2e17cfeef165f9d859926dcd4b0586bc78785cb575a31a76effd195d0e5580"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-task/slim-sprig/v3/@v/v3.0.0.mod"
+hash = "60d8053fb51eef51ba227e2f65038ee559ed68df7430e63d11314237a1180fdc"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/go-task/slim-sprig/v3/@v/v3.0.0.zip"
+hash = "5e534ccb4157d0443f65f06b76bce67eb92b3e34766f3a14dabe86945955dbe7"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/godbus/dbus/v5/@v/v5.1.0.mod"
+hash = "8743ea72fed21cc143c4a067408e21f7787610e662fdbe8d5943312ea8ae8816"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/godbus/dbus/v5/@v/v5.1.0.zip"
+hash = "03dfa8e71089a6f477310d15c4d3a036d82d028532881b50fee254358e782ad9"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.5.4.mod"
+hash = "c5f873c621cfaaf563f8b66a0501a5be14390cb0859e5187ce616d0312a6c8f8"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.5.4.zip"
+hash = "9a2f43d3eac8ceda506ebbeb4f229254b87235ce90346692a0e233614182190b"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/google/certtostore/@v/v1.0.7.mod"
+hash = "455ef5d1fcc95355743ccb48dd5949a40c59ac8ae31988bba246dd530b5a108a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/google/certtostore/@v/v1.0.7.zip"
+hash = "6b02e00e30595ea18611b4bfe988dd97221e79a379a5d412cf86461802584ab9"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/google/deck/@v/v1.1.0.mod"
+hash = "8f2275f2c6b7637fc75f1b802d3248179ff618eff9829d5af11270359e1d82af"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/google/deck/@v/v1.1.0.zip"
+hash = "26ce46ec199540d2aa184bbf96e33138f007e2a71ceae2819281a1393c996a30"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/google/gnostic-models/@v/v0.7.0.mod"
+hash = "d7c113d94383eb3acf6dece22054fa47b8101ffaeca6e351d0c82ddfe3e8b953"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/google/gnostic-models/@v/v0.7.0.zip"
+hash = "797a05cd73a30624ece79633c4db4631676adc1f30f07a0a7051ab39beca96c8"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.6.0.mod"
+hash = "e7c7669d4a1dd589ba3e024ba27f43f293db611fe075ce20d7b884370d63febd"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.7.0.mod"
+hash = "31c874a1d2a18e62b0550f823ce7a575c8dec7f8fd9d4fa1959bb12d7f7c0f14"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.7.0.zip"
+hash = "64a9ce046f2c320e3783fba0d1f4a15f8a18f0b009b67bf27f7630919db3f539"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/google/gofuzz/@v/v1.0.0.mod"
+hash = "fb009c01ee165bbaa85c85e8a3a794ea8e83f80714d4183465dc81d811b54427"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/google/pprof/@v/v0.0.0-20250820193118-f64d9cf942d6.mod"
+hash = "81c13812f8eb0c1a1c589b298d58430778d906b9968c93c61404651594efb2e0"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/google/pprof/@v/v0.0.0-20250820193118-f64d9cf942d6.zip"
+hash = "6d7ecf87165c2b026dee6aeb708516f76b7ea077ed7b13496fbb5d801e22d2b1"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/google/uuid/@v/v1.2.0.mod"
+hash = "73da47b6338b00a082fd451aa35a3273d3adc09b8e9bba98dab01091e402af6e"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/google/uuid/@v/v1.6.0.mod"
+hash = "73da47b6338b00a082fd451aa35a3273d3adc09b8e9bba98dab01091e402af6e"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/google/uuid/@v/v1.6.0.zip"
+hash = "d0f02f377217f42702e259684e06441edbf5140dddcc34ba9bea56038b38a6ed"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/gorilla/websocket/@v/v1.5.4-0.20250319132907-e064f32e3674.mod"
+hash = "ac9fb47d533c1e80480b5baa66ec6bd5e36e2d2a254470916a369fbb64c41cbf"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/gorilla/websocket/@v/v1.5.4-0.20250319132907-e064f32e3674.zip"
+hash = "81809e9741b37f386c8d28c9c6a23511f4a2465fd024a690a4c44a439e32e832"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/grpc-ecosystem/go-grpc-middleware/providers/prometheus/@v/v1.1.0.mod"
+hash = "9030fd5dbdd9f28b634bbbdced01ea42bdbdf6ec083ab96bbc8cc78dfda9e61e"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/grpc-ecosystem/go-grpc-middleware/providers/prometheus/@v/v1.1.0.zip"
+hash = "8a0bfef1332e102be67d5599bd7c006bebf5f0823f2a9d11aa5cf22a74dbafb4"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/grpc-ecosystem/go-grpc-middleware/v2/@v/v2.1.0.mod"
+hash = "e16eb852d5d236a91a00cfbbbb3e94b85ddaf1568f65573cb14387e8206e0a1b"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/grpc-ecosystem/go-grpc-middleware/v2/@v/v2.1.0.zip"
+hash = "77e8fb88b8089ff917f6d409984c1d90f825d8e3dc996a0d68113493e32c96b8"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/grpc-ecosystem/grpc-gateway/v2/@v/v2.30.0.mod"
+hash = "77158026b60a0203cd8784ada3b5046259457a26aa8bac3ed235f4ce9d99f592"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/grpc-ecosystem/grpc-gateway/v2/@v/v2.30.0.zip"
+hash = "e76534d0b9df3124c4d3c20378789db52bf700a5d8c4d8db7beeef49bf372980"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/intel/goresctrl/@v/v0.13.0.mod"
+hash = "3b7ea8d027f3e2267ed29e4f76e3087207f16fdfaac3c10d1cd3ed01e0acd413"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/intel/goresctrl/@v/v0.13.0.zip"
+hash = "a94ce009b95eeb7a728059f03411d96ffae395b1a9b4eaf5dca60823208ab797"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/josharian/native/@v/v1.1.0.mod"
+hash = "ddb36d9a8d9ea5fdf537ad11fe24abcec81131ae3eb2cbe1bc541aada0f61ac9"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/josharian/native/@v/v1.1.0.zip"
+hash = "6bf490b63ce1b724d1ab0aceb7655648b25b0ae6dc16f7fb1d89127836e71c42"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/jsimonetti/rtnetlink/v2/@v/v2.0.1.mod"
+hash = "76634bfc5332b6e4ee616e795dc42e10e9b68cfb19fd59a11ef68e36e367f583"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/jsimonetti/rtnetlink/v2/@v/v2.0.1.zip"
+hash = "da64850650ffa0cebd1259ba91c373912d1df2462311fe4081a12510aead225e"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/json-iterator/go/@v/v1.1.12.mod"
+hash = "518e57c22d1781c59ab33788c9a9fc2edc43583ef7c9fc8892a3490c12d61226"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/json-iterator/go/@v/v1.1.12.zip"
+hash = "d001ea57081afd0e378467c8f4a9b6a51259996bb8bb763f78107eaf12f99501"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/klauspost/compress/@v/v1.20.0.mod"
+hash = "0d4e90d99acbc19eea5706e7390f8c925b26b1f5861385bb4f1321d454a1d48c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/klauspost/compress/@v/v1.20.0.zip"
+hash = "a04654d049a3caf33bcb60ee45efd8ccecabb93eb8be88045ed0003b0ecb5773"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/knqyf263/go-plugin/@v/v0.9.0.mod"
+hash = "2e2c5299e8f755beb6bec1a0010df338b6a49c28be827c889e0f3892cf801da5"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/knqyf263/go-plugin/@v/v0.9.0.zip"
+hash = "ef80e801ff7ed5fc5ebf0a78423a39b876fee0d3df6dc69056277eb1238475e0"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/kr/pretty/@v/v0.3.1.mod"
+hash = "84f3e40803b1ebd4a802e55794b9997df0b173c4809e8572ff9042ec558ca1bc"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/kr/pretty/@v/v0.3.1.zip"
+hash = "ecf5a4af24826c3ad758ce06410ca08e2d58e4d95053be3b9dde2e14852c0cdc"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/kr/text/@v/v0.2.0.mod"
+hash = "f63879b204f6ce895cea53594b814f5ac0af08486b33b1ca79c657384efbc726"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/kr/text/@v/v0.2.0.zip"
+hash = "368eb318f91a5b67be905c47032ab5c31a1d49a97848b1011a0d0a2122b30ba4"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/kylelemons/godebug/@v/v1.1.0.mod"
+hash = "1605871e895331a39f5952559ebbc91228d86b8100354f857b562866eca5bb13"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/kylelemons/godebug/@v/v1.1.0.zip"
+hash = "dbbd0ce8c2f4932bb03704d73026b21af12bd68d5b8f4798dbf10a487a2b6d13"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/mdlayher/netlink/@v/v1.7.2.mod"
+hash = "6aa6895f3d360fe30fc99b440d566c2604e83aa4c92894327ec91e07839f0e1d"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/mdlayher/netlink/@v/v1.7.2.zip"
+hash = "a21ccaea2a6fb7b946a96c61efc2fff33d717931c20c5bb3a2ec2ce528072dc0"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/mdlayher/socket/@v/v0.6.0.mod"
+hash = "7b2e411d7e8c51d3d06545aabc5eaf336b3801b51b5c3492a6d6490eea513799"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/mdlayher/socket/@v/v0.6.0.zip"
+hash = "0b6d1f9f64462bcf94a8dc7dc9fc0084f35af3434ab67a724464a95d47bc87af"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/mdlayher/vsock/@v/v1.3.0.mod"
+hash = "9c4392c6a3f07b3af17d75ad05db25a8af0925c761706493fa92372239bf3fb2"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/mdlayher/vsock/@v/v1.3.0.zip"
+hash = "ba913d18b9506ccc9f1f391a499ca31a74c12fb01c9cf3bdbd218e56e27ad97e"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/miekg/pkcs11/@v/v1.1.2.mod"
+hash = "f9b578b3c613be787edd33660fb21f0745565bbf3732f3dcce15cc9151f8e30c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/miekg/pkcs11/@v/v1.1.2.zip"
+hash = "fdd9780e272879ab80ce306d31c0bea3b72c5c39167b788ac93ee32d4842ce46"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/mistifyio/go-zfs/v3/@v/v3.0.1.mod"
+hash = "4fcb069bea2e83b229f7f2b322d941a42019b0470b42f25d39a9398d96ecb907"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/mistifyio/go-zfs/v3/@v/v3.0.1.zip"
+hash = "32ad6d8e2b2dbe8cb73a8be96e93eb4947cb23bbdf7328ed7533cbb87495e0f8"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/moby/locker/@v/v1.0.1.mod"
+hash = "2428defeac95423dbcb3378ecc65ba7085db4d50d81848567d27508eba2226e5"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/moby/locker/@v/v1.0.1.zip"
+hash = "f07361346d12a24e168db7fb2f21281883bee6060f1aedf7507bccf20c4a793f"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/moby/spdystream/@v/v0.5.1.mod"
+hash = "7ce61bceaeae1b3977d202a3fb43efc45a8c3cd447d7375f72386f107e44b889"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/moby/spdystream/@v/v0.5.1.zip"
+hash = "f4cdb9929a3327708b04dbbb4b6f15e1a21b7919e5c59e5b18bc049bb033d688"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/mountinfo/@v/v0.7.2.mod"
+hash = "a2c5ccab447263f7b912af5adf3c1586c300d9169564adcaf2d911dc17d301c4"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/mountinfo/@v/v0.7.2.zip"
+hash = "94f79687bc3b72ca4cc60fafda851454fefc0ef04bdb4499e8c7c2b2e231b5d3"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/signal/@v/v0.7.1.mod"
+hash = "de4dac885170d5960f8da11aaa30261b1034bf06c5641dbd7376b6a71bd3e1cc"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/signal/@v/v0.7.1.zip"
+hash = "8c3853bc4ba4f283f7fccde5c548e93c3613db46f5209394a60cdbbc3eaf4f42"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/symlink/@v/v0.3.0.mod"
+hash = "5b0e58f1ef892ff1ef5cc0a8d0ffb9b9785b2e358055397b183f805e205356d2"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/symlink/@v/v0.3.0.zip"
+hash = "c0036c97c9b7b7a246468165a968fedd974691161b083f1e7e99bafc58e57451"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/user/@v/v0.4.1.mod"
+hash = "b32137c4588ee86da690b1cbdd5d6d086fb2254625893b6cb590fb2c02672cb6"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/user/@v/v0.4.1.zip"
+hash = "acfdb68bda18ee112adacf55e0b20752a1f5633c55fb020f2a10a9b2eeaec46a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/userns/@v/v0.2.1.mod"
+hash = "7466f7ad124800c57bcfdc7537542833b74aff879b8d2f6a53a6a1821862f40c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/userns/@v/v0.2.1.zip"
+hash = "fd69e7793f9753dc0e5b6c6f600ebbbf3b613d5356fe862110fe811e6544f746"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/concurrent/@v/v0.0.0-20180228061459-e0a39a4cb421.mod"
+hash = "27a5e9f05c71089b6fd5e119fc1c8ce81f0c16da4ec3357157b1d85e2ba85ae2"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/concurrent/@v/v0.0.0-20180306012644-bacd9c7ef1dd.mod"
+hash = "27a5e9f05c71089b6fd5e119fc1c8ce81f0c16da4ec3357157b1d85e2ba85ae2"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/concurrent/@v/v0.0.0-20180306012644-bacd9c7ef1dd.zip"
+hash = "91ef49599bec459869d94ff3dec128871ab66bd2dfa61041f1e1169f9b4a8073"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/reflect2/@v/v1.0.2.mod"
+hash = "099ee58ec210155280692f9e2360f523272e525f06272754be7a2a44dbfa0623"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/reflect2/@v/v1.0.3-0.20250322232337-35a7c28c31ee.mod"
+hash = "099ee58ec210155280692f9e2360f523272e525f06272754be7a2a44dbfa0623"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/reflect2/@v/v1.0.3-0.20250322232337-35a7c28c31ee.zip"
+hash = "49f3fb0f76b1b98b52b5e6e8eab2a48454eab33904b937625941c28138a7fea4"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/munnerz/goautoneg/@v/v0.0.0-20191010083416-a7dc8b61c822.mod"
+hash = "90d8fdca000e05d751cfafb1546f4a1440a5696ab06c8c91c365cf9bbbc8bcef"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/munnerz/goautoneg/@v/v0.0.0-20191010083416-a7dc8b61c822.zip"
+hash = "3d7ce17916779890be02ea6b3dd6345c3c30c1df502ad9d8b5b9b310e636afd9"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/onsi/ginkgo/v2/@v/v2.25.1.mod"
+hash = "c01b7afe2d7311d247b5dc66f8e52d7db31ab471e7290b9a1ffbb196078e97d5"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/onsi/ginkgo/v2/@v/v2.25.1.zip"
+hash = "925c1e3e5a10c814428508bdf7ee5bcd13c3330fe42e9de6a0a2b55f7456b1cf"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/onsi/gomega/@v/v1.38.1.mod"
+hash = "212d0d0616be70c7ca7ee2887b3af2bfcf3d03c45b6fe2ff391e7254dd3abdc0"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/onsi/gomega/@v/v1.38.1.zip"
+hash = "78c4dc566ded37bddd32acbb1c85c4e274be101b1f16b10c2ed1acf7d85c95b4"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/go-digest/@v/v1.0.0.mod"
+hash = "8de0250a4ba6811f7703fbb499ed889672597699f335b12f47d788d1df087b4a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/go-digest/@v/v1.0.0.zip"
+hash = "615efb31ff6cd71035b8aa38c3659d8b4da46f3cd92ac807cb50449adfe37c86"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/image-spec/@v/v1.1.1.mod"
+hash = "1905f5f90061e422d1a23a8b3becf2b8847c4ae00704d44de2bb7f585fa0fed6"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/image-spec/@v/v1.1.1.zip"
+hash = "3a32eeb459719172947c20be78b5b7293c6ea84f4039184e846f6b676bc19574"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/runtime-spec/@v/v1.3.0.mod"
+hash = "09eae41e24a2198d6562f7051bd7267466c37de8342d9aef3eaa27185bb97168"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/runtime-spec/@v/v1.3.0.zip"
+hash = "09e58e616eb70f2972ed19ada447dd661b298b39777adb0bbd35c94886bdbdf8"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/selinux/@v/v1.15.1.mod"
+hash = "9919bc7d28021dd62ad36807c20388f20df4e9747fc46321501e2fb94c83c348"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/selinux/@v/v1.15.1.zip"
+hash = "250e54ef28635521fc3f9682a4f958c6b1e8323318ae3c9c888ce775d43756bd"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/pelletier/go-toml/v2/@v/v2.4.3.mod"
+hash = "72b2ddd20583039d110a50147c63fd1e419a5c4acc1ba8f28881f1df4486abae"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/pelletier/go-toml/v2/@v/v2.4.3.zip"
+hash = "bc0de16d4942df8503be13bde0447e0b7ce1694f3bb1b840f485ce839f8974cf"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/petermattis/goid/@v/v0.0.0-20240813172612-4fcff4a6cae7.mod"
+hash = "7a9463cb866b7b5560996d7d0ce2491c0fcd8c1edae80ad5f159b54223ca9e1d"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/petermattis/goid/@v/v0.0.0-20240813172612-4fcff4a6cae7.zip"
+hash = "3f47ab8e5713c36ec5b4295956a5ef012a192bc19198ae1b6591408c061e97ab"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/pkg/errors/@v/v0.9.1.mod"
+hash = "df28c6a823f181d76179697177c0c5943c6ffb38f3c10b2dc53be360ee7d4589"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/pkg/errors/@v/v0.9.1.zip"
+hash = "d4c36b8bcd0616290a3913215e0f53b931bd6e00670596f2960df1b44af2bd07"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/pmezard/go-difflib/@v/v1.0.0.mod"
+hash = "74b2e766eb215377864d587badf57e95521f692d2a7860b3c7759093f9c9bec2"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/pmezard/go-difflib/@v/v1.0.1-0.20181226105442-5d4384ee4fb2.mod"
+hash = "74b2e766eb215377864d587badf57e95521f692d2a7860b3c7759093f9c9bec2"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/pmezard/go-difflib/@v/v1.0.1-0.20181226105442-5d4384ee4fb2.zip"
+hash = "24ff45e356f638a53bd0c89fff961fbeaecfdb0dc5e482ceed0a2230e0e5f3b7"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/client_golang/@v/v1.24.1.mod"
+hash = "7182f5b80fd56a1b0632595002cd9cb82b9ea2a8c27cdafbdabcc420fb2ee81d"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/client_golang/@v/v1.24.1.zip"
+hash = "90b627e392d9936cf410ed23066d6198fecc11130bbab2e17dda627da3a86fc3"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/client_model/@v/v0.6.2.mod"
+hash = "8a9728c4147247a572808ef22e997265fe9a7c5464a60d4eda48dc35f9dc2626"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/client_model/@v/v0.6.2.zip"
+hash = "67017b19f220c6ab91ecfdd10a93824e2a8b09fcb6390054dbdc49df3354a9ca"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/common/@v/v0.70.1.mod"
+hash = "ef9be0ac3982f25cf61f67085f50c14b580e629f866bc146c8256bca2b2f986f"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/common/@v/v0.70.1.zip"
+hash = "587d6d0890642e7f9ef2ce6a76cdf6dcbd71f70c59437282a2e19c98cf68c2b8"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/procfs/@v/v0.21.1.mod"
+hash = "129232c45b86548cedb3cd2ae1aa6cc1fb46826847ce0ab24be7a3cee2191d23"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/procfs/@v/v0.21.1.zip"
+hash = "b417ab3081ad334ce4c6b367b2d5e74dea49e2eb3b5431c1dd5a65e1256736f9"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/rogpeppe/go-internal/@v/v1.14.1.mod"
+hash = "5146850223a460d7bfb5e3e4caf323337f745903e829c96083bd2c9a722caf8d"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/rogpeppe/go-internal/@v/v1.14.1.zip"
+hash = "ab3d18283cef2f46ddfd489b6b14b970eb7dbbb642786f025ee1ac5291dc4e70"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/russross/blackfriday/v2/@v/v2.1.0.mod"
+hash = "c39547cce6e866e8cfa395d2937bce30801cd07f0b901c2133248f1fba12f58d"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/russross/blackfriday/v2/@v/v2.1.0.zip"
+hash = "7852750d58a053ce38b01f2c203208817564f552ebf371b2b630081d7004c6ae"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/sasha-s/go-deadlock/@v/v0.3.5.mod"
+hash = "dd3b3851cd33a696f3b5be194699a9052447d73291ba7b608096902da7cd7864"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/sasha-s/go-deadlock/@v/v0.3.5.zip"
+hash = "b927f67dd9a6dc183bac7249c019775e689aee67dc52bfa53354137139d722a1"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/sirupsen/logrus/@v/v1.10.2.mod"
+hash = "0ae1e8f2e690807fd54e3c2e3cb8326815baa54dbb2b0bf7798c73f3ec061c48"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/sirupsen/logrus/@v/v1.10.2.zip"
+hash = "73a40737da86682dd536ec2c87dff0f589eeeed81873362b08ed009818747b52"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/smallstep/pkcs7/@v/v0.2.1.mod"
+hash = "ca87d9bb05750921b9019589ebb64919d9c77cea0b0b12c4151ad942e0ff4a4a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/smallstep/pkcs7/@v/v0.2.1.zip"
+hash = "300c4f1e05f962c86d0c1092b85af8d57a7560873a1b812184ba77e967b47b48"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/spf13/pflag/@v/v1.0.10.mod"
+hash = "16c6dfc0eb58eb3c9113ce197d460c6725c647e4688ac26d31c8ed69f1ebbc68"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/spf13/pflag/@v/v1.0.10.zip"
+hash = "a246b8c9d3daa87d6c634cdfee1bdf7fa53d5817eeef4fa0c6da43edd12de4ca"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/stefanberger/go-pkcs11uri/@v/v0.0.0-20230803200340-78284954bff6.mod"
+hash = "f8f413f61556359da38cc8b6b45215a2f8d466f62dc9fcd082b732a1047d606f"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/stefanberger/go-pkcs11uri/@v/v0.0.0-20230803200340-78284954bff6.zip"
+hash = "5c5bca74afcdf246740b246cdf6de4244ff25e70f3ca2f31f0c1783e94777bb1"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/objx/@v/v0.1.0.mod"
+hash = "1350354d52d2287a62336ecc0d56232d4c47699af9bba49c67c2b48254da98f1"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/objx/@v/v0.5.3.mod"
+hash = "6791b5edf7bd0ad12f53a046718d24b3a395191419167aa0bda604e866892cc5"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/objx/@v/v0.5.3.zip"
+hash = "cdc804051b06efceea75ee9b0b6349d2f92f17cd46c6193c4a8dfb0f51465a44"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.12.1.mod"
+hash = "a6aa921ea6dedc1cbb384d3c1b79c58b6e5d6ce26d13b786ec60a99809ae1daa"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.12.1.zip"
+hash = "6874ed1c4b0b7e9feb27989b16c179b36590020633436ae260cefc5f5565589f"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.3.0.mod"
+hash = "ab063d5154a8e8730bced4c52698e5770eb50bfae347bebc35eca488b8e3f6e3"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/tchap/go-patricia/v2/@v/v2.3.3.mod"
+hash = "4a5f3bb03ee367eb95cad29fdd51f02deb9c2da8acf59ca73976166907a10c50"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/tchap/go-patricia/v2/@v/v2.3.3.zip"
+hash = "37591393b0ea113849eacbc292886ea6978798a596164510c5834c2edc374067"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/tetratelabs/wazero/@v/v1.11.0.mod"
+hash = "2a58c675369b4851afab0a9970bc900f8a67caf3b3ad700bb3a2187254a8b52a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/tetratelabs/wazero/@v/v1.11.0.zip"
+hash = "bfcf9a13d6fc038ac121315f69159052a583132bc6354bb359d8794499efb07d"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/urfave/cli-docs/v3/@v/v3.1.0.mod"
+hash = "ea236caf13ca95d3d1f22d71a9ae2ec3e46543c3af6ea2e04b182adb8f8e953c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/urfave/cli-docs/v3/@v/v3.1.0.zip"
+hash = "33d66b8c5541074219faa2e46dc01c3238355d4e1bfe438a62db59ab922bb56e"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/urfave/cli/v3/@v/v3.11.0.mod"
+hash = "8ed409664718a19f7df4294ca08e667feb9b7f5065c79fdcd0441b3a63835fdb"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/urfave/cli/v3/@v/v3.11.0.zip"
+hash = "f8b026d531afd47bc041891b56b16bd5f24b744cdd029722fa9ffd547c4116d0"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/vishvananda/netlink/@v/v1.3.1.mod"
+hash = "7465f5b2b9852d84281d6ad9cf7c31933d109127fdca6dd4c6b2d4261fc9f007"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/vishvananda/netlink/@v/v1.3.1.zip"
+hash = "213c83dcc66cbeca2b83eca59d08649fa5ea96f463a8c014e8d6b6d5e601887e"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/vishvananda/netns/@v/v0.0.5.mod"
+hash = "de8a0c0518c7841b4f04762ee7367c4ff1953381082e066793fa1c93e93883c2"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/vishvananda/netns/@v/v0.0.5.zip"
+hash = "07804b88c922c2a6780efe392ffef9d126eac584384eb3eb17bcadd34cfa9422"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/x448/float16/@v/v0.8.4.mod"
+hash = "f8a8238aa734c1d2463d48f8808e35124546bd5222b13e4c097746ded5a57e1e"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/x448/float16/@v/v0.8.4.zip"
+hash = "73b24a41037ea999ab66851e3798a0973dbb1f214925915b01f0820f7b2f1500"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/github.com/yuin/goldmark/@v/v1.4.13.mod"
+hash = "ee7fe4466203a01d3ac19adc134cdec99bc6de71992c28f3dd9a74480bff0603"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.etcd.io/bbolt/@v/v1.5.0.mod"
+hash = "3acf3f97a95e4028c1bbe27e58a1a6ba4ec8fc510e17d3166c47c50f601b4a2e"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.etcd.io/bbolt/@v/v1.5.0.zip"
+hash = "2c350ca36afba707b917529a8049b001c71915c99c152d5e2600ed4bac6fbc37"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/auto/sdk/@v/v1.2.1.mod"
+hash = "6c4d2df014d59fd6555897fd4e5bbc0316e8df4c737fbfdde5cd119fdefeeea9"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/auto/sdk/@v/v1.2.1.zip"
+hash = "a08a16fc0a7041cdb875f47a260a56000632212c85f65a302a043c76380c8335"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc/@v/v0.71.0.mod"
+hash = "11b39b1f05353a31397f6c3bd6eb339f5eba833e2a8030dd39923fd4b9590f01"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc/@v/v0.71.0.zip"
+hash = "837540ee3def8b884606cdd9bf616fb9ff7ebb8bb76c0d6423d856ea4ad2c157"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp/@v/v0.71.0.mod"
+hash = "24abc25e39e108bc2aafeb0caf4814e2405bbfeab02a23c7e643842bb7e1a809"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp/@v/v0.71.0.zip"
+hash = "f518d56b4e820f12904a4501b6c80c79a4d3955f39886b7ef43295f2361dc8e9"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/contrib/propagators/envcar/@v/v0.71.0.mod"
+hash = "1334fba55e8563c22cbf4dd567b09094eddf55186823d8de65230302401d937c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/contrib/propagators/envcar/@v/v0.71.0.zip"
+hash = "937e190a33a67b3fd67dfcd83b4c5f1cf70d1e04601cf0f1cf3ecb0c3265709c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/@v/v1.46.0.mod"
+hash = "fba5554decb2577a8c886fe5732847ffc2d0eb430545ce2ecd77b369fa9bad4d"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/@v/v1.46.0.zip"
+hash = "5f1b7d702ee2e6e41880ef279a6c7ecae78f7867f5b3e92a3a87828d472501a9"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/exporters/otlp/otlptrace/@v/v1.46.0.mod"
+hash = "b27fbe31ab3fe3a32007bebe96e63641416a06f8923c78a54e19c4b15fe0de18"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/exporters/otlp/otlptrace/@v/v1.46.0.zip"
+hash = "9525fcb8bf01543e78e716ae10ff39c2a7181f73924de921402a04e4ba0be7b8"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc/@v/v1.46.0.mod"
+hash = "a25095b1448bc155f80939e7e1593a50994fc90603f54e42fd6fb2ce021ee4eb"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc/@v/v1.46.0.zip"
+hash = "dc5ff4f8efd9bb09577b3a9fbf1d13a50d72692618a4b6202d0274f568f0e441"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp/@v/v1.46.0.mod"
+hash = "f3bf2dd009c325cc5c43e265017932b0c9acc0b0be43b7f527e8206562b2059a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp/@v/v1.46.0.zip"
+hash = "f87ca4401bb735a8f70c279e9fa07977d795f49c95d2d7518488614732d5ef55"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/metric/@v/v1.46.0.mod"
+hash = "710cea0c90af658969bac9372a7f9dd1e23c084aca28b9ffcdcba7264a4e5773"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/metric/@v/v1.46.0.zip"
+hash = "9dfefa696b083e8d923b4bb531e8c6d38328a1a859c69236434c0b2d36cfc4c4"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/@v/v1.46.0.mod"
+hash = "ce42be3dd2cb4dc35ad01a2a8c1bda288a4eff58d1ec6c1a7b9e068cd9f5d91b"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/@v/v1.46.0.zip"
+hash = "3b190b8bd3e596b4f8496a1842898207f21416345c3228ca133231199bbb3e05"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/metric/@v/v1.46.0.mod"
+hash = "3aca8d8d9f7269331e082379dbfa7ea64828b4075d729cc19296e8856f11cea9"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/metric/@v/v1.46.0.zip"
+hash = "df55dfb670650dc4e6ff2ac1e5e116e461bae85b4f11e3aff32c421fe492357c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/trace/@v/v1.46.0.mod"
+hash = "3e68569992e4513145de69bea79bfe7551ddad7e0d4c174724bbb566e054dec1"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/trace/@v/v1.46.0.zip"
+hash = "00c882750676e787b00f1c0328d99ed7ad0546e19af86c7af546c1343481c25a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/proto/otlp/@v/v1.11.0.mod"
+hash = "1c64c5758bc16721f8ee0f1405be68cc464252de31f12eba72bb8a73228fe720"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/proto/otlp/@v/v1.11.0.zip"
+hash = "790b98d472e7095511fa7feddd04e1d85bd844226e03ba482bd4105ef2217e09"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.uber.org/automaxprocs/@v/v1.6.0.mod"
+hash = "2e6d1ecf4cb29eb86182548f4690c991056ab15f18c127efaef2d0239f5fc10d"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.uber.org/automaxprocs/@v/v1.6.0.zip"
+hash = "964c6f548f7ee6df9fa3a9080d722c7950060bda0cb84ff9e2ae065f078813c4"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.uber.org/goleak/@v/v1.3.0.mod"
+hash = "3f15dc6354aae8fe42d3cbd130230731d5c6aae6aa651ca6a73f4c646cda8fec"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.uber.org/goleak/@v/v1.3.0.zip"
+hash = "70edef0ce7d830d992f024e527fd3452069b884f94a27787a718bd68dd620702"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v2/@v/v2.4.4.mod"
+hash = "4bba343588a8a81f5cc4884d3d7ac7f5dd612b21af59d3f2ebea37ec476079bb"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v2/@v/v2.4.4.zip"
+hash = "1b98a6a498cf255c5f2982d32c74633bc7969770957e98103ac1e14345aa4576"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v3/@v/v3.0.5.mod"
+hash = "4bf9de8891d4d71507d92568022f8241fb828d8d0a6c9204c130bf030f3e3b2f"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v3/@v/v3.0.5.zip"
+hash = "f2d70caa35f66283aec58b889af8c5f07c374c5934be27a738c1215263e19205"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.0.0-20190308221718-c2843e01d9a2.mod"
+hash = "33ed070a5a66e0960685ac5386440e1b59899e74d8a38a1180685e72a2195ded"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.0.0-20210921155107-089bfa567519.mod"
+hash = "cd6311612a2aa4d0d7e03c41b3aa1fbc2d5f895ab3f61089fab80bfe9f8f5485"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.13.0.mod"
+hash = "e7f36ee9caaaade76b7565fc68622dcc8fdaf6d05ddee3e7d5ccae49688d9f4d"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.19.0.mod"
+hash = "f8b595e5c961093c6877b96af679f43322254a53087b11fd2645642e693befd5"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.23.0.mod"
+hash = "8bbec6d5cc172af24a4924d0566557a2a65cb4accacc119bdebef2b62e481825"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.33.0.mod"
+hash = "f6dad481462711b0c41f147aa175087f3656591c59336242fdc9fae95d0fc59e"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.56.0.mod"
+hash = "f9b8206155379c41362fecd719b0ef242de7b9c1dc700e621c72b231547c6e72"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.56.0.zip"
+hash = "fdffb67dc8c0ecea55664eb42c323c2e3b5af9fa72cd120939106c2cdc11dcb4"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.12.0.mod"
+hash = "624567459c6e9947ac4abde0b7034ee61dcbb6a9373f5970094c0bb3e8121964"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.15.0.mod"
+hash = "5c4ac0310a25330757039ccf3a98e75fefdbcb7d444ddd049230003a44945bde"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.17.0.mod"
+hash = "5c4ac0310a25330757039ccf3a98e75fefdbcb7d444ddd049230003a44945bde"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.41.0.mod"
+hash = "fc5b64ef51fd92f4b8763ebbd6fa95a70069d299c7de0f7c66661ef24283eb0c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.41.0.zip"
+hash = "201e678d0a35b18b246abe58d80017b75d60be21cbaf4cbb9e963b48872565a9"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.6.0-dev.0.20220419223038-86c51ed26bb4.mod"
+hash = "42d19023ff8f2eae700bc5495f371ecd998a22d19ba985d0af5f69900b254083"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.8.0.mod"
+hash = "624567459c6e9947ac4abde0b7034ee61dcbb6a9373f5970094c0bb3e8121964"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20190620200207-3b0461eec859.mod"
+hash = "e6efdaf78a29503f080cf6d2615e289cfb1d9e3ab7d570f53668eca2b4ab41da"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20210226172049-e18ecbb05110.mod"
+hash = "fef5896d103a0bce5055fdb5e96e830944334792437865347718edceb633348a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20220722155237-a158d28d115b.mod"
+hash = "b315c52647d2da2f76e5cdb9d367e1d6727784236a9bffb612192b19b10a128d"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.10.0.mod"
+hash = "d3b7e236ff09e6322be489170216e018d3221862f1a053dcb63e53eab8533c17"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.15.0.mod"
+hash = "3d10646d6f08d8e8a856d6f22f2cd706c3e2be0112eb777263cfd1392c76e4b4"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.21.0.mod"
+hash = "0eef3e9fe7f668be5b4d24c8f1251c6c502d1168953c8081ac9dc3f399c64f06"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.25.0.mod"
+hash = "137ee52b54c10b479ebe6b887a0206fb4f54581f54ba293b7f4bb682cf529f67"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.58.0.mod"
+hash = "7527ef545bf4e1ec8e38b4afddcc46480d75d3c2ae38a80cff1831d3152fabfe"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.58.0.zip"
+hash = "aa78bbf8d55db3e6995630165e2bcd7dce6d0b8831c166fa03b80ac94fb650e7"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.6.0.mod"
+hash = "41ec76ea2172f3ee3031e38f9a535939a584d6bb35ef480854fdcb8c2026701b"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/oauth2/@v/v0.36.0.mod"
+hash = "90ff0f4a036bc1c24e6c006fe18d97d6d11683431f8f197b7ad48a341da72682"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/oauth2/@v/v0.36.0.zip"
+hash = "15bf65ff103e5dafc809d78cd037a1d1e88ccb8451824e851156002a13304504"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.0.0-20190423024810-112230192c58.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.0.0-20220722155255-886fb9371eb4.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.1.0.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.11.0.mod"
+hash = "700e5db00dd26aa19a17dce5fc552436d60f68c5606c85b821f24c3d6072a151"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.23.0.mod"
+hash = "febf4fed5dc12c0de24528f7065bf071cc74a2424070194aaf24617b91066cda"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.23.0.zip"
+hash = "c19a11baba5c1a093cb4fd2f6d0d8d79673c97a82cb0fe2d693c9b6ad84f0f82"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.3.0.mod"
+hash = "ed0ff0c5081a754cfcbe768cbcf60c63975b35d76e7d7b99c5ac9bfa6d982851"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.6.0.mod"
+hash = "700e5db00dd26aa19a17dce5fc552436d60f68c5606c85b821f24c3d6072a151"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.7.0.mod"
+hash = "700e5db00dd26aa19a17dce5fc552436d60f68c5606c85b821f24c3d6072a151"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20190215142949-d0b11bdaac8a.mod"
+hash = "8969115e4a39108848324e79a1bd8a8445230e6e3aaccbe9f8057fb50fffc8c1"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20190916202348-b4ddaad3f8a3.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20201119102817-f84b799fce68.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20210615035016-665e8c7367d1.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20220520151302-bc2c85ada10a.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20220722155257-8c9f86f7a55f.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.1.0.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.10.0.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.12.0.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.17.0.mod"
+hash = "d227b325f621f4ebe28d39ba773ea99b870f393b7c09c34592c365b16dd560de"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.2.0.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.20.0.mod"
+hash = "d227b325f621f4ebe28d39ba773ea99b870f393b7c09c34592c365b16dd560de"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.30.0.mod"
+hash = "d227b325f621f4ebe28d39ba773ea99b870f393b7c09c34592c365b16dd560de"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.48.0.mod"
+hash = "9522f4c9806d1c26586ea80fa56292929bd295865e71981927f52996c6b1c831"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.48.0.zip"
+hash = "3a47e06431ba1e24d5b2aca3a7ce31fd13faff34df3e5d8e63f105ff9d0c1786"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.5.0.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.8.0.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/telemetry/@v/v0.0.0-20240228155512-f48c80bd79b2.mod"
+hash = "804303f8b1c302436bc448c6517cf3f32216611f1c7ffd72b52df2a69565a5c6"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.0.0-20201126162022-7de9c90e9dd1.mod"
+hash = "4cbab14f7706771b271d995a1b3cc131fe5a246aadc7ee6d1ba6f0bd894781fa"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.0.0-20210927222741-03fcf44c2211.mod"
+hash = "740794e2914f5cc87e25656c5843222b2c65665821205f45632a0477c8d3f79b"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.12.0.mod"
+hash = "c2920658974c99c805278f9acc84436266f0f75d35713a088c1f340e2645335d"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.17.0.mod"
+hash = "dbea02254aac2cf3fd0f72c7c602e543c5fbad2d00dafc2f819c28a935258199"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.20.0.mod"
+hash = "a68a6fd2ea79a03b216a92093e043a027bef46e275f4ce0ca4d221ddfd244f01"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.29.0.mod"
+hash = "d9fe2c313121a1a0f1ea8028e6c4bfbd8afbd8f34e67eacfd2d1d37964a4c89d"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.45.0.mod"
+hash = "62c3f9d1a5ae12264ab48e2c8acc08c9f201bda9619de171544eb5714b74aec5"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.45.0.zip"
+hash = "b3a3af689728b43012ae1b21482571a35c033c545e98e021606bd4fcf1f79108"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.5.0.mod"
+hash = "0d6f58228aadc1a6528e6755da018516566e3ae5c5201f7ade1773f56fa8d934"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.8.0.mod"
+hash = "5d362d6a83453f7024725e824c05c5949624ef8f4cb13f5d7e3d4b7f1ca0b327"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.13.0.mod"
+hash = "151e6a1839491c4b50dfe9c33451f06328d5518bd8ee4a0061de02b7ad332fb2"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.14.0.mod"
+hash = "971579f17e9abc5926ab76214f533bd517cf4925c885243ac4755a1a0a7c69ef"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.15.0.mod"
+hash = "971579f17e9abc5926ab76214f533bd517cf4925c885243ac4755a1a0a7c69ef"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.22.0.mod"
+hash = "b26a1f71dc41b9992bafec38867987652d1293d046c652df549eed687149d862"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.3.0.mod"
+hash = "36879d586fd8001e84da8787190a11e4f78749e2a81dfe8b9b6931899fff31cf"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.3.3.mod"
+hash = "fbb7a88ed140515e790eca7a10ffd319c9786b11c6a6c7e59f80f7fb37bb4542"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.3.7.mod"
+hash = "c45d669089427bc4635d07b185f9b9680332d1c48c75b3c49cb715b81a04a5b0"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.41.0.mod"
+hash = "d9ed44f15d8656abad2642d0052ce966b8135f00c8f80c469d9e6940b49d5e0c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.41.0.zip"
+hash = "e63f35daaae749d0ffff97a295ad8f4837a662938a46b7a87f18a88e85a5cbf9"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.7.0.mod"
+hash = "15929e76fce04aea4c92a354426bb43370684645a4ee03f2e75d0c2eb1466304"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.9.0.mod"
+hash = "436f592e77b593b02fbea374e23ad3369c8623ff0d29c91de7de1e6672db9a41"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/time/@v/v0.16.0.mod"
+hash = "da66f925904a97b705fe18dde79496d718dca9af2a755bd31da151a9b1a0eaaa"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/time/@v/v0.16.0.zip"
+hash = "ac27777be8088859ba3b1bea3648064dc95ff8bac3023b1b059d1ab126dc729e"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20180917221912-90fa682c2a6e.mod"
+hash = "a0e02f0678fe62dc3c4b4bc77fa912c9b70de10fa9f7cf2f7aad0337392b52af"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20191119224855-298f0cb1881e.mod"
+hash = "88d479265f886f5e598d76c003d0f257b42dbf1b895d820a12b5ab0b3501aca1"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.1.12.mod"
+hash = "2a8b9365898f0822face65ba089a1353e68a65d342f300ca317cceccde6421f3"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.13.0.mod"
+hash = "142b3416b00e8213b409e279a434b97a6ce09531c914c1b4717878157d579a3f"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.21.1-0.20240508182429-e35e4ccd0d2d.mod"
+hash = "4525dad4f5723d1e409f6a398c1ae7fd5e2c637d43a5caeb49844077b91c9eeb"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.49.0.mod"
+hash = "86e34efea35b8aa52aabff0ea18c0ef217f074dff67ef7b4c700ae833968cf62"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.49.0.zip"
+hash = "babd2d5a0ccf4eac49b6c9785be2b9e39b261097ad8b8a6b92578b9f248703d5"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.6.0.mod"
+hash = "830ed78dcd3e9927c412e2641230308447749d513d31024d276e2443b2016609"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/golang.org/x/xerrors/@v/v0.0.0-20190717185122-a985d3407aa7.mod"
+hash = "aa5e3ec9bb7b9f681609efac019d9de1a7ba7719248ff1eaa27e78882db3d7f5"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/gonum.org/v1/gonum/@v/v0.17.0.mod"
+hash = "8a17681ea0d86cd2de00b2a87745287f5a8d7a0ad55ec0c26c5b52f3552d30e7"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/gonum.org/v1/gonum/@v/v0.17.0.zip"
+hash = "dadeb3d260548de27375f7188bdfd5a175110120fd8ee8085a63b0dff2cae501"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/googleapis/api/@v/v0.0.0-20260825221802-da73d73af1c5.mod"
+hash = "dfaf1fe308190f255fcc7b4d8d5eec92ce162f90dc6bf36ed2e0642fb37840f3"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/googleapis/api/@v/v0.0.0-20260825221802-da73d73af1c5.zip"
+hash = "3fd3154433fa2854341abb63f1bc4d834767e59e280dfa7a26fe2c951ea4a830"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/googleapis/rpc/@v/v0.0.0-20260825221802-da73d73af1c5.mod"
+hash = "0e8d084d06c6b1e680b6c9d86b4c9ac5f7e07cd70e624730daafe406e48de062"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/googleapis/rpc/@v/v0.0.0-20260825221802-da73d73af1c5.zip"
+hash = "fa524d4bd3d27a627e34b376c4f163b3d050142c85f92b4e42bdee988d8275a5"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.83.2.mod"
+hash = "60f5c004181e7c03fe84131876418d157be7eb4ebea3c598fc5e37b816436780"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.83.2.zip"
+hash = "84292905a694e17862d15abc123a6f7f7efa9e1e3a77e80120982ff95b2605ea"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.mod"
+hash = "a75c105a852fbd8da8d8cfac09c2eab9a206cfd27ed37c973737e23f632ca96e"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip"
+hash = "68f8a3174aff42950fd9bd02c11b45c6986eb8060508d124d1c3dd6bf86b9be6"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/gopkg.in/evanphx/json-patch.v4/@v/v4.13.0.mod"
+hash = "6b47b9be0c3be256798bae96456194f96ef8c286797ae901eff42da94f1efc31"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/gopkg.in/evanphx/json-patch.v4/@v/v4.13.0.zip"
+hash = "de94747c5023a2c83909845c76acc6b4bfe28b44994207394b5e057f3085625a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/gopkg.in/inf.v0/@v/v0.9.1.mod"
+hash = "ff919638534d3e5b7df9a4283eeb633040e6d206b200a18a47f9c7ff3c4bfabe"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/gopkg.in/inf.v0/@v/v0.9.1.zip"
+hash = "08abac18c95cc43b725d4925f63309398d618beab68b4669659b61255e5374a0"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/api/@v/v0.37.0.mod"
+hash = "d49f28264a3e80645873498a3c3e4b6cf31d1f6aedf7b36e83c6f12bf94dd54f"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/api/@v/v0.37.0.zip"
+hash = "7451225b8855d93b5b89a6797e2a9b875b2b429cc0720cd782e2d5481a7698e6"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/apimachinery/@v/v0.37.0.mod"
+hash = "5c0adf6c58d5751659547f2d672bcb3ef954c7019e7bc07a4ec183ea69d11b02"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/apimachinery/@v/v0.37.0.zip"
+hash = "798a5e971e7f0da7882b1c9c325894486285b956f0b004ba0343d5753d23d76b"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/client-go/@v/v0.37.0.mod"
+hash = "d4e41d2bb92c5d3efff17c6df29f15964a044629775f0bcbc9374fd85c3f575c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/client-go/@v/v0.37.0.zip"
+hash = "e48557de0d71c7fe7365be5f325d033945df0bc55969a30be83a5f7e131835c4"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/component-base/@v/v0.37.0.mod"
+hash = "7cf72ebce816f7a5a402bd3288fd7b8e2918ce8b7b17d2a21e2a2f3349c39d14"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/component-base/@v/v0.37.0.zip"
+hash = "918df5182723a4befa27b6434f649dbe6f5fc4a0990beda1c6c80e17b04df55c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/cri-api/@v/v0.37.0.mod"
+hash = "2bbd129fdb99fc748dacafc9562eaf493258714ae85c5c057e16ff1357180dba"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/cri-api/@v/v0.37.0.zip"
+hash = "83c406224d0fff6dce72645a1dbf196159dda562738b67b513a08c6380694a60"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/cri-client/@v/v0.37.0.mod"
+hash = "7e790cfc4d8022950b544725ed1038009ebcbdec2e2b7bd4935526c8b01fc48a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/cri-client/@v/v0.37.0.zip"
+hash = "1b6b19818e0ba710d1df43f0c59a0ce36a7e3e1c189bcd26038a65e1cb16ceb7"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/cri-streaming/@v/v0.37.0.mod"
+hash = "8fe457b5840fbd829d81a22fab25e6f9b429a629073ef42e178d8c02eb4dd20e"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/cri-streaming/@v/v0.37.0.zip"
+hash = "612e93d03d49b3c4061cb555062f5a8b5f286321aa6f369a17c0d816af325775"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/klog/v2/@v/v2.140.0.mod"
+hash = "382f54dfc864c3225b05d4bbb07e804e43f8d055cda2aa179944a1506257faa0"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/klog/v2/@v/v2.140.0.zip"
+hash = "46fab8686139b04c42f1b44e84c5a162667fbf22628216d5061d95206625a886"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/kube-openapi/@v/v0.0.0-20260721132016-d427ff9ee9ad.mod"
+hash = "7a597d27869ac2e98a326173eb6aa09159e8a7fbfc10db93b7b933441dcfd572"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/kube-openapi/@v/v0.0.0-20260721132016-d427ff9ee9ad.zip"
+hash = "d49441d035de2e04140f634bc3e4055d0ac59a05cd095cbb0717c3e36e16ed4c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/streaming/@v/v0.37.0.mod"
+hash = "f3d16c8033485036ff29b5c438f6976397c3a5af10415583ed6fae6cb81eddb9"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/streaming/@v/v0.37.0.zip"
+hash = "365f3ba08a2392a5e59db3b75b6cd6071dafda8de1a30bb1e28d2dee8e4ddea7"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/utils/@v/v0.0.0-20260626114624-be93311217bd.mod"
+hash = "11807797ae8f35c92a6ffef040b68e96bce6c30af949a595fe72fc7b35d12bc0"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/k8s.io/utils/@v/v0.0.0-20260626114624-be93311217bd.zip"
+hash = "11b292d2a6f02494c4d543c726426c307ad3901a7a781ab3fabeae40fd647840"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/json/@v/v0.0.0-20250730193827-2d320260d730.mod"
+hash = "d584b68f8fa7ec7dbd71381e619036bbc64bfea3cc71c244e31f9ff429511620"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/json/@v/v0.0.0-20250730193827-2d320260d730.zip"
+hash = "7cec6eae3e4e4c9c1e0a009eef200740990fafbcb9cab081eb18ce32f6e7a7b9"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/randfill/@v/v1.0.0.mod"
+hash = "1e6a13decd1d66ad37abfe7e3f7ede5732c6ca6e81eacd2cc7739650652d0e4a"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/randfill/@v/v1.0.0.zip"
+hash = "31dbbfc44ce12f78f1b68d6bbeed8526aa73c53243353d44d50b2532c828f5f1"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/structured-merge-diff/v6/@v/v6.4.2.mod"
+hash = "7a7ab164fd592cdd515af7f0e556d2a5e9277652506943ba98e3d6ee035abe2c"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/structured-merge-diff/v6/@v/v6.4.2.zip"
+hash = "9af2aa83a0a0ddb17f658ee8aad2a1b187450b8c0cac5687f7cc94d27d63112d"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/yaml/@v/v1.6.0.mod"
+hash = "4e3c3c1d49a6652440ff70fb475e54ae46be2cab63cc46721b3c02fd9cca985e"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/yaml/@v/v1.6.0.zip"
+hash = "cf88648a471581817b00a42ee8d24fd73eb0e3503998cf46d8e63787e11e5052"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/tags.cncf.io/container-device-interface/@v/v1.1.1.mod"
+hash = "72e3ddfcb0444362b9f8ba5ea5b7a49a325b3e3527452b9733cdeafa42a4c4f6"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/tags.cncf.io/container-device-interface/@v/v1.1.1.zip"
+hash = "56da3dd64e9233a5c12b009a3dc7b30e8cc87b1b9bfcc3cf49829baf3684c868"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/tags.cncf.io/container-device-interface/specs-go/@v/v1.1.1.mod"
+hash = "96cd355cd4fc105709117a579d39bd6dafa23591ed204ba0e12f052c94f87154"
+
+[[containerd.sources]]
+url = "https://proxy.golang.org/tags.cncf.io/container-device-interface/specs-go/@v/v1.1.1.zip"
+hash = "e3d3c8efa788f934af18f280b90bfc71507ceff2c2b3de8d1635ca8b58afe506"

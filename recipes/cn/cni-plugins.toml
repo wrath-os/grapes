@@ -1,0 +1,14 @@
+[[package]]
+id = "cni-plugins"
+version = "1.10.0"
+scope = "runtime"
+sources = [{ url = "https://github.com/containernetworking/plugins/archive/v{version}/plugins-{version}.tar.gz" }]
+smoke = ["libexec/cni/bridge --version"]
+
+[package.go]
+packages = ["./plugins/main/...", "./plugins/ipam/...", "./plugins/meta/..."]
+ldflags = "-X github.com/containernetworking/plugins/pkg/utils/buildversion.BuildVersion=v1.10.0"
+install = '''
+mkdir -p $DEST$PREFIX/libexec
+mv $DEST$PREFIX/bin $DEST$PREFIX/libexec/cni
+'''

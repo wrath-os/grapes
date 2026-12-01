@@ -1,0 +1,12 @@
+[[package]]
+id = "valkey"
+version = "9.2.1"
+scope = "runtime"
+deps = ["pkgconf", "openssl", "systemd"]
+sources = [{ url = "https://github.com/valkey-io/valkey/archive/{version}/valkey-{version}.tar.gz" }]
+script = '''
+# With TLS and systemd's readiness notification; jemalloc comes vendored.
+make -j$NPROC BUILD_TLS=yes USE_SYSTEMD=yes
+make install PREFIX=$DEST$PREFIX
+'''
+smoke = ["bin/valkey-server --version", "bin/valkey-cli --version"]

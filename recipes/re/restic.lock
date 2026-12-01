@@ -1,7 +1,7 @@
 [restic]
 style = "go"
 record = "3c9847bf5e884b6983efaa4fbd0e5ddb1c216515232b7c42139fd0a79e10a5ac"
-from = "ff03ecf22b97445d8280844b7ed951bef5ee3967a764692746573b44216c862b"
+from = "f89b524e1a0fa5b4c2d776bf126bf10a9d3308a22b9bd982c4f62a8968b9aa90"
 deps = ["go"]
 
 [[restic.sources]]

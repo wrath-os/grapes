@@ -1,7 +1,7 @@
 [chezmoi]
 style = "go"
 record = "37b4c039ffccdc007aff5f99001c9e672eb3234cfe1fe5da6d7da45670bc1c2f"
-from = "267ffea0c93061d599725196329cfbc9bb686537d85164aced3d6a300dfcbc3c"
+from = "86dafd7a8fb30b5eab445724b5b1532803c5e35a58b3dd600e0639f6e1c6c2c7"
 deps = ["go"]
 
 [[chezmoi.sources]]

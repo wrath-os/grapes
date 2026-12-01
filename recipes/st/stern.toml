@@ -1,0 +1,9 @@
+[[package]]
+id = "stern"
+version = "1.35.0"
+scope = "runtime"
+sources = [{ url = "https://github.com/stern/stern/archive/v{version}/stern-{version}.tar.gz" }]
+smoke = ["bin/stern --version"]
+
+[package.go]
+ldflags = "-X github.com/stern/stern/cmd.version=1.35.0"

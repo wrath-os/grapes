@@ -1,0 +1,10 @@
+[[package]]
+id = "caddy"
+version = "2.11.9"
+scope = "runtime"
+sources = [{ url = "https://github.com/caddyserver/caddy/archive/v{version}/caddy-{version}.tar.gz" }]
+smoke = ["bin/caddy version"]
+
+[package.go]
+packages = ["./cmd/caddy"]
+ldflags = "-X github.com/caddyserver/caddy/v2.CustomVersion=v2.11.9"

@@ -1,7 +1,7 @@
 [direnv]
 style = "go"
 record = "81619253535b77ef1a6f9163a52a7becebad033976c1f3ac873198a8cc9f2450"
-from = "55a44ff8931caa484acf9aa34ba476cce1ebbfab771ee6e928c00480a05a44ce"
+from = "b2685f9b5f624d38eceb1f33c9eb8414ced72b3677be7a4827b856cd5b4b6211"
 deps = ["go"]
 
 [[direnv.sources]]

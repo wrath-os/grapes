@@ -1,0 +1,10 @@
+[[package]]
+id = "kustomize"
+version = "5.8.3"
+scope = "runtime"
+sources = [{ url = "https://github.com/kubernetes-sigs/kustomize/archive/kustomize/v{version}.tar.gz" }]
+smoke = ["bin/kustomize version"]
+
+[package.go]
+dir = "kustomize"
+ldflags = "-X sigs.k8s.io/kustomize/api/provenance.version=v5.8.3"

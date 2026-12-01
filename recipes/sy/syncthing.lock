@@ -1,7 +1,7 @@
 [syncthing]
 style = "go"
 record = "1d3e8145231451d009b3a11d371f7cd058617cadedc83dca013acd251b45a217"
-from = "c38d4b47aa33cd589ff9f53b38e6a03c8b8750b462b4ab45e398a8bcd81efae7"
+from = "858439b0dbbce8ac2419ecab5c31b0a59da2616f72b855892935d73492acb212"
 deps = ["go"]
 
 [[syncthing.sources]]

@@ -1,0 +1,10 @@
+[[package]]
+id = "node-exporter"
+version = "1.13.1"
+scope = "runtime"
+sources = [{ url = "https://github.com/prometheus/node_exporter/archive/v{version}/node_exporter-{version}.tar.gz" }]
+smoke = ["bin/node_exporter --version"]
+
+[package.go]
+ldflags = "-X github.com/prometheus/common/version.Version=1.13.1"
+

@@ -1,0 +1,21 @@
+[[package]]
+id = "kubectl"
+version = "1.37.3"
+scope = "runtime"
+sources = [{ url = "https://github.com/kubernetes/kubernetes/archive/v{version}/kubernetes-{version}.tar.gz" }]
+smoke = ["bin/kubectl version --client"]
+
+[package.go]
+packages = ["./cmd/kubectl"]
+ldflags = "-X k8s.io/component-base/version.gitVersion=v1.37.3 -X k8s.io/component-base/version.gitMajor=1 -X k8s.io/component-base/version.gitMinor=37 -X k8s.io/component-base/version.gitTreeState=clean"
+
+[[package]]
+id = "kubelet"
+version = "1.37.3"
+scope = "runtime"
+sources = [{ url = "https://github.com/kubernetes/kubernetes/archive/v{version}/kubernetes-{version}.tar.gz" }]
+smoke = ["bin/kubelet --version", "bin/kubeadm version -o short"]
+
+[package.go]
+packages = ["./cmd/kubelet", "./cmd/kubeadm"]
+ldflags = "-X k8s.io/component-base/version.gitVersion=v1.37.3 -X k8s.io/component-base/version.gitMajor=1 -X k8s.io/component-base/version.gitMinor=37 -X k8s.io/component-base/version.gitTreeState=clean"

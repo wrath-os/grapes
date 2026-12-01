@@ -1,0 +1,10 @@
+[[package]]
+id = "cilium-cli"
+version = "0.20.3"
+scope = "runtime"
+sources = [{ url = "https://github.com/cilium/cilium-cli/archive/v{version}/cilium-cli-{version}.tar.gz" }]
+smoke = ["bin/cilium version --client"]
+
+[package.go]
+packages = ["./cmd/cilium"]
+ldflags = "-X github.com/cilium/cilium/cilium-cli/defaults.CLIVersion=v0.20.3"

@@ -658,6 +658,72 @@ style (Starlark), the builder (Rust), or the recipe.
 - **Belongs in:** `wrath update` or `wrath dev lint`.
 - **Status:** fixed by hand for greed; no command yet.
 
+### Go workspaces refuse the style's module mode
+- **Seen in:** etcd 3.7.4 and kustomize 5.8.3, whose repositories have a `go.work`: go refuses
+  `-mod=mod` in workspace mode.
+- **What we did:** the go style sets `GOWORK=off` when the source has a `go.work`, and builds
+  the module named by its new `dir` option from that module's own `go.sum`.
+- **What would prevent it:** done in the style.
+- **Belongs in:** the go style.
+- **Status:** fixed.
+
+### A style's env values went into the script unquoted
+- **Seen in:** containerd 2.4.2, where `GOFLAGS = "-mod=mod -tags=no_btrfs"` became
+  `export GOFLAGS=-mod=mod -tags=no_btrfs`, which the shell rejects.
+- **What we did:** a `tags` option on the go style, so the recipe sets no `GOFLAGS`.
+- **What would prevent it:** styles quoting what they put in a script, with a shared helper,
+  since every style that takes `env` has the same line. Changing it rebuilds every package that
+  sets `env`, so it waits for a full rebuild.
+- **Belongs in:** the styles, together.
+- **Status:** worked around with `tags`.
+
+### A UI built with npm isn't in the source
+- **Seen in:** alertmanager 0.35.1, whose `ui/app/dist` is now built by npm at release time,
+  so `go build` finds nothing to embed. Prometheus has the same shape.
+- **What we did:** left both out.
+- **What would prevent it:** an npm style, so the recipe builds the UI first.
+- **Belongs in:** the npm style.
+- **Status:** waiting.
+
+### patchelf breaks node before 26
+- **Seen in:** nodejs.org's builds of node 24.23.0 and 22.23.5, which segfault at start once
+  patchelf sets a run path. Setting only the interpreter works, and node 26 works either way.
+  Both older lines have a LOAD segment aligned to 2 MiB for large pages, which patchelf's
+  rewrite breaks.
+- **What we did:** left `node24` and `node22` out; `node` is 26.
+- **What would prevent it:** the prebuilt style checking that each patched program still starts,
+  which its loader check doesn't; and node built from source, which needs no patching.
+- **Belongs in:** the prebuilt style; a node recipe built from source.
+- **Status:** waiting.
+
+### A tool's real program is a second npm package
+- **Seen in:** pnpm 12.25.1, whose npm package is a placeholder: its scripts download the native
+  program (`@pnpm/exe.linux-x64`) on first use, which the build sandbox refuses.
+- **What we did:** fetched both packages and put the program where the placeholder was, next to
+  the `dist` it loads.
+- **What would prevent it:** an npm style that follows `optionalDependencies` for the target,
+  as npm does when installing.
+- **Belongs in:** an npm style.
+- **Status:** written by hand for pnpm.
+
+### The header check took glibc's headers for a dependency's
+- **Seen in:** postgresql 19.0, whose `pg_getopt.h` includes `<getopt.h>`. bash's `.pc` file adds
+  `include/bash/builtins`, which has a `getopt.h` of its own, so the check said postgresql had
+  to bring bash along.
+- **What we did:** the check counts headers at the top of `include` in what every build sees
+  (the compilers, glibc, kernel headers and core tools) as found before any dependency.
+- **What would prevent it:** done in the builder.
+- **Belongs in:** the builder.
+- **Status:** fixed.
+
+### Zip archives aren't unpacked
+- **Seen in:** bun 1.4.5, published only as a zip.
+- **What we did:** fetched it as a file and unzipped it in the script, with `unzip` as a
+  dependency.
+- **What would prevent it:** the fetcher unpacking zip as it does tarballs.
+- **Belongs in:** the fetcher.
+- **Status:** worked around in bun's recipe.
+
 ## Working on recipes
 
 - Don't edit a set while a build is running from it. Styles load once per process, so a build

@@ -35,15 +35,25 @@ def modules(go_sum: str) -> list[dict[str, typing.Any]]:
     return files
 
 def build(recipe: Recipe, options: dict[str, typing.Any]) -> dict[str, typing.Any]:
-    flags = " -ldflags \"%s\"" % options["ldflags"] if options["ldflags"] else ""
+    flags = ""
+    if options["tags"]:
+        flags += " -tags=" + ",".join(options["tags"])
+    if options["ldflags"]:
+        flags += " -ldflags \"%s\"" % options["ldflags"]
     packages = " ".join(options["packages"])
-    lines = ["export %s=%s" % item for item in options["env"].items()] + [
-        "go build -trimpath%s -o $DEST$PREFIX/bin/ %s" % (flags, packages),
-    ]
+    module = options["dir"]
+    lines = ["export %s=%s" % item for item in options["env"].items()]
+
+    # A workspace would refuse `-mod=mod`; each module's own go.sum is what's fetched.
+    if recipe.read("go.work", default = None) != None:
+        lines.append("export GOWORK=off")
+    if module != ".":
+        lines.append("cd " + module)
+    lines.append("go build -trimpath%s -o $DEST$PREFIX/bin/ %s" % (flags, packages))
     return {
         "script": SETUP + "".join([line + "\n" for line in lines]) + options["install"],
         "deps": ["go"],
-        "sources": modules(recipe.read("go.sum")),
+        "sources": modules(recipe.read("go.sum" if module == "." else module + "/go.sum")),
     }
 
 style(
@@ -55,6 +65,16 @@ style(
             types.list(types.str),
             default = ["."],
             doc = "The packages to build, such as `./cmd/age`, each a program in `bin`.",
+        ),
+        "dir": option(
+            types.str,
+            default = ".",
+            doc = "The module's directory in the source, for a repository with several, such " +
+                  "as `server`. Its go.sum names what's fetched, and the build runs there.",
+        ),
+        "tags": option(
+            types.list(types.str),
+            doc = "Build tags, such as `no_btrfs`.",
         ),
         "ldflags": option(
             types.str,

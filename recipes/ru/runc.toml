@@ -1,0 +1,11 @@
+[[package]]
+id = "runc"
+version = "1.6.0"
+scope = "runtime"
+arch_names = { x86_64 = "amd64", aarch64 = "arm64" }
+sources = [{ url = "https://github.com/opencontainers/runc/releases/download/v{version}/runc.{arch_name}", file = true, into = "runc" }]
+script = '''
+# runc's own static build: from source it needs cgo and libseccomp.
+install -Dm755 runc $DEST$PREFIX/bin/runc
+'''
+smoke = ["bin/runc --version"]

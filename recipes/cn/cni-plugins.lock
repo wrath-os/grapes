@@ -1,0 +1,717 @@
+[cni-plugins]
+style = "go"
+record = "e1dad6acdc1a1ba780a961713099ffbbc034186f097c69a4086812e303de3451"
+from = "6ecbc6c67c3b9ba50d3da6537efc38212c7c9c13f8476bec60b75434e3fc90b2"
+deps = ["go"]
+
+[[cni-plugins.sources]]
+url = "https://github.com/containernetworking/plugins/archive/v1.10.0/plugins-1.10.0.tar.gz"
+hash = "15a36f0a88e90704126d2d523a9704c4cab2439a4a19c9ac23961b31c2a311c6"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/cyphar.com/go-pathrs/@v/v0.2.5.mod"
+hash = "77eba3c67c7d0691cc969be77dca27d3afbc4fce4933bb459cea8da00b8cdd3a"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/cyphar.com/go-pathrs/@v/v0.2.5.zip"
+hash = "2b80f10c4c1ed1c2965873b484ece9298c30b49c59a6498ea4287fab5c2b4bf0"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/!masterminds/semver/v3/@v/v3.4.0.mod"
+hash = "7462a48cd90958d6fc79f674abb7ec89fa477a1cf4f292994ecb72a043c57d03"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/!masterminds/semver/v3/@v/v3.4.0.zip"
+hash = "20cf1a0cf1820860c47cb87a0daa1422824e39ca15f47bb59a52b33bce31a239"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/!microsoft/go-winio/@v/v0.6.4.mod"
+hash = "79dfc7d5fafc2dbca35727f008b6fb8146b109d59c962efa76ebf9b172aaa17c"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/!microsoft/go-winio/@v/v0.6.4.zip"
+hash = "0bb0285b68150970584752c9792137af693579c51ae5ff9c082d031f5b9cfdf1"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/!microsoft/hcsshim/@v/v0.15.0.mod"
+hash = "004792feb5190488089e7511197d88ab0366ed4e124e3c9d06e9f8f46bd986e6"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/!microsoft/hcsshim/@v/v0.15.0.zip"
+hash = "4528b0c6c830d94c1ffecb149f2714e72af1f497b843e5b590006939b38028bd"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/alexflint/go-filemutex/@v/v1.3.0.mod"
+hash = "044c5bd235f58e47f50053c85bd8ceb67318fe75c8f533e3d107929d1aa011bf"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/alexflint/go-filemutex/@v/v1.3.0.zip"
+hash = "ed65d87b6614be009bb000847311cf6a0b89b010f93589d479c7f2f7d3a58a60"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/buger/jsonparser/@v/v1.6.1.mod"
+hash = "587c18b3f32f8b7dcd3fccc82a5f5520ea624c037c85d597b2eb5d958063a1b5"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/buger/jsonparser/@v/v1.6.1.zip"
+hash = "672b5eafb3cfaf6d9df425332e440b8dcb692d3b0f2c3addb550d022730e761d"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/cespare/xxhash/v2/@v/v2.3.0.mod"
+hash = "a090f8eaaf59cc2adf163299ebefe797e1dca3f6add2c8e88a6a3b90ba538b02"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/cespare/xxhash/v2/@v/v2.3.0.zip"
+hash = "145a26cdc7c49db566017b807c4989ee7f7ddeb569423e9cb99f995fac3621d3"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/containerd/cgroups/v3/@v/v3.1.3.mod"
+hash = "d627e2ca22d4e95d20674835e502dbd3847301604d6455d4e3519496a390b396"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/containerd/cgroups/v3/@v/v3.1.3.zip"
+hash = "44f3fecb3be9b7ac3cd7b538dc47e19109607a1b56eb961506eef64c34597cf4"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/containernetworking/cni/@v/v1.3.1.mod"
+hash = "590c1624f811aff8f0a956844a1e8fe5f42603fe3fcba755f8282fad9d1a21ad"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/containernetworking/cni/@v/v1.3.1.zip"
+hash = "cce35dcc9b71144532605a10f28a1f1cd1742afb71b444ff66ff56ccec715f86"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/coreos/go-iptables/@v/v0.8.0.mod"
+hash = "b72bc9bc2ec923366b39a0dd6979db3533c74f6b4d680a4b1d8056a7b169e259"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/coreos/go-iptables/@v/v0.8.0.zip"
+hash = "48d679f4287e901385f1707d83e8e766089feee5ec36d0810b23d3b7ddeec4d1"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/coreos/go-systemd/v22/@v/v22.7.0.mod"
+hash = "502642c96e9d9996d696fcb269ac99aa9f5ab9f3a4d98b21931230af69967140"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/coreos/go-systemd/v22/@v/v22.7.0.zip"
+hash = "25c78b5dae5afa61291a8559328007cc77e60dd6747454af5c83423c26cfdfba"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/cyphar/filepath-securejoin/@v/v0.7.0.mod"
+hash = "6c4b862cf5c5bbf854024d3357bfa909b0eb22a515917bdbaa5c0112d749a8fa"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/cyphar/filepath-securejoin/@v/v0.7.0.zip"
+hash = "601684f1d3cfc8391cbaf7e5973b0485db6a5037426d9cccf47935ca0a4d65dd"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.0.mod"
+hash = "bcb29393251237b79a17b6c19bf29134f43e8f438c3198988fcd461a1cdf05cc"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/gkampitakis/ciinfo/@v/v0.3.2.mod"
+hash = "73116a39667482a07842a367d597bb0c5934e603513e2701c02461d8f76a49ef"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/gkampitakis/ciinfo/@v/v0.3.2.zip"
+hash = "e9a93397c479e685016f840590813e0c574210caa2394a4629ded5ecfae34b8b"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/gkampitakis/go-diff/@v/v1.3.2.mod"
+hash = "a9329fec3e9388189e8d528a652a8f18c1b9dbc15dd738e45ee1cf64a26030a2"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/gkampitakis/go-diff/@v/v1.3.2.zip"
+hash = "474ab6c66e6abc4fa5979b3fb48bc251fdb237e52d9f0a28746cb4c2cd5c0286"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/gkampitakis/go-snaps/@v/v0.5.15.mod"
+hash = "1385af8fe2442c4dd1cad50e1beab2a16e7a670dcfd411eac30a74f520749e59"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/gkampitakis/go-snaps/@v/v0.5.15.zip"
+hash = "0a81e064c46baf14280e9e0a09c7cef68dd3da3be992af9fa286ae06c3128ff0"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/logr/@v/v1.2.2.mod"
+hash = "519b1d6da5eeef675b4a1857d628f05f110a2b8cb3c423b715fea80d0975a518"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/logr/@v/v1.4.4.mod"
+hash = "c496f30d700f02b49a1b50bc2486a27c2f74df3dce75d9db6d2d43975b381727"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/logr/@v/v1.4.4.zip"
+hash = "3ab107c1d280ce798eaa744efd595982fa709d4023f3f38d24189827483c1710"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/stdr/@v/v1.2.2.mod"
+hash = "0812160f77474d8dbf692b7caaee7fd5508448c705d9b54b5a3496ac44468c2c"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/stdr/@v/v1.2.2.zip"
+hash = "9dd6893bf700198485ae699640b49bc1efbc6c73b37cb5792a0476e1fd8f7fef"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/go-task/slim-sprig/v3/@v/v3.0.0.mod"
+hash = "60d8053fb51eef51ba227e2f65038ee559ed68df7430e63d11314237a1180fdc"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/go-task/slim-sprig/v3/@v/v3.0.0.zip"
+hash = "5e534ccb4157d0443f65f06b76bce67eb92b3e34766f3a14dabe86945955dbe7"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/goccy/go-yaml/@v/v1.18.0.mod"
+hash = "8bfcd303c773142077b4e9bf26b891a8bfbf9f31d8fcb75cbcfab6ea731545a7"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/goccy/go-yaml/@v/v1.18.0.zip"
+hash = "51bf59a85a7e3e2b8e83e5f376a3229b01b673a39601c99e3a2c05931cc3e339"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/godbus/dbus/v5/@v/v5.2.4.mod"
+hash = "d008ac84f404c6fbc7a1f378099dd21794843d10d6cdc129cfc403d39656f5a6"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/godbus/dbus/v5/@v/v5.2.4.zip"
+hash = "2a3a2996c274cbb735aa7f634dbcc0b292c0dff154447896d3a95955d078fb83"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.7.0.mod"
+hash = "31c874a1d2a18e62b0550f823ce7a575c8dec7f8fd9d4fa1959bb12d7f7c0f14"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.7.0.zip"
+hash = "64a9ce046f2c320e3783fba0d1f4a15f8a18f0b009b67bf27f7630919db3f539"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/google/nftables/@v/v0.3.0.mod"
+hash = "9d59cb0cee918b740cc095957a45217748053642e123b7c1a5d1512ce924d9cd"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/google/nftables/@v/v0.3.0.zip"
+hash = "70c243170b087a106d2635674d012d12eafa93c3972a1c96f61460693faf418f"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/google/pprof/@v/v0.0.0-20260402051712-545e8a4df936.mod"
+hash = "ed01403c6c20b64135574d74f751d5c16f1bb0bd66d20d75edff138ceb7ccaf5"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/google/pprof/@v/v0.0.0-20260402051712-545e8a4df936.zip"
+hash = "bc00e7890653539cc4f892f36e49259f09a87997c748eb6c6a89dfb0fc2e460e"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/google/uuid/@v/v1.6.0.mod"
+hash = "73da47b6338b00a082fd451aa35a3273d3adc09b8e9bba98dab01091e402af6e"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/google/uuid/@v/v1.6.0.zip"
+hash = "d0f02f377217f42702e259684e06441edbf5140dddcc34ba9bea56038b38a6ed"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/hugelgupf/socketpair/@v/v0.0.0-20190730060125-05d35a94e714.mod"
+hash = "ef7e34afbbe46cd5a8c49c8c9afcfcb7e52b17e7e2dc02548e4b56e64a2d26f8"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/hugelgupf/socketpair/@v/v0.0.0-20190730060125-05d35a94e714.zip"
+hash = "1c7e5e7459e5fb47945a59be95e5d77a9bee9153a05e96f97a7ae0e05fb26e7d"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/insomniacslk/dhcp/@v/v0.0.0-20260719225207-c76316d4aa82.mod"
+hash = "11936967e0e5942cabe27704610ad7fdc262d273edbe1c5940377ae194897d90"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/insomniacslk/dhcp/@v/v0.0.0-20260719225207-c76316d4aa82.zip"
+hash = "56b4c46e2c53ad95d4c8d89707aedbaf2570e81935d1b296040063ca5720f5cb"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/josharian/native/@v/v1.1.0.mod"
+hash = "ddb36d9a8d9ea5fdf537ad11fe24abcec81131ae3eb2cbe1bc541aada0f61ac9"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/josharian/native/@v/v1.1.0.zip"
+hash = "6bf490b63ce1b724d1ab0aceb7655648b25b0ae6dc16f7fb1d89127836e71c42"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/joshdk/go-junit/@v/v1.0.0.mod"
+hash = "2688083f7d144575adda6903cab68424e012b569a0f13ce199e5328bf71f9276"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/joshdk/go-junit/@v/v1.0.0.zip"
+hash = "5da393b153ad68cee6fc3bc3f3ab3448d8f50a672ff095dd85542fed5fd788fc"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/kr/pretty/@v/v0.3.1.mod"
+hash = "84f3e40803b1ebd4a802e55794b9997df0b173c4809e8572ff9042ec558ca1bc"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/kr/pretty/@v/v0.3.1.zip"
+hash = "ecf5a4af24826c3ad758ce06410ca08e2d58e4d95053be3b9dde2e14852c0cdc"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/kr/text/@v/v0.2.0.mod"
+hash = "f63879b204f6ce895cea53594b814f5ac0af08486b33b1ca79c657384efbc726"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/kr/text/@v/v0.2.0.zip"
+hash = "368eb318f91a5b67be905c47032ab5c31a1d49a97848b1011a0d0a2122b30ba4"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/lithammer/dedent/@v/v1.1.0.mod"
+hash = "78fc1ddabafb71de20aaa046e42bcf442017aa4fc35ed52a58f0dd24c682d6f4"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/lithammer/dedent/@v/v1.1.0.zip"
+hash = "4ec56a3fef0d7dd1536046e540827e60419a935dde49d87d21f5856174cadba2"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/maruel/natural/@v/v1.1.1.mod"
+hash = "da971df8265df5c39d599b32e5d5b516dbd4a7a7eb423c9f36f0240caad9f246"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/maruel/natural/@v/v1.1.1.zip"
+hash = "469a33900befe504539dbddd50000a2b63d80eb395cdca85cd0410dd0cb8ccdc"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-shellwords/@v/v1.0.16.mod"
+hash = "29bfff16ff57b7dada64e6a74806d931549acce61cb70c458a389d099c2d0ec2"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-shellwords/@v/v1.0.16.zip"
+hash = "3b1e71fe26f4a393b9b7f893e9eb4cf749b2b8f6a81369b90b7ce3361397c1e5"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/mdlayher/netlink/@v/v1.11.2.mod"
+hash = "03043d103416a189dedb5a884419baa70de9af754238056f1d8fab7e58da7064"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/mdlayher/netlink/@v/v1.11.2.zip"
+hash = "2fbb8a5962c22dfdeaecd18bc2a1215e863bfcfa2ba1a28a3703ce0ae014ba4a"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/mdlayher/packet/@v/v1.1.2.mod"
+hash = "0d837fbda56039e3876abd8200923861ac58991bd0d2e7506c0794853185a443"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/mdlayher/packet/@v/v1.1.2.zip"
+hash = "93d2e921299173288122222860c9a42710245337b69ea6c4eadd6513e2c09c6e"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/mdlayher/socket/@v/v0.6.1.mod"
+hash = "ad108e75269c9b979acc8159d6e53bc708d567242007d905e4480878f3cf9fb5"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/mdlayher/socket/@v/v0.6.1.zip"
+hash = "960eeaea1dd1e1a970f55802135cd9b6a6730de5696162d7b26a28db2bba05cc"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/mfridman/tparse/@v/v0.18.0.mod"
+hash = "d2b732bdc4fcdc50649ff77d1647d75c63fa3b6e924e20ee6892db8c21a09d58"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/mfridman/tparse/@v/v0.18.0.zip"
+hash = "3d23c9b22680fdb27322490f07b2cabba577e056a483fbe54fe338898cab453b"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/networkplumbing/go-nft/@v/v0.4.0.mod"
+hash = "192a4cedf486d7dabf021c561080540d2217236ca8277c90b535b82a2cc8594a"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/networkplumbing/go-nft/@v/v0.4.0.zip"
+hash = "c59d9713cd66c5d24c799036fc624da1b63e41a3168f115f2f6311c1bba0c9b3"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/onsi/ginkgo/v2/@v/v2.34.0.mod"
+hash = "b4dfa28221978abd453802855249e8a72b63a3f198d192196916f5c5669fe9ee"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/onsi/ginkgo/v2/@v/v2.34.0.zip"
+hash = "3f8c700f2f558248227922514012205bc07d155f9f9b7908d7413f6c567a2af0"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/onsi/gomega/@v/v1.44.0.mod"
+hash = "125fce8da0766ef36b4b25db7249a5eba453afa9f3ca703d19df9031acb7e89b"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/onsi/gomega/@v/v1.44.0.zip"
+hash = "c300c8eab2a720392fa54399d4c484fcee12ab40ac3039cca8f9b85852650f16"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/selinux/@v/v1.15.1.mod"
+hash = "9919bc7d28021dd62ad36807c20388f20df4e9747fc46321501e2fb94c83c348"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/selinux/@v/v1.15.1.zip"
+hash = "250e54ef28635521fc3f9682a4f958c6b1e8323318ae3c9c888ce775d43756bd"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/pierrec/lz4/v4/@v/v4.1.21.mod"
+hash = "2c89e56a6db7a7760fa45f2494631d9202e10d9c5c4cb8e7377c37212d7cb975"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/pierrec/lz4/v4/@v/v4.1.21.zip"
+hash = "bd2e8ef13800ca42205b0d4085a927a6d012b82cfa831769be4830036e953bec"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/pkg/errors/@v/v0.9.1.mod"
+hash = "df28c6a823f181d76179697177c0c5943c6ffb38f3c10b2dc53be360ee7d4589"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/pkg/errors/@v/v0.9.1.zip"
+hash = "d4c36b8bcd0616290a3913215e0f53b931bd6e00670596f2960df1b44af2bd07"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/pmezard/go-difflib/@v/v1.0.0.mod"
+hash = "74b2e766eb215377864d587badf57e95521f692d2a7860b3c7759093f9c9bec2"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/rogpeppe/go-internal/@v/v1.14.1.mod"
+hash = "5146850223a460d7bfb5e3e4caf323337f745903e829c96083bd2c9a722caf8d"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/rogpeppe/go-internal/@v/v1.14.1.zip"
+hash = "ab3d18283cef2f46ddfd489b6b14b970eb7dbbb642786f025ee1ac5291dc4e70"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/safchain/ethtool/@v/v0.7.0.mod"
+hash = "225c31b37a97fa6d114b2fdfed93779648bc0bda453871b00a621c7647a73474"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/safchain/ethtool/@v/v0.7.0.zip"
+hash = "7a285eefd304a1b429db0c40e3a33308811e2e0a640b747703537ab94b34b0da"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/sirupsen/logrus/@v/v1.10.2.mod"
+hash = "0ae1e8f2e690807fd54e3c2e3cb8326815baa54dbb2b0bf7798c73f3ec061c48"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/sirupsen/logrus/@v/v1.10.2.zip"
+hash = "73a40737da86682dd536ec2c87dff0f589eeeed81873362b08ed009818747b52"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/objx/@v/v0.1.0.mod"
+hash = "1350354d52d2287a62336ecc0d56232d4c47699af9bba49c67c2b48254da98f1"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.12.1.mod"
+hash = "a6aa921ea6dedc1cbb384d3c1b79c58b6e5d6ce26d13b786ec60a99809ae1daa"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.12.1.zip"
+hash = "6874ed1c4b0b7e9feb27989b16c179b36590020633436ae260cefc5f5565589f"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.4.0.mod"
+hash = "6b0c7b71030d4fc55d4e6e6e24c0bfc025621341f76141e3aec0044c4ce89950"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.7.0.mod"
+hash = "fff8168d98e6a07156c454a1b6e925509f3177e96c155516d7f96b4079cca3bf"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/tidwall/gjson/@v/v1.18.0.mod"
+hash = "d94eecd8050cffc957b99bed8a308efeaa669ac13854290d081a2ded5478af93"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/tidwall/gjson/@v/v1.18.0.zip"
+hash = "ab8092b3e42f83f003466757c63ec819a45d1e83caa63c6c131cebbe760f1df2"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/tidwall/match/@v/v1.1.1.mod"
+hash = "02364e515327d9988d1f6bd37af9c584f8b98d3b4f43f9e1f18e26d76aec0f44"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/tidwall/match/@v/v1.1.1.zip"
+hash = "2ba41f7f27330d49e0e432cbf96bf90720a33e4a97be58fe53f63a7e66f04d37"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/tidwall/pretty/@v/v1.2.1.mod"
+hash = "6e5c5fa493d8f18e8974b38ed63e8c71863cce59e659d98d0ef8417bf81e3ecf"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/tidwall/pretty/@v/v1.2.1.zip"
+hash = "9327579bf9e610de753eeb7c35c8cf1e3f56e6e5623cbf65e47bc8076023d1ab"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/tidwall/sjson/@v/v1.2.5.mod"
+hash = "38b09323ab8ef8f803b3d86bae2c94765d3815a2d5b751fd4f07039f4551cc6f"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/tidwall/sjson/@v/v1.2.5.zip"
+hash = "fc40fda87c7de55362f6386e069d674772f25c9d76411ee823acb9ac78b20565"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/u-root/uio/@v/v0.0.0-20240224005618-d2acac8f3701.mod"
+hash = "397f39997810b09538441accd2343d71bad78943c4f224939740580a2f45a6c3"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/u-root/uio/@v/v0.0.0-20240224005618-d2acac8f3701.zip"
+hash = "f6e8f912e968744999d508c3df54f0308aaf337052a8d0bd3edd72583adfd9cd"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/vishvananda/netlink/@v/v1.3.1.mod"
+hash = "7465f5b2b9852d84281d6ad9cf7c31933d109127fdca6dd4c6b2d4261fc9f007"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/vishvananda/netlink/@v/v1.3.1.zip"
+hash = "213c83dcc66cbeca2b83eca59d08649fa5ea96f463a8c014e8d6b6d5e601887e"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/vishvananda/netns/@v/v0.0.5.mod"
+hash = "de8a0c0518c7841b4f04762ee7367c4ff1953381082e066793fa1c93e93883c2"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/vishvananda/netns/@v/v0.0.5.zip"
+hash = "07804b88c922c2a6780efe392ffef9d126eac584384eb3eb17bcadd34cfa9422"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/github.com/yuin/goldmark/@v/v1.3.5.mod"
+hash = "dab1d663b860ebe545fcdcec24e5f933d517bd2019af68d7a6b5a8764aa61b0f"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/auto/sdk/@v/v1.2.1.mod"
+hash = "6c4d2df014d59fd6555897fd4e5bbc0316e8df4c737fbfdde5cd119fdefeeea9"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/auto/sdk/@v/v1.2.1.zip"
+hash = "a08a16fc0a7041cdb875f47a260a56000632212c85f65a302a043c76380c8335"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/@v/v1.47.0.mod"
+hash = "11a2e49dee71689b665e29148de1ad870d35a9c5e39c490f61ff98e9988ed616"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/@v/v1.47.0.zip"
+hash = "275ce19c11b3f26830a4b3d884e6a59f3e4ef51e519ef3fc3bcbcc5e71f9b37d"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/log/@v/v1.47.0.mod"
+hash = "5b5184d8361c106394eff6abc967f4933721f040867a2a07c406788ca391d724"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/log/@v/v1.47.0.zip"
+hash = "6f99ff1e779241c778d62872f651ea7bafce80246b5cfac321aa133f196ad811"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/metric/@v/v1.47.0.mod"
+hash = "95052b27898fbc50440e3fdf2a60a822063b396ddf65f6c12af4e8c3979d7280"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/metric/@v/v1.47.0.zip"
+hash = "cfa35ad1f540114d39a381cf8773ba7d2aab47f0fa42040d409e86dee9ab27f6"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/@v/v1.47.0.mod"
+hash = "bb66e8bdb0dbddb4a97c8a46224c2c8a9e74db74b2a2a4731b47aeb672494ab6"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/@v/v1.47.0.zip"
+hash = "c01b323e4173c1700ee0352533bdc26816d1e4fa33fb15a0c24b35f9978c4918"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/metric/@v/v1.47.0.mod"
+hash = "94e81cb346847b1acad47dcecb54795c736d69e69f09346574ab4e7154c98ce6"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/metric/@v/v1.47.0.zip"
+hash = "0d63b5fa4f373296a54137ed76e74dfc0b267bb5e579f313d1e76eb1bd919c37"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/trace/@v/v1.47.0.mod"
+hash = "ca9d8fff9fcde94b0a83aed11ddc87632ab4fcc75d2d5faca0178c286933d6cd"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/trace/@v/v1.47.0.zip"
+hash = "dfffa6cb848954b5d3413007b6553ad3e508a9fc992a81ab4bd9026c236229be"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/go.uber.org/goleak/@v/v1.3.0.mod"
+hash = "3f15dc6354aae8fe42d3cbd130230731d5c6aae6aa651ca6a73f4c646cda8fec"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/go.uber.org/goleak/@v/v1.3.0.zip"
+hash = "70edef0ce7d830d992f024e527fd3452069b884f94a27787a718bd68dd620702"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v3/@v/v3.0.5.mod"
+hash = "4bf9de8891d4d71507d92568022f8241fb828d8d0a6c9204c130bf030f3e3b2f"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v3/@v/v3.0.5.zip"
+hash = "f2d70caa35f66283aec58b889af8c5f07c374c5934be27a738c1215263e19205"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.0.0-20190308221718-c2843e01d9a2.mod"
+hash = "33ed070a5a66e0960685ac5386440e1b59899e74d8a38a1180685e72a2195ded"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.0.0-20191011191535-87dc89f01550.mod"
+hash = "3ab9f01f4610fe7b39bd85d68e8d97825351e7e282c39cda41457c2a276f3be3"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.4.2.mod"
+hash = "b288f088fd851885a6d348339e2f588e58a94e6c76e5e634ae1d67c2749eb413"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.41.0.mod"
+hash = "fc5b64ef51fd92f4b8763ebbd6fa95a70069d299c7de0f7c66661ef24283eb0c"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.41.0.zip"
+hash = "201e678d0a35b18b246abe58d80017b75d60be21cbaf4cbb9e963b48872565a9"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20190404232315-eb5bcb51f2a3.mod"
+hash = "f7046769daac02beb57cbcc481280df59fb403c96fe8262282aba858c7f7fa4d"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20190620200207-3b0461eec859.mod"
+hash = "e6efdaf78a29503f080cf6d2615e289cfb1d9e3ab7d570f53668eca2b4ab41da"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20210405180319-a5a99cb37ef4.mod"
+hash = "f6b0f9968f5a7d986fcb57ebe2a14095118bbd1cbf6785d003f7afd711dcb1bd"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.59.0.mod"
+hash = "f7034587fa012c43de66d8c276ddab161032931abf116a629daa8d66f1c80023"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.59.0.zip"
+hash = "1dc3bf31fcebe80d393288ac8fe5cac7f0e82e9b3a2630021dcdf5ffbfa3f601"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.0.0-20190423024810-112230192c58.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.0.0-20210220032951-036812b2e83c.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.24.0.mod"
+hash = "febf4fed5dc12c0de24528f7065bf071cc74a2424070194aaf24617b91066cda"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.24.0.zip"
+hash = "ca3fcf3ea8259e75891f7947e1a816a5b89402c542d45d8bbbd9e061b0c58019"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20190215142949-d0b11bdaac8a.mod"
+hash = "8969115e4a39108848324e79a1bd8a8445230e6e3aaccbe9f8057fb50fffc8c1"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20190412213103-97732733099d.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20201119102817-f84b799fce68.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20210330210617-4fbd30eecc44.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20210510120138-977fb7262007.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.10.0.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.16.0.mod"
+hash = "d227b325f621f4ebe28d39ba773ea99b870f393b7c09c34592c365b16dd560de"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.2.0.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.49.0.mod"
+hash = "9522f4c9806d1c26586ea80fa56292929bd295865e71981927f52996c6b1c831"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.49.0.zip"
+hash = "e73a06591ca0d7016ce3ccb45c36a8ed7128468aecc1a357f94d815c760c6b31"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.0.0-20201126162022-7de9c90e9dd1.mod"
+hash = "4cbab14f7706771b271d995a1b3cc131fe5a246aadc7ee6d1ba6f0bd894781fa"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.3.0.mod"
+hash = "36879d586fd8001e84da8787190a11e4f78749e2a81dfe8b9b6931899fff31cf"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.3.3.mod"
+hash = "fbb7a88ed140515e790eca7a10ffd319c9786b11c6a6c7e59f80f7fb37bb4542"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.42.0.mod"
+hash = "4756c4b8eeeae2a20cb43c198c10701d20c53493bd90b91c6632153c9cbac240"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.42.0.zip"
+hash = "a7b64e003056b6470303f408202098d8f3714a115f23091b8cac85edeb265476"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20180917221912-90fa682c2a6e.mod"
+hash = "a0e02f0678fe62dc3c4b4bc77fa912c9b70de10fa9f7cf2f7aad0337392b52af"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20191119224855-298f0cb1881e.mod"
+hash = "88d479265f886f5e598d76c003d0f257b42dbf1b895d820a12b5ab0b3501aca1"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.1.4.mod"
+hash = "03697605374ee3b0fa9b502ea456d9c6ae1835dac22e35baa2a99c4058a0fe31"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.50.0.mod"
+hash = "3af7ad5226f7a05b4b340e29692c9262fdd4852337ce94ca4a9c8e5de32f1cb1"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.50.0.zip"
+hash = "74da5c066c6e4e1a44eff7938cb180341a39c5136852c41660c070fd5b850a03"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/xerrors/@v/v0.0.0-20190717185122-a985d3407aa7.mod"
+hash = "aa5e3ec9bb7b9f681609efac019d9de1a7ba7719248ff1eaa27e78882db3d7f5"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/xerrors/@v/v0.0.0-20191011141410-1b5146add898.mod"
+hash = "aa5e3ec9bb7b9f681609efac019d9de1a7ba7719248ff1eaa27e78882db3d7f5"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/golang.org/x/xerrors/@v/v0.0.0-20200804184101-5ec99f83aff1.mod"
+hash = "aa5e3ec9bb7b9f681609efac019d9de1a7ba7719248ff1eaa27e78882db3d7f5"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.mod"
+hash = "a75c105a852fbd8da8d8cfac09c2eab9a206cfd27ed37c973737e23f632ca96e"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip"
+hash = "68f8a3174aff42950fd9bd02c11b45c6986eb8060508d124d1c3dd6bf86b9be6"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/gopkg.in/check.v1/@v/v0.0.0-20161208181325-20d25e280405.mod"
+hash = "5c306e0d633cd66a11b40e2e5fbbc6da42110db7d72ea3c1524ceb45ee40c33f"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v2/@v/v2.2.2.mod"
+hash = "88d979d2f093d2397f756bc86efa2ca03f73a60d668ceb391b3510029f3f7cfc"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v3/@v/v3.0.0-20200313102051-9f266ea9e77c.mod"
+hash = "21579860a20306fcf43b1bd234d1fba319499c77611b71c05f9bf3ba90dab939"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/knftables/@v/v0.0.22.mod"
+hash = "7bf8111a8d0012746c80662226cd42b9ce7b2f1c906f86df818d9cc2f2df459f"
+
+[[cni-plugins.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/knftables/@v/v0.0.22.zip"
+hash = "74d4ea3afa4acf0da57d8eef76f462291c6353be93ed5ecb422b0c744500c3a9"

@@ -1,0 +1,11 @@
+[[package]]
+id = "containerd"
+version = "2.4.2"
+scope = "runtime"
+sources = [{ url = "https://github.com/containerd/containerd/archive/v{version}/containerd-{version}.tar.gz" }]
+smoke = ["bin/containerd --version", "bin/ctr --version"]
+
+[package.go]
+packages = ["./cmd/containerd", "./cmd/containerd-shim-runc-v2", "./cmd/ctr"]
+tags = ["no_btrfs"]
+ldflags = "-X github.com/containerd/containerd/v2/version.Version=v2.4.2"
