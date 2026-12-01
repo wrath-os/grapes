@@ -4,7 +4,10 @@ version = "0.9.14"
 scope = "runtime"
 sources = [{ url = "https://github.com/wolfcw/libfaketime/archive/v{version}/libfaketime-{version}.tar.gz" }]
 script = '''
-make -j$NPROC PREFIX=$PREFIX
-make install PREFIX=$PREFIX DESTDIR=$DEST
+# Only the clock calls are faked: thread waits, sleeps, timers and file times are left as they
+# are, since faking those hangs programs that use jemalloc, such as rustc.
+flags="-std=gnu99 -fPIC -DPREFIX='\"$PREFIX\"' -DLIBDIRNAME='\"/lib/faketime\"'"
+make -j$NPROC -C src PREFIX=$PREFIX CFLAGS="$flags" libfaketime.so.1 faketime
+make install PREFIX=$PREFIX DESTDIR=$DEST CFLAGS="$flags"
 '''
 smoke = ["sh: test \"$($OUT/bin/faketime '2000-01-01 12:00:00' date +%Y)\" = 2000"]

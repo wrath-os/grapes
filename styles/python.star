@@ -140,6 +140,11 @@ def build(recipe: Recipe, options: dict[str, typing.Any]) -> dict[str, typing.An
     ]
     if project_built:
         lines.append(install + " --no-deps .")
+    lines += [
+        "# uv's note of when it unpacked each package, which no program reads.",
+        "find %s -name uv_cache.json -delete" % site,
+        "sed -i /uv_cache.json/d %s/*.dist-info/RECORD" % site,
+    ]
     lines.append("mkdir -p $DEST$PREFIX/bin")
     for name, entry in sorted(project.get("scripts", {}).items()):
         module, function = entry.split(":")

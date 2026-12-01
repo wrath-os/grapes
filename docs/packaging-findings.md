@@ -791,6 +791,25 @@ style (Starlark), the builder (Rust), or the recipe.
 - **Belongs in:** the npm style.
 - **Status:** fixed.
 
+### uv records when it unpacked each package
+- **Seen in:** yt-dlp, which didn't reproduce: uv writes `uv_cache.json` into every
+  `.dist-info`, with the time it installed the package, and lists it in `RECORD`. The time is
+  the real one even with the clock shifted, so it differs between any two builds.
+- **What we did:** the python style deletes those files and their `RECORD` lines; nothing at
+  run time reads them.
+- **What would prevent it:** done in the style; `wrath dev repro` found it.
+- **Belongs in:** the python style.
+- **Status:** fixed.
+
+### libfaketime hangs Rust builds
+- **Seen in:** fd and ripgrep under `wrath dev repro`: rustc deadlocks as soon as libfaketime is
+  preloaded, even built to fake only the clock calls and told to skip rustc and cargo.
+- **What we did:** repro runs builds that use `rust-bin` with the real clock. Go doesn't read the
+  clock through the C library, so its builds aren't shifted either.
+- **What would prevent it:** a second build in a VM whose clock really is a year ahead.
+- **Belongs in:** repro.
+- **Status:** worked around.
+
 ## Working on recipes
 
 - Don't edit a set while a build is running from it. Styles load once per process, so a build
