@@ -1,0 +1,11 @@
+[[package]]
+id = "bash-language-server"
+version = "5.8.1"
+scope = "runtime"
+sources = [{ url = "https://github.com/bash-lsp/bash-language-server/archive/server-{version}/bash-language-server-{version}.tar.gz" }]
+smoke = ["bin/bash-language-server --version"]
+
+[package.npm]
+package = "server"
+# `compile` builds the editor extension too, which has packages of its own.
+build = "pnpm exec tsc -b server && cp server/src/get-options.sh server/out/"

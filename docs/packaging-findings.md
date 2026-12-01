@@ -774,6 +774,18 @@ style (Starlark), the builder (Rust), or the recipe.
 - **Belongs in:** the npm style.
 - **Status:** fixed.
 
+### A project's install hooks install another project
+- **Seen in:** bash-language-server 5.8.1, whose root `postinstall` runs
+  `pnpm --dir=vscode-client install` for the editor extension, which has a lock of its own; its
+  `compile` builds that extension too.
+- **What we did:** the npm style drops a pnpm project's own `preinstall`, `install` and
+  `postinstall`, which are for its developers; dependencies' scripts still run. The recipe
+  builds only the server, and `package = "server"` installs that member with `pnpm deploy`.
+- **What would prevent it:** done in the style for hooks; a workspace's program still has to be
+  named in the recipe.
+- **Belongs in:** the npm style.
+- **Status:** fixed.
+
 ## Working on recipes
 
 - Don't edit a set while a build is running from it. Styles load once per process, so a build

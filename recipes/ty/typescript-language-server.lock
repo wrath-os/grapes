@@ -1,7 +1,7 @@
 [typescript-language-server]
 style = "npm"
 record = "ef160c7d57441f94915d607017510c6a982ca1cad634898d94ca9ac2d7ef30ea"
-from = "2edcaaef1020baa7ec4f26286dd42cca640aa6283b1a7f91165e0644ffab2c95"
+from = "47b84de69133601c1293987cd42680b97f7f937025d4668bcd2a3ca79c293e6f"
 deps = ["node", "pnpm"]
 
 [[typescript-language-server.sources]]

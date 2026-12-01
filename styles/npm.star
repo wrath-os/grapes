@@ -134,15 +134,26 @@ def from_pnpm(recipe: Recipe, options: dict[str, typing.Any], manifest: dict[str
             "file": True,
         })
 
-    lines = [
-        SETUP + SERVE,
+    lines = [SETUP + SERVE]
+    scripts = manifest.get("scripts", {})
+    hooks = [name for name in ["preinstall", "install", "postinstall"] if name in scripts]
+    if hooks:
+        lines.append("# The project's own install hooks are for its developers.")
+        lines.append("npm pkg delete " + " ".join(["scripts." + name for name in hooks]))
+    lines += [
         "pnpm install --frozen-lockfile",
         options["build"] or publishing(manifest, "pnpm"),
     ]
-    if not options["keep_dev"]:
+    member = options["package"]
+    if member != ".":
+        lines.append("# The program on its own, with what it needs to run.")
+        lines.append("pnpm --filter ./%s deploy --prod /build/deployed" % member)
+    elif not options["keep_dev"]:
         lines.append("# What only the build needed.")
         lines.append("pnpm prune --prod")
     lines += ["kill $server", "rm -rf " + SERVED]
+    if member != ".":
+        lines.append("cd /build/deployed")
     return lines, sources
 
 def copied(manifest: dict[str, typing.Any], app: str) -> str:
@@ -157,13 +168,18 @@ def copied(manifest: dict[str, typing.Any], app: str) -> str:
 def build(recipe: Recipe, options: dict[str, typing.Any]) -> dict[str, typing.Any]:
     manifest = decode.json(recipe.read("package.json"))
     cpu = arch_names.get(recipe.arch, recipe.arch)
+    member = options["package"]
     pnpm_lock = recipe.read("pnpm-lock.yaml", default = None)
     if pnpm_lock == None:
+        if member != ".":
+            fail("`package` names a member of a pnpm workspace, and this project locks with npm")
         lines, sources = from_npm(recipe, options, manifest, cpu)
         deps = ["node"]
     else:
         lines, sources = from_pnpm(recipe, options, manifest, cpu, pnpm_lock)
         deps = ["node", "pnpm"]
+        if member != ".":
+            manifest = decode.json(recipe.read(member + "/package.json"))
     app = "$DEST$PREFIX/lib/" + recipe.id
     lines.append("mkdir -p %s $DEST$PREFIX/bin" % app)
     lines.append(copied(manifest, app))
@@ -188,10 +204,17 @@ style(
             doc = "Shell lines that build the program once its packages are in place; by " +
                   "default, its `build` and then the scripts npm runs before publishing.",
         ),
+        "package": option(
+            types.str,
+            default = ".",
+            doc = "The member of a pnpm workspace that is the program, such as `server`; the " +
+                  "whole workspace is built, and that member installed with what it needs.",
+        ),
         "keep_dev": option(
             types.bool,
             default = False,
-            doc = "Keep the packages only the build needs, which are removed after it otherwise.",
+            doc = "Keep the packages only the build needs, which are removed after it " +
+                  "otherwise; a workspace member is always installed without them.",
         ),
         "install": option(
             types.str,

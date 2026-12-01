@@ -1,7 +1,7 @@
 [dockerfile-language-server]
 style = "npm"
 record = "0dcbcea451a59ef39bbd6121621750e9a66aad99ab4a13d0f77a45c719a57fd1"
-from = "b9a64c4bbe687845d19c3a4015abaea0d6ebf9226f9ea2881711092f2c766e2a"
+from = "5dca36374fe820851090a2c07dcd5cba82cc2501cfbdde23249b7201a30b750b"
 deps = ["node"]
 
 [[dockerfile-language-server.sources]]
