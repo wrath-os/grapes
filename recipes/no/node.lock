@@ -1,0 +1,9 @@
+[node]
+style = "prebuilt"
+record = "03619d9c049b5a049dfcc06436c2e867711232dc14c08bfcd82598fb6d072e97"
+from = "cd29f3cbfb18dd96a707c6770129b035795b99bb62a9f397d227d7769b4b9e4b"
+deps = ["patchelf"]
+
+[[node.sources]]
+url = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-x64.tar.xz"
+hash = "9d71dc178e15eb59247e7acfc863b1ad501d0c8feffbec81ff775d43cfb0e8f1"

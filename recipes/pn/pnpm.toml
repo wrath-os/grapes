@@ -1,0 +1,20 @@
+# pnpm is a native program since 12, published as its own npm package beside the main one, whose
+# `dist` holds what the program loads (node-gyp). The program takes the placeholder's place.
+[[package]]
+id = "pnpm"
+version = "12.25.1"
+scope = "runtime"
+arch_names = { x86_64 = "x64", aarch64 = "arm64" }
+sources = [
+  { url = "https://registry.npmjs.org/pnpm/-/pnpm-{version}.tgz" },
+  { url = "https://registry.npmjs.org/@pnpm/exe.linux-{arch_name}/-/exe.linux-{arch_name}-{version}.tgz", into = "exe" },
+]
+smoke = ["bin/pnpm --version"]
+
+[package.prebuilt]
+programs = { pnpm = "pnpm" }
+remove = ["pnpm", "pn", "pnpx", "pnx", "install.js", "native-binary.mjs", "bin"]
+install = '''
+mv $app/exe/pnpm $app/pnpm
+rm -rf $app/exe
+'''

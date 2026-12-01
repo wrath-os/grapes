@@ -1,0 +1,13 @@
+[pnpm]
+style = "prebuilt"
+record = "fc716b103718ba531ddec411d91459b4c297b822c1291dd695c3a1b8bbfeb94d"
+from = "733bdc1a7bb2ead162dc282f1eae28ea7baa237dea27600cf545735b5241bf38"
+deps = ["patchelf"]
+
+[[pnpm.sources]]
+url = "https://registry.npmjs.org/@pnpm/exe.linux-x64/-/exe.linux-x64-12.25.1.tgz"
+hash = "d87a4f26827e8fb8e7f3f32ce67817980b0881ae716ccc94820e65ed7c46669b"
+
+[[pnpm.sources]]
+url = "https://registry.npmjs.org/pnpm/-/pnpm-12.25.1.tgz"
+hash = "afbe1c8fc39c80df66d6ae92fb7454ef4849b51396dbdc0d21fd9c09680d6369"

@@ -1,0 +1,14 @@
+# Node from nodejs.org's own build. Lines before 26 need building from source: patchelf breaks
+# their large-page segment.
+[[package]]
+id = "node"
+version = "26.14.0"
+scope = "runtime"
+arch_names = { x86_64 = "x64", aarch64 = "arm64" }
+sources = [{ url = "https://nodejs.org/dist/v{version}/node-v{version}-linux-{arch_name}.tar.xz" }]
+smoke = ["bin/node --version", "bin/npm --version"]
+
+[package.prebuilt]
+dir = "node"
+programs = { node = "bin/node", npm = "bin/npm", npx = "bin/npx" }
+remove = ["bin/corepack", "lib/node_modules/corepack"]
