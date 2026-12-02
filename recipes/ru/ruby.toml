@@ -11,3 +11,6 @@ smoke = [
 
 [package.autotools]
 args = ["--enable-shared", "--disable-install-doc"]
+# The logs of building the bundled gems' extensions name the compiler's temporary files, which
+# differ each build, and nothing reads them.
+install = 'find $DEST$PREFIX/lib/ruby/gems -name mkmf.log -delete'
