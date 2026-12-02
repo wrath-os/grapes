@@ -1,0 +1,12 @@
+# Flux, GitOps for Kubernetes: its command line, as the project builds it. Its own build fetches
+# the controllers' manifests it embeds while it runs, which a build here can't.
+[[package]]
+id = "flux"
+version = "2.10.1"
+scope = "runtime"
+arch_names = { x86_64 = "amd64", aarch64 = "arm64" }
+sources = [{ url = "https://github.com/fluxcd/flux2/releases/download/v{version}/flux_{version}_{os}_{arch_name}.tar.gz" }]
+script = '''
+install -Dm755 flux $DEST$PREFIX/bin/flux
+'''
+smoke = ["bin/flux --version"]

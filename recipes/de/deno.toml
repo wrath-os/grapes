@@ -1,0 +1,12 @@
+# Deno as its project builds it, one program that needs only glibc and gcc's runtime library.
+[[package]]
+id = "deno"
+version = "2.9.8"
+scope = "runtime"
+# Only its runtime library, libgcc_s: the compilers are the toolchain's already.
+deps = [{ id = "gcc", view = false }]
+sources = [{ url = "https://github.com/denoland/deno/releases/download/v{version}/deno-{arch}-unknown-{os}-gnu.zip" }]
+smoke = ["bin/deno --version", "sh: echo 'console.log(1 + 1)' | $OUT/bin/deno run - | grep -qx 2"]
+
+[package.prebuilt]
+programs = { deno = "deno" }

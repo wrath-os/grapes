@@ -1,0 +1,9 @@
+[fastfetch]
+style = "cmake"
+record = "089dcc7f5baeeeda3ffc4163e29b571961c8dfc5a6c5a08364686a2c2c0ba71b"
+from = "87eb5cdd592a13f950d8f35c5caf235b9b335e9baa0a8a886ac74c652d82e7be"
+deps = ["cmake", "ninja", "pkgconf"]
+
+[[fastfetch.sources]]
+url = "https://github.com/fastfetch-cli/fastfetch/archive/2.72.0/fastfetch-2.72.0.tar.gz"
+hash = "7d5964e7e91a2bc04725cf8fb7f4b0481d528e797dbf2ef60a095cc1b82123e7"

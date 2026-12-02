@@ -1,0 +1,9 @@
+# Kubernetes clusters in containers, for testing.
+[[package]]
+id = "kind"
+version = "0.33.0"
+scope = "runtime"
+sources = [{ url = "https://github.com/kubernetes-sigs/kind/archive/v{version}/kind-{version}.tar.gz" }]
+smoke = ["bin/kind version"]
+
+[package.go]

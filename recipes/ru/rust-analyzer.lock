@@ -1,0 +1,9 @@
+[rust-analyzer]
+style = "cargo"
+record = "b7ccd9a31346b27a3a5d51d760b208947a3cb130539812f31698e5836549e815"
+from = "49dd9d886f2ddc20176b5f38bbcd5fb9eac122dfe53e118efd25cde479aa47aa"
+deps = ["rust-bin"]
+
+[[rust-analyzer.sources]]
+url = "https://github.com/rust-lang/rust-analyzer/archive/2026-11-30/rust-analyzer-2026-11-30.tar.gz"
+hash = "886d2e215d9ea3e72e1d3f4ebf312dc979bbea62ab1c5e19b701194e2a504842"

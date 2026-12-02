@@ -1,0 +1,13 @@
+[[package]]
+id = "ruby"
+version = "4.0.10"
+scope = "runtime"
+deps = ["openssl", "libyaml", "libffi", "zlib", "readline", "gdbm", "pkgconf"]
+sources = [{ url = "https://cache.ruby-lang.org/pub/ruby/4.0/ruby-{version}.tar.xz" }]
+smoke = [
+  "bin/ruby -e 'require \"openssl\"; require \"psych\"; require \"fiddle\"; require \"zlib\"; require \"readline\"; puts RUBY_VERSION'",
+  "bin/gem --version",
+]
+
+[package.autotools]
+args = ["--enable-shared", "--disable-install-doc"]

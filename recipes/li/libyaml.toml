@@ -1,0 +1,8 @@
+[[package]]
+id = "libyaml"
+version = "0.2.7"
+scope = "runtime"
+sources = [{ url = "https://github.com/yaml/libyaml/releases/download/{version}/yaml-{version}.tar.gz" }]
+
+[package.autotools]
+args = ["--disable-static"]

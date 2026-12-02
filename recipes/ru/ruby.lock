@@ -1,0 +1,9 @@
+[ruby]
+style = "autotools"
+record = "6508b501c87df8d18c5e08e0ba4fdece103c70c081306e7b84be37651c5f803f"
+from = "08b598fc43e9c929b0350ca8e0f60fa0e4919f79418b2e7a3f8c3a35a6c97b99"
+deps = []
+
+[[ruby.sources]]
+url = "https://cache.ruby-lang.org/pub/ruby/4.0/ruby-4.0.10.tar.xz"
+hash = "1537f7a6003c436546ecab6b48b6e7725a9af2328f45a8af7f42f41c5df90ab8"

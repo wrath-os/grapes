@@ -1,0 +1,5 @@
+[flux]
+
+[[flux.sources]]
+url = "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_linux_amd64.tar.gz"
+hash = "967365ff84aabc97871827ff33713ef0c09f62dd83c18759e3a5e39adcea9285"

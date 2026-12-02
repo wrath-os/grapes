@@ -1,0 +1,35 @@
+# Neovim, with the libraries and tree-sitter parsers it bundles, each fetched where its own build
+# of them looks, so nothing is downloaded while it builds.
+[[package]]
+id = "neovim"
+version = "0.12.7"
+scope = "runtime"
+deps = ["cmake", "ninja", "gettext", "pkgconf"]
+sources = [
+  { url = "https://github.com/neovim/neovim/archive/v{version}/neovim-{version}.tar.gz" },
+  { url = "https://github.com/libuv/libuv/archive/v1.52.1.tar.gz", into = ".deps/build/src/libuv" },
+  { url = "https://github.com/luajit/luajit/archive/fbb36bb6bfa88716a47c58bcf9ce9f2ef752abac.tar.gz", into = ".deps/build/src/luajit" },
+  { url = "https://github.com/neovim/unibilium/archive/v2.1.2.tar.gz", into = ".deps/build/src/unibilium" },
+  { url = "https://github.com/luvit/luv/archive/1.52.1-0.tar.gz", into = ".deps/build/src/luv" },
+  { url = "https://github.com/neovim/deps/raw/d495ee6f79e7962a53ad79670cb92488abe0b9b4/opt/lpeg-1.1.0.tar.gz", into = ".deps/build/src/lpeg" },
+  { url = "https://github.com/lunarmodules/lua-compat-5.3/archive/v0.13.tar.gz", into = ".deps/build/src/lua_compat53" },
+  { url = "https://github.com/juliastrings/utf8proc/archive/v2.11.3.tar.gz", into = ".deps/build/src/utf8proc" },
+  { url = "https://github.com/tree-sitter/tree-sitter/archive/v0.26.13.tar.gz", into = ".deps/build/src/treesitter" },
+  { url = "https://github.com/tree-sitter/tree-sitter-c/archive/v0.24.1.tar.gz", into = ".deps/build/src/treesitter_c" },
+  { url = "https://github.com/tree-sitter-grammars/tree-sitter-lua/archive/v0.5.0.tar.gz", into = ".deps/build/src/treesitter_lua" },
+  { url = "https://github.com/tree-sitter-grammars/tree-sitter-vim/archive/v0.8.1.tar.gz", into = ".deps/build/src/treesitter_vim" },
+  { url = "https://github.com/neovim/tree-sitter-vimdoc/archive/v4.1.0.tar.gz", into = ".deps/build/src/treesitter_vimdoc" },
+  { url = "https://github.com/tree-sitter-grammars/tree-sitter-query/archive/v0.8.0.tar.gz", into = ".deps/build/src/treesitter_query" },
+  { url = "https://github.com/tree-sitter-grammars/tree-sitter-markdown/archive/v0.5.3.tar.gz", into = ".deps/build/src/treesitter_markdown" },
+]
+script = '''
+cmake -S cmake.deps -B .deps -G Ninja -D USE_EXISTING_SRC_DIR=ON
+cmake --build .deps
+cmake -B build -G Ninja -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=$PREFIX
+cmake --build build
+DESTDIR=$DEST cmake --install build
+'''
+smoke = [
+  "bin/nvim --version",
+  "sh: $OUT/bin/nvim --headless -u NONE '+lua assert(vim.treesitter.language.add(\"lua\"))' +qa",
+]

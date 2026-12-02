@@ -1,0 +1,11 @@
+# A type checker and language server for Python.
+[[package]]
+id = "pyright"
+version = "1.1.414"
+scope = "runtime"
+sources = [{ url = "https://github.com/microsoft/pyright/archive/{version}/pyright-{version}.tar.gz" }]
+smoke = ["bin/pyright --version"]
+
+[package.npm]
+package = "packages/pyright"
+build = "pnpm --dir packages/pyright run build"

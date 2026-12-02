@@ -1,0 +1,9 @@
+[posting]
+style = "python"
+record = "77e9a1a51efc3f3ba4e4679ca5072eee0a3896a42dabd56886a4c92adad5a7e6"
+from = "0976459d3d4d481dd50700e6879b14a77093862c835eb1c6922a16a0667c380e"
+deps = ["python3", "uv", "python-build-backends"]
+
+[[posting.sources]]
+url = "https://github.com/darrenburns/posting/archive/2.11.2/posting-2.11.2.tar.gz"
+hash = "64f79be3b3d04c8a9653497dc03b9c04436a7db54098f14bb4c2daa1f6626e1f"

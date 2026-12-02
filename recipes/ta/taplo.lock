@@ -1,0 +1,9 @@
+[taplo]
+style = "cargo"
+record = "450a6c623d6fce6684420f0493aadadfdc3b6ccbdafb2350837c388963212fbf"
+from = "1c95d8cfdf2b1a72cc55f5e79672d2cd3c7e215486094cfb2ee7027786455f29"
+deps = ["rust-bin", "openssl", "pkgconf"]
+
+[[taplo.sources]]
+url = "https://github.com/tamasfe/taplo/archive/0.10.0/taplo-0.10.0.tar.gz"
+hash = "c2f7b3234fc62000689a476b462784db4d1bb2be6edcc186654b211f691efaf8"

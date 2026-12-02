@@ -1,0 +1,12 @@
+# Routes alerts from Prometheus to people. The project's own build: its web interface is Elm,
+# whose compiler fetches packages as it builds, so building it here isn't possible yet.
+[[package]]
+id = "alertmanager"
+version = "0.35.1"
+scope = "runtime"
+arch_names = { x86_64 = "amd64", aarch64 = "arm64" }
+sources = [{ url = "https://github.com/prometheus/alertmanager/releases/download/v{version}/alertmanager-{version}.{os}-{arch_name}.tar.gz" }]
+script = '''
+install -Dm755 -t $DEST$PREFIX/bin alertmanager amtool
+'''
+smoke = ["bin/alertmanager --version", "bin/amtool --version"]

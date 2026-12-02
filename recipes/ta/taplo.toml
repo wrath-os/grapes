@@ -1,0 +1,10 @@
+# A TOML toolkit: formatter, linter and language server.
+[[package]]
+id = "taplo"
+version = "0.10.0"
+scope = "runtime"
+sources = [{ url = "https://github.com/tamasfe/taplo/archive/{version}/taplo-{version}.tar.gz" }]
+smoke = ["bin/taplo --version"]
+
+[package.cargo]
+packages = ["taplo-cli"]

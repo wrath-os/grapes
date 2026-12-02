@@ -1,0 +1,9 @@
+[deno]
+style = "prebuilt"
+record = "b909eb3191d2b527d91843b721ee76707b7833486c03b656fc95db949b11c06f"
+from = "9fa45f5e230476f747b9b773becd6d109602bf45a5f13d8216ba02de9ecf34db"
+deps = ["patchelf"]
+
+[[deno.sources]]
+url = "https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-unknown-linux-gnu.zip"
+hash = "e890975bc2549807bbcc0b584ffafda72cc7c93349dd99c80483dd784f6c4609"

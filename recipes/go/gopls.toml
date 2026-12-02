@@ -1,0 +1,10 @@
+# Go's language server.
+[[package]]
+id = "gopls"
+version = "0.24.0"
+scope = "runtime"
+sources = [{ url = "https://github.com/golang/tools/archive/gopls/v{version}/tools-gopls-v{version}.tar.gz" }]
+smoke = ["bin/gopls version"]
+
+[package.go]
+dir = "gopls"

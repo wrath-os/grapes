@@ -1,0 +1,10 @@
+# Rust's language server.
+[[package]]
+id = "rust-analyzer"
+version = "2026-11-30"
+scope = "runtime"
+sources = [{ url = "https://github.com/rust-lang/rust-analyzer/archive/{version}/rust-analyzer-{version}.tar.gz" }]
+smoke = ["bin/rust-analyzer --version"]
+
+[package.cargo]
+packages = ["rust-analyzer"]
