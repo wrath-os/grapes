@@ -1,7 +1,7 @@
 [highway]
 style = "cmake"
 record = "c798ac4bfb3b273fbc6126ae70049c99371ddc13c7d0514c7dc43e42809804ec"
-from = "1f300f8231afbe519ee55a8318bd28d44f831b9d6e80db4cd36bee368417e5cf"
+from = "a0d453ae097a121deae537c9cbdd3aa8b66fc8645ad474c74470a4092cd7da2b"
 deps = ["cmake", "ninja", "pkgconf"]
 
 [[highway.sources]]

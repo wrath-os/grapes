@@ -1,7 +1,7 @@
 [libtiff]
 style = "cmake"
 record = "f14e4cb7a15f69c1df990c0f8a790f84229502c2feb8a9428f87daf9dbe98af7"
-from = "bcd6e319953bf86ea37ae48a21e0d68d229449a8cb2e8bf8763207e6d6dcd0f6"
+from = "3a026d0f960745e0ae50c091c09a291ff7fb22994ff46edcd0ec61fd19751d44"
 deps = ["cmake", "ninja", "pkgconf"]
 
 [[libtiff.sources]]

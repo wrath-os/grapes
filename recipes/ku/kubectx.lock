@@ -1,7 +1,7 @@
 [kubectx]
 style = "go"
 record = "b66e1de1efac0661ac92ace393fecb3fc9fd5be77a5a537f96c78678401382ae"
-from = "7709441814e9607c04cb689387c51db87c5701ab9a017c450224f3bb5854111b"
+from = "051a3fe64b96f44168a5d4240873a3084740c89de5e07ebaa372f8f5e7a44ae2"
 deps = ["go"]
 
 [[kubectx.sources]]

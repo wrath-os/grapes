@@ -1,7 +1,7 @@
 [delta]
 style = "cargo"
 record = "ed730cbd14d2a7e5ee9f8389b22e97d95232e1a0638d8e6ac969f2d172d767f7"
-from = "8daf5ad57b6fb1a743535b17aa170abfb1b33b6667a9f4067cedc7dac58bb680"
+from = "57ee00523827d7016bdb0ee4c575fbfd0bb5d78ff680e108ea50c31bbdb5f6e7"
 deps = ["rust-bin"]
 
 [[delta.sources]]

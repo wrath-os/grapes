@@ -1,7 +1,7 @@
 [lcms2]
 style = "autotools"
 record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "75c519c4c634d582008934bc158cd160a570360040d81111f50c868cf117ec6e"
+from = "206ed73f1e4877ea3a908245e350020eace534e3fbb3f371f472a705158acbae"
 deps = []
 
 [[lcms2.sources]]

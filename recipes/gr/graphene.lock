@@ -1,7 +1,7 @@
 [graphene]
 style = "meson"
 record = "d02cd5eb85b75bb0a744d044d99a5cde3354188be432cb9b69104c40d73573ae"
-from = "6ab2c4359639c71c0e77f2514d308d10788a102afe6a5e069d905f8be7cd1e24"
+from = "6cbad6dbd407016794eb88d77723038b9f7a8f704426091be3d67f762fe3a823"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[graphene.sources]]

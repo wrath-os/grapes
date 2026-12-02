@@ -1,7 +1,7 @@
 [fontconfig]
 style = "meson"
 record = "714ad9dfd23e33e70784e2e82cc35ce50ff58fc6f67b7d66e7b6fe1b39cd8777"
-from = "3973fa948bf6ae812ea92c4e79f0f26d2612e0feb953560bc1ae1315f573cef2"
+from = "410c4055f363e37e09d06cf9485551363ee6d52b4336bbe19d0c12ecaafc650c"
 deps = []
 
 [[fontconfig.sources]]

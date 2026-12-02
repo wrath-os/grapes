@@ -1,7 +1,7 @@
 [nasm]
 style = "autotools"
 record = "b13837309b2556a5bab0963f4666920e66586fd226febdc61059ec56df2a2aba"
-from = "c365874fea3edf997ead21fb4543ccf14c336f9476c41326c5efa9f42696558c"
+from = "743537c14b33894b106cf9a72a8e595d65fc1a2095a6c05094ee4317c8991056"
 deps = []
 
 [[nasm.sources]]

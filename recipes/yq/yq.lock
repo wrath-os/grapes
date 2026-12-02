@@ -1,7 +1,7 @@
 [yq]
 style = "go"
 record = "d59196b47973ae3acf0ea16fa34d85ea6dc22a4351a8119d1356d1d67f28fcc0"
-from = "4c98bdf50e710b710b469e7072e8b8c358eb0dc803c5de9d1df342d96c14576a"
+from = "eb18fbe64dc7cc0fb48f8272ea6ab691c831d183d8a76491d098f813390dbac3"
 deps = ["go"]
 
 [[yq.sources]]

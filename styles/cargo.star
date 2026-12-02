@@ -132,7 +132,10 @@ def build(recipe: Recipe, options: dict[str, typing.Any]) -> dict[str, typing.An
     for package in lock["package"]:
         env.update(NATIVE_ENV.get(package["name"], {}))
     env.update(options["env"])
-    lines = ["export %s=%s" % item for item in env.items()]
+    lines = [
+        "export %s=%s" % (name, shell.quoted(value))
+        for name, value in env.items()
+    ]
     if options["vendor_only"]:
         # The same sources for Cargo wherever another build tool runs it from, and no network.
         lines += [

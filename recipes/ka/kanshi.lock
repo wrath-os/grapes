@@ -1,7 +1,7 @@
 [kanshi]
 style = "meson"
 record = "255ed79d7cbb30099f5687a84a7335f0beb6d352ee2966d7061e882bccb9e2c0"
-from = "1b7552dfb6d39c3a1d5d46ccffc2c5c51fdbd30073c058f6a280e41a6c063718"
+from = "44a7913ac8522bf04a7fa9553f0cc23650d321c8eec336fd27dee7715ee7c745"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[kanshi.sources]]

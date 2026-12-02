@@ -1,7 +1,7 @@
 [gobject-introspection]
 style = "meson"
 record = "dd5aedf164bd3374672e1656eb1d1a23d4900f5ff5791991a89ca557270b50d6"
-from = "b0df2b6ea924e854c0f82a789acb3bf8028163300508f33f125376f3bbe8089d"
+from = "5463101cc1f52e6864c6368b8ac880d01625427f52913041baeff3e028055f1b"
 deps = []
 
 [[gobject-introspection.sources]]
@@ -11,7 +11,7 @@ hash = "945b57da7ec262e5c266b89e091d14be800cc424277d82a02872b7d794a84779"
 [gobject-introspection-gir]
 style = "meson"
 record = "f5cc8cdacbbb467c580a137b34a1fd899c02bd2e242e785d3ffad4003c170c39"
-from = "b8d2282f27919b73266bcd63053c861d0108cdf8d3800de09bc835b39efeac58"
+from = "e3b414971126ff8711c9d341f69baa5f995b8c2852210d69734d4268fb912020"
 deps = []
 
 [[gobject-introspection-gir.sources]]

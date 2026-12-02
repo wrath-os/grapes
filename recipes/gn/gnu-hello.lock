@@ -1,7 +1,7 @@
 [gnu-hello]
 style = "autotools"
 record = "3fc2923e78f0ff926e2c00882c4e068a92f8810e33b1727e1f02775b5c99c1ff"
-from = "c65784d62e52f2b8bad26cf0fd04d3ce040946c22ca2f26a0db2e5b1aebfd217"
+from = "46723f2cacaa09664af7a96465421ae5a57f288497e3c6e018e48bcb2753a385"
 deps = []
 
 [[gnu-hello.sources]]

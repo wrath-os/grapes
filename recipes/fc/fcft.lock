@@ -1,7 +1,7 @@
 [fcft]
 style = "meson"
 record = "f80ac9e2cd3ffdb55b1aefdff2323ede3354a8a817498df32407f17d83d7e515"
-from = "db637c6783ac4e860532415fbda0cc9fb592d16d92291bf7e851022396c02960"
+from = "85edd8a5bb3552ef77d972ffbf2e3fbf514d1e9e14f9fdd7f6ea313123ff3bd3"
 deps = []
 
 [[fcft.sources]]

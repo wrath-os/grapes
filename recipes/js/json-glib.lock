@@ -1,7 +1,7 @@
 [json-glib]
 style = "meson"
 record = "119c1adcb12b894d0ea7eb823aa57943d9f10bd86718a6bdef71ffca269d382d"
-from = "85246e389c72c069f3daee76890c94f9cce75e9db56a109da4be33da729f9628"
+from = "9235e9d0a4a6f7362a67ddc811943cb96395f96b59a7935a1fe7d19be6f0dd10"
 deps = []
 
 [[json-glib.sources]]

@@ -1,7 +1,7 @@
 [pixman]
 style = "meson"
 record = "08b9a1c897ea38cb097b81db29d4c1271ec26b66a12ce21d4dd2878f8016ea7a"
-from = "fbc518241757cc0c256014b0e7dc47482519928bbeaac744266d472f1cbd235b"
+from = "7ad2ddf9fe6dd3151d99efeccd732822459d07483e9220744890808fa893cec3"
 deps = []
 
 [[pixman.sources]]

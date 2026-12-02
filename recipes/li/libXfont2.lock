@@ -1,7 +1,7 @@
 [libXfont2]
 style = "autotools"
 record = "55ce8dc5fa3e264a1c584578c7d98aa0f0955543fdd8c3bc975546ad034b2503"
-from = "da5f39fc2b3cc36c3e3df648de8bcba0aa6c889ec893cdc1fdeefbb3bdc659b4"
+from = "ce47a64257b8aea659d42b060970edf0577e29efb2ad9e86e9db3db636020f99"
 deps = []
 
 [[libXfont2.sources]]

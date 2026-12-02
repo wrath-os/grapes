@@ -1,7 +1,7 @@
 [nano]
 style = "autotools"
 record = "0c238800f6c01b181e94ce7b2e4e1eb55d7ae5caa1c5c55e75e5bde9f5234ab5"
-from = "681e4e8f15f6c05f04d90baed3d8512598cc42c59478842afe0cc0a4f7d81c72"
+from = "7dda7495229d5c639d608e3a805246ac808dd5eaba035b875cec5c4c798d0c7f"
 deps = []
 
 [[nano.sources]]

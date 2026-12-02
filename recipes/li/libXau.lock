@@ -1,7 +1,7 @@
 [libXau]
 style = "autotools"
 record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "06eeb0aaeb36f0c625511db6ac93e97a0ff659fd5f5f6b2e511262c723c521a8"
+from = "d209332c5e1abc5e498127cd96a4ef6ba620b453b1a1da3e4d7eb09894a95996"
 deps = []
 
 [[libXau.sources]]

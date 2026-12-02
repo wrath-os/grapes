@@ -1,7 +1,7 @@
 [gdbm]
 style = "autotools"
 record = "6c453b0ddc6e6417176dcc2cd16c66bcc66e07791d3a5a948f3a80d62c2e6493"
-from = "82f2b6786bc1bcc939564b02a1258ce77a9410bff35c8442f69a3ef33de50dd6"
+from = "9071f933f3554db4669ec85da0ed9c49079046206fb3fc2015d9a88eb4052d0b"
 deps = []
 
 [[gdbm.sources]]

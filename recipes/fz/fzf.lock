@@ -1,7 +1,7 @@
 [fzf]
 style = "go"
 record = "a47011484f134404187004adba2db08ac398e4316e2b4e0a6be30cf71109028b"
-from = "16579dacf12f56cad692f224bb78066aaf60c93d2c8c93260bdad4005bf9ff98"
+from = "4c8ade1797dac97d46b2936dbf755a84fe8fa4cca25cb69481eb00333453ffe4"
 deps = ["go"]
 
 [[fzf.sources]]

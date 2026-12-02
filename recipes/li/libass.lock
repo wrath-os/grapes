@@ -1,7 +1,7 @@
 [libass]
 style = "meson"
 record = "3efb5bdbc755b23c686355010c803f34367826434f8c6c5bcba5e84b9a737a13"
-from = "7c3198cc74459ccfb2c3aecb189bbdca52d73d4aaae863cd0bea1acac03868cb"
+from = "f9a8db66b254f60a7068934e68b8f6a66088a9478857561b6adc30f570cc9d4d"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[libass.sources]]

@@ -1,7 +1,7 @@
 [xkeyboard-config]
 style = "meson"
 record = "6ddc630584e95d71a1d7b6046b98b687dc0cf142468f053f9e433e4732863bab"
-from = "75bf2e124e88cfbd13306104f91c42e24acc026e68f87e8933a55794e0e5f871"
+from = "c17db0a00f1e91e88126eaf7f31c15763d6f9cd2837afe1a70f49bd3457a278f"
 deps = []
 
 [[xkeyboard-config.sources]]

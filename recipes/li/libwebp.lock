@@ -1,7 +1,7 @@
 [libwebp]
 style = "autotools"
 record = "3bed87786b3e91f45c5ec0a6543b31badc34f55d37134b2ac295ce2b4db24055"
-from = "99076e943a970c7d4bd51f6b18691decda1c688d02cddb16994fe0fefda46e01"
+from = "1c18bdc983d22840f4139fccbf4f5cd97e9ecb84d8eb830cab6f27a851b082a7"
 deps = []
 
 [[libwebp.sources]]

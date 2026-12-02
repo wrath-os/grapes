@@ -1,7 +1,7 @@
 [parted]
 style = "autotools"
 record = "e22660576d1f9024ff0eddac07f65bca8ed62e07785a6d2b4f4d7b9035abb5fd"
-from = "ba155f0f822a15d865610b217a4c9cd9c681e5ef4153c47999cfedbdc655905c"
+from = "b4bdb0e368c6654161719e8d8dbfcda24babdb77f920d1cdc0c2d3829099fdff"
 deps = []
 
 [[parted.sources]]

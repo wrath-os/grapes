@@ -1,7 +1,7 @@
 [libdisplay-info]
 style = "meson"
 record = "6ddc630584e95d71a1d7b6046b98b687dc0cf142468f053f9e433e4732863bab"
-from = "09b4aee162f45209d7f125b9f7e97e25b6b949b5fe6566bf7d7793534e8f1e20"
+from = "ed79215851459a09974682ca18c8bf21bce091a78bec4bae40db2593edbc5a20"
 deps = []
 
 [[libdisplay-info.sources]]

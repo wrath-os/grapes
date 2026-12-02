@@ -1,7 +1,7 @@
 [pipewire]
 style = "meson"
 record = "7b4342f28f90f4084ae8929066535ee1b144e06f7491b104b7ce510666c634a4"
-from = "d96f271dab1eae675c84dd1bfc3a427a4d1d472130ebf94e8572f578874e82eb"
+from = "9bb51275a1810c27c47180542f536d06549dad91d4458ab887272381c8e3e555"
 deps = []
 
 [[pipewire.sources]]

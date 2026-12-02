@@ -1,7 +1,7 @@
 [tpm2-tss]
 style = "autotools"
 record = "b3aec0e87eaf6a2775d7c51a8f4282fb35464ff8d993f2d66c45cab766e4a0b3"
-from = "f41df18baf7d54f5f8aee3ff0aa3ceca520043c63b2841df2f1a378d3e6dca6d"
+from = "7ff7e36d18361b21858d139b41915a9048ac05dde94c847528c153fdee799412"
 deps = []
 
 [[tpm2-tss.sources]]

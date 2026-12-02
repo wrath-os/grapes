@@ -1,7 +1,7 @@
 [postgresql]
 style = "meson"
 record = "a4f98547ff185000f3bc0b280334b09e475a1115b098e1d2e78c28c8b16f7ed3"
-from = "85272a39002dfaa915fb47ed507c071de0427d800db123298236726b9c780182"
+from = "63ed6942f4a04b242ba2b20bf8f43079d93149b259f4199a8e4a40a0fc3518ce"
 deps = []
 
 [[postgresql.sources]]

@@ -1,7 +1,7 @@
 [crictl]
 style = "go"
 record = "4f447013a0b16d0ebe6f2ce81b0e5964c2ed0ea7f7c96b7eb2019b8a22e4748c"
-from = "c7303bb94ae9c87a02d826ef819d90b006d183a854beabdf23a9926b30b4734f"
+from = "071214349a6ca1f311ba9d43fd6010d78fc21a39bccbdbd1f81b809c6b086a65"
 deps = ["go"]
 
 [[crictl.sources]]

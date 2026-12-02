@@ -1,7 +1,7 @@
 [mtr]
 style = "autotools"
 record = "f7fb952f83706bd2140a4416dc45eb03a5254293456974f38e81389914d77693"
-from = "eb8e524e7a779792aef0a546d1dad9ba06a572a6ac9f81c36170f5e89293fc18"
+from = "de6ed09aef9b9edf6c8b9d040837b7e6c8fccf1d9c9df3b5ff6a6ce46ff0391b"
 deps = []
 
 [[mtr.sources]]

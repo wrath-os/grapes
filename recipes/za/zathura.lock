@@ -1,7 +1,7 @@
 [zathura]
 style = "meson"
-record = "3caca30cd26953ab680f4f349e18a6839cb9b1b83bff32e44bbd69eef12b793c"
-from = "294e340176256eeb45ac05f6f13390f07a976354b5bbfd3807b892f9833e90cf"
+record = "60b4d075d7abc2159d1b5af8a67e16b7932289c84bb4eb0b453ac8f51a5ff233"
+from = "37647dff4dade7e39de26a312591f4c5d1c8029e3fb63b500a4746dfb99f2d33"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[zathura.sources]]

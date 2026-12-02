@@ -1,7 +1,7 @@
 [niri]
 style = "cargo"
 record = "b00a145d0fee302fecde94895bd79fa876c68949a6044d3cb72b9896ee53ce3e"
-from = "256bfb58ad4c215b2924bf8fb6c482d0dbed9e496f2e20d1e32b9d63df5088cf"
+from = "e84ebc60b495e9c4334032d0fe28fb11400e631ef1de4f1d078055c40eab4250"
 deps = []
 
 [[niri.sources]]

@@ -1,7 +1,7 @@
 [libepoxy]
 style = "meson"
 record = "96b3f102d863efb213e302cf80012254a82c32a2995820aa82c9975f081312b8"
-from = "4868cc9eb8ff4ae84babac8b613ce9d4a157e3c5b6edd1924b3cac5be580a703"
+from = "d7bb0d2f08757d40a00930a4b97955411bdbefeac1a8c9d875198bf7cc10a85b"
 deps = []
 
 [[libepoxy.sources]]

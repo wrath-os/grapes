@@ -1,7 +1,7 @@
 [rclone]
 style = "go"
 record = "9cd5ad62af434d40b200c8bdcd6dca9ab08a8136d8796b1b37d490cf9afee92a"
-from = "b059ad89b8afeaab3b273b97ff57444760d50d01660bffcf78bfb36067687c78"
+from = "89dea9497f1fc9949ee60b27a83789a1aaa0d692bd0df6b27a30f69b04abc913"
 deps = ["go"]
 
 [[rclone.sources]]

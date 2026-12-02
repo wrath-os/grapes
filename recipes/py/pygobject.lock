@@ -1,7 +1,7 @@
 [pygobject]
 style = "meson"
 record = "051a92cbca6d82118cdcd0453db67f7d1425e9018f03101d3532c1b23f3e1061"
-from = "f8f14334b2c692168d4e61b432bac1efbf05fa59ecd8a3358c982a623e18f189"
+from = "54d938b9d9523700f1d0d0a6a9aaf593af018d8e940e342321c03376a4d0d12c"
 deps = []
 
 [[pygobject.sources]]

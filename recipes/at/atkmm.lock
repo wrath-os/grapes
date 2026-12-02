@@ -1,7 +1,7 @@
 [atkmm]
 style = "meson"
 record = "ae147d3eaef2c477320ded4db807b8357fdc9c129084eb8fed56312cd93b0c34"
-from = "2bda8af7ab5d34e4be32a54a8e88f5ab4f93226bef06a7f5461600231433a3a8"
+from = "b451d6c12a26910e4ae979c69abba4f6435009aea4105c06f8a620b42b13711c"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[atkmm.sources]]

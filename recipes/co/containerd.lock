@@ -1,7 +1,7 @@
 [containerd]
 style = "go"
 record = "865e69024e95e39bc52fd5776ccf8149a215ddc04bc95c13dbeb3a2a46454e1f"
-from = "53dc0bddb482f7a4476af6aeaf97f12a97fef2212e5f8a19f5f2606989eefc1a"
+from = "4ae12ce8d385a519de73edc16e8099781b1369db0a1b825277da27539e2d5929"
 deps = ["go"]
 
 [[containerd.sources]]

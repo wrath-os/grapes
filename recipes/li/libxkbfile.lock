@@ -1,7 +1,7 @@
 [libxkbfile]
 style = "meson"
 record = "6ddc630584e95d71a1d7b6046b98b687dc0cf142468f053f9e433e4732863bab"
-from = "61c38c6b01515ad717a019a7e1e13ef8b0fceefe6ec35161610a8f3c3aeba00b"
+from = "de3ca5e16182da0fe512ae0870520af68e96804fb91a9d06e634d75f8c3f9f80"
 deps = []
 
 [[libxkbfile.sources]]

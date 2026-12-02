@@ -1,7 +1,7 @@
 [gtk-layer-shell]
 style = "meson"
 record = "6a412f1cb773cc2225863ffc7da04657a4ccf5d8239f859cb2b8eefb31c9961d"
-from = "fe79e746dc84d2d6728adbda1331fa0c6be654ccac5835444e215ceb5ade0b87"
+from = "69aad9da1ea2e8e0bc35b62df8d6fd57dc5081f6e639cf12b43d29fcb089e3a8"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[gtk-layer-shell.sources]]

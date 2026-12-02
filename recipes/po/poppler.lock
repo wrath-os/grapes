@@ -1,7 +1,7 @@
 [poppler]
 style = "cmake"
 record = "69999b07b9d2c3e6ed0d29dc9044810c6989b8ce7f82425b5d0174c08ae6c752"
-from = "18c9862720b5ccd9d398bd4fd4b898573087e727d6655c89889ca488afdccc06"
+from = "5cf7ce2d3901515b128d7372fb1943f19e6031c93a5fffeac7c9814b9ca1aa69"
 deps = ["cmake", "ninja", "pkgconf"]
 
 [[poppler.sources]]

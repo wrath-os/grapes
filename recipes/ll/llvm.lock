@@ -1,7 +1,7 @@
 [llvm]
 style = "cmake"
 record = "259077885240cec7d86e9106d2ec9e0c95613cc53dca3e2fff4313ad4d9d9ae9"
-from = "8c590f2e24f88a6d5c03d5393537dbf68eabcdb732f0b1780ef19a75810346b0"
+from = "5cdc0350b10ed6ae960e6b0baa32d00a4cbe62c291261ec73bd72c614447204a"
 deps = ["pkgconf"]
 
 [[llvm.sources]]

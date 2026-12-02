@@ -1,7 +1,7 @@
 [spdlog]
 style = "cmake"
 record = "9cd62bc8cd7ed470e0d6b2bd62da9951093a5f8c9370300777bc911fa6e9dafc"
-from = "bb3d83037df81301ef6faaadbce41cb9d0a1624559ceaf385e7144f187674ac1"
+from = "c24ebb2fe52c2595774f827b3dab294e0c95e006b77720aa079c2d59b6590546"
 deps = ["cmake", "ninja", "pkgconf"]
 
 [[spdlog.sources]]

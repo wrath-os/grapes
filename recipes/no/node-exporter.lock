@@ -1,7 +1,7 @@
 [node-exporter]
 style = "go"
 record = "1a0d2c3cfd0b9267bd0bf3b7bda630dcdc0666aee29fe873d20141d3e50c3c88"
-from = "bcfae28d377eb085e141e2c1c5a2b7bb2d780d6c5819039d0f2ddaed3b1cc96d"
+from = "6e8588c6e6502e4556183618c6744e7db4746d7b71a661b46a7906b581a2d317"
 deps = ["go"]
 
 [[node-exporter.sources]]

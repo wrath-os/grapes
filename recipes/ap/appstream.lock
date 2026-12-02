@@ -1,7 +1,7 @@
 [appstream]
 style = "meson"
 record = "adf12075977bc6fd5bd3ae744d0e30dad0b32693070c133b453a53b7919d6042"
-from = "123834b0b816ec1a18d35f063696196dbd7d753ca40cf495c149fb44aa84dd4e"
+from = "d583a16620383f16cb42eba8e64dffb8ddbbe507679e1e749e2e299516b4b8d9"
 deps = []
 
 [[appstream.sources]]

@@ -1,7 +1,7 @@
 [libevent]
 style = "autotools"
 record = "df93278fb9671cf501bb278acd85b1067cb9bc14a14f6377636834312d65e373"
-from = "6b598e06f28d24c7182b0c94d2447881f00fbae1263852c18a11feda9370aca5"
+from = "6412aca30758106339238ce757fc308f8512df84a2623ae739f0fad2de8cd00c"
 deps = []
 
 [[libevent.sources]]

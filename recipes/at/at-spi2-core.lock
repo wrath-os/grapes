@@ -1,7 +1,7 @@
 [at-spi2-core]
 style = "meson"
 record = "c399be7310cc1b7aa7a8d3a75dc4624ae4208d9cbfbe0bfcbbbeeef614451572"
-from = "8c3468ef7d0e40dfeefabc08f9769a0a3690bee80947870daed7b6b1c2230d89"
+from = "0102b31b7b255ac8a0676f84833d51cd50cf63a72a7317031a64bcbb1623485d"
 deps = []
 
 [[at-spi2-core.sources]]

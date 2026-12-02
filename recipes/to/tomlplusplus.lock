@@ -1,7 +1,7 @@
 [tomlplusplus]
 style = "meson"
 record = "a203af7506ebc7cdd7fdfe855bc0010d8f20db7d17c6477f0e7a06b1c30b4f49"
-from = "d6e54b38add01693bca0801899bb2c794c69e289aca622081688f41e6fa5382e"
+from = "face76c7ce3f740471ba6c56994f7952b1aa7a17cb6de3d9b3dd7246de64f9c5"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[tomlplusplus.sources]]

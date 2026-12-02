@@ -1,7 +1,7 @@
 [nlohmann-json]
 style = "cmake"
 record = "17ab4386dfc198f67afead39fcc21b3284b32ee8d18816900dc8d2c68242b648"
-from = "31d1683fcb044933b9e4a1c9e43896f353d3557129e9a6cef23efe2cf7011721"
+from = "1d898f783ad61bc9444f4d0e5ad9ab43633a4731139407eaca44a31b6782cca8"
 deps = ["cmake", "ninja", "pkgconf"]
 
 [[nlohmann-json.sources]]

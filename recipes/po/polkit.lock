@@ -1,7 +1,7 @@
 [polkit]
 style = "meson"
 record = "32e93fc0c81b6af44dd9fd1495c86c3ce353de77813e40c8413bb67e0d0cd9d7"
-from = "257e6272656a4cb5bb5d4be973fe5a1b985bec479cfd2295c6b4f3456b57de79"
+from = "347821348b9078515b10be2176eb33198299158698daefb7cc1ff5fe7d0f81c9"
 deps = []
 
 [[polkit.sources]]

@@ -1,7 +1,7 @@
 ["libsigc++"]
 style = "meson"
 record = "451cd7d996aacfb02cf316c9a5ca64c17a8c8cbba6d1d282b1f37b860caac6e4"
-from = "4f4cbcb667748ccdd89b6b9579c44511f1f861ba1b8b27dce8305393c629665c"
+from = "5462da78211f8e90dda920f742df0709a381cfb7e02964784e93cc3be9027849"
 deps = ["meson", "ninja", "pkgconf"]
 
 [["libsigc++".sources]]

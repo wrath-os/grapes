@@ -1,7 +1,7 @@
 [bash-language-server]
 style = "npm"
 record = "c6c1bf9448438cc143037cf72a47f5ecc9b079b779377fc44821422fa343e46a"
-from = "af8602206a9e603edba550004f5ac9ecf4bc61ced7df504b5a97b37c8d1e7ef0"
+from = "992853d8def644712f6b308cd05618a0307b94b21aa554f1739f6f0e6b2059e6"
 deps = ["node", "pnpm"]
 
 [[bash-language-server.sources]]

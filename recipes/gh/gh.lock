@@ -1,7 +1,7 @@
 [gh]
 style = "go"
 record = "4055756f3609e2d33fd82600fe243a657a65c11caceccfa02b8249b1d0e31420"
-from = "90f2eb9b32ccd0fbd5f35fed734ccce698f32637d7e8fd7da9a1c30c0b9070cd"
+from = "96a4d48524fa5aadb00a0011112c99cd2e4e4d034c62e1406959ab08cd47e949"
 deps = ["go"]
 
 [[gh.sources]]

@@ -1,7 +1,7 @@
 [hyperfine]
 style = "cargo"
 record = "2ea260080597e592e4c16cecb7598bd29e1db8544ff9b7c5ce7c1695ff37bfcf"
-from = "54ac60264fdf026308445271751632284677a9c8603911abcf53ef4670cf456f"
+from = "22849cb1dfc8e8c8feedd81fa3f326e4866ca4d6b3569c24387c43364d68e093"
 deps = ["rust-bin"]
 
 [[hyperfine.sources]]

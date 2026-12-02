@@ -1,7 +1,7 @@
 [nushell]
 style = "cargo"
-record = "6067f6e272250cadff628b928161006454562ee711033d4046119ce2cbe11c15"
-from = "3f658b15dfb013bc0890f9c16a3c80146d7dccb6084a83ccbf950391f64dfdd6"
+record = "0aa47dca71024466f892382af19679dd585ee0be91d65d311ac10d7d833f26fa"
+from = "2b3164d728b25f521d8c982b981cd6749323ad4933c77d95e8cc14356af8d740"
 deps = ["rust-bin"]
 
 [[nushell.sources]]

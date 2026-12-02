@@ -1,7 +1,7 @@
 [glib-gir]
 style = "meson"
 record = "813f8eb94e2b1654393bb1857aeb7877a30bf256f3a08c61578e44a6ddc23e05"
-from = "675d5d51b0d1133baf97b338471541bfed035943ba43a7ba8ddd6e9c8746a13c"
+from = "3278137773d1e5761776a608347335802cc9670e2e23b0098567dac65395d01d"
 deps = []
 
 [[glib-gir.sources]]

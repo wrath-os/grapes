@@ -1,7 +1,7 @@
 [opentofu]
 style = "go"
 record = "35c09f843d124d2169161a339e60780a08e9baa54c6a08371e3ad70b26ea0ea0"
-from = "cc74f00aace4c521c607ed14ff6fe3dc2f36deb1cef9c826b4f3a94e3ef6ba91"
+from = "dd07dd6287982c4835002d06e5f35a490d2d0b1a4dde5f104175feb73e301181"
 deps = ["go"]
 
 [[opentofu.sources]]

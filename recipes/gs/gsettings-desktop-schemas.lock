@@ -1,7 +1,7 @@
 [gsettings-desktop-schemas]
 style = "meson"
 record = "31a6e371aa7fdd410ce08276b16a2919da995f6cbd6532921a6e23c4cc4292da"
-from = "7d5e69c24fd056d98545be58d7f5a3e219ed1903bf42c8c42f44cc43b248d7f8"
+from = "3b5c8a91b7c1714489545f9df0217b81e0688ef8143dc1cc5826307202a69d73"
 deps = []
 
 [[gsettings-desktop-schemas.sources]]

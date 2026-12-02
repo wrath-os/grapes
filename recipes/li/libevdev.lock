@@ -1,7 +1,7 @@
 [libevdev]
 style = "meson"
 record = "00ab13554a14df1e3a180587ef0a040a8b7d47c6cfed4f4c8ce0100e143a52df"
-from = "fff4cb34d2b2c6491bc3ad990193b967f66db2052a7188338c3c11aadda98db7"
+from = "363c5b9f6aa03aefac6ef05b5d999f0fc4176e3aff0b8331f021084156ab5959"
 deps = []
 
 [[libevdev.sources]]

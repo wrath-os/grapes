@@ -1,7 +1,7 @@
 [gitleaks]
 style = "go"
 record = "8ce71cb6001f3a1beb645fcd6a921c89463297f213fda043954562b35256767d"
-from = "13d8d2049c93a332345eae364e4a8a695d18ee048475f1b619f4d97b58d0775d"
+from = "b9f79ea153794109e5afb9855c4c9860e9e0a28c04686b2ddf34e88be6204a54"
 deps = ["go"]
 
 [[gitleaks.sources]]

@@ -1,7 +1,7 @@
 [sdbus-cpp]
 style = "cmake"
 record = "e183a21af516c75eb2fc1c4eb28bd08adb6cb61e906e27df6fee5068f03cd655"
-from = "5862c886bdb8ecc047d42893e2b2ee90b612bbf566cd2ca4d105186f7abcb827"
+from = "bee2dba140f0e00bcdf47fdb5406bd1333eb6a944e83d91d06122c2e9d1cf108"
 deps = ["cmake", "ninja", "pkgconf"]
 
 [[sdbus-cpp.sources]]

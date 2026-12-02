@@ -1,7 +1,7 @@
 [bat]
 style = "cargo"
 record = "6d91cacf0478dc0cbd5fd4775b64f6a3289f65b8947d35607c7cee80c89c61ef"
-from = "72021f27cd9c31c683a2160e607f85901d99bac38e5a7a98a47a763801d31c90"
+from = "85521fb1ee054e4df6fcf38e516041b4559e28e2e966463da2af7add1ccd555b"
 deps = ["rust-bin"]
 
 [[bat.sources]]

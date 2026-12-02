@@ -1,7 +1,7 @@
 [gtkmm3]
 style = "meson"
 record = "a20cc282b330cae17cb0838e62bfa4f4f43ba001707272f8fbb227ebb6912934"
-from = "78056b9bd302da3beac23d3354bdcce9aa680872dad1e680c05aa60ad921bbb3"
+from = "c7b170f453b0b851f53b90dae7c3033453b85fc47561c2d5b0be1c755341bc47"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[gtkmm3.sources]]

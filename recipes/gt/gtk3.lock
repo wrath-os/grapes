@@ -1,7 +1,7 @@
 [gtk3]
 style = "meson"
 record = "816eac9cd7a6b76fcbe3b03a02a9fd0c5085b0608d53b28bb99f8c7a73ba508f"
-from = "1b9de819c15dfd942328ccb18920221ccff1d417cd83f789732ddc839dc1a23b"
+from = "ffe4f4821738a5e60cd4b3adc518b528c3f81152b883e095255dd8e0be1996a7"
 deps = []
 
 [[gtk3.sources]]

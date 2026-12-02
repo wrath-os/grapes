@@ -1,7 +1,7 @@
 [pango-gir]
 style = "meson"
 record = "d6a98def38c8b0c178fc41075f45a47694631e7af35b03d9442579c8a61337c5"
-from = "88170e2e76624a251d34847ab44aed49b5269f7ade59e7475000c7a86879ae4c"
+from = "5f7041d4a9952db0324dadb099a5c9b0f8d86c0ed6594271914250460bb1233e"
 deps = []
 
 [[pango-gir.sources]]

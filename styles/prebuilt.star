@@ -41,7 +41,10 @@ def build(recipe: Recipe, options: dict[str, typing.Any]) -> dict[str, typing.An
     lines = ["app=$DEST$PREFIX/lib/" + lib, "mkdir -p $app $DEST$PREFIX/bin", "cp -r . $app/"]
     lines += ["rm -rf $app/" + path for path in options["remove"]]
     script = "".join([line + "\n" for line in lines]) + PATCH + CHECK
-    exports = "".join(["export %s=%s\n" % item for item in sorted(options["env"].items())])
+    exports = "".join([
+        "export %s=%s\n" % (name, shell.quoted(value))
+        for name, value in sorted(options["env"].items())
+    ])
     for name, path in sorted(options["programs"].items()):
         bin = "$DEST$PREFIX/bin/" + name
         if exports:

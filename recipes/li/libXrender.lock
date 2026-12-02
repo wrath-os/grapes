@@ -1,7 +1,7 @@
 [libXrender]
 style = "autotools"
 record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "23be236f3fbcc9042adc9d9d7bec69e99d1b13cd6d66d00ae194522115add9bd"
+from = "5a6bd9309aa2c4563f9164d4055bd64833441897c3fab4d523332d7dd67ff0b2"
 deps = []
 
 [[libXrender.sources]]

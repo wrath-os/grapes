@@ -1,7 +1,7 @@
 [libpcap]
 style = "autotools"
 record = "fcadd7ab3080d46e46df97e88cbf74873d963981aeb4bcb2d6c8ad7ef4cd9402"
-from = "5c300d1c862c23edf267ca63474ec2cf3fa417d358115e5b92859532722d5666"
+from = "0507afc4ed029008fdd3fd378ab246ccf8e1b1678eb6e276d109490f697fa7d2"
 deps = []
 
 [[libpcap.sources]]

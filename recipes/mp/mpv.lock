@@ -1,7 +1,7 @@
 [mpv]
 style = "meson"
 record = "a04b1048e362e12512995e3fd654465b59c282c304b2adab0a05aa8266b55f0a"
-from = "c7ed175e2c7e74f1a93b1b23d666f5f0ae3684300eb1ea9b88475fcabf67a6db"
+from = "b47fb3126a62c1d0139f065f6fe899aa5b6140582bf7f5c2d39d28e70dbd0d91"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[mpv.sources]]

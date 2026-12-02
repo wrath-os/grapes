@@ -1,7 +1,7 @@
 [libXdamage]
 style = "autotools"
 record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "c5cfc784c96ea777fba306ed02e1d25cceba08b6acac92bfd86eea81326ba3c5"
+from = "eee72c134c0a9f3fa38c76f5ce774b4346f256d567ffa7efee8066ae3d0bb67b"
 deps = []
 
 [[libXdamage.sources]]

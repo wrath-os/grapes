@@ -1,7 +1,7 @@
 [greetd]
 style = "cargo"
 record = "ea35496a497537e2b457312d9aa5d30e821458f9ff3280c9818a241cd989f738"
-from = "78418bfb6f381010cdbb71672eca7df6db1ea0074d29714ffe4dfbf758a9b714"
+from = "0605462165ff457907f35cf98e2607c0331545bf85e2f4633e389f498e64595c"
 deps = []
 
 [[greetd.sources]]

@@ -1,7 +1,7 @@
 [uv]
 style = "cargo"
 record = "98953ea5bed8fddccb851ba5da827a13f1ad7e576bbcdf1469219593a5b5571c"
-from = "980a3b72b9f9f2809f4ebf3753a214e1a60201f2ae37a9ede5253f4739a22aa4"
+from = "fa16031660e7adbf1dbe30b86db331982cb06ec6eb69e5159adedcdbae53af0f"
 deps = ["rust-bin"]
 
 [[uv.sources]]

@@ -1,7 +1,7 @@
 [swayidle]
 style = "meson"
 record = "8f16e219115b0a757a5bb80af99d04008e94e4fdf4168fe86deb839d4d77e90f"
-from = "ca6fb0a0e7ba7085792e6497c8009c0007e817995014976a0d9ec3bdbcfa409d"
+from = "9f7b190476a0838f224320b8743cea84c449e4c3d2ff0f6f1cd12e706fc40aee"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[swayidle.sources]]

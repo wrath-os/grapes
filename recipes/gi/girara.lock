@@ -1,7 +1,7 @@
 [girara]
 style = "meson"
 record = "f4b6daa280397aef87e6251ec17113af58326f7d9e606065765a165ab1e5d6f6"
-from = "70563dcd7214ca42b4600236deff32c396a227c6a2d941f41a5d57fe73989a67"
+from = "bca7170d7da1850c1a9ff1042290cd0cb07b9e4e695f4029bb51bea8a74909ed"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[girara.sources]]

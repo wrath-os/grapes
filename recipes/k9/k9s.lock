@@ -1,7 +1,7 @@
 [k9s]
 style = "go"
 record = "c57dd39fab852bc53b957f9da149156fed54c91e792b0bc0209a07ac121a189b"
-from = "9d08d2954b6b3777d3ee3e154a4052acd115be7da60f86cf874f71339dc1a43c"
+from = "0e6e57e33b63398f8804edb6fd96f4089090ef0bf64b01ea755583ffbd05970b"
 deps = ["go"]
 
 [[k9s.sources]]

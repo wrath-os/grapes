@@ -1,7 +1,7 @@
 [upower]
 style = "meson"
 record = "0da03e660511f61dfa837b93821a9883e0db6d3f8dcf099dc27dfa0883daaad0"
-from = "31922e10e974e1bc549b281625163822f4f8ce4f94d98450ece1586f62dbf0cb"
+from = "8bd97b56a0020963e65717476d457e5ba6a0b274884de419ee5b4614ddecf3db"
 deps = []
 
 [[upower.sources]]

@@ -1,7 +1,7 @@
 [libxcvt]
 style = "meson"
 record = "6ddc630584e95d71a1d7b6046b98b687dc0cf142468f053f9e433e4732863bab"
-from = "925221b4b62c9cc5b2a192079a48a426243c73104021235e17beb0fb2859725f"
+from = "13cd5887f10c4560dfaa5ced25ae5cd653d861a6ad71faedddcae2e6422ce1b6"
 deps = []
 
 [[libxcvt.sources]]

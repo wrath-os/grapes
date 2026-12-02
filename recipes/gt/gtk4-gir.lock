@@ -1,7 +1,7 @@
 [gtk4-gir]
 style = "meson"
 record = "450b4b082dbb991b4469bb8b9f588fbd74b32a127fbbf4ac8733629486a437d3"
-from = "583fc2baa8af9c24f64c93eeeb46d0a585a6ab30dac19f315c9db343c5ca3338"
+from = "c4cfbd8d0f2282f1dfb2e31f1132009a48aeefff28c81b5cdd80047df95f2754"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[gtk4-gir.sources]]

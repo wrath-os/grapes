@@ -1,7 +1,7 @@
 [procps]
 style = "autotools"
 record = "c30a362762abf74a45cc100570643097763f9b8971bcbba23163fe8b4c6c1542"
-from = "d22ec67567daf4abc80018b3828fffc6946633b3876441323bf966e3244e3a50"
+from = "87abbeafdbcb9d10fef5cc08076a4bc05d212904bb82594fcd30f4386d82a152"
 deps = []
 
 [[procps.sources]]

@@ -1,7 +1,7 @@
 [cairomm]
 style = "meson"
 record = "a0722ee785e94429381fc76dec7c2edd17de4f8c37f8808ba46b2df6c81ce48f"
-from = "490a1f60f98b7f7aa65ee9709372ebab44e880d1290e8f2bcce720b40029fb0f"
+from = "53e860de0019391f654a13ad26ff0c10d23d50e942b9efb4095b1c0a64cb0c93"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[cairomm.sources]]

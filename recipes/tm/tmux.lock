@@ -1,7 +1,7 @@
 [tmux]
 style = "autotools"
 record = "b13837309b2556a5bab0963f4666920e66586fd226febdc61059ec56df2a2aba"
-from = "620a6bbec395214924e9fb45dd1038705e31e807efd5de5c816ba86032cf9f6b"
+from = "94ee411275957f09d9e2ddbd1b11aa67589d3005fed2b3919d11ccab320ace70"
 deps = []
 
 [[tmux.sources]]

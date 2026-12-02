@@ -1,7 +1,7 @@
 [prometheus]
 style = "go"
 record = "d2030470e13ec3255f52a3667b0a797839bbb89f7ef53d1891d13f34c94daf86"
-from = "2cffe9fbf23707b5a09dba7d82206db0fe4eeddc585206463c353c5dc92f1b8c"
+from = "c051a0aa3e80a1ee3b05a260521af911f4d996b985e3d93aaa3b9adccfedbfbc"
 deps = ["go"]
 
 [[prometheus.sources]]

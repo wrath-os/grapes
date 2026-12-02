@@ -1,7 +1,7 @@
 [gdk-pixbuf]
 style = "meson"
 record = "a3353b1de87bbadf12b443388fabd614e15c3e33fb9c40807a09d0b7965d02d4"
-from = "5ff59c042a02c0925dec2796469215435c3e15a0865c57ca4176a3ad56a1d1d4"
+from = "7cc6e9f0e3def1aea3c3607f29c988b05d42279e244c72bf9a5a7ecb4d6820eb"
 deps = []
 
 [[gdk-pixbuf.sources]]

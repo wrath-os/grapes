@@ -1,7 +1,7 @@
 [gst-plugins-base]
 style = "meson"
 record = "a9628b33bd3fabcdd08c74a2e5140f7082cf95091981cb0dc6339ede8c086a76"
-from = "9ecf19cb2c476c029e3fc6064b7ccce921dbe566ebc5c785f83bbcb74a19cefa"
+from = "161056f157c224610732e4938d10b292cf30e94c4b785cdecaa68fb3d3e0ce55"
 deps = []
 
 [[gst-plugins-base.sources]]

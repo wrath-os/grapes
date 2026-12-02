@@ -1,7 +1,7 @@
 [ghostty]
 style = "zig"
 record = "921cbf1b03fac8c8b886f1df39ccccc5abbcfaacdaa7ca953cdca9b154776bfd"
-from = "77effbda3be7e15ba4f2fe5925f9d7ad13173eae9eae10c10297652085a341bc"
+from = "e32e47d73b7ac8ccfcaa10ebd452d3990a733b17b466e5a0756c46dd8635a899"
 deps = ["zig-bin", "pkgconf", "patchelf"]
 
 [[ghostty.sources]]

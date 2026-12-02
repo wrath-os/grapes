@@ -1,7 +1,7 @@
 [process-compose]
 style = "go"
 record = "a41f3c7253054fbe9a02882bd806702edf392a8b6dab0abc4091b597893dc2d9"
-from = "fc30f1f74bf9868793e234a6b4cadba56b903cb03aa7606397edf176e78ef7c1"
+from = "c754df36df9591defa911501bcb9b38191bcb6a7bbab6e7db7aa078dcccc7d90"
 deps = []
 
 [[process-compose.sources]]

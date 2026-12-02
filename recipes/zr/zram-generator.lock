@@ -1,7 +1,7 @@
 [zram-generator]
 style = "cargo"
-record = "33f22d07f8f76522de619a3fb2aaa18b6e6e65b342aa4f296cd3cd18370ced09"
-from = "47101691647fcad7572bb75c04af16d40b652fc46e218bee5d4036617653562e"
+record = "358da15377e73eabc11b8cdb4d00e6d3ee58cf2dd2e01e35a04fe50a43a2adb9"
+from = "3aaa783871bcef6d545bc165b16c233d725ec6391a88d85a8d208e6380290464"
 deps = []
 
 [[zram-generator.sources]]

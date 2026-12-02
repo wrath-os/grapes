@@ -1,7 +1,7 @@
 [gdk-pixbuf-gir]
 style = "meson"
 record = "5d8eb040ba959507b64a155559247bb5e6c5654b414a560eb1b14434081fed2f"
-from = "d28838d706465855df428ca08684f51cef6b1b16a0fd2effa8286702af6bc142"
+from = "0dc5f4a1f760e9404f3a5d633964082498e8f1d4afdecfa274f511724c0b7f1a"
 deps = []
 
 [[gdk-pixbuf-gir.sources]]

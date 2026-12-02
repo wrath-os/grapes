@@ -1,7 +1,7 @@
 [libfontenc]
 style = "meson"
 record = "6ddc630584e95d71a1d7b6046b98b687dc0cf142468f053f9e433e4732863bab"
-from = "9b62d482f8dd478bea38ec732432b2e4372f45d933f7da57b9b97bcde9334d15"
+from = "6fecc87eb7c3bf7ba5e7c3413f81a825230f3eba567ec38cd6c4268c2dd7de66"
 deps = []
 
 [[libfontenc.sources]]

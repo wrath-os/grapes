@@ -1,7 +1,7 @@
 [foot]
 style = "meson"
 record = "484c82d73fa702a5e3df47c457c17c047c3a543ae05eed812a507053dcb4892a"
-from = "807f41a3fb3b2a6fcdb047bfa57213dbe9d351ab0be3d824d43d27fbb02e3538"
+from = "7a86e6492efc0cadb5c1c4a0bb5f161f12561e83f2a232027ebd802c60b3956a"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[foot.sources]]

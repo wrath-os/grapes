@@ -1,7 +1,7 @@
 [zoxide]
 style = "cargo"
 record = "b3e20377e34e013aaceb1ff878570e14c59a19be8311bbc5d69edaf30245bb49"
-from = "d7c93c8a13ce650ffe8792234c8bb7c757d6b6066522a865d049ed05f665066d"
+from = "52aaca9ed06ca85c41626ef2a392ea6e36029eef67f24b071b45a44526b0fdfe"
 deps = ["rust-bin"]
 
 [[zoxide.sources]]

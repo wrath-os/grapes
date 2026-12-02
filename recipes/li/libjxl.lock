@@ -1,7 +1,7 @@
 [libjxl]
 style = "cmake"
 record = "57258daa8b794eb926a213ca9379998716d18d9d6ddac88e08228780410768ab"
-from = "f2166688cb3b7003a0d53d232d0ff4089b98c74efc30fbe0f675067cfd42b234"
+from = "7b29c4b86523efbbea0d3d3625fd8c012e8c17e6f41b4d8b8329e53eb13a194b"
 deps = ["cmake", "ninja"]
 
 [[libjxl.sources]]

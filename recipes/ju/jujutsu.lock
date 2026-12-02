@@ -1,7 +1,7 @@
 [jujutsu]
 style = "cargo"
 record = "adbc287b3018308692affa3c02ae598658b40af5f88a05b6a1440c573e3604fc"
-from = "a6cd13bdf4ed44f3763f2cfe0eecbf36162da6ef30e6a0af64a23d68c1a76786"
+from = "66b1b8aa3761d20e31663addb0a9d61e50b48016b124e12ba7355ba007a6b6c3"
 deps = []
 
 [[jujutsu.sources]]

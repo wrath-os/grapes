@@ -1,7 +1,7 @@
 [caddy]
 style = "go"
 record = "f5fe37ae5a177e1374cbb8a44d68ed68080a0c2bc20b85a8ae8aba1bd5eba02f"
-from = "131e0aca61c6cdd1798a81a0cc762bedc9a5c6e218c12165714721e73e8ead48"
+from = "8f9140b38f20c8833b7d6be2c09deef85b20f6208dc5bc0a32b7db070093b6af"
 deps = ["go"]
 
 [[caddy.sources]]

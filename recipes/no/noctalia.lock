@@ -1,7 +1,7 @@
 [noctalia]
 style = "meson"
-record = "5bd0b66db74a66af9ab50a138fcfa5357c9c8acd4de3c327d94f08e6bed1e10b"
-from = "16f7cf9eae8524e082c7a51bc3d4743a92081d5c464212fa1836463fbba1b6c3"
+record = "4a4a1c3ab04cea40b51a7525d8b31037caaf8b60c58cba5e57deaa2a24b0bb4e"
+from = "185d4d7438bb298e6d20507c02cbb1e62a1cb1e3562dcf1ce9032f32d16d4a62"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[noctalia.sources]]

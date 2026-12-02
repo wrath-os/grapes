@@ -1,7 +1,7 @@
 [dosfstools]
 style = "autotools"
 record = "526f31702172efe9ddf2e9b1729ce805f36d4e687d8e17c5a0105a7e87acc5ec"
-from = "f1bdd290e9a16b07cbde0dd3e90065c6e644646ae36d36be5c3412ff091b3124"
+from = "6ed2f2f13e132c18ce585cffb865659c3f3c5cd505f95a0b0b4428762ae289d9"
 deps = []
 
 [[dosfstools.sources]]

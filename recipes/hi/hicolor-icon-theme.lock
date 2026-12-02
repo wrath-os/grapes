@@ -1,7 +1,7 @@
 [hicolor-icon-theme]
 style = "meson"
 record = "abfb3c3ae54a852dccae982798011a9139f97fe9de2338670a022b98eac78154"
-from = "568ad681705289691438a1712b103312a80ac5063e827c1ce02e914c16382ca3"
+from = "8eaf59f016303765e6a15479b75fabd6988c2a3cb2e69b9d7327fcf80f05f70c"
 deps = ["pkgconf"]
 
 [[hicolor-icon-theme.sources]]

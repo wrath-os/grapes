@@ -1,7 +1,7 @@
 [wayland]
 style = "meson"
 record = "0ea503544edefc13c0e8dc718f28dfe7ec2bd18fa903da1a10b2d4922041cb1f"
-from = "102cfad499b819474eaf72ce223d295fb6648ee5c4100aeaaf168c9f8ebc779d"
+from = "93b545c3f7398790759f09da86c3a6f8c07c24140c90009e51ed5d64adfd6375"
 deps = []
 
 [[wayland.sources]]
@@ -11,7 +11,7 @@ hash = "64176eaa46e4969903e286f8e5ef8331affc17fdf03ac9b58381d2b23162b7a3"
 [wayland-protocols]
 style = "meson"
 record = "a372d89373a633bbc23d243be746fbcab6c1262006ca40de543db9699be64022"
-from = "cad2bdb0eecb19ada3be8ab3435c6e87152439aada7d00b778d109e03b27a070"
+from = "2e2a74c1d63061334b6e0ad7e51ea65b8cdd012666c4c87e8e3e43f8030b1b42"
 deps = []
 
 [[wayland-protocols.sources]]

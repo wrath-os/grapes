@@ -1,7 +1,7 @@
 [rbw]
 style = "cargo"
 record = "d917f18a06f230a7a6f2f142ca6d28b416fcf76a0a987575162b3ea2cc6789d9"
-from = "5763bbbd01e5e2095dc84a4406a66d0bb534808e88fee14011dcc6977d54ae68"
+from = "c19ba49505aeb2336f58af2cd34a4e3d6884404094495f69bde4239828a854b4"
 deps = ["rust-bin"]
 
 [[rbw.sources]]

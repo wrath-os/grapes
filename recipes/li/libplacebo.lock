@@ -1,7 +1,7 @@
 [libplacebo]
 style = "meson"
 record = "e6b2016c28ed792c069864a69d8530da9d94a255a4af48dfd3b03040a7dbecfa"
-from = "a987c47980faacc3a36fedff6f6e551af3153a7490ca5b02000b6567abf7a7c4"
+from = "6dad46900b47596e9bc9109e412a73131bd9f5ce400a9fde0404cdac106b4d0b"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[libplacebo.sources]]

@@ -1,7 +1,7 @@
 [kustomize]
 style = "go"
 record = "ecf141c72ac858e363cb0564161e5487416f7c0cfce6c631d015e709a845ce53"
-from = "dd960b17ca2186331bda6c8ff59065e74cc2258e036bbe8b8b0e409ed891947f"
+from = "f462392173b731a8e61b3510a11f2a391ae159f96fc595be7352fde5f1852b01"
 deps = ["go"]
 
 [[kustomize.sources]]

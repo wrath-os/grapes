@@ -1,7 +1,7 @@
 [libXrandr]
 style = "autotools"
 record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "8cc5e7947773cebffd2d70471f8d718473dbb4e2a4e7440df6af1599aa100e16"
+from = "4ff4f85799934f123a87ee9705cd562411ef69ac521939c4ba976585e3f61066"
 deps = []
 
 [[libXrandr.sources]]

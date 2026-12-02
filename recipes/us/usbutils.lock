@@ -1,7 +1,7 @@
 [usbutils]
 style = "meson"
 record = "6ddc630584e95d71a1d7b6046b98b687dc0cf142468f053f9e433e4732863bab"
-from = "1511100ae45198ee31ea503f5444c8ab769cc24b0902a500a7ea4ee820a994ed"
+from = "c5379445b3e825ecd677c38e4b546697bafed32a31cbf29bee2d2c79a8f588dc"
 deps = []
 
 [[usbutils.sources]]

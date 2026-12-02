@@ -1,7 +1,7 @@
 [dbus]
 style = "meson"
 record = "f568cab41aebd4e3880a2d5d8cd895030dc955e9900a10921a9105f943a4bdb8"
-from = "6878c67538f4e92b5bc0a8273ba7198681b999becdd73d73086e20ef684ed32d"
+from = "e36b0ff69510792a9fc78eacba396d3989476bb5b6438addc1bcaa4d29165b59"
 deps = []
 
 [[dbus.sources]]

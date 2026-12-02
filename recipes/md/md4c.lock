@@ -1,7 +1,7 @@
 [md4c]
 style = "cmake"
 record = "bbaf51f993e3627766480da359d11fa714694bcd517c9b6fddf90764587aed8c"
-from = "336edf2cced0998d1a9f7e282d986d6e9617240bd9444004d6f3c7e2dcd6c144"
+from = "ee3fea362791ad38a12a32449fd4c185950dbac44ad935943d2893abfeb80bf6"
 deps = ["cmake", "ninja", "pkgconf"]
 
 [[md4c.sources]]

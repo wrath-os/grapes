@@ -3,12 +3,11 @@ id = "bun"
 version = "1.4.5"
 scope = "runtime"
 arch_names = { x86_64 = "x64", aarch64 = "aarch64" }
-deps = ["unzip", "patchelf"]
-sources = [{ url = "https://github.com/oven-sh/bun/releases/download/bun-v{version}/bun-linux-{arch_name}.zip", file = true, into = "bun.zip" }]
+deps = ["patchelf"]
+sources = [{ url = "https://github.com/oven-sh/bun/releases/download/bun-v{version}/bun-linux-{arch_name}.zip" }]
 script = '''
-# Bun's own build, one program that needs only glibc. It comes zipped.
-unzip -q bun.zip
-install -Dm755 bun-linux-*/bun $DEST$PREFIX/bin/bun
+# Bun's own build, one program that needs only glibc.
+install -Dm755 bun $DEST$PREFIX/bin/bun
 patchelf --set-interpreter $WRATH_LOADER $DEST$PREFIX/bin/bun
 ln -s bun $DEST$PREFIX/bin/bunx
 '''

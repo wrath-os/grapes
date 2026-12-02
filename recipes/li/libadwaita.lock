@@ -1,7 +1,7 @@
 [libadwaita]
 style = "meson"
 record = "094f49625226b28ea01106e9c41e3632fd20736cd9111ebf3d60e2afac7f87c5"
-from = "5aa5dbcfcead09fc1ec843d1ab0310122069881711ec6cfa53b973f6fc3e44e8"
+from = "34d4fde38df673b64542f07b5f31486e5b74e89044723ec2669e3c2f2ffd6caf"
 deps = []
 
 [[libadwaita.sources]]

@@ -1,7 +1,7 @@
 [wtype]
 style = "meson"
 record = "6ddc630584e95d71a1d7b6046b98b687dc0cf142468f053f9e433e4732863bab"
-from = "4a27dbbb73937a5403c54ca03276746f1f33a1249d176a33381faa9e9ed476d9"
+from = "05fa977607a1cd23e1599872b8a86fe4cd58dbfca807bcec17f1d88f8c0325f6"
 deps = []
 
 [[wtype.sources]]

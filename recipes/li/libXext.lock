@@ -1,7 +1,7 @@
 [libXext]
 style = "autotools"
 record = "b62f632777a6fa491e6cdc48072c967f3f44e772be9fc34173ca01386071d5f6"
-from = "c0173ba4d931434decbd9c283be0310af9c71f58750952931093287d88e62525"
+from = "c2659eeffcd8d6f22fa6d9e12a8344eaccaf21e37631e21c0bbc9fdfae122539"
 deps = []
 
 [[libXext.sources]]

@@ -1,7 +1,7 @@
 [glow]
 style = "go"
 record = "f66fa559ce65962961763b730c5be835246a784e59545c9170d970b9370115e8"
-from = "a588f59ff590a1494596dfa38651f0ba6e22c550b493fe6c2c0e50b7ed37e0cb"
+from = "d6eb6ca4d37c5a2aa7ca9434306817385600e1fef422ba801cb62c573c9fb2e9"
 deps = ["go"]
 
 [[glow.sources]]

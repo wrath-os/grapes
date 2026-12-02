@@ -1,7 +1,7 @@
 [gnupg]
 style = "autotools"
 record = "e729c1a7930e8f0e3835c561d1feda99e9e98a83fff2517ca5232f97cb166a73"
-from = "98fe554f94c2bbe45e9febf2d4618206219edb0fcf423dc873040ac51f2fa0ef"
+from = "cae10ef8f4318fb0e159e78c13e84f0118b2efbfc598e38d7e8d7006a090a41e"
 deps = []
 
 [[gnupg.sources]]

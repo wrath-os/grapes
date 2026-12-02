@@ -1,7 +1,7 @@
 [swaylock]
 style = "meson"
 record = "7dd62c1c79eae1c356a8e35838a90ee79c4e8256b53f3545ab02f7a7b398e502"
-from = "5c8977ef9ac94aa05a957825ae2f67ed1b0c9f03dfef22989903f3aff0264fdd"
+from = "2ad5cd14af87cf2f5f1c17f24ca0e44c98d7ca321e2ac9473af35ea0a58203e4"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[swaylock.sources]]

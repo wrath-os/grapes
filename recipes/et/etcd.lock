@@ -1,7 +1,7 @@
 [etcd]
 style = "go"
 record = "959d6eee2f90139908c11bbd2fe452b057bc96835ee442d859f7e0296d73730b"
-from = "e2cce29ff9cf23cb8edce8d93a69a628a6cefd960edcb1da8290db54c6827366"
+from = "7d9e18b92def7dd1b5247adff33ceb0e8d469983e26ce95ab04893d8bae08691"
 deps = ["go"]
 
 [[etcd.sources]]
@@ -703,7 +703,7 @@ hash = "cf88648a471581817b00a42ee8d24fd73eb0e3503998cf46d8e63787e11e5052"
 [etcdctl]
 style = "go"
 record = "4863060daada6ff1784c214f22acd59c7509a36b83c8fc41a760a78d664bc8e6"
-from = "0931ca1d4dffcc51791e20728ad59d670f4bb0f5a4d8b92ba2777795c1c15cbb"
+from = "d72bbc013d8c9e04c5ee577c68ed768a85e973ee5ede69b836a2b4601e887f43"
 deps = ["go"]
 
 [[etcdctl.sources]]

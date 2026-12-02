@@ -3,21 +3,22 @@ id = "python3"
 version = "3.13.7"
 scope = "runtime"
 toolchain = "compilers"
-deps = ["libffi", "zlib", "bzip2", "xz", "expat", "openssl", "readline"]
+deps = [
+  "libffi", "zlib", "bzip2", "xz", "expat", "openssl", "readline", "sqlite", "ncurses", "pkgconf",
+]
+# Its curses header includes ncurses' own.
+propagates = ["ncurses"]
 sources = [{ url = "https://www.python.org/ftp/python/{version}/Python-{version}.tar.xz" }]
 script = '''
-# The pilot has no pkg-config, without which configure can't work out how to use ncurses.
-py_cv_module__curses=n/a py_cv_module__curses_panel=n/a \
 ./configure --prefix=$PREFIX --enable-shared --without-ensurepip --with-system-expat
 make -j$NPROC
 make install DESTDIR=$DEST
-# The header for the curses module, which isn't built, includes ncurses' own.
-rm $DEST$PREFIX/include/python3.13/py_curses.h
 '''
+# Every module of the standard library it's meant to have, so one left out fails here.
 smoke = [
-  "bin/python3 -c 'import ssl, zlib, bz2, lzma, readline, pyexpat'",
+  "bin/python3 -c 'import ssl, zlib, bz2, lzma, readline, pyexpat, sqlite3, curses, curses.panel, ctypes, hashlib, decimal, uuid'",
 ]
-check = "make test TESTOPTS='-j32 test_zlib test_bz2 test_lzma test_ssl test_xml_etree'"
+check = "make test TESTOPTS='-j32 test_zlib test_bz2 test_lzma test_ssl test_xml_etree test_sqlite3'"
 
 # Python finds the modules of Python packages, which keep them in `site`, on PYTHONPATH.
 [[package.search_paths]]

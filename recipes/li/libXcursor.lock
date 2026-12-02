@@ -1,7 +1,7 @@
 [libXcursor]
 style = "autotools"
 record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "3e78dfd4fe08f32b86acede738d9279f6ceb4d267786a5f7faa3ac993221e2a8"
+from = "a6da8d98eda93fdc94848972a09812cd16cd8a5d0cf9b8438ebc1cd58f2ae9ae"
 deps = []
 
 [[libXcursor.sources]]

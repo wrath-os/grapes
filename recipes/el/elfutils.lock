@@ -1,7 +1,7 @@
 [elfutils]
 style = "autotools"
 record = "c3685df2893b425b6f8037b4fa533ec8f3358b0db254d45be4960c7319e8809d"
-from = "f761bfbe4a134859a096fa20cd8b26cd8196ff336a879c7ac10c8fa57b53fd69"
+from = "3dc4eca7c6d6617cba2307c9e74fe52e4714b8f88b6524f0391111cc875bea38"
 deps = []
 
 [[elfutils.sources]]

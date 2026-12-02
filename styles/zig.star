@@ -36,7 +36,10 @@ def build(recipe: Recipe, options: dict[str, typing.Any]) -> dict[str, typing.An
         "zig build --system /build/zig-packages -Doptimize=ReleaseFast -Dcpu=baseline",
         "--prefix $PREFIX",
     ] + options["args"])
-    lines = ["export %s=%s" % item for item in options["env"].items()] + [
+    lines = [
+        "export %s=%s" % (name, shell.quoted(value))
+        for name, value in options["env"].items()
+    ] + [
         "DESTDIR=$DEST " + command,
     ]
     return {

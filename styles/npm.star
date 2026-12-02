@@ -162,12 +162,24 @@ def under(options: dict[str, typing.Any], path: str) -> str:
 
 def copied(manifest: dict[str, typing.Any], app: str) -> str:
     """The line copying what npm would publish, as package.json's `files` lists it, with the
-    installed packages; everything when it lists none, or excludes some with `!`."""
+    installed packages; everything when it lists none, or excludes some with `!`. As npm does,
+    a name may start with `/`, the `main` file and the `bin` scripts always go along, and one
+    the build didn't make, such as a license copied in only when publishing, is left out."""
     files = manifest.get("files", [])
     if not files or any([name.startswith("!") for name in files]):
         return "cp -r . %s/" % app
-    names = ["package.json", "node_modules"] + [name.rstrip("/") for name in files]
-    return "cp -r --parents %s %s/" % (" ".join(names), app)
+    always = ["package.json", "node_modules"] + list(programs(manifest).values())
+    if "main" in manifest:
+        always.append(manifest["main"])
+    names = []
+    for name in always + files:
+        name = name.removeprefix("./").strip("/")
+        if name not in names:
+            names.append(name)
+    return "for name in %s; do if [ -e \"$name\" ]; then cp -r --parents \"$name\" %s/; fi; done" % (
+        " ".join(names),
+        app,
+    )
 
 def build(recipe: Recipe, options: dict[str, typing.Any]) -> dict[str, typing.Any]:
     manifest = decode.json(recipe.read(under(options, "package.json")))

@@ -1,7 +1,7 @@
 [iputils]
 style = "meson"
 record = "880927834a83e3a9c7e7c519665e3b40c3ee6eab91537db8697b5fef004e3f13"
-from = "94f7600319b0fe4d41f4f3d7a4c1dab1365201af805484f0994e976d544cf249"
+from = "5672483bb9d5aa9b57c54780d69e3f6d3e81006f91e6cdd9a2a277f1b8a14c8d"
 deps = []
 
 [[iputils.sources]]

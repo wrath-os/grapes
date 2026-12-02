@@ -1,7 +1,7 @@
 [tree-sitter-cli]
 style = "cargo"
 record = "7c53de0789fe4f8a47350d6acd7bf3d14150c494e322147c42dbe53840ec80d1"
-from = "5f03e7901412718e6c18f25e46fa6f96df3e95d3af2625510df662c5a43ad15b"
+from = "9d99b98177fd2499c80e2348c35d65226b0b94736088cdb44e832ac43a307b18"
 deps = ["rust-bin"]
 
 [[tree-sitter-cli.sources]]

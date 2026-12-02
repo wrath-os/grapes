@@ -8,4 +8,4 @@ check = "make test"
 
 [package.autotools]
 args = ["-G", "-O3", "-r"]
-env = { CC = "'gcc -std=c99'" }
+env = { CC = "gcc -std=c99" }

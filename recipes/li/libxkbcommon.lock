@@ -1,7 +1,7 @@
 [libxkbcommon]
 style = "meson"
 record = "5f317a03852d5d4addd949cdf4d1fa4185cd9b60341bf727fe2554b06ce52f34"
-from = "f04625d8fa4b63b7e8dafabda932e7de67659f27d187bc026d85539cca896253"
+from = "507a948273ae42d180966a9c2145c66a5f19a43293b722911c0774382c8cf69d"
 deps = []
 
 [[libxkbcommon.sources]]
@@ -11,7 +11,7 @@ hash = "acc4d5f7c3cbba5f9f8d08d8bdbeede84ecede46792f47929aa9321873385528"
 [libxkbcommon-x11]
 style = "meson"
 record = "0feea4640ebedf9e6a9043f1858f6cd88ca880cc3aa46bea0326f0cc27ee54a9"
-from = "a1e4f2d22a7b8cf2c6eaeeab6ac44f96cfa5d16e72db73f6121f89f24590bc4c"
+from = "368e7e74d8194d7de83b8bfcf39ae05b15c3902688378e660e241a77cf15fcd1"
 deps = []
 
 [[libxkbcommon-x11.sources]]

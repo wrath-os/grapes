@@ -1,7 +1,7 @@
 [shadow]
 style = "autotools"
 record = "53248d087e4bbe1e66f28762c46add6318606fe84b0b65edb9f7e7405a59e680"
-from = "e4580bd3dbd244c6869882a7a8ea1f203a5d1dd1b119f814ccb8455888757a99"
+from = "5530f4a74b3312f36f67a7134aa42ca2be7df48e7ce47db3d7f58ddcec553c53"
 deps = []
 
 [[shadow.sources]]

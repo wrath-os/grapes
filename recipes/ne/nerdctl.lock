@@ -1,7 +1,7 @@
 [nerdctl]
 style = "go"
 record = "f87e6110dd286ea7dc1fe075c610b1fb35fcf7a98cfe2c36bb513ceaa865a8fe"
-from = "40692cac808f070a37491df00ba469ad483628b2d7b875a492fa1be748031a74"
+from = "41abab50349cd5917deaf544596d4daa3a8bc8ee97a8bafce18a450c9f8d2e97"
 deps = ["go"]
 
 [[nerdctl.sources]]

@@ -1,7 +1,7 @@
 [swaybg]
 style = "meson"
 record = "f874ec27f431e8a4f3a45be9cab291f4b0bd3a4da6a9ad0c206edbe9ae3d3560"
-from = "1ec86c46b95304f25ea81a0c168c01e98945cac90f854d6daecfef2df9da89c4"
+from = "f86b2a05196f6f61258eeb0ddc6c0d0e8d564ab5a0286ae59e8b8189034721c8"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[swaybg.sources]]

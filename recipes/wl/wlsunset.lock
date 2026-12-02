@@ -1,7 +1,7 @@
 [wlsunset]
 style = "meson"
 record = "c8a6ef56e6b5971b6c1508318ecdf665afe5e5ad98fbd9a7a973a6b81f0c632b"
-from = "04de049e9ba229bbfb231829d7aa331b9874bdea7591136b6e7f511389f3aca5"
+from = "ffc9b30fffd7f546c613e03bf6be47aa279aad0a04c34cd95b5db5f50af74052"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[wlsunset.sources]]

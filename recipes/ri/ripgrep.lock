@@ -1,7 +1,7 @@
 [ripgrep]
 style = "cargo"
 record = "c06ae3d4e5983666c56ccd33e85a72101b026058af1b4a345657466ce7b14087"
-from = "d88de4bded814f5ea89fb9d4d182c556a7e0b3693506e82fc93da151430a2b75"
+from = "1889ecb8f7426cf3635ad217aed5f9d77bc4485fa95b953270fd4668e4b87227"
 deps = []
 
 [[ripgrep.sources]]

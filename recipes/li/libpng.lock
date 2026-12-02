@@ -1,7 +1,7 @@
 [libpng]
 style = "cmake"
 record = "e328b9cceda15146d69b6daa561cf353fff849dab70ce6fe00508782f043ad2e"
-from = "00e2ec85e1f5d30b5bd0093b1bf44527af4ebee1cb062d3d9054895288cc9457"
+from = "99295d2f81b4fd7e2b2cb13ed09f9de2733c156aa7b3c83634dd7b075f9cb112"
 deps = ["pkgconf"]
 
 [[libpng.sources]]

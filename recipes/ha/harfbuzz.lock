@@ -1,7 +1,7 @@
 [harfbuzz]
 style = "meson"
 record = "a080877d266d2362db7a00bcaaa4188dbe8ddd38280107a9fb3937006f74e771"
-from = "efe4b7268e981cc23de30c7ec7152d5a1124075d73a742ee37b61a3a60a2ace1"
+from = "d73f3db3de894645b021444fc1fa2f2f7dbe183e439130b43e99a715ecf60dcc"
 deps = []
 
 [[harfbuzz.sources]]

@@ -1,7 +1,7 @@
 [btrfs-progs]
 style = "autotools"
 record = "df757cca6a45c87497e0c1b1a672d04231315e2002fcfcd984f63e695ca812b9"
-from = "b7fb6d6996711d4dc0cdc089ee4307b3469b706385e5956812cb5b37362ead06"
+from = "fc5a1a6e9186af540b62549543882ac22cceb091a7eea49a36cfe605db2490cf"
 deps = []
 
 [[btrfs-progs.sources]]

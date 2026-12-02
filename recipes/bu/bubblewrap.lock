@@ -1,7 +1,7 @@
 [bubblewrap]
 style = "meson"
 record = "c65d245b786669f453c73b0d6010c98a8a76e1f5ab055a2f8fea1c1981505213"
-from = "68db3d2e1a1bfbfc5af5f482546f12d7bbb916bd020ec1bee639ed53e8b2edaf"
+from = "bf2616027807d29ee4a93d638c3fb29d2730d01feb493d03a88e515948eb5d36"
 deps = []
 
 [[bubblewrap.sources]]

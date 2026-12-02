@@ -1,7 +1,7 @@
 [popt]
 style = "autotools"
 record = "37d7ccf39eaf70aa5a4e15e80d6a6d59b7186d13bfcf497d9f090c2337310bae"
-from = "76b86f869e02f4e992d4cdc8a3354b41dc4e296baebbca8395cc8ce5aa619344"
+from = "e63fd8bae2f94107dcf5672287b5bb9e2b3c6d185defb1a6c7efeede191ff57c"
 deps = []
 
 [[popt.sources]]

@@ -1,7 +1,7 @@
 [libscfg]
 style = "meson"
 record = "a203af7506ebc7cdd7fdfe855bc0010d8f20db7d17c6477f0e7a06b1c30b4f49"
-from = "e66615c9771d11a4e0570813bf4ec0523ba118c19153fb00971e773dc9157a44"
+from = "4cdccafa28a6d2b682c2a0b860c75fbd73742c18bb323910c9c4fc72754fc9d3"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[libscfg.sources]]

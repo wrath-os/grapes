@@ -1,7 +1,7 @@
 [libical]
 style = "cmake"
 record = "fd2bcfb2b7846552aa1a84d129adf060bc8c3b0b4ae06b787cb3a5f83979765c"
-from = "31275ea6c82e5ad4831c38b3d3504fe7d828bc56f1966dd5ea9c3c737d1280cb"
+from = "1f442f89858748629eb4a6ded07010fc1fe7ed759c54a0783a4919a7bef602ee"
 deps = ["cmake", "ninja", "pkgconf"]
 
 [[libical.sources]]

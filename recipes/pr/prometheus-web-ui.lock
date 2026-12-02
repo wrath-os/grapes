@@ -1,7 +1,7 @@
 [prometheus-web-ui]
 style = "npm"
 record = "c2a0eac6b50734f45e02b3bcf9ea0dc14cb381f860df8e7dfd77cf7483866cd0"
-from = "ffab106dad0d366d6584a2dfb36f5d38288adb78f0735ca53ae810b1ebbaf979"
+from = "ba4b6a15a7c2c45eaa7f3ef93e756ce2756b78b367d376c85df571e913952940"
 deps = ["node", "pnpm"]
 
 [[prometheus-web-ui.sources]]

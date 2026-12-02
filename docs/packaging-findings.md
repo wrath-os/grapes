@@ -45,6 +45,7 @@ style (Starlark), the builder (Rust), or the recipe.
 - **What happened:** listing the source with tar failed.
 - **What we did:** used the forge's tarball of the tag.
 - **What would prevent it:** reading and unpacking zips, by their first bytes.
+- **Status:** fixed: the fetcher unpacks a zip as it does a tarball, known by its first bytes.
 
 ### No desktop OpenGL library
 
@@ -134,7 +135,8 @@ style (Starlark), the builder (Rust), or the recipe.
 - **What would prevent it:** every style takes `cflags` and `cxxflags` as lists, and quotes them
   itself.
 - **Belongs in:** the styles.
-- **Status:** fixed: the autotools, meson and cmake styles take `cflags` and `cxxflags` lists.
+- **Status:** fixed: the autotools, meson and cmake styles take `cflags` and `cxxflags` lists. Every
+  style now quotes `env` values too, so a recipe never quotes them itself.
 
 ### GCC 15 compiles C23 by default
 
@@ -675,7 +677,7 @@ style (Starlark), the builder (Rust), or the recipe.
   since every style that takes `env` has the same line. Changing it rebuilds every package that
   sets `env`, so it waits for a full rebuild.
 - **Belongs in:** the styles, together.
-- **Status:** worked around with `tags`.
+- **Status:** fixed: every style quotes what it puts in a script with `shell.quoted`.
 
 ### A UI built with npm isn't in the source
 - **Seen in:** alertmanager 0.35.1 and prometheus 3.16.0, whose web interfaces are built at
@@ -727,7 +729,7 @@ style (Starlark), the builder (Rust), or the recipe.
   dependency.
 - **What would prevent it:** the fetcher unpacking zip as it does tarballs.
 - **Belongs in:** the fetcher.
-- **Status:** worked around in bun's recipe.
+- **Status:** fixed: the fetcher unpacks zips, and bun's recipe no longer unzips by hand.
 
 ### A Python program reads its own metadata
 - **Seen in:** posting 2.11.2, which asks `importlib.metadata` for its own version.
@@ -745,7 +747,8 @@ style (Starlark), the builder (Rust), or the recipe.
 - **What would prevent it:** a smoke check in python3's recipe importing every stdlib module it's
   meant to have.
 - **Belongs in:** python3's recipe, with the next full rebuild.
-- **Status:** open.
+- **Status:** fixed: python3 builds with sqlite and ncurses, and its smoke check imports every
+  module it should have.
 
 ### A Starlark walk ran out of steps and said nothing
 - **Seen in:** the python style's walk of a lock's dependencies. Starlark has no while loop, and
@@ -808,6 +811,41 @@ style (Starlark), the builder (Rust), or the recipe.
   clock through the C library, so its builds aren't shifted either.
 - **What would prevent it:** a second build in a VM whose clock really is a year ahead.
 - **Belongs in:** repro.
+- **Status:** worked around.
+
+### A build that downloads what it embeds
+
+- **Seen in:** flux 2.10.1, whose build fetches the manifests of the controllers it embeds, and
+  alertmanager 0.35.1, whose web interface is Elm, and Elm's compiler fetches packages as it runs.
+- **What happened:** `go build` failed on an `embed` pattern that matched nothing.
+- **What we did:** used each project's own release build, a static Go program.
+- **What would prevent it:** for flux, a recipe for the manifests with each controller's release
+  as a source; for Elm, fetching what `elm.json` locks the way the other styles fetch from their
+  locks.
+- **Belongs in:** recipes, and an Elm style.
+- **Status:** worked around.
+
+### npm publishes more than `files` lists
+
+- **Seen in:** pyright 1.1.414, whose `files` names `/dist`, a `LICENSE.txt` only copied in when
+  publishing, and not its `bin` scripts.
+- **What happened:** the copy of what npm would publish failed, then the programs were missing.
+- **What we did:** the npm style reads `files` as npm does: a leading `/` is the package's top,
+  the `main` file and the `bin` scripts always go along, and a name the build didn't make is
+  left out.
+- **Belongs in:** the npm style.
+- **Status:** fixed.
+
+### A program built elsewhere that needs libgcc_s
+
+- **Seen in:** deno 2.9.8, as its project builds it.
+- **What happened:** without `gcc` among its dependencies it couldn't find `libgcc_s.so.1`; with
+  it, the build failed with "`bin/c++` is provided by both `gcc` and `gcc`", since the toolchain
+  already brings gcc into view.
+- **What we did:** `{ id = "gcc", view = false }`, which finds its library without its programs.
+- **What would prevent it:** the error naming the toolchain as one of the two, and saying
+  `view = false`; or the prebuilt style finding gcc's runtime library itself.
+- **Belongs in:** the builder's message, then the prebuilt style.
 - **Status:** worked around.
 
 ## Working on recipes

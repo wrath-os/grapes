@@ -1,7 +1,7 @@
 [strace]
 style = "autotools"
 record = "5c245f7b96e8b4a1ac359c400b601bb92d0d850aa747f35044574aa690fb7753"
-from = "88959780c2446abf47afeb8a36a6b9d60326473dc9264a8cdeb16494432f4194"
+from = "725881a8a57d034782a3c19d97ab4627ea5e47b19ba2be7e765641bf656fbeec"
 deps = []
 
 [[strace.sources]]

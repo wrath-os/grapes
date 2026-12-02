@@ -42,7 +42,10 @@ def build(recipe: Recipe, options: dict[str, typing.Any]) -> dict[str, typing.An
         flags += " -ldflags \"%s\"" % options["ldflags"]
     packages = " ".join(options["packages"])
     module = options["dir"]
-    lines = ["export %s=%s" % item for item in options["env"].items()]
+    lines = [
+        "export %s=%s" % (name, shell.quoted(value))
+        for name, value in options["env"].items()
+    ]
 
     # A workspace would refuse `-mod=mod`; each module's own go.sum is what's fetched.
     if recipe.read("go.work", default = None) != None:

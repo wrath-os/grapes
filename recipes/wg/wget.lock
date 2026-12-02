@@ -1,7 +1,7 @@
 [wget]
 style = "autotools"
 record = "c5675406a70d6c5ba2dc08263d8206b8fd6ef73f6105fea91a607e458e78f6b2"
-from = "25b0dea9e6904c5c90b4caa0720905defe4ec49241c01b4ee1f0c6eb077178d3"
+from = "43c66c36f522cae7283c9c24c1c31431626c8a4cc4b32265bc3b6fc46e123294"
 deps = []
 
 [[wget.sources]]

@@ -1,7 +1,7 @@
 [libjpeg-turbo]
 style = "cmake"
 record = "160a8a0f1a50725e64909292f500dc0e0a233b43557748a9be6d3917836181df"
-from = "1b66898b6790a25b652e3d56dd4cb5dd3a503b10d92f1cb7bdad474b8718fc1f"
+from = "e6623a58b3b9437b636551d2f5a6ad0aac194f7d3d20456fbd2d9fd29e0bcd85"
 deps = ["cmake", "ninja", "pkgconf"]
 
 [[libjpeg-turbo.sources]]

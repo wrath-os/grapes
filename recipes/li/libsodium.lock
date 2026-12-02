@@ -1,7 +1,7 @@
 [libsodium]
 style = "autotools"
 record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "ea6dca0a9f227faadc7c74b36876f2a4b23819c71833fd2068808134d73d7611"
+from = "5bd39990a0c92a4b7cc28d67d81e5283acc594a5ea3bce945b0e33be0fe3be89"
 deps = []
 
 [[libsodium.sources]]

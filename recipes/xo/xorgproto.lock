@@ -1,7 +1,7 @@
 [xorgproto]
 style = "meson"
 record = "f89f11983b3bfeeab9739dcba58375cac57244b99c1644330ddaae8a120c0dbe"
-from = "2600eb1f6d5857c02a3942317fa71df5f7c6f3985b11a42abd5d8354051c4416"
+from = "033f18b46c2660995cf2d45009013850b7260eb58b979ba7657a24a231c1c313"
 deps = []
 
 [[xorgproto.sources]]

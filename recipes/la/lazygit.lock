@@ -1,7 +1,7 @@
 [lazygit]
 style = "go"
 record = "770c9d065decf7fef77b9608455530a1a692044742e1579cb0fde8f6f741d65e"
-from = "98db74c1fb74fb26ebb3cbbd47fa099a33a24ccb9b6f6b6718e3ac81a415b20c"
+from = "3109ecab763499967fffb63c3aade4796d46e247cac39920b344f47e7d9e4941"
 deps = ["go"]
 
 [[lazygit.sources]]

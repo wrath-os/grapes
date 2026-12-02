@@ -1,7 +1,7 @@
 [cni-plugins]
 style = "go"
 record = "e1dad6acdc1a1ba780a961713099ffbbc034186f097c69a4086812e303de3451"
-from = "6daa74dad5a39c5547d80219462b417b08bf1ccd5fa892d10086309c741511b9"
+from = "31aa06be1cb6146cbc17fb24b4fc0f0bf0f5fd9a7f50baf2234adbab6e81ce05"
 deps = ["go"]
 
 [[cni-plugins.sources]]

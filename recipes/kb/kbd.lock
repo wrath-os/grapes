@@ -1,7 +1,7 @@
 [kbd]
 style = "autotools"
 record = "07694c5f6dcbbe311d7ae8191758f3f8517de3677eaee10bbdca483869c1d440"
-from = "a949864250b2346edb308320bcbdf99b2c94632721d3e99a38571162cbb20d3f"
+from = "3a884c81c2f912138aa97810c98e877bcfa90365e77c01092fef360f64278f8a"
 deps = []
 
 [[kbd.sources]]

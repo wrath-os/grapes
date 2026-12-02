@@ -1,17 +1,18 @@
 # Projects built with CMake and Ninja, configured with the `-D` options a recipe gives.
 
 def exports(options: dict[str, typing.Any]) -> list[str]:
-    """The build's variables, and its compiler flags in double quotes, so variables in them still
+    """The build's variables and compiler flags, each in double quotes so variables in them still
     expand, added to what the build has."""
-    lines = ["export %s=%s" % item for item in options["env"].items()]
+    lines = [
+        "export %s=%s" % (name, shell.quoted(value))
+        for name, value in options["env"].items()
+    ]
     for name, key in [("CFLAGS", "cflags"), ("CXXFLAGS", "cxxflags")]:
         if options[key]:
             if name in options["env"]:
                 fail("`%s` and `env.%s` both set %s; say it once" % (key, name, name))
             flags = " ".join([] + options[key])
-            for special in ["\\", "\"", "`"]:
-                flags = flags.replace(special, "\\" + special)
-            lines.append("export %s=\"%s\"" % (name, flags))
+            lines.append("export %s=%s" % (name, shell.quoted(flags)))
     return lines
 
 def ended(text: str) -> str:

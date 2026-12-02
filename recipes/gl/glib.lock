@@ -1,7 +1,7 @@
 [glib]
 style = "meson"
 record = "de5ba11a2abfc78d62ddf393ce290ebe94a912a06021b9c8d7bdc9bc3a5bfbc0"
-from = "b4da53ac51212081b93f968ac1d610e7c3fb82ed60ae41993c85440b0225817b"
+from = "23a6eb039c3002f556deccdb3cc68162e1422dfc3fcf88d91b6126c761067e4d"
 deps = []
 
 [[glib.sources]]

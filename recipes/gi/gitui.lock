@@ -1,7 +1,7 @@
 [gitui]
 style = "cargo"
-record = "8d1dbb555f2b48b0fcf0528220309987657780902259563a4372a4e06a65adbb"
-from = "5d9512f30513971315add331c397a93ad5622079ff5dac2a9bfe9d60afef9a6d"
+record = "8886b44f61008e60f2ce605af135279a09f1c7aaf7bd62b3bc3409e7a942c922"
+from = "c28a4336d1ddd84e3dca3d9859850c9a4ac4af39da5a869d26459312d1b96426"
 deps = ["rust-bin", "openssl", "pkgconf"]
 
 [[gitui.sources]]

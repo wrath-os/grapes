@@ -1,7 +1,7 @@
 [systemd]
 style = "meson"
 record = "f74ec8802b90c6b0bb401f1b1758a2ccf60f16f31ced6af645543cfee4201692"
-from = "52637f6b44a7dbb417d3b12038506300937a282d6ed85211c078a834d5dc5b2c"
+from = "9849dd7f7e4751764862a258c2757729995e892a91b127859ea15be292b6adb1"
 deps = []
 
 [[systemd.sources]]

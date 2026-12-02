@@ -1,7 +1,7 @@
 [libksba]
 style = "autotools"
 record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "67aabee572629f51ed4054ec1e44405fdb2e94d772d3a45b7184deceda9fcf90"
+from = "7ab6fc292377e79d6b08f7751e9040ff5ea5991a3ce24dbdedb1d87e36088ec5"
 deps = []
 
 [[libksba.sources]]

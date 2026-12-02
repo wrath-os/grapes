@@ -1,7 +1,7 @@
 [waybar]
 style = "meson"
 record = "69c4edab74cce4dfd9381b942af03ee4d78e7067631714ca8c75eb973b7a734d"
-from = "81765a6b71041ae592a6cde456e628a05c0c7a06068660237b5e32bd7a90c475"
+from = "9089bcd7a643311c53045e5c799454de6a22ae0b04fe665eefe999aaf9c42119"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[waybar.sources]]

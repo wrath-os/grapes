@@ -1,7 +1,7 @@
 [libpulse]
 style = "meson"
 record = "f9c5b47eb6bc2dc92727abbe750d35498d78bf720cd8878f6f484ca0d1eca062"
-from = "9ea7efe389a465547edbb488973a5abd2112f0dced42b89839bb97b82f22067c"
+from = "80382f84363b07cf121d514a23be85b2b10f83a1c72cf847c16db7b1544f61b9"
 deps = []
 
 [[libpulse.sources]]

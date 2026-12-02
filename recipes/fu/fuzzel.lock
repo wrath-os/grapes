@@ -1,7 +1,7 @@
 [fuzzel]
 style = "meson"
 record = "e672f9c587ee96d00d41baa6a7e9d8772148bcca08afc4ec532e4ca0a786ef15"
-from = "bfe8eb426208a81106284211c790147d56f2e76085de63af956dea38ef61bc5f"
+from = "babc5505f2ffbe38f704ebbb61567cfbbd2e7b7cf962b3952da35f886addb4c0"
 deps = []
 
 [[fuzzel.sources]]

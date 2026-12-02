@@ -1,7 +1,7 @@
 [playerctl]
 style = "meson"
 record = "17802466377e5a4a24a4b8213c9009ab0c9f864597333b1ad0231d819bc17ee5"
-from = "b5356fe36231046d2704ca7b94d8d3529a14a85f7610c3be6de315f2992414de"
+from = "ff75bdf786656d84baa1657ca1acadbdb1fdfbc921d02b1532eca1961cb92ad0"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[playerctl.sources]]

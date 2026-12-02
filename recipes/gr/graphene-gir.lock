@@ -1,7 +1,7 @@
 [graphene-gir]
 style = "meson"
 record = "8cc040582503e96dc65a9c17274096856597c9a07a1d173e03dc8ae9db871380"
-from = "9a197328a3064d10624f1e568c77e448f31fb4f0b46138e799893783e7f0531a"
+from = "4da49803b7a41705bcbd2a86cf5cf50b3ca10131078eb632932b8b96ca7dc128"
 deps = ["meson", "ninja", "pkgconf"]
 
 [[graphene-gir.sources]]

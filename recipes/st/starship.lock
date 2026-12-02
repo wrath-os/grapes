@@ -1,7 +1,7 @@
 [starship]
 style = "cargo"
 record = "db4556e5b00d376881f2a6252371c14fd5905c43dfeaba495bdc64ebec0f9bbc"
-from = "abf6bcf1b808070a1c6c3384bb2f44dece23fd5c5f64a2ae1fa150584e2ec316"
+from = "1a7b3f02bb5fc6f65e987dc52335bf297e6c4a76d243698915e1c4090ff6484c"
 deps = ["rust-bin"]
 
 [[starship.sources]]
