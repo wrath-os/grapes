@@ -389,7 +389,9 @@
 
 - `updates.automatic`: a string, optional. When to upgrade from `updates.from` on its own, as a systemd calendar time such as `daily`, spread over an hour so machines don't all fetch at once.
 - `updates.build`: a boolean, default true. Whether an automatic upgrade builds what no cache has. With `false` it waits, and upgrades once a cache has everything, which suits a machine that builds slowly or can't build at all.
+- `updates.clean`: a boolean, default true. Whether an automatic upgrade that worked then removes older generations, keeping `updates.keep`, and what only they used, as `wrath clean` does.
 - `updates.from`: a string, optional. Where machines running this configuration upgrade from, such as `github:owner/repo//dir`. `wrath apply` with no configuration given fetches the newest commit there.
+- `updates.keep`: an integer, default 3. How many generations before the current one an automatic upgrade keeps when it cleans.
 - `updates.switch`: one of "auto", "now", "boot", default "auto". What an automatic upgrade does: `now` switches, `boot` makes it the system booted next, and `auto` switches when every change takes effect live or at the next login, and otherwise waits for the next boot.
 - `updates.token`: an absolute path or one starting with `~/`, optional. A GitHub token that can read `updates.from`, and the private sources its lock pins, such as `{ secret = "github-token" }`. Without it, upgrades use `GH_TOKEN` or the token `gh` is logged in with.
 

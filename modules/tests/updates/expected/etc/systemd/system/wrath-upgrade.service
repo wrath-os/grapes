@@ -6,4 +6,5 @@ Wants=network-online.target
 
 [Service]
 ExecStart=/run/system/bin/wrath apply --automatic
+ExecStartPost=/run/system/bin/wrath clean --yes --keep 3
 Type=oneshot

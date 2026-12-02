@@ -17,7 +17,7 @@ def render(ctx: Context) -> None:
     if not source:
         ctx.error("updates.automatic", "upgrading on its own needs `updates.from` to upgrade from")
         return
-    ctx.unit("wrath-upgrade.service", {
+    service = {
         "Unit": {
             "Description": "Upgrade from " + source,
             "Wants": ["network-online.target"],
@@ -30,7 +30,14 @@ def render(ctx: Context) -> None:
             # The running system's own wrath, which a switch moves on with it.
             "ExecStart": "/run/system/bin/wrath apply --automatic",
         },
-    })
+    }
+    if ctx.read("updates.clean"):
+        # Once it worked, what only old generations used goes, so a machine that upgrades on
+        # its own doesn't fill its disk.
+        service["Service"]["ExecStartPost"] = "/run/system/bin/wrath clean --yes --keep %d" % (
+            ctx.read("updates.keep"),
+        )
+    ctx.unit("wrath-upgrade.service", service)
     ctx.unit("wrath-upgrade-failed.target", {
         "Unit": {"Description": "An automatic upgrade failed"},
     })
@@ -77,6 +84,18 @@ module(
             doc = "A GitHub token that can read `updates.from`, and the private sources its " +
                   "lock pins, such as `{ secret = \"github-token\" }`. Without it, upgrades " +
                   "use `GH_TOKEN` or the token `gh` is logged in with.",
+        ),
+        "updates.clean": option(
+            types.bool,
+            default = True,
+            doc = "Whether an automatic upgrade that worked then removes older generations, " +
+                  "keeping `updates.keep`, and what only they used, as `wrath clean` does.",
+        ),
+        "updates.keep": option(
+            types.int,
+            default = 3,
+            doc = "How many generations before the current one an automatic upgrade keeps " +
+                  "when it cleans.",
         ),
         "updates.build": option(
             types.bool,
