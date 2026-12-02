@@ -23,6 +23,8 @@ PACKAGES = [
     "sed",
     "tar",
     "xz",
+    # What builds here keep of what they made, for fix-ups to run again on.
+    "zstd",
     "iproute2",
     "iputils",
     "kmod",
