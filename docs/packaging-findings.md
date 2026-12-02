@@ -811,7 +811,8 @@ style (Starlark), the builder (Rust), or the recipe.
   clock through the C library, so its builds aren't shifted either.
 - **What would prevent it:** a second build in a VM whose clock really is a year ahead.
 - **Belongs in:** repro.
-- **Status:** worked around.
+- **Status:** fixed: repro builds the second time in a VM a year ahead, Rust and Go
+  included, and keeps libfaketime only for `--here`.
 
 ### A build that downloads what it embeds
 
@@ -856,3 +857,23 @@ style (Starlark), the builder (Rust), or the recipe.
   `[package.cargo.env]`, for anything longer than a line.
 - Starlark's `r"..."` strings don't keep backslashes as Python's do: write `\\` in an ordinary
   string.
+
+### Logs of a build left in the package
+- **Seen in:** ruby under `wrath dev repro`: each bundled gem's `mkmf.log` names the compiler's
+  temporary files, so the package differed on every build.
+- **What we did:** the recipe deletes the `mkmf.log` files after the install.
+- **What would prevent it:** a check that warns about build logs (`mkmf.log`, `config.log`) in
+  outputs.
+- **Belongs in:** lint or fixup.
+- **Status:** fixed in the recipe.
+
+### Neovim's API metadata comes out in a different order
+- **Seen in:** neovim under `wrath dev repro`: `bin/nvim` embeds API metadata that its build
+  generates with LuaJIT, and LuaJIT seeds its string hashing randomly, so the keys come out in
+  another order each build.
+- **What we did:** nothing yet. Turning off LuaJIT's seeded PRNG would also weaken the editor's
+  runtime, and upstream says it isn't a dependable way to fix iteration order.
+- **What would prevent it:** generating the metadata with a Lua whose table order is fixed, or
+  sorting keys before encoding.
+- **Belongs in:** the neovim recipe, or upstream.
+- **Status:** open.
