@@ -1,0 +1,8 @@
+[[package]]
+id = "abseil-cpp"
+version = "20260817.0"
+scope = "runtime"
+sources = [{ url = "https://github.com/abseil/abseil-cpp/archive/{version}/abseil-cpp-{version}.tar.gz" }]
+
+[package.cmake]
+args = ["-DBUILD_SHARED_LIBS=ON", "-DABSL_PROPAGATE_CXX_STD=ON", "-DBUILD_TESTING=OFF"]

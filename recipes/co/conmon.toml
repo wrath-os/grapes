@@ -1,0 +1,11 @@
+[[package]]
+id = "conmon"
+version = "2.2.1"
+scope = "runtime"
+deps = ["glib", "libseccomp", "systemd", "pkgconf"]
+sources = [{ url = "https://github.com/containers/conmon/archive/v{version}/conmon-{version}.tar.gz" }]
+smoke = ["bin/conmon --version"]
+script = '''
+make -j$NPROC GIT_COMMIT=v{version} PREFIX=$PREFIX bin/conmon
+install -Dm755 bin/conmon $DEST$PREFIX/bin/conmon
+'''

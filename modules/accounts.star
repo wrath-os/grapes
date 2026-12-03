@@ -10,6 +10,10 @@ SW = "/run/system/bin/"
 # Groups every system has, at the numbers they always have.
 FIXED_GROUPS = {"root": 0, "wheel": 10, "users": 100, "nogroup": 65534}
 
+# Where users' subordinate ids start, and how many each has: enough for a container's 65536.
+SUBIDS = 100000
+SUBID_COUNT = 65536
+
 def allocate(
         ctx: Context,
         kind: str,
@@ -86,6 +90,7 @@ def account_files(
 
     passwd = ["root:x:0:0:root:/root:/bin/sh", "nobody:x:65534:65534:nobody:/:/bin/sh"]
     shadow = ["root:*:1::::::", "nobody:*:1::::::"]
+    subids = []
     shells = {"/bin/sh": None, SW + "sh": None, SW + "bash": None}
     for name in sorted(users):
         u = users[name]
@@ -117,6 +122,10 @@ def account_files(
             shell,
         ))
         shadow.append("%s:%s:1::::::" % (name, u.get("initial_hashed_password", "!")))
+        # Each user its own ids for user namespaces, placed by its uid so they never move.
+        if not u["system"] and uids[name] >= 1000:
+            start = SUBIDS + (uids[name] - 1000) * SUBID_COUNT
+            subids.append("%s:%d:%d" % (name, start, SUBID_COUNT))
     group = [
         "root:x:0:",
         "wheel:x:10:" + ",".join(members.get("wheel", [])),
@@ -130,6 +139,7 @@ def account_files(
         "group": lines(group),
         "shells": lines(list(shells)),
         "shadow": lines(shadow),
+        "subids": lines(subids),
         "ids": {"users": uids, "groups": gids},
     }
 
@@ -141,6 +151,9 @@ def render(ctx: Context) -> None:
     ctx.file("/etc/passwd", accounts["passwd"], 0o644)
     ctx.file("/etc/group", accounts["group"], 0o644)
     ctx.file("/etc/shadow", accounts["shadow"], 0o600)
+    # The ids each user may map in user namespaces, which rootless containers need.
+    ctx.file("/etc/subuid", accounts["subids"], 0o644)
+    ctx.file("/etc/subgid", accounts["subids"], 0o644)
     # The login shells there are, which chsh and some session scripts check.
     ctx.file("/etc/shells", accounts["shells"], 0o644)
     for u in ctx.read("users").values():

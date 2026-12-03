@@ -1,0 +1,9 @@
+[libseccomp]
+style = "autotools"
+record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
+from = "790bf3859e32788f6308f4982cdf9ac68bea05ae158eecd8ab65861a0304faa7"
+deps = []
+
+[[libseccomp.sources]]
+url = "https://github.com/seccomp/libseccomp/releases/download/v2.6.2/libseccomp-2.6.2.tar.gz"
+hash = "6b845d352c6d7887d8d134c43d86850d40f5dcee11ad1675c18197ae4d869d42"

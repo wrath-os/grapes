@@ -1,0 +1,9 @@
+[crun]
+style = "autotools"
+record = "ff90a06c934a7ebe090ec28b934b0312aa85f5b81b53a264bc40a5642a418653"
+from = "62a22b432b4478282413651d7930ee8f74bdf869cd39c1710935f7ff4dd61c05"
+deps = []
+
+[[crun.sources]]
+url = "https://github.com/containers/crun/releases/download/1.31/crun-1.31.tar.gz"
+hash = "17d04ba159fada1f1300a36b8afe869afb38bf1bbda28da052e83bb4bee20108"

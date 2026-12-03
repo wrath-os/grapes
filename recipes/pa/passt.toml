@@ -1,0 +1,10 @@
+[[package]]
+id = "passt"
+version = "2026_10_02.cba3570"
+scope = "runtime"
+sources = [{ url = "https://passt.top/passt/snapshot/passt-{version}.tar.xz" }]
+smoke = ["bin/pasta --version", "bin/passt --version"]
+script = '''
+make -j$NPROC VERSION={version} prefix=$PREFIX
+make VERSION={version} prefix=$PREFIX DESTDIR=$DEST install
+'''

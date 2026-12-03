@@ -1,0 +1,9 @@
+[netavark]
+style = "cargo"
+record = "3cd5b4eb89d8c8715c9a30bf12b5be95fae132d69079ce44ab57b03cba23c007"
+from = "347398e64a828f22f7da7865055fa1508ac8fd67bafad9272e1c6999f06a5a8c"
+deps = ["rust-bin"]
+
+[[netavark.sources]]
+url = "https://github.com/containers/netavark/archive/v2.1.0/netavark-2.1.0.tar.gz"
+hash = "96677048168ddd1abe313e4c2e17f1cace72b60ee1bac8ca12a4bd7dfcadfbbb"

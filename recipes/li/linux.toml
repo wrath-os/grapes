@@ -60,6 +60,12 @@ want --enable TUN --enable USER_NS
 # tables.
 want --module BONDING --module VLAN_8021Q --module BRIDGE --module NET_VRF \
     --enable NET_L3_MASTER_DEV --enable IP_MULTIPLE_TABLES --enable IPV6_MULTIPLE_TABLES
+# Containers' networks: a veth pair into a bridge per network, with addresses translated by
+# nftables as podman's netavark sets them up.
+want --module VETH --module NFT_NAT --module NFT_MASQ --module NFT_REDIR \
+    --module NFT_FIB_INET --module NFT_FIB_IPV4 --module NFT_FIB_IPV6
+# It marks the connections it masquerades.
+want --enable NETFILTER_ADVANCED --enable NF_CONNTRACK_MARK
 # What iwd does its cryptography with: the kernel's ciphers and keys, which it asks for through
 # sockets and keyrings. And simulated radios, for testing wifi in a VM.
 want --enable CRYPTO_USER_API_HASH --enable CRYPTO_USER_API_SKCIPHER --enable KEYS \

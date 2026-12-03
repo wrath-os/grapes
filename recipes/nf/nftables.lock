@@ -1,7 +1,7 @@
 [nftables]
 style = "autotools"
-record = "ccfe1aaae5268ecf1116ea80088c8f568346e65b3faa218212786e9c1b1c8c8d"
-from = "79cfef8714d99f488daeb9e23c1971370c3e16ec3df694fa752e0b5f1936db49"
+record = "cd0b268588c07dc5e9d2b899423afbd742a79972c58ac6f33567fac52d9e16c3"
+from = "fcf808a3d54a73cd315e546a4511f741bb5133743e6e29524f3cff664acd9d05"
 deps = []
 
 [[nftables.sources]]

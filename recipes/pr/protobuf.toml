@@ -1,0 +1,16 @@
+[[package]]
+id = "protobuf"
+version = "36.2"
+scope = "runtime"
+deps = ["zlib", "abseil-cpp"]
+propagates = ["abseil-cpp"]
+sources = [{ url = "https://github.com/protocolbuffers/protobuf/releases/download/v{version}/protobuf-{version}.tar.gz" }]
+smoke = ["bin/protoc --version"]
+
+[package.cmake]
+args = [
+  "-DBUILD_SHARED_LIBS=ON",
+  "-Dprotobuf_BUILD_TESTS=OFF",
+  "-Dprotobuf_ABSL_PROVIDER=package",
+  "-Dprotobuf_USE_EXTERNAL_GTEST=ON",
+]

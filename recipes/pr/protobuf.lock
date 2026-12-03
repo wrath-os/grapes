@@ -1,0 +1,9 @@
+[protobuf]
+style = "cmake"
+record = "e713582f70362590e5e403bc4ccf51344c1308922e004f65fb087c3f70d37494"
+from = "ef87b8423a544caf5aee5ed1e8598b01a134489b5895db693e38fe89581d339d"
+deps = ["cmake", "ninja", "pkgconf"]
+
+[[protobuf.sources]]
+url = "https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protobuf-36.2.tar.gz"
+hash = "3d9642a662d10e68ebae5e53f14dcce5105684212d5078f8e0d47d1ab3ae6b64"

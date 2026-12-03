@@ -923,9 +923,9 @@ style (Starlark), the builder (Rust), or the recipe.
   names answered differently in the VM, but pinning it (`gl_cv_func_getcwd_path_max=yes`) wasn't
   enough. The configure logs interleave under parallel make, which hides the next difference.
 - **What we did:** nothing yet; gdb doesn't reproduce.
-- **What would prevent it:** repro keeping each configure's `config.log` and `config.h` from both
-  builds, so the differing results are a diff away.
-- **Belongs in:** repro, then the recipe.
+- **What would prevent it:** every build now keeps what its configure steps found beside its log;
+  once gdb is built again here, its results and the VM's are a diff away.
+- **Belongs in:** the recipe.
 - **Status:** open.
 
 ### tar can't open .tar.bz2 without lbzip2
@@ -936,3 +936,34 @@ style (Starlark), the builder (Rust), or the recipe.
 - **What would prevent it:** tar configured with `--with-bzip2=bzip2`, in the next full rebuild.
 - **Belongs in:** the tar recipe.
 - **Status:** held for the next full rebuild.
+
+### CMake projects that download what they can't find
+- **Seen in:** protobuf: abseil-cpp was only in `propagates`, which gives it to what depends on
+  protobuf and not to protobuf itself, so CMake didn't find it and tried to clone it from GitHub.
+  The sandbox has no network, so it failed, but only after a misleading fallback.
+- **What we did:** abseil-cpp in protobuf's `deps` as well.
+- **What would prevent it:** the cmake style setting `FETCHCONTENT_FULLY_DISCONNECTED=ON`, so a
+  missing dependency fails as missing; and lint warning when something propagated isn't a dep.
+- **Belongs in:** the cmake style and `wrath dev lint`.
+- **Status:** worked around.
+
+### Podman finds its helpers by fixed paths
+- **Seen in:** podman: it looks for netavark, aardvark-dns and pasta only in its helper
+  directories, and for conmon and crun in a list of `/usr` paths before `PATH`.
+- **What we did:** podman links each helper into its own `lib/podman`, which is linked in as its
+  helper directory, and ships a `containers.conf` naming conmon and crun in the store, read from
+  its own `share/containers` before `/etc/containers`.
+- **What would prevent it:** nothing general; programs that bake `/usr` paths need them set when
+  they're built.
+- **Belongs in:** the recipe.
+- **Status:** fixed.
+
+### Root containers' networks needed kernel and nftables features
+- **Seen in:** podman in a VM: netavark failed to create a veth pair, then to read the ruleset
+  (nftables built without JSON), then to add a rule (`ct mark set` without conntrack marks).
+- **What we did:** veth, nftables NAT, masquerade and fib, and conntrack marks in the kernel;
+  nftables with JSON, through jansson.
+- **What would prevent it:** a VM scenario for each program that needs kernel features, which is
+  how these showed up.
+- **Belongs in:** the kernel recipe and scenarios.
+- **Status:** fixed.

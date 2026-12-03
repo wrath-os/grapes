@@ -1,0 +1,8 @@
+[system]
+hostname = "box"
+
+[users.ann]
+
+[programs.podman]
+enable = true
+search_registries = ["quay.io", "docker.io"]

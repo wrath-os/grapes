@@ -1,0 +1,8 @@
+[[package]]
+id = "jansson"
+version = "2.15.1"
+scope = "runtime"
+sources = [{ url = "https://github.com/akheron/jansson/releases/download/v{version}/jansson-{version}.tar.gz" }]
+
+[package.autotools]
+args = ["--disable-static"]

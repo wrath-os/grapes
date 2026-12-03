@@ -1,0 +1,10 @@
+[[package]]
+id = "crun"
+version = "1.31"
+scope = "runtime"
+deps = ["libseccomp", "libcap", "systemd", "json-c", "pkgconf", "python3"]
+sources = [{ url = "https://github.com/containers/crun/releases/download/{version}/crun-{version}.tar.gz" }]
+smoke = ["bin/crun --version", "bin/crun features"]
+
+[package.autotools]
+args = ["--disable-static", "--disable-criu"]

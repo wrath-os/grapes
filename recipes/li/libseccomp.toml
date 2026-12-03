@@ -1,0 +1,10 @@
+[[package]]
+id = "libseccomp"
+version = "2.6.2"
+scope = "runtime"
+deps = ["gperf"]
+sources = [{ url = "https://github.com/seccomp/libseccomp/releases/download/v{version}/libseccomp-{version}.tar.gz" }]
+smoke = ["bin/scmp_sys_resolver openat"]
+
+[package.autotools]
+args = ["--disable-static"]

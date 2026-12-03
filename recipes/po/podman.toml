@@ -1,0 +1,47 @@
+[[package]]
+id = "podman"
+version = "6.2.1"
+scope = "runtime"
+deps = [
+  "libseccomp", "sqlite", "systemd", "pkgconf", "conmon", "crun", "netavark", "aardvark-dns",
+  "passt",
+]
+# What podman runs as it goes: its helpers, the runtime and conmon, linked in lib/podman.
+runtime_deps = ["conmon", "crun", "netavark", "aardvark-dns", "passt"]
+sources = [{ url = "https://github.com/containers/podman/archive/v{version}/podman-{version}.tar.gz" }]
+smoke = ["bin/podman --version", "lib/podman/quadlet -version"]
+
+[package.go]
+packages = ["./cmd/podman", "./cmd/rootlessport", "./cmd/quadlet"]
+tags = [
+  "grpcnotrace", "seccomp", "systemd", "libsqlite3",
+  "exclude_graphdriver_btrfs", "containers_image_openpgp",
+]
+ldflags = """\
+  -X go.podman.io/common/pkg/config._installPrefix=$PREFIX \
+  -X go.podman.io/common/pkg/config._etcDir=/etc \
+  -X go.podman.io/storage/pkg/configfile.systemConfigPath=$PREFIX/share/containers \
+  -X go.podman.io/podman/v6/pkg/systemd/quadlet._binDir=$PREFIX/bin \
+  -X go.podman.io/common/pkg/config.additionalHelperBinariesDir=$PREFIX/lib/podman"""
+env = { CGO_ENABLED = "1" }
+install = '''
+mkdir -p $DEST$PREFIX/lib/podman
+mv $DEST$PREFIX/bin/rootlessport $DEST$PREFIX/bin/quadlet $DEST$PREFIX/lib/podman/
+ln -s $WRATH_DEP_conmon/bin/conmon $WRATH_DEP_crun/bin/crun $DEST$PREFIX/lib/podman/
+ln -s $WRATH_DEP_netavark/lib/podman/netavark $WRATH_DEP_aardvark_dns/lib/podman/aardvark-dns \
+  $DEST$PREFIX/lib/podman/
+ln -s $WRATH_DEP_passt/bin/pasta $WRATH_DEP_passt/bin/passt $DEST$PREFIX/lib/podman/
+mkdir -p $DEST$PREFIX/lib/systemd/system-generators $DEST$PREFIX/lib/systemd/user-generators
+ln -s ../../podman/quadlet $DEST$PREFIX/lib/systemd/system-generators/podman-system-generator
+ln -s ../../podman/quadlet $DEST$PREFIX/lib/systemd/user-generators/podman-user-generator
+# Where podman finds what it runs, read before /etc/containers, which can override it.
+mkdir -p $DEST$PREFIX/share/containers
+cat > $DEST$PREFIX/share/containers/containers.conf <<EOF
+[engine]
+runtime = "crun"
+conmon_path = ["$WRATH_DEP_conmon/bin/conmon"]
+
+[engine.runtimes]
+crun = ["$WRATH_DEP_crun/bin/crun"]
+EOF
+'''

@@ -1,0 +1,2341 @@
+[podman]
+style = "go"
+record = "5ed82584f39d1c5f21d8c4b4f974e0c5df9a5c3fa8dfdab91be373d2bec88b87"
+from = "d36ad21a0d59dd7fead54830292564e7ae3f15901e62d74b77bc8aeec500642d"
+deps = ["go"]
+
+[[podman.sources]]
+url = "https://github.com/containers/podman/archive/v6.2.1/podman-6.2.1.tar.gz"
+hash = "10a56f6a36c4f7ea19956d7298615a6ff1f46978fc36d31dfe31be14899d10fb"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/cyphar.com/go-pathrs/@v/v0.2.6.mod"
+hash = "77eba3c67c7d0691cc969be77dca27d3afbc4fce4933bb459cea8da00b8cdd3a"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/cyphar.com/go-pathrs/@v/v0.2.6.zip"
+hash = "81f6ae7166873c3fdeac4e8426818beaecad9fa40be32c1edca3fa4efd4ef98d"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/dario.cat/mergo/@v/v1.0.2.mod"
+hash = "d4c65d7a5f68051187d1385f0de39cc4a7f47a88dc37f45d2dfe494403e25ee2"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/dario.cat/mergo/@v/v1.0.2.zip"
+hash = "67d2e9d83ca57d3a8ce1a0e0e626a7c03753b3966b58b41b95e97ca4e7b2c640"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/!ada!logics/go-fuzz-headers/@v/v0.0.0-20240806141605-e8a1dd7889d6.mod"
+hash = "92f806956402ddfa00ac879314ef850a41ca9e23f6f8c6dd65b14001bef0d8a4"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/!ada!logics/go-fuzz-headers/@v/v0.0.0-20240806141605-e8a1dd7889d6.zip"
+hash = "2fc1bca9461db8f106c8b73652d51ab2b7f8a2620b2d453ffcb813bbadf587b6"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-ansiterm/@v/v0.0.0-20261006220739-8c912ac31dd4.mod"
+hash = "1a695f7b7082fb87a658e43afbefc54e12a1072d6ee608af0d7d6775297c688f"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-ansiterm/@v/v0.0.0-20261006220739-8c912ac31dd4.zip"
+hash = "45663c6a24203cf66741357e00445071a705f700c01ff1e70f947114070ae28c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/!burnt!sushi/toml/@v/v1.6.0.mod"
+hash = "45d78b80571999b6a258da0f21673da39e6b501349c033a4acd169437411d733"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/!burnt!sushi/toml/@v/v1.6.0.zip"
+hash = "01f03d6c3f4bfee108bda3202407b54ac0c295b8302a1315512f12ac05011fd8"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/!masterminds/semver/v3/@v/v3.5.0.mod"
+hash = "7462a48cd90958d6fc79f674abb7ec89fa477a1cf4f292994ecb72a043c57d03"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/!masterminds/semver/v3/@v/v3.5.0.zip"
+hash = "2cda916821eedb0e1d7ac45d80b6cb78320b035f0f77272ff18d082b7cd90713"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/!microsoft/go-winio/@v/v0.6.4.mod"
+hash = "79dfc7d5fafc2dbca35727f008b6fb8146b109d59c962efa76ebf9b172aaa17c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/!microsoft/go-winio/@v/v0.6.4.zip"
+hash = "0bb0285b68150970584752c9792137af693579c51ae5ff9c082d031f5b9cfdf1"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/!netflix/go-expect/@v/v0.0.0-20220104043353-73e0943537d2.mod"
+hash = "7e6a4e2dcf2df58a58cb81042f0d0ed99506f8c87667a89b11445116e6100b90"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/!netflix/go-expect/@v/v0.0.0-20220104043353-73e0943537d2.zip"
+hash = "040ba69510995f02859c5651f5d22f73aab87dc5b41bc0c0ae63dee08650c48c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/!proton!mail/go-crypto/@v/v1.5.2.mod"
+hash = "ed1f85c71a923884ce7d473567633be6029daa68cc80f277ff15278756943635"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/!proton!mail/go-crypto/@v/v1.5.2.zip"
+hash = "6ce5df4da97350b69637df5918fa1431816180ca1ab3a9850b3f69c14575a7e8"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/!vivid!cortex/ewma/@v/v1.2.0.mod"
+hash = "20b35c2710418fe6bc48f805fe6425c095ebd06299ac61fc9107d9b51d7c11e6"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/!vivid!cortex/ewma/@v/v1.2.0.zip"
+hash = "facfeeec2dac447211e733ed6f190e9068a8a89d770ea40b1d6955fa6cff36cf"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/acarl005/stripansi/@v/v0.0.0-20180116102854-5a71ef0e047d.mod"
+hash = "f6b7823a49a8022e209ce6337469f380e0d4548ac9edddc502c93e9d2185539c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/acarl005/stripansi/@v/v0.0.0-20180116102854-5a71ef0e047d.zip"
+hash = "5169858a54f6f06f3089c45db233290fbaf1ebc2c9776649705b6cd9dc58a40c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/aead/serpent/@v/v0.0.0-20160714141033-fba169763ea6.mod"
+hash = "b9375a43f76b76a8a70d9b69b0097df93f168038d4db3e9b8159fc64195d4123"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/aead/serpent/@v/v0.0.0-20160714141033-fba169763ea6.zip"
+hash = "182f9024516f6118e999504016649740629aa946420f7aa6cac2ab135f95869d"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/aperturerobotics/protobuf-go-lite/@v/v0.19.0.mod"
+hash = "c1219ad4bb60c0bae826195a570649738caf2fb92a71fec3b0e18e8b2eaf256e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/aperturerobotics/protobuf-go-lite/@v/v0.19.0.zip"
+hash = "b6a562157d072e99c71e1268fddd8565afd8bc5af1f932eae9095a8fc69b60c8"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/blang/semver/v4/@v/v4.0.0.mod"
+hash = "992dea6053fd3ec4af475364d9197c528fd94c847389deab955681397dc6bb5c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/blang/semver/v4/@v/v4.0.0.zip"
+hash = "96a2bbe11960f3a3c16db0da822c69ce9ac4b738ee731a0476031bbb71987504"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/cespare/xxhash/v2/@v/v2.3.0.mod"
+hash = "a090f8eaaf59cc2adf163299ebefe797e1dca3f6add2c8e88a6a3b90ba538b02"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/cespare/xxhash/v2/@v/v2.3.0.zip"
+hash = "145a26cdc7c49db566017b807c4989ee7f7ddeb569423e9cb99f995fac3621d3"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/checkpoint-restore/checkpointctl/@v/v1.7.0.mod"
+hash = "00cb2891e553ebe7cc79926892c46b66ac95ee5e8bc643eaeaae8a028d4297f5"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/checkpoint-restore/checkpointctl/@v/v1.7.0.zip"
+hash = "7d5f633bd11036fdd4f810af7e8f392277f1112def2a3cf37336098f77cefdbe"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/checkpoint-restore/go-criu/v8/@v/v8.5.0.mod"
+hash = "a0a51b2c558c462dc1cf206e8ec66f76425b5da077d9c3b060b74330f05b95f7"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/checkpoint-restore/go-criu/v8/@v/v8.5.0.zip"
+hash = "63e85c82069e2f36d5a85f6f286a3febdb277d77cce95998bd465b98910b35c3"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/chzyer/logex/@v/v1.1.10.mod"
+hash = "f7d3104eac4c5674dc4847cf5b1193c2e03bd24fe521243a34d72c709ad83a3a"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/chzyer/logex/@v/v1.2.1.mod"
+hash = "c9133edf3ffc200bdfeb056da30903c2c065e4c3f18c6ed2e03de657d6bf0812"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/chzyer/logex/@v/v1.2.1.zip"
+hash = "8bc36e064d4f53348c25a5745bd3a9030e3710c7083407da632905114d878bae"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/chzyer/readline/@v/v0.0.0-20180603132655-2972be24d48e.mod"
+hash = "900b797c531f2df182e431a895ecd3109aacfedfdddab23a48f7c0a9d5a75659"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/chzyer/readline/@v/v1.5.1.mod"
+hash = "40b07659685e93f0e52ca42a8096117f81a3799f71e989c92d0108fa1c2ed90e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/chzyer/readline/@v/v1.5.1.zip"
+hash = "ce25854a8beae5c20bdde840d5142e6fbd1f86f0e58442705b8fb21dfce48501"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/chzyer/test/@v/v0.0.0-20180213035817-a1ea475d72b1.mod"
+hash = "d075c4e4b6624ea6f8031883c8d66ff430abc2ffe1fb4e89c3b9115699f29c3b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/chzyer/test/@v/v1.0.0.mod"
+hash = "7b0e1c7b009a0cb18d7e45ca3ca615014bf14e96c3bbdff5f47fffda51bd1a2c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/chzyer/test/@v/v1.0.0.zip"
+hash = "4025a598a01e950ee44ba078b493e61e527dad8171b6ba10b7ae30371dbc630a"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/clipperhouse/uax29/v2/@v/v2.7.0.mod"
+hash = "f3c5f4e4f9e7fb16aea5fd9dc5f24c3ff9c157b1a67576c0f2140117589507a0"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/clipperhouse/uax29/v2/@v/v2.7.0.zip"
+hash = "67b1278f1ffb4e4d783a390e48fe7396864650138e785d4b4bfca5914333f761"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/cloudflare/circl/@v/v1.6.3.mod"
+hash = "2eeb15c166c5960d63e47e44432e12b93f1ab5ec997d6d61a0deb73d989ab5e5"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/cloudflare/circl/@v/v1.6.3.zip"
+hash = "9aed6385d52ccd66e0a3b8cc093b5f0e7744640485405dd08c8ef89ef6bbeb06"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containerd/errdefs/@v/v1.0.0.mod"
+hash = "a353bfe4f6beb16b6df0cd2245735c0ec94a92fc40e4846dd9191f9e166c9ce7"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containerd/errdefs/@v/v1.0.0.zip"
+hash = "b4ef42c38d00f2c81cf3e69646549b7f5dc8fb72de9402d7b391963dc0ac9162"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containerd/errdefs/pkg/@v/v0.3.0.mod"
+hash = "968b121c28414964a5156d18ea4546d92f8ff5674e8b346e7db9f3c350e849a4"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containerd/errdefs/pkg/@v/v0.3.0.zip"
+hash = "593bf56f1991517e493510815d8fc6d344b8550fbfb3de56812f015096aab24f"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containerd/log/@v/v0.2.0.mod"
+hash = "18c74be23856a317e32a9e00667508cf9e26cda9b8f566616ee5e9fba747060b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containerd/log/@v/v0.2.0.zip"
+hash = "e12cd8035cf414f46e557a7e47e507780ed10e82e2e515c4f3eddd9c6b5839c2"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containerd/platforms/@v/v1.0.0-rc.5.mod"
+hash = "f6503bc7b49bea9a945c022494d2ace4eb1b2af34c3379b05b15e9b3bea80190"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containerd/platforms/@v/v1.0.0-rc.5.zip"
+hash = "94a3ea9af1dc123c10a494884987e33cfac04b8ebc09d057a2aa90fc95654977"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containerd/stargz-snapshotter/estargz/@v/v0.19.0.mod"
+hash = "f2e1013cbcb409d160c1ec0747f5e22dc767f31cff1dcf55f9064cecc923ef3e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containerd/stargz-snapshotter/estargz/@v/v0.19.0.zip"
+hash = "0fc1a32270ffe9ad6223a92da0932b05580d2f40b110eea8bc8bc03d5778bd1c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containerd/typeurl/v2/@v/v2.3.0.mod"
+hash = "9aea8924388c3e59fa7b68cb5717b79d6fbce217b06395f54e2fde970de27f05"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containerd/typeurl/v2/@v/v2.3.0.zip"
+hash = "243aa4979ace10e7aff8300ccc32beb72460fb0afb1c9a51a72b79e0f4e1be22"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containernetworking/cni/@v/v1.3.1.mod"
+hash = "590c1624f811aff8f0a956844a1e8fe5f42603fe3fcba755f8282fad9d1a21ad"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containernetworking/cni/@v/v1.3.1.zip"
+hash = "cce35dcc9b71144532605a10f28a1f1cd1742afb71b444ff66ff56ccec715f86"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containernetworking/plugins/@v/v1.9.1.mod"
+hash = "b0c4514e74c27f6a0a86f98a9dacf4857b5392084688ad3aa75a0b3bc76a18e2"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containernetworking/plugins/@v/v1.9.1.zip"
+hash = "41ea04896a9994772229bf3e4a3495756ed370edebfa162bd8d6d94c67698ff6"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containers/gvisor-tap-vsock/@v/v0.9.0.mod"
+hash = "81687ab594bc59b7148ac2eaa519d4fc7504b0eedb102c4149f419c67a931613"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containers/gvisor-tap-vsock/@v/v0.9.0.zip"
+hash = "254f94916a2d035a0b9f68e82bd35675cb6a103f67f1803a84c259634ed85493"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containers/libhvee/@v/v0.11.0.mod"
+hash = "62809e717855ae1b54d7c40c43649de1bed0cd894f5ae97d349accc003aaafc0"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containers/libhvee/@v/v0.11.0.zip"
+hash = "ba5b0ce2740280ff33275e92296eb83fd69f27384e92cb8e07addde6cedfd511"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containers/libtrust/@v/v0.0.0-20230121012942-c1716e8a8d01.mod"
+hash = "3313499079ab1eb18691e212ac5f0a525bd49ddf5b01d9c2142441b5667ac1d7"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containers/libtrust/@v/v0.0.0-20230121012942-c1716e8a8d01.zip"
+hash = "b743c8e9008da530172e8bb19f5be6b1f1e802714bfe5a403d22f14324512854"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containers/luksy/@v/v0.0.0-20251208191447-ca096313c38f.mod"
+hash = "3ca37b5b6f24c8907e4e61bd8453ae8648dc61069a3b6247fe757f1fafcbd834"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containers/luksy/@v/v0.0.0-20251208191447-ca096313c38f.zip"
+hash = "7ce7d4a8c0f192413628337020ad5224fd414424ea405e17e6789c7d5321f6ea"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containers/ocicrypt/@v/v1.3.2.mod"
+hash = "5f5e887782e54ae67e9f708fc881daddabc67bd9b23ef5dd15e911d08bffc67c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containers/ocicrypt/@v/v1.3.2.zip"
+hash = "8dbc30e0bb161c8369a5b77deafd9b947819f8f10d29dc2722f43380d85b0640"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containers/psgo/@v/v1.10.0.mod"
+hash = "309732c2754ffc1b1a1312bab93e061dd6cebecf9850394faad2c8d012104a2c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containers/psgo/@v/v1.10.0.zip"
+hash = "b8ef8edc47c938add20aedfa8a0ba6a18e6ed02e8ff6f123cdc6660a52d43b70"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containers/winquit/@v/v1.1.0.mod"
+hash = "f1eb496185ba45f3de94b9b99781402015386da221269062f483ac8b2099f014"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/containers/winquit/@v/v1.1.0.zip"
+hash = "56240921d0905c12fd9446c007c55eb3e0c968d61583fcb2bcd28ecf71f42f93"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/coreos/go-oidc/v3/@v/v3.20.0.mod"
+hash = "e3284f45197ed5f111a7ca3e090f344b6471ee20fe58f1b15299b75be77bc032"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/coreos/go-oidc/v3/@v/v3.20.0.zip"
+hash = "c7650382d51dea12d4f6c245925f9b57dd0e952aa1dac9c5c285be77d346760a"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/coreos/go-systemd/@v/v0.0.0-20190719114852-fd7a80b32e1f.mod"
+hash = "dceb172eab082cca6a93107d9fbdde58e1d213fcab1bb81277c58da738177dcd"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/coreos/go-systemd/@v/v0.0.0-20190719114852-fd7a80b32e1f.zip"
+hash = "22237f0aed3ab6018a1025c65f4f45b4c05f9aa0c0bb9ec880294273b9a15bf2"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/coreos/go-systemd/v22/@v/v22.7.0.mod"
+hash = "502642c96e9d9996d696fcb269ac99aa9f5ab9f3a4d98b21931230af69967140"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/coreos/go-systemd/v22/@v/v22.7.0.zip"
+hash = "25c78b5dae5afa61291a8559328007cc77e60dd6747454af5c83423c26cfdfba"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/cpuguy83/go-md2man/v2/@v/v2.0.6.mod"
+hash = "bb81a9e2d14d9a586f0591853bdaad230d8cdf0d8d6ffa71dddae249ad573cc9"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/crc-org/vfkit/@v/v0.6.4.mod"
+hash = "3b1d2d2393c18074574176a0a0120f9bed59eba840e904c6ca0ffeb0014bde79"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/crc-org/vfkit/@v/v0.6.4.zip"
+hash = "9d3ee0a3f6036b3f618ac8e808d8c0f403f62a6c519bdb2f04bc499f6dca0866"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/creack/pty/@v/v1.1.24.mod"
+hash = "a3979fd32c00f35d17eb3b97d0b3cc6f4efb057bf78271361fa773531e601531"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/creack/pty/@v/v1.1.24.zip"
+hash = "754e25253e76a5583b80d57d3add3afe68fc4d9f2a490968a9d1eda8c8fd8815"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/cyberphone/json-canonicalization/@v/v0.0.0-20241213102144-19d51d7fe467.mod"
+hash = "55f88f79a57c1fbdbc11ad2f170fc5435288fb889a5b19cea79f3bd566518534"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/cyberphone/json-canonicalization/@v/v0.0.0-20241213102144-19d51d7fe467.zip"
+hash = "9492fa89d9f2543890346672d239c494ccba4073be51f338b50e8f749792e25a"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/cyphar/filepath-securejoin/@v/v0.7.0.mod"
+hash = "6c4b862cf5c5bbf854024d3357bfa909b0eb22a515917bdbaa5c0112d749a8fa"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/cyphar/filepath-securejoin/@v/v0.7.0.zip"
+hash = "601684f1d3cfc8391cbaf7e5973b0485db6a5037426d9cccf47935ca0a4d65dd"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.0.mod"
+hash = "bcb29393251237b79a17b6c19bf29134f43e8f438c3198988fcd461a1cdf05cc"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.1.mod"
+hash = "bcb29393251237b79a17b6c19bf29134f43e8f438c3198988fcd461a1cdf05cc"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/digitalocean/go-libvirt/@v/v0.0.0-20220804181439-8648fbde413e.mod"
+hash = "127e7b02d9dd52aaf153ee5ee6ed7bf9c843c563648225e5f3c0240f0c0b8e52"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/digitalocean/go-libvirt/@v/v0.0.0-20220804181439-8648fbde413e.zip"
+hash = "cc15b19fbe7d76b8e28868de9ca907b937d4d241289567222af63a87c020d80b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/digitalocean/go-qemu/@v/v0.0.0-20250212194115-ee9b0668d242.mod"
+hash = "5187af5e54ea5a3600f09f8627ada9c2e4c48a3077f96285de322d63a0b0a6da"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/digitalocean/go-qemu/@v/v0.0.0-20250212194115-ee9b0668d242.zip"
+hash = "63d1b988b45db22a7d51034004be2fab3a5e3556ba7ac46fe0527fb7c01cc8c4"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/disiqueira/gotree/v3/@v/v3.0.2.mod"
+hash = "73f6f2a352f3faba6956b9026955ab0716680695427fc8c94553bed2c12a6634"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/disiqueira/gotree/v3/@v/v3.0.2.zip"
+hash = "36e08c980d696475c8a5ffddcd85dd2b4fe6ecaadc92df1315a642e0f2bfb0bd"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/distribution/reference/@v/v0.6.0.mod"
+hash = "f58a3047216ff2a4dd996e6579a8444bc4de2de08b6cdec7429b9e3e649b9a75"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/distribution/reference/@v/v0.6.0.zip"
+hash = "08232852a7a908263599777daab50e4306bd877e2467df036206367496122bcc"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/docker/cli/@v/v29.9.0+incompatible.mod"
+hash = "c43f3501c5704f110a12749dbcfb94f7c7a5b0d5fd5facb978626d31ce0cb821"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/docker/cli/@v/v29.9.0+incompatible.zip"
+hash = "d8a41b20d7a3548ceb8a6c3dcd54194a78195432ac9259cf58dead5ca0ad076d"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/docker/distribution/@v/v2.8.3+incompatible.mod"
+hash = "f16260a4eb9bc66cf3314cccd2abfe4245c3fb7ca816531e648df7de05c56004"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/docker/distribution/@v/v2.8.3+incompatible.zip"
+hash = "8f08722c5459cb4d9aa006e1fae094997da372098f4e14a59215b1ed3d48738a"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/docker/docker-credential-helpers/@v/v0.9.10.mod"
+hash = "9a66da241d94521eb8d3c2dc67c2afd337324fb4e2e25568867fb1ab4c920c24"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/docker/docker-credential-helpers/@v/v0.9.10.zip"
+hash = "264f551cba5213d487fedceebfdc4a6fafc3d2a84e05aa8b8af42801901924f9"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/docker/go-connections/@v/v0.8.2.mod"
+hash = "0e916bb5125b73fcf42b40d5614942299a5827a62e64afe5f8d76260b721b507"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/docker/go-connections/@v/v0.8.2.zip"
+hash = "21a93233185080e27e212d819ccfecd98fa0b071b1de16eb64d6090bbfdcdb46"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/docker/go-plugins-helpers/@v/v0.0.0-20240701071450-45e2431495c8.mod"
+hash = "0374d7e4e6fe7226392205fb3e321cdda7049e938d97c82852da73794f2f4ddb"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/docker/go-plugins-helpers/@v/v0.0.0-20240701071450-45e2431495c8.zip"
+hash = "3f171d677ff06433666037258bf996e5acb7cb32b8c86386e33615fb6665b0eb"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/docker/go-units/@v/v0.5.0.mod"
+hash = "ed45577dfb3562bc693dced91b172f710f1a9089c40808529f447348754e0c58"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/docker/go-units/@v/v0.5.0.zip"
+hash = "039d53ebe64af1aefa0be94ce42c621a17a3052c58ad15e5b3f357529beeaff6"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/dustin/go-humanize/@v/v1.1.0.mod"
+hash = "73ef52590e41200a113c6f8fbffd10cc5eb90dc0dc11d79bc5d46d85bddf9c0d"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/dustin/go-humanize/@v/v1.1.0.zip"
+hash = "b87af6613bff30e9b4f7e7b8e740eabcd921dee3bf0bda563af2278e1be9aaed"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/ebitengine/purego/@v/v0.11.1.mod"
+hash = "b63c9137b0c2608c4cd43a0234cbaeb777bc0d43a29744f2058c1da82b6d358e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/ebitengine/purego/@v/v0.11.1.zip"
+hash = "f314003767757fd3c150029496aedbae2592b2d85b0e76db0f907f77f0170f26"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/fatih/color/@v/v1.19.0.mod"
+hash = "fea48cc3b2ed755595426699c1af8023cb61cb0fb1a477bafc78ca10750f6871"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/fatih/color/@v/v1.19.0.zip"
+hash = "694b4265dc678e2a65b196371d5a6ec4eed3739f12a16021dcd2f0c1355d0ec6"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/felixge/httpsnoop/@v/v1.1.0.mod"
+hash = "e6c8e044418c809ceea7acbc002c297bd433ea635e0ac9e4fc2019c9bf895b6e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/felixge/httpsnoop/@v/v1.1.0.zip"
+hash = "e3405a361843f8e69f64e41b523512925cd50fd5ea108b7912534922c31b00e7"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/fsnotify/fsnotify/@v/v1.10.1.mod"
+hash = "7f66141649a948423ba88d648bf44b111bdf72f556cd55d01dea8a50fcbe287f"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/fsnotify/fsnotify/@v/v1.10.1.zip"
+hash = "b2c6a334e0d518da2e046066bdd9da34cb26bad6df9f17701802d3de522ab016"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/fsnotify/fsnotify/@v/v1.6.0.mod"
+hash = "83bf51fd60c28a81139f84189c7ba3e9d88fdbcd20fafd58392cb76501a61a64"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/fsouza/go-dockerclient/@v/v1.13.2.mod"
+hash = "54d0d8bad14b511a9675d4254cdbcaec33399ea76cf0b0ca20e35677eb1160db"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/fsouza/go-dockerclient/@v/v1.13.2.zip"
+hash = "b4cf89c50468296049c4a5b85b0df5a50aafbc2378e80cb299bc97dfde0b9168"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/gkampitakis/ciinfo/@v/v0.3.2.mod"
+hash = "73116a39667482a07842a367d597bb0c5934e603513e2701c02461d8f76a49ef"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/gkampitakis/ciinfo/@v/v0.3.2.zip"
+hash = "e9a93397c479e685016f840590813e0c574210caa2394a4629ded5ecfae34b8b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/gkampitakis/go-diff/@v/v1.3.2.mod"
+hash = "a9329fec3e9388189e8d528a652a8f18c1b9dbc15dd738e45ee1cf64a26030a2"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/gkampitakis/go-diff/@v/v1.3.2.zip"
+hash = "474ab6c66e6abc4fa5979b3fb48bc251fdb237e52d9f0a28746cb4c2cd5c0286"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/gkampitakis/go-snaps/@v/v0.5.15.mod"
+hash = "1385af8fe2442c4dd1cad50e1beab2a16e7a670dcfd411eac30a74f520749e59"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/gkampitakis/go-snaps/@v/v0.5.15.zip"
+hash = "0a81e064c46baf14280e9e0a09c7cef68dd3da3be992af9fa286ae06c3128ff0"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/go-jose/go-jose/v4/@v/v4.1.5.mod"
+hash = "e069e6002d29495b8c2dc6cf0d3b56a075ec5be7abb6c2eb1a1c0845cb66b8b3"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/go-jose/go-jose/v4/@v/v4.1.5.zip"
+hash = "0187ade1d4dd731fc0de8d972aeddd156f8f930e628f1f0badc252e5579db4c8"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/logr/@v/v1.2.2.mod"
+hash = "519b1d6da5eeef675b4a1857d628f05f110a2b8cb3c423b715fea80d0975a518"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/logr/@v/v1.4.4.mod"
+hash = "c496f30d700f02b49a1b50bc2486a27c2f74df3dce75d9db6d2d43975b381727"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/logr/@v/v1.4.4.zip"
+hash = "3ab107c1d280ce798eaa744efd595982fa709d4023f3f38d24189827483c1710"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/stdr/@v/v1.2.2.mod"
+hash = "0812160f77474d8dbf692b7caaee7fd5508448c705d9b54b5a3496ac44468c2c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/stdr/@v/v1.2.2.zip"
+hash = "9dd6893bf700198485ae699640b49bc1efbc6c73b37cb5792a0476e1fd8f7fef"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/go-ole/go-ole/@v/v1.2.6.mod"
+hash = "de7da59858d6121956da002ded711242cc14ecf597e932a8625246418fd3bbaa"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/go-ole/go-ole/@v/v1.3.0.mod"
+hash = "fcf0840f2ff50fbc3b5a54b9d4cb240c64d47003ab03e420aeff0057015a8953"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/go-ole/go-ole/@v/v1.3.0.zip"
+hash = "bbf5b3bfa227a5daa06eb16ecdecccc0b20e08749bf103afb523fd72764e727a"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/go-rod/rod/@v/v0.116.2.mod"
+hash = "ced55a6de8d3bde7ba8993e68322c24f45c66ee880f1ff6e1dae8d3e9861d5c7"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/go-rod/rod/@v/v0.116.2.zip"
+hash = "985245a8535cc24da8bb91cff4f10ece3daa7b4a25eb5df1800f04287c3e64de"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/go-task/slim-sprig/v3/@v/v3.0.0.mod"
+hash = "60d8053fb51eef51ba227e2f65038ee559ed68df7430e63d11314237a1180fdc"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/go-task/slim-sprig/v3/@v/v3.0.0.zip"
+hash = "5e534ccb4157d0443f65f06b76bce67eb92b3e34766f3a14dabe86945955dbe7"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/goccy/go-yaml/@v/v1.19.2.mod"
+hash = "8bfcd303c773142077b4e9bf26b891a8bfbf9f31d8fcb75cbcfab6ea731545a7"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/goccy/go-yaml/@v/v1.19.2.zip"
+hash = "9ea8b466385c1ecf61fa55b68e409ea048b3d7fb1178eba66c1e24a7a30dfffb"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/godbus/dbus/v5/@v/v5.2.4.mod"
+hash = "d008ac84f404c6fbc7a1f378099dd21794843d10d6cdc129cfc403d39656f5a6"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/godbus/dbus/v5/@v/v5.2.4.zip"
+hash = "2a3a2996c274cbb735aa7f634dbcc0b292c0dff154447896d3a95955d078fb83"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.5.4.mod"
+hash = "c5f873c621cfaaf563f8b66a0501a5be14390cb0859e5187ce616d0312a6c8f8"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.5.4.zip"
+hash = "9a2f43d3eac8ceda506ebbeb4f229254b87235ce90346692a0e233614182190b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.6.0.mod"
+hash = "e7c7669d4a1dd589ba3e024ba27f43f293db611fe075ce20d7b884370d63febd"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.7.0.mod"
+hash = "31c874a1d2a18e62b0550f823ce7a575c8dec7f8fd9d4fa1959bb12d7f7c0f14"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.7.0.zip"
+hash = "64a9ce046f2c320e3783fba0d1f4a15f8a18f0b009b67bf27f7630919db3f539"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/google/go-containerregistry/@v/v0.22.1.mod"
+hash = "d1e80d9033113b5877b0b48d02db0fcee02f15d13d7ad61eff1c0cda93eea367"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/google/go-containerregistry/@v/v0.22.1.zip"
+hash = "74b381e8f3ea910c74bc20ec2524978fbb2cf5b4115bc58b12767eea55dec73b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/google/go-intervals/@v/v0.0.2.mod"
+hash = "853e0b5a701705df8d58cead26eb08f8ab420d4f8fb1fe9bec636e7c8938fe7d"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/google/go-intervals/@v/v0.0.2.zip"
+hash = "6c03df80cb9172c2b7a0cac77b2fb5e96d707af42549e838956286aa75b7d762"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/google/gofuzz/@v/v1.0.0.mod"
+hash = "fb009c01ee165bbaa85c85e8a3a794ea8e83f80714d4183465dc81d811b54427"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/google/goterm/@v/v0.0.0-20200907032337-555d40f16ae2.mod"
+hash = "b4042b186d74778e7a619f8df609ce74ae585fe7599079eafd03aeb08153892d"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/google/goterm/@v/v0.0.0-20200907032337-555d40f16ae2.zip"
+hash = "9d605eaf30c19749eb81dfb85e840ebb61b2850db047af20f13e2e6e3177234e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/google/pprof/@v/v0.0.0-20260402051712-545e8a4df936.mod"
+hash = "ed01403c6c20b64135574d74f751d5c16f1bb0bd66d20d75edff138ceb7ccaf5"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/google/pprof/@v/v0.0.0-20260402051712-545e8a4df936.zip"
+hash = "bc00e7890653539cc4f892f36e49259f09a87997c748eb6c6a89dfb0fc2e460e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/google/shlex/@v/v0.0.0-20191202100458-e7afc7fbc510.mod"
+hash = "84c69808d21bc6848e1ad78d6b64965433b5baaba665548338b7daa39faa70be"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/google/shlex/@v/v0.0.0-20191202100458-e7afc7fbc510.zip"
+hash = "1bf70bdb4c889b47b1976370832da79060c36cad282f278f279603200623775c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/google/uuid/@v/v1.2.0.mod"
+hash = "73da47b6338b00a082fd451aa35a3273d3adc09b8e9bba98dab01091e402af6e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/google/uuid/@v/v1.6.0.mod"
+hash = "73da47b6338b00a082fd451aa35a3273d3adc09b8e9bba98dab01091e402af6e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/google/uuid/@v/v1.6.0.zip"
+hash = "d0f02f377217f42702e259684e06441edbf5140dddcc34ba9bea56038b38a6ed"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/gorilla/handlers/@v/v1.5.2.mod"
+hash = "a5a8b68745398bef5c2e9be91d183e918416b70419a2d9775a12e91f3da5a885"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/gorilla/handlers/@v/v1.5.2.zip"
+hash = "7a69a0605890d69e91404e46b2d2063ef3c5c4e05c844ea154ef95d3479d7b7b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/gorilla/mux/@v/v1.8.1.mod"
+hash = "f291c6cca97f4c0e46c8fc4dc1005380d225800a42f28774928bec80f2c553bd"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/gorilla/mux/@v/v1.8.1.zip"
+hash = "728243623caa67f64e4a0b6c59dde3f762918d9e729266167ba46d8df56c193a"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/gorilla/schema/@v/v1.4.1.mod"
+hash = "17bb45c8de411523bd4eea38d9359c7d7b2a98bf7ab32b54d52c1c49c5f27928"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/gorilla/schema/@v/v1.4.1.zip"
+hash = "63885f95be210851d623d464698326a202274e191f53f7b7905a150e9cf04494"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/errwrap/@v/v1.0.0.mod"
+hash = "93985e11af40e6301f25d7f83cc4032d2d6d22f338aee277471a89364c700b29"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/errwrap/@v/v1.1.0.mod"
+hash = "93985e11af40e6301f25d7f83cc4032d2d6d22f338aee277471a89364c700b29"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/errwrap/@v/v1.1.0.zip"
+hash = "209ae99bc039443e28e4d6bb66517d1756d9468b7578d31f1b63a28103d8e18c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-cleanhttp/@v/v0.5.2.mod"
+hash = "5f02d28672d1bc0c8ea1fc95699582c7595495b4f8606bd551591cebe3daa011"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-cleanhttp/@v/v0.5.2.zip"
+hash = "e9f3dcfcb33172ba499b4f8e888169252d7f1e072082182124a6e2053523f7df"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-hclog/@v/v1.6.3.mod"
+hash = "ad842f365a0834bf8aabb8ce10985deb7991daf45cc6c5ac0705f4b0eae4fb05"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-hclog/@v/v1.6.3.zip"
+hash = "ebab3136e5327ad17606485f633c2d033c61eadb843b2f3629b6d65d6fbb1400"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-multierror/@v/v1.1.1.mod"
+hash = "6b44c7b8cf8c5ec59df682c5e882d5daf4d4a2f036a98f9e5add13919bc22d0d"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-multierror/@v/v1.1.1.zip"
+hash = "972cd841ee51fdeac69c5a301e57f8ea27aebf15fddd7f621d5c240f28c3000c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-retryablehttp/@v/v0.7.8.mod"
+hash = "099ff2b88e2ed64f7222f84a8d7cbf7e727261d4d181338a68184fe9f60dc49c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-retryablehttp/@v/v0.7.8.zip"
+hash = "9e2c175e4af37cdfeba28ed89250ad1fd691eda0fab167fafa9928222646b71e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/hugelgupf/p9/@v/v0.4.1.mod"
+hash = "f7f9649891197440aee754c5966242605d19a3cc20b7d96a1e238c07dddbb1ca"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/hugelgupf/p9/@v/v0.4.1.zip"
+hash = "c08acc8c7ee3033838ed7bf0f204413dacd6878deb54bbdcd4c38e55ca1d53df"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/hugelgupf/socketpair/@v/v0.0.0-20230822150718-707395b1939a.mod"
+hash = "ea98189c6fceda09ad3b921d37ca62d2676ac7d2f06338552636fc018ea21abd"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/hugelgupf/socketpair/@v/v0.0.0-20230822150718-707395b1939a.zip"
+hash = "493d19a88ff767172b47e292247a30059d30048d7db50648a56b4cb7fef8a61b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/hugelgupf/vmtest/@v/v0.0.0-20240115033909-46506b2af5ea.mod"
+hash = "5099bfebc41579cb3adc2675fcfb7bb38b58e00c2cef22b1c7b1fcbb61ee7719"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/hugelgupf/vmtest/@v/v0.0.0-20240115033909-46506b2af5ea.zip"
+hash = "e94fe3c13c7630718ac87a76297605e63e51e93abcf067d13ac20d70439d3618"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/inconshreveable/mousetrap/@v/v1.1.0.mod"
+hash = "1c1b15911aa8a0bd5cd0f6670ec23d1086496f3615fdf53306aff2b476ce9be1"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/inconshreveable/mousetrap/@v/v1.1.0.zip"
+hash = "526674de624d7db108cfe7653ef110ccdfd97bc85026254224815567928ed243"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/insomniacslk/dhcp/@v/v0.0.0-20250109001534-8abf58130905.mod"
+hash = "3c71433115de459f02d12e50655b324e87acb8bf51034a3f42736bc861e18c84"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/insomniacslk/dhcp/@v/v0.0.0-20250109001534-8abf58130905.zip"
+hash = "1ab9ca57cc0ab35e6799fcabbcf21fd538129e607444383e66ad3e0b90a6581b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/jinzhu/copier/@v/v0.4.0.mod"
+hash = "46d64c3c823bff91bfcb33bc307458ded079c8b19bce5d1db5ae3497b406fbac"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/jinzhu/copier/@v/v0.4.0.zip"
+hash = "45a9bad09e85195732f408f9d505dc2b7f8868f9ddc3a1a7188999e5ca2d0775"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/josharian/native/@v/v1.1.0.mod"
+hash = "ddb36d9a8d9ea5fdf537ad11fe24abcec81131ae3eb2cbe1bc541aada0f61ac9"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/josharian/native/@v/v1.1.0.zip"
+hash = "6bf490b63ce1b724d1ab0aceb7655648b25b0ae6dc16f7fb1d89127836e71c42"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/joshdk/go-junit/@v/v1.0.0.mod"
+hash = "2688083f7d144575adda6903cab68424e012b569a0f13ce199e5328bf71f9276"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/joshdk/go-junit/@v/v1.0.0.zip"
+hash = "5da393b153ad68cee6fc3bc3f3ab3448d8f50a672ff095dd85542fed5fd788fc"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/json-iterator/go/@v/v1.1.12.mod"
+hash = "518e57c22d1781c59ab33788c9a9fc2edc43583ef7c9fc8892a3490c12d61226"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/json-iterator/go/@v/v1.1.12.zip"
+hash = "d001ea57081afd0e378467c8f4a9b6a51259996bb8bb763f78107eaf12f99501"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/kevinburke/ssh_config/@v/v1.5.0.mod"
+hash = "2a786cf387e46473d733cc5f3036ec692b1e882edd2709d9589c32808ea09275"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/kevinburke/ssh_config/@v/v1.5.0.zip"
+hash = "97cd52486d45227af0ec17644288d5e9da6472ec4670391eabf66a7573b8d3e2"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/klauspost/compress/@v/v1.20.3.mod"
+hash = "0d4e90d99acbc19eea5706e7390f8c925b26b1f5861385bb4f1321d454a1d48c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/klauspost/compress/@v/v1.20.3.zip"
+hash = "1eb710a814c44bf21332a512a19f496fb5c489ca8eb72244bb9c49f80900848f"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/klauspost/pgzip/@v/v1.3.0.mod"
+hash = "e973345fbfbef2c9d201ad3bc83adc4704e72c8c535f009282bb4cc53f331efd"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/klauspost/pgzip/@v/v1.3.0.zip"
+hash = "e443bc66e64394fdd9f64b55d33e58f1571733150b05c295e83203485b8a2040"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/kr/fs/@v/v0.1.0.mod"
+hash = "b5bced587ede9949a28f1a460313c49b08f5715b9880dbb57978327f8582efc0"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/kr/fs/@v/v0.1.0.zip"
+hash = "d376bd98e81aea34585fc3b04bab76363e9e87cde69383964e57e9779f2af81e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/kr/pretty/@v/v0.3.1.mod"
+hash = "84f3e40803b1ebd4a802e55794b9997df0b173c4809e8572ff9042ec558ca1bc"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/kr/pretty/@v/v0.3.1.zip"
+hash = "ecf5a4af24826c3ad758ce06410ca08e2d58e4d95053be3b9dde2e14852c0cdc"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/kr/text/@v/v0.2.0.mod"
+hash = "f63879b204f6ce895cea53594b814f5ac0af08486b33b1ca79c657384efbc726"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/kr/text/@v/v0.2.0.zip"
+hash = "368eb318f91a5b67be905c47032ab5c31a1d49a97848b1011a0d0a2122b30ba4"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/linuxkit/virtsock/@v/v0.0.0-20241009230534-cb6a20cc0422.mod"
+hash = "67af434309130edc2ece8608fbd86249adc69597c1f284b116782773a9ec61be"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/linuxkit/virtsock/@v/v0.0.0-20241009230534-cb6a20cc0422.zip"
+hash = "f9589121b024704e0fdf82d44de4cdbf55fc2d43614a967800eb6067bb3cfaf8"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/lufia/plan9stats/@v/v0.0.0-20240909124753-873cd0166683.mod"
+hash = "437eabd170de8964ec2d5bf541ce4bfc2eae036c574dc06bfe4637dd47760d02"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/lufia/plan9stats/@v/v0.0.0-20240909124753-873cd0166683.zip"
+hash = "94a5f31634fb1af491b55cbbd5b981fab8d58925fa998df06c114ea42aa4f53f"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/manifoldco/promptui/@v/v0.9.0.mod"
+hash = "ff58e97fff42ff41cf56baa203ab199079be085099e88de996419634d7b644af"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/manifoldco/promptui/@v/v0.9.0.zip"
+hash = "f8cb9d2dee31b12b2e25aad0b427aae602f608f840856667756f9531faa373b8"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/maruel/natural/@v/v1.1.1.mod"
+hash = "da971df8265df5c39d599b32e5d5b516dbd4a7a7eb423c9f36f0240caad9f246"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/maruel/natural/@v/v1.1.1.zip"
+hash = "469a33900befe504539dbddd50000a2b63d80eb395cdca85cd0410dd0cb8ccdc"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-colorable/@v/v0.1.15.mod"
+hash = "c199aee551968c8290b917524e0b232a862790a4831b0ed4cb43687e8c08aa18"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-colorable/@v/v0.1.15.zip"
+hash = "221144f51cc5eeda0a72bd7b5832181b94240c1d760bde0b3428895e63e63339"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-isatty/@v/v0.0.20.mod"
+hash = "1eeabef1b4d98db73c6c2073289163649bc9a044552aca86b9d592fe84eaa1c8"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-isatty/@v/v0.0.20.zip"
+hash = "f2d5f89ca451577e17464b9bb596dc0d0ecececb5eaa63622c41b57cd0b7b8cc"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-runewidth/@v/v0.0.31.mod"
+hash = "9091c793e255036ba8ced617fa3225972a745eaee5cad4cf264c1576e5c1347e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-runewidth/@v/v0.0.31.zip"
+hash = "96e004d61b6755f0190ae250c3ce8aa2d2e73968d0b31236f4dc54477d65bc00"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-shellwords/@v/v1.0.16.mod"
+hash = "29bfff16ff57b7dada64e6a74806d931549acce61cb70c458a389d099c2d0ec2"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-shellwords/@v/v1.0.16.zip"
+hash = "3b1e71fe26f4a393b9b7f893e9eb4cf749b2b8f6a81369b90b7ce3361397c1e5"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-sqlite3/@v/v1.14.52.mod"
+hash = "4c08597e14c92d9ed25f1bd14a2242198f0e3011964e798018abceb2ccbe82bf"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-sqlite3/@v/v1.14.52.zip"
+hash = "ebd1fef8e9434fbdc2c94e35b9991df62d472c00170f57fc4f75daa69f658a1b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/mdlayher/packet/@v/v1.1.2.mod"
+hash = "0d837fbda56039e3876abd8200923861ac58991bd0d2e7506c0794853185a443"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/mdlayher/packet/@v/v1.1.2.zip"
+hash = "93d2e921299173288122222860c9a42710245337b69ea6c4eadd6513e2c09c6e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/mdlayher/socket/@v/v0.6.0.mod"
+hash = "7b2e411d7e8c51d3d06545aabc5eaf336b3801b51b5c3492a6d6490eea513799"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/mdlayher/socket/@v/v0.6.0.zip"
+hash = "0b6d1f9f64462bcf94a8dc7dc9fc0084f35af3434ab67a724464a95d47bc87af"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/mdlayher/vsock/@v/v1.3.0.mod"
+hash = "9c4392c6a3f07b3af17d75ad05db25a8af0925c761706493fa92372239bf3fb2"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/mdlayher/vsock/@v/v1.3.0.zip"
+hash = "ba913d18b9506ccc9f1f391a499ca31a74c12fb01c9cf3bdbd218e56e27ad97e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/mfridman/tparse/@v/v0.18.0.mod"
+hash = "d2b732bdc4fcdc50649ff77d1647d75c63fa3b6e924e20ee6892db8c21a09d58"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/mfridman/tparse/@v/v0.18.0.zip"
+hash = "3d23c9b22680fdb27322490f07b2cabba577e056a483fbe54fe338898cab453b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/miekg/pkcs11/@v/v1.1.2.mod"
+hash = "f9b578b3c613be787edd33660fb21f0745565bbf3732f3dcce15cc9151f8e30c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/miekg/pkcs11/@v/v1.1.2.zip"
+hash = "fdd9780e272879ab80ce306d31c0bea3b72c5c39167b788ac93ee32d4842ce46"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/mistifyio/go-zfs/v4/@v/v4.0.0.mod"
+hash = "3fed1b6410967da841e45483d19deff49debf2da7c9aa69f39d9abf4d05f574a"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/mistifyio/go-zfs/v4/@v/v4.0.0.zip"
+hash = "4de7eaec31cab1c01520dd21a6cf43e3eac41ee8a31313cf167d40058922b9fe"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/buildkit/@v/v0.34.0.mod"
+hash = "9114ace60db407b7b70eccc340cda6cc5ff3313400afbdd8e1f14849bc244fb3"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/buildkit/@v/v0.34.0.zip"
+hash = "9bcac769ddd66b44f6b6e0e5b79989bfe31a2a771de661a81c24edda0a978840"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/docker-image-spec/@v/v1.3.1.mod"
+hash = "33e250cdb2366d22879c64b08ae956c5f78b0d0910f8865cc1e9260bad64ec4b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/docker-image-spec/@v/v1.3.1.zip"
+hash = "e3fe212be410465c0cae032baa7e2c7282b9bb878f081f00549333edc260c306"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/go-archive/@v/v0.3.3.mod"
+hash = "5e848da6d91fd4d66420a8695dde1ea8e3747103742bba45e4d1151fc7225f7e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/go-archive/@v/v0.3.3.zip"
+hash = "15e0fbb71e965895562ac14c94a4f10d2900850cdecb63ebdbfa5575d2d90f9f"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/moby/api/@v/v1.56.1.mod"
+hash = "2129f2a5124b7ff5bed2235407f7d99256cbc014f9f105a955bd8ddf8ba2b442"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/moby/api/@v/v1.56.1.zip"
+hash = "de5d5f59f04bd5a3b531b85d99e25bdb81acc45c68ee23febcba2b93aef2af05"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/moby/client/@v/v0.6.2.mod"
+hash = "58e4adffcf6db85aa2364d61854bd943625655b974f0e155ebd825743ca3e06d"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/moby/client/@v/v0.6.2.zip"
+hash = "47dcb0c5f386072be63eebd9d3a9ccb6977aab952edef42034bb79d7c9aeda69"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/patternmatcher/@v/v0.6.1.mod"
+hash = "986b32aff211290918c8226aaa6f1993609d3b7135d7d6930e24a144603a2a83"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/patternmatcher/@v/v0.6.1.zip"
+hash = "63143eefbfab2697750be63bc4be899b2607538b3b1fb8e862ced521f7f9545f"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/capability/@v/v0.4.0.mod"
+hash = "faffd8fd441ee0da85166199dcb25907215e339ba2708244a2bc50a6ec0193ea"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/capability/@v/v0.4.0.zip"
+hash = "3502bba106a402fd440d1d4e8eb5ca741da4d70a674e8313725838ec8e22b44c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/devices/@v/v0.1.0.mod"
+hash = "8b1e872038a71d7e26fe106a8fde2f2d7274af56622fadec468eabc7698d76c0"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/devices/@v/v0.1.0.zip"
+hash = "324af8288a2ca0afa0dda8034812e142ac8daca76a3a31480eae5edf0b509f48"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/mount/@v/v0.3.5.mod"
+hash = "c1f3df0a1ff4d787194cb179a48d4ea13643788a37d894f2355b7d81e4aeb46e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/mount/@v/v0.3.5.zip"
+hash = "44fd91b502ef898dbd0bff014badde81e2496f95d32ab0c55f63a6f05192ef95"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/mountinfo/@v/v0.7.2.mod"
+hash = "a2c5ccab447263f7b912af5adf3c1586c300d9169564adcaf2d911dc17d301c4"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/mountinfo/@v/v0.7.2.zip"
+hash = "94f79687bc3b72ca4cc60fafda851454fefc0ef04bdb4499e8c7c2b2e231b5d3"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/sequential/@v/v0.7.0.mod"
+hash = "7125fdd0668258d399d40c19d702d192c92ded8e2a5caf786cd9324ffabfc61b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/sequential/@v/v0.7.0.zip"
+hash = "7079b80c6b1ce943a924f1b6daa9fc05ba8ce1c6e37da354dca5aada6510291b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/user/@v/v0.4.1.mod"
+hash = "b32137c4588ee86da690b1cbdd5d6d086fb2254625893b6cb590fb2c02672cb6"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/user/@v/v0.4.1.zip"
+hash = "acfdb68bda18ee112adacf55e0b20752a1f5633c55fb020f2a10a9b2eeaec46a"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/userns/@v/v0.2.1.mod"
+hash = "7466f7ad124800c57bcfdc7537542833b74aff879b8d2f6a53a6a1821862f40c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/sys/userns/@v/v0.2.1.zip"
+hash = "fd69e7793f9753dc0e5b6c6f600ebbbf3b613d5356fe862110fe811e6544f746"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/term/@v/v0.5.2.mod"
+hash = "69828447959873f9c825fb8d1ac4a6d068d668a2d48c8dfee673e9bec95bb22c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/moby/term/@v/v0.5.2.zip"
+hash = "f8d6e5c53992c640512ee45a9b6147a765bebe3d8d50e3bfe1e4ec3e052cd688"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/concurrent/@v/v0.0.0-20180228061459-e0a39a4cb421.mod"
+hash = "27a5e9f05c71089b6fd5e119fc1c8ce81f0c16da4ec3357157b1d85e2ba85ae2"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/concurrent/@v/v0.0.0-20180306012644-bacd9c7ef1dd.mod"
+hash = "27a5e9f05c71089b6fd5e119fc1c8ce81f0c16da4ec3357157b1d85e2ba85ae2"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/concurrent/@v/v0.0.0-20180306012644-bacd9c7ef1dd.zip"
+hash = "91ef49599bec459869d94ff3dec128871ab66bd2dfa61041f1e1169f9b4a8073"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/reflect2/@v/v1.0.2.mod"
+hash = "099ee58ec210155280692f9e2360f523272e525f06272754be7a2a44dbfa0623"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/reflect2/@v/v1.0.3-0.20250322232337-35a7c28c31ee.mod"
+hash = "099ee58ec210155280692f9e2360f523272e525f06272754be7a2a44dbfa0623"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/reflect2/@v/v1.0.3-0.20250322232337-35a7c28c31ee.zip"
+hash = "49f3fb0f76b1b98b52b5e6e8eab2a48454eab33904b937625941c28138a7fea4"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/nxadm/tail/@v/v1.4.11.mod"
+hash = "8597efbd4c800b7f411d80a74a1106cbb6c634fefd7288998a23a9220c29250c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/nxadm/tail/@v/v1.4.11.zip"
+hash = "c42a7b1a10a9b31f61806742e7be99e524a2885c9180f18403be48a703b5667a"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/onsi/ginkgo/v2/@v/v2.33.1.mod"
+hash = "b4dfa28221978abd453802855249e8a72b63a3f198d192196916f5c5669fe9ee"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/onsi/ginkgo/v2/@v/v2.33.1.zip"
+hash = "2a470dc43cd3dea581e8895bef3600a75f3eec3f1e2c0ed2a207307f56dfc403"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/onsi/gomega/@v/v1.44.0.mod"
+hash = "125fce8da0766ef36b4b25db7249a5eba453afa9f3ca703d19df9031acb7e89b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/onsi/gomega/@v/v1.44.0.zip"
+hash = "c300c8eab2a720392fa54399d4c484fcee12ab40ac3039cca8f9b85852650f16"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/cgroups/@v/v0.1.0.mod"
+hash = "6f3d96ed5abbe2a317332c1ddcb69b6bd5368072f55dbcb4bd86ac7e440c66eb"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/cgroups/@v/v0.1.0.zip"
+hash = "c1bc756293c3118fc4a3bb5de9d523f8b040327da212bbe6732a3d25991cabd4"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/go-digest/@v/v1.0.0.mod"
+hash = "8de0250a4ba6811f7703fbb499ed889672597699f335b12f47d788d1df087b4a"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/go-digest/@v/v1.0.0.zip"
+hash = "615efb31ff6cd71035b8aa38c3659d8b4da46f3cd92ac807cb50449adfe37c86"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/image-spec/@v/v1.1.1.mod"
+hash = "1905f5f90061e422d1a23a8b3becf2b8847c4ae00704d44de2bb7f585fa0fed6"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/image-spec/@v/v1.1.1.zip"
+hash = "3a32eeb459719172947c20be78b5b7293c6ea84f4039184e846f6b676bc19574"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/runc/@v/v1.5.2.mod"
+hash = "8a0003c2cffd24dbd449e6a891ae03d62f56f43151c5844f327268261eb6e8e7"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/runc/@v/v1.5.2.zip"
+hash = "aecc427bf1a4127f437e395a01201e29445cdd6ccc6ffe94de24b6a699b3bd78"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/runtime-spec/@v/v1.3.0.mod"
+hash = "09eae41e24a2198d6562f7051bd7267466c37de8342d9aef3eaa27185bb97168"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/runtime-spec/@v/v1.3.0.zip"
+hash = "09e58e616eb70f2972ed19ada447dd661b298b39777adb0bbd35c94886bdbdf8"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/runtime-tools/@v/v0.9.1-0.20260316125833-8a4db579f5c8.mod"
+hash = "1004f7b44ebf3926a8eed62c771a9adf51a9edd82bf09c17cfda7267ccd7bb89"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/runtime-tools/@v/v0.9.1-0.20260316125833-8a4db579f5c8.zip"
+hash = "98b74c35640236599be10046faa5c239daf1e914281b16a20643499eccffeda6"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/selinux/@v/v1.15.1.mod"
+hash = "9919bc7d28021dd62ad36807c20388f20df4e9747fc46321501e2fb94c83c348"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/selinux/@v/v1.15.1.zip"
+hash = "250e54ef28635521fc3f9682a4f958c6b1e8323318ae3c9c888ce775d43756bd"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/openshift/imagebuilder/@v/v1.2.22.mod"
+hash = "0054be4e8690cfdf890ada0d099cf2eb1d7146af304d43dc1b00e11d0cb8ebba"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/openshift/imagebuilder/@v/v1.2.22.zip"
+hash = "409aecfa94d4a7461399fa316342a3c76294615d04eb19943031e22153fc8198"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/pierrec/lz4/v4/@v/v4.1.33.mod"
+hash = "97f713e0687025bf51fccdb1ae3dd82fd41d2f9a286eb9e93d606b8ebccb76bf"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/pierrec/lz4/v4/@v/v4.1.33.zip"
+hash = "b848476e729bbdf587a80940fa84b45680a63052e6c021201baa38ee61275686"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/pkg/browser/@v/v0.0.0-20240102092130-5ac0b6a4141c.mod"
+hash = "6600c2386895b44c985cb3cfcabe72f09b259674995cf4b51628ca461575a1b2"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/pkg/browser/@v/v0.0.0-20240102092130-5ac0b6a4141c.zip"
+hash = "8524ae36d809564d1f218978593b5c565cf3ee8dccd035d66b336ad0c56e60d1"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/pkg/errors/@v/v0.9.1.mod"
+hash = "df28c6a823f181d76179697177c0c5943c6ffb38f3c10b2dc53be360ee7d4589"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/pkg/errors/@v/v0.9.1.zip"
+hash = "d4c36b8bcd0616290a3913215e0f53b931bd6e00670596f2960df1b44af2bd07"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/pkg/sftp/@v/v1.13.11.mod"
+hash = "638fc2abaa296b06fe82bf11f9d71db7969b649dc9803fe8306790248e7c3b72"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/pkg/sftp/@v/v1.13.11.zip"
+hash = "f22fb06ecb083adb09981b0a4554fa370f2cb5accc4837cdd038312008a384b5"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/planetscale/vtprotobuf/@v/v0.6.1-0.20240319094008-0393e58bdf10.mod"
+hash = "e94bb181f3ef78dec16609d3c2d276c75c5668694bdc97b72bac22c84528debb"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/planetscale/vtprotobuf/@v/v0.6.1-0.20240319094008-0393e58bdf10.zip"
+hash = "6fdbac53c6ace58d732be8ec29c1aae928639eb12960cc4c52a9f7a25395ca05"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/pmezard/go-difflib/@v/v1.0.0.mod"
+hash = "74b2e766eb215377864d587badf57e95521f692d2a7860b3c7759093f9c9bec2"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/pmezard/go-difflib/@v/v1.0.1-0.20181226105442-5d4384ee4fb2.mod"
+hash = "74b2e766eb215377864d587badf57e95521f692d2a7860b3c7759093f9c9bec2"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/pmezard/go-difflib/@v/v1.0.1-0.20181226105442-5d4384ee4fb2.zip"
+hash = "24ff45e356f638a53bd0c89fff961fbeaecfdb0dc5e482ceed0a2230e0e5f3b7"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/power-devops/perfstat/@v/v0.0.0-20260805114148-88456608a4f6.mod"
+hash = "05744a9262bcd294613e65624f3f8bae83d79a58aa48b8328c7df91190aa07bf"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/power-devops/perfstat/@v/v0.0.0-20260805114148-88456608a4f6.zip"
+hash = "ebf0c4738c23a53c04fc836d42dcf3b52d3b2abcfa7d08dffca770fe4c2254ad"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/proglottis/gpgme/@v/v0.1.6.mod"
+hash = "6cad4afa1c6da4d09b65c642b58a91642a11b3ee1367b00c12f12f894074d622"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/proglottis/gpgme/@v/v0.1.6.zip"
+hash = "359d8a9e796703459477546faf76a351ee2297e88f8d439ac64e6a0652f99f5a"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/rogpeppe/go-internal/@v/v1.14.1.mod"
+hash = "5146850223a460d7bfb5e3e4caf323337f745903e829c96083bd2c9a722caf8d"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/rogpeppe/go-internal/@v/v1.14.1.zip"
+hash = "ab3d18283cef2f46ddfd489b6b14b970eb7dbbb642786f025ee1ac5291dc4e70"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/rootless-containers/rootlesskit/v2/@v/v2.3.6.mod"
+hash = "77cf185abc82db2dc117a141e563d581778ff56eabb5d6fafd625a8eeb422403"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/rootless-containers/rootlesskit/v2/@v/v2.3.6.zip"
+hash = "a41b0bc3afd76a11b5afb1cd45ccd9e415a1b2802cdbcd571e85251226958335"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/russross/blackfriday/v2/@v/v2.1.0.mod"
+hash = "c39547cce6e866e8cfa395d2937bce30801cd07f0b901c2133248f1fba12f58d"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/santhosh-tekuri/jsonschema/v6/@v/v6.0.3.mod"
+hash = "48f5e138633d4d85be9f6cd447e2db32aabd00e530a00a45985695af5e0372e5"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/santhosh-tekuri/jsonschema/v6/@v/v6.0.3.zip"
+hash = "79282583888de6fd146e513f01e09bd3b228976942d2114688e97608279b1ebe"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/sebdah/goldie/v2/@v/v2.8.0.mod"
+hash = "b69c4fe345fedcc3dd97d0747fb9d314aa1be35e47bc6104bba3e2aa26381ead"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/sebdah/goldie/v2/@v/v2.8.0.zip"
+hash = "ed858bc3f13dabcad2416d3ce1ff749ac971fc2b53d574167eafffe85b4ba05c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/seccomp/libseccomp-golang/@v/v0.12.0.mod"
+hash = "c3e51fc07cab462822ffd1722ad8d47722e60c39864112100309e994446556fd"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/seccomp/libseccomp-golang/@v/v0.12.0.zip"
+hash = "3ec0addb2866358d20a176fb365addd3362243dfa9aeb096f06d0ed164e5e1da"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/secure-systems-lab/go-securesystemslib/@v/v0.11.1.mod"
+hash = "62c2e3c67f333fba19b3ac4ac8e684567ef73ffa56b7f05bc1a5e5b747e13e54"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/secure-systems-lab/go-securesystemslib/@v/v0.11.1.zip"
+hash = "d7329cfb01e5957fd7d3703b8ef584bb69b01095a0f78f62a3dc9ffa410e1b9b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/sergi/go-diff/@v/v1.4.0.mod"
+hash = "1eb393c3f9006362fe3044798890e578af6ae6d69270aaf3eb9bfe819ce654db"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/sergi/go-diff/@v/v1.4.0.zip"
+hash = "63aef1860b251af1421ba0a014a6bb08a60833f13f948f3d88d66754bb484f53"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/shirou/gopsutil/v4/@v/v4.26.9.mod"
+hash = "8006a6ff0ea18693af58dc5a5993a52f4ae0f1e63840038a1b5c7a2bed2eb1c6"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/shirou/gopsutil/v4/@v/v4.26.9.zip"
+hash = "2206a841e6e5ca18b4b88d10f90a05c0714528cdec5bdd0801b9c02ed76e0ab6"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/fulcio/@v/v1.8.8.mod"
+hash = "4b9c56c9dbb117a928bb6c24980f76bdfc675bbb44b50d1d05d73883fc581808"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/fulcio/@v/v1.8.8.zip"
+hash = "78509bc30d9bd207d9923f6ed6a56c2c04296ae23dcf3fee319758ed5ebb1534"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/protobuf-specs/@v/v0.5.2.mod"
+hash = "d2301d8d482d3a35eeaf499a56a0b16dde711caffc3c0bbb02c664e9720c1e2a"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/protobuf-specs/@v/v0.5.2.zip"
+hash = "5596deaa95e6cac342e4fb88c74f6ee110c508e1d46ef46d7b4337f8aa101fc5"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/sigstore/@v/v1.10.11.mod"
+hash = "0aea3fde8459246e3499459b0c1b5118754ff61474a5a9bb76a799321141974e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/sigstore/@v/v1.10.11.zip"
+hash = "f77c64a3cb45456f7288a100da18951fd158c2d4b2b7ac6168f5a1813465bfbe"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/sirupsen/logrus/@v/v1.10.2.mod"
+hash = "0ae1e8f2e690807fd54e3c2e3cb8326815baa54dbb2b0bf7798c73f3ec061c48"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/sirupsen/logrus/@v/v1.10.2.zip"
+hash = "73a40737da86682dd536ec2c87dff0f589eeeed81873362b08ed009818747b52"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/skeema/knownhosts/@v/v1.3.3.mod"
+hash = "c4e13fbe353860d10f56317a23a3383a877dcfd19d663e27f9bb4666e21c47b7"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/skeema/knownhosts/@v/v1.3.3.zip"
+hash = "8ac36cdf4af4402fedb6f8ded07c517c90441d48d50fb7b345dda2fe0f384a3f"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/smallstep/pkcs7/@v/v0.2.1.mod"
+hash = "ca87d9bb05750921b9019589ebb64919d9c77cea0b0b12c4151ad942e0ff4a4a"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/smallstep/pkcs7/@v/v0.2.1.zip"
+hash = "300c4f1e05f962c86d0c1092b85af8d57a7560873a1b812184ba77e967b47b48"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/spf13/cobra/@v/v1.10.2.mod"
+hash = "cc6098fd1118fb3bb349c72bcd6e9c665d3a1b2a516ea9807ee24521ad2ddf8c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/spf13/cobra/@v/v1.10.2.zip"
+hash = "a00aae6fcd631e0fde52c98604452ff70e1b73c3b8a560d68db15aff5e26872d"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/spf13/pflag/@v/v1.0.10.mod"
+hash = "16c6dfc0eb58eb3c9113ce197d460c6725c647e4688ac26d31c8ed69f1ebbc68"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/spf13/pflag/@v/v1.0.10.zip"
+hash = "a246b8c9d3daa87d6c634cdfee1bdf7fa53d5817eeef4fa0c6da43edd12de4ca"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/spf13/pflag/@v/v1.0.9.mod"
+hash = "16c6dfc0eb58eb3c9113ce197d460c6725c647e4688ac26d31c8ed69f1ebbc68"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/stefanberger/go-pkcs11uri/@v/v0.0.0-20230803200340-78284954bff6.mod"
+hash = "f8f413f61556359da38cc8b6b45215a2f8d466f62dc9fcd082b732a1047d606f"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/stefanberger/go-pkcs11uri/@v/v0.0.0-20230803200340-78284954bff6.zip"
+hash = "5c5bca74afcdf246740b246cdf6de4244ff25e70f3ca2f31f0c1783e94777bb1"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/objx/@v/v0.1.0.mod"
+hash = "1350354d52d2287a62336ecc0d56232d4c47699af9bba49c67c2b48254da98f1"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.12.1.mod"
+hash = "a6aa921ea6dedc1cbb384d3c1b79c58b6e5d6ce26d13b786ec60a99809ae1daa"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.12.1.zip"
+hash = "6874ed1c4b0b7e9feb27989b16c179b36590020633436ae260cefc5f5565589f"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.3.0.mod"
+hash = "ab063d5154a8e8730bced4c52698e5770eb50bfae347bebc35eca488b8e3f6e3"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.6.1.mod"
+hash = "fff8168d98e6a07156c454a1b6e925509f3177e96c155516d7f96b4079cca3bf"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/sylabs/sif/v2/@v/v2.24.2.mod"
+hash = "d64e05c0048fcf8b204c02af831e44e66d22465a54791dfb474b0cfffc98bdfa"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/sylabs/sif/v2/@v/v2.24.2.zip"
+hash = "9a35a17f05cf3803600844208794acfc8262706d7cbdc2bc8018ed94816a9969"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/tchap/go-patricia/v2/@v/v2.3.3.mod"
+hash = "4a5f3bb03ee367eb95cad29fdd51f02deb9c2da8acf59ca73976166907a10c50"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/tchap/go-patricia/v2/@v/v2.3.3.zip"
+hash = "37591393b0ea113849eacbc292886ea6978798a596164510c5834c2edc374067"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/tidwall/gjson/@v/v1.18.0.mod"
+hash = "d94eecd8050cffc957b99bed8a308efeaa669ac13854290d081a2ded5478af93"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/tidwall/gjson/@v/v1.18.0.zip"
+hash = "ab8092b3e42f83f003466757c63ec819a45d1e83caa63c6c131cebbe760f1df2"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/tidwall/match/@v/v1.1.1.mod"
+hash = "02364e515327d9988d1f6bd37af9c584f8b98d3b4f43f9e1f18e26d76aec0f44"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/tidwall/match/@v/v1.1.1.zip"
+hash = "2ba41f7f27330d49e0e432cbf96bf90720a33e4a97be58fe53f63a7e66f04d37"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/tidwall/pretty/@v/v1.2.1.mod"
+hash = "6e5c5fa493d8f18e8974b38ed63e8c71863cce59e659d98d0ef8417bf81e3ecf"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/tidwall/pretty/@v/v1.2.1.zip"
+hash = "9327579bf9e610de753eeb7c35c8cf1e3f56e6e5623cbf65e47bc8076023d1ab"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/tidwall/sjson/@v/v1.2.5.mod"
+hash = "38b09323ab8ef8f803b3d86bae2c94765d3815a2d5b751fd4f07039f4551cc6f"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/tidwall/sjson/@v/v1.2.5.zip"
+hash = "fc40fda87c7de55362f6386e069d674772f25c9d76411ee823acb9ac78b20565"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/tklauser/go-sysconf/@v/v0.4.0.mod"
+hash = "29bd839dcc5736ea8ebc4c2f4013db82c57cacd15a010d389579cde04f3336ae"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/tklauser/go-sysconf/@v/v0.4.0.zip"
+hash = "61e89253bc4d7091170601be12633dc02e94a3bc30470b081a2449944fa18784"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/tklauser/numcpus/@v/v0.12.0.mod"
+hash = "03fbc174711500112a8ab1675893ecdbea2e155f3dcd5e357fb4a5619ed6b0d4"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/tklauser/numcpus/@v/v0.12.0.zip"
+hash = "56c22a112976df3a4d8db776b41288658070650ae6382ec86d0a32fc07af0276"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/tonistiigi/dchapes-mode/@v/v0.0.0-20250318174251-73d941a28323.mod"
+hash = "a659bf0a470089643054c361aaceb446c9cad360b6ec258b7650cf6855ebe77b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/tonistiigi/dchapes-mode/@v/v0.0.0-20250318174251-73d941a28323.zip"
+hash = "251cf604bd1301b75e8dc6d3f6061fccd250f4b3648813ba57793cac799c91ed"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/u-root/gobusybox/src/@v/v0.0.0-20231228173702-b69f654846aa.mod"
+hash = "76085905be9820392e56103076cc5a4815d708df3c8ddcfede6ae82622af3705"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/u-root/gobusybox/src/@v/v0.0.0-20231228173702-b69f654846aa.zip"
+hash = "b9701550413fcc78cb1733572a2c6c1a167be925becd8e9e909eeff4ff6f6fd2"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/u-root/u-root/@v/v0.12.1-0.20240114161452-ab3534910ced.mod"
+hash = "c69434f8860802571f1dd54bf5e82362e171003b3d05fc01e83d5c66f766324f"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/u-root/u-root/@v/v0.12.1-0.20240114161452-ab3534910ced.zip"
+hash = "1b53687579e97394e03442bf5dea1bf35313c6504a3b67bd46e168ccbb40ee29"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/u-root/uio/@v/v0.0.0-20240224005618-d2acac8f3701.mod"
+hash = "397f39997810b09538441accd2343d71bad78943c4f224939740580a2f45a6c3"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/u-root/uio/@v/v0.0.0-20240224005618-d2acac8f3701.zip"
+hash = "f6e8f912e968744999d508c3df54f0308aaf337052a8d0bd3edd72583adfd9cd"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/ulikunitz/xz/@v/v0.5.17.mod"
+hash = "2e46a9bedbed1417b347937057054c463a5e9ab62f4ffbd512d9c8bb76e98db2"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/ulikunitz/xz/@v/v0.5.17.zip"
+hash = "14fd36aba2f4bae6ed85e8b8b2269f3fe5743dc3b6e3d73a3ef7469f20d5cc5e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/varlink/go/@v/v0.4.1-0.20261015173642-c935be0c53f7.mod"
+hash = "a8af5e9f64c22991f779493d67588c3e7f31b2b7df226c133543574f7b0a7daf"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/varlink/go/@v/v0.4.1-0.20261015173642-c935be0c53f7.zip"
+hash = "3f4481b72ff026023fa6e5bf4a0cd49abe27c4fbc0b0803f5d61f8ca5faf0aff"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/vbatts/tar-split/@v/v0.12.3.mod"
+hash = "b722b5f72eb9ed6a5bd4ff367cbec58160892276d9e2153d19aff13dcaedd0f1"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/vbatts/tar-split/@v/v0.12.3.zip"
+hash = "c1eb652b555939db8438ac0b71271d2eb3b65e5650d12e4c127f00577016fc07"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/vbauerster/cupwriter/@v/v0.0.5.mod"
+hash = "97fc41b5976de15c9e4ed3cde800080af4659d76cce220474d872119575f68ca"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/vbauerster/cupwriter/@v/v0.0.5.zip"
+hash = "cea8b9b175ff633cb79efe909439e3145c8fd1ed635d06eab97df39939592175"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/vbauerster/mpb/v8/@v/v8.16.3.mod"
+hash = "ea66320714605dc950a953d3323e1511ef74875cf87ed6a642dd5e15ed9df7cf"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/vbauerster/mpb/v8/@v/v8.16.3.zip"
+hash = "2ecd3a8f7298c8cd913ee0f23faa17dcf375c173fe2a15a4aac65a3838a53bb2"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/vishvananda/netlink/@v/v1.3.1.mod"
+hash = "7465f5b2b9852d84281d6ad9cf7c31933d109127fdca6dd4c6b2d4261fc9f007"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/vishvananda/netlink/@v/v1.3.1.zip"
+hash = "213c83dcc66cbeca2b83eca59d08649fa5ea96f463a8c014e8d6b6d5e601887e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/vishvananda/netns/@v/v0.0.5.mod"
+hash = "de8a0c0518c7841b4f04762ee7367c4ff1953381082e066793fa1c93e93883c2"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/vishvananda/netns/@v/v0.0.5.zip"
+hash = "07804b88c922c2a6780efe392ffef9d126eac584384eb3eb17bcadd34cfa9422"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/xeipuuv/gojsonpointer/@v/v0.0.0-20190905194746-02993c407bfb.mod"
+hash = "a97ded77d2029dcadd1f696ba09a2eda15f129a1bea5194274bcb61aee75b5d9"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/xeipuuv/gojsonpointer/@v/v0.0.0-20190905194746-02993c407bfb.zip"
+hash = "11b54f0bc358b09261075c3e15cd14d57102f3ab1ba88c345c53eab6aaf228de"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/xeipuuv/gojsonreference/@v/v0.0.0-20180127040603-bd5ef7bd5415.mod"
+hash = "2970656211ecb91988833502dbe64c5f375f31b2f8bb6daa6fc71ee5c0855044"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/xeipuuv/gojsonreference/@v/v0.0.0-20180127040603-bd5ef7bd5415.zip"
+hash = "7ec98f4df894413f4dc58c8df330ca8b24ff425b05a8e1074c3028c99f7e45e7"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/xeipuuv/gojsonschema/@v/v1.2.0.mod"
+hash = "b41c940caaab3bb3c1af6d275ccb4716989084a1f3c5c5fe4757f8651de5afc2"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/xeipuuv/gojsonschema/@v/v1.2.0.zip"
+hash = "55c8ce068257aa0d263aad7470113dafcd50f955ee754fc853c2fdcd31ad096f"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/youmark/pkcs8/@v/v0.0.0-20240726163527-a2c0da244d78.mod"
+hash = "ac53991d6663f30fd358884c3bfa4fd0651f042a56ac3632c56b3f9824205abc"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/youmark/pkcs8/@v/v0.0.0-20240726163527-a2c0da244d78.zip"
+hash = "cdcf5e96850f9f60bc96ab512e4bd06ee19dd2dbe855260c3589c6c79a1bcfb5"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/ysmood/fetchup/@v/v0.3.0.mod"
+hash = "71fda23eb3fed0a561ca2fbc3b64ca79b85a78efc7a5067e325af6a414d0e6cf"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/ysmood/fetchup/@v/v0.3.0.zip"
+hash = "1238932028c075abe54449668dd00bc9adb3cf8490bc90cb0b3a4ed1d2c99ea2"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/ysmood/goob/@v/v0.4.0.mod"
+hash = "b81cc8172b326b9eb049baf48c958c20ec017e42a63d1962aa299eb21685d04c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/ysmood/goob/@v/v0.4.0.zip"
+hash = "451f378a78f5b4b7bc2f5684bbb74a3d25483d38b4a4370cd1da8f9d35213d8d"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/ysmood/got/@v/v0.42.0.mod"
+hash = "8111c55f23f389e7ba54cc95b8cd97957c51f5a9642fed4863cf89536e68f5b9"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/ysmood/got/@v/v0.42.0.zip"
+hash = "62cd5e55cd211ffec0016d36cd2c1f502a88271f3b6fcff9bab6246c55269574"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/ysmood/gson/@v/v0.7.3.mod"
+hash = "1c377fa0ad3e52295b066a3d0846c37e79f15dee6b32fdf9ba0f368c965383b6"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/ysmood/gson/@v/v0.7.3.zip"
+hash = "5d7373d14cc7df141722b031a16983e78964995462120c05a83d811fcd3b1b0a"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/ysmood/leakless/@v/v0.9.0.mod"
+hash = "d5b4974ee0cccfadd494f568219696dba6da06674536e1644254adb1f118ba9c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/ysmood/leakless/@v/v0.9.0.zip"
+hash = "2c1d73d95434697af7c7997a89cb23d1b5161db401b88b006c3f843d0cabcf42"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/yuin/goldmark/@v/v1.3.5.mod"
+hash = "dab1d663b860ebe545fcdcec24e5f933d517bd2019af68d7a6b5a8764aa61b0f"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/yuin/goldmark/@v/v1.4.13.mod"
+hash = "ee7fe4466203a01d3ac19adc134cdec99bc6de71992c28f3dd9a74480bff0603"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/yusufpapurcu/wmi/@v/v1.2.4.mod"
+hash = "ff2a9c8c99aaed6bc6984eae094a9e8cdc36f6ab2ef2c56779dd98ecc583135b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/github.com/yusufpapurcu/wmi/@v/v1.2.4.zip"
+hash = "c2a0a12203162ef8fd6f65e191aac359823d370e113122cbd8e80711ddc9c1f9"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.etcd.io/bbolt/@v/v1.5.0.mod"
+hash = "3acf3f97a95e4028c1bbe27e58a1a6ba4ec8fc510e17d3166c47c50f601b4a2e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.etcd.io/bbolt/@v/v1.5.0.zip"
+hash = "2c350ca36afba707b917529a8049b001c71915c99c152d5e2600ed4bac6fbc37"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/auto/sdk/@v/v1.2.1.mod"
+hash = "6c4d2df014d59fd6555897fd4e5bbc0316e8df4c737fbfdde5cd119fdefeeea9"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/auto/sdk/@v/v1.2.1.zip"
+hash = "a08a16fc0a7041cdb875f47a260a56000632212c85f65a302a043c76380c8335"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp/@v/v0.71.0.mod"
+hash = "24abc25e39e108bc2aafeb0caf4814e2405bbfeab02a23c7e643842bb7e1a809"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp/@v/v0.71.0.zip"
+hash = "f518d56b4e820f12904a4501b6c80c79a4d3955f39886b7ef43295f2361dc8e9"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/@v/v1.46.0.mod"
+hash = "fba5554decb2577a8c886fe5732847ffc2d0eb430545ce2ecd77b369fa9bad4d"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/@v/v1.46.0.zip"
+hash = "5f1b7d702ee2e6e41880ef279a6c7ecae78f7867f5b3e92a3a87828d472501a9"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/metric/@v/v1.46.0.mod"
+hash = "710cea0c90af658969bac9372a7f9dd1e23c084aca28b9ffcdcba7264a4e5773"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/metric/@v/v1.46.0.zip"
+hash = "9dfefa696b083e8d923b4bb531e8c6d38328a1a859c69236434c0b2d36cfc4c4"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/@v/v1.46.0.mod"
+hash = "ce42be3dd2cb4dc35ad01a2a8c1bda288a4eff58d1ec6c1a7b9e068cd9f5d91b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/@v/v1.46.0.zip"
+hash = "3b190b8bd3e596b4f8496a1842898207f21416345c3228ca133231199bbb3e05"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/metric/@v/v1.46.0.mod"
+hash = "3aca8d8d9f7269331e082379dbfa7ea64828b4075d729cc19296e8856f11cea9"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/metric/@v/v1.46.0.zip"
+hash = "df55dfb670650dc4e6ff2ac1e5e116e461bae85b4f11e3aff32c421fe492357c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/trace/@v/v1.46.0.mod"
+hash = "3e68569992e4513145de69bea79bfe7551ddad7e0d4c174724bbb566e054dec1"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/trace/@v/v1.46.0.zip"
+hash = "00c882750676e787b00f1c0328d99ed7ad0546e19af86c7af546c1343481c25a"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.podman.io/buildah/@v/v1.46.0.mod"
+hash = "c92ab1d6446fe8d86151ba6e6ebac63cf7cb4cfe2596dea07bb871b2aedbaed3"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.podman.io/buildah/@v/v1.46.0.zip"
+hash = "b1811d4029611ddc86f81bee30b5edd419364dcee57e7b331ef0ee0b2326b35b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.podman.io/common/@v/v0.70.0.mod"
+hash = "953ac51a750a5716dbdb416f2b4c56194d674909ee72d7bed2421f531d7964bf"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.podman.io/common/@v/v0.70.0.zip"
+hash = "49c185b4ed9c3b2d2d90a151a738e4a9593b844c7d128e7fbcbd081d7471c239"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.podman.io/image/v5/@v/v5.42.1.mod"
+hash = "30d49683c1edc7e29939fe1ed5d7070877597f7faab860dce5b8dfcd015a9dab"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.podman.io/image/v5/@v/v5.42.1.zip"
+hash = "636e51a2c0b600b119851996e06c364aaf31510a9560cc31f53e31c0f15a88ff"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.podman.io/storage/@v/v1.65.1.mod"
+hash = "98613de1cbef1e4d9b2b4080a79544a2ca9a58b219ceceb5aaf1f298c0a3eae6"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.podman.io/storage/@v/v1.65.1.zip"
+hash = "906857344dec2dd72ebfe0df4845f8c8e3cfb48c5fcb5a0f102531807c6df6dd"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v2/@v/v2.4.4.mod"
+hash = "4bba343588a8a81f5cc4884d3d7ac7f5dd612b21af59d3f2ebea37ec476079bb"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v2/@v/v2.4.4.zip"
+hash = "1b98a6a498cf255c5f2982d32c74633bc7969770957e98103ac1e14345aa4576"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v3/@v/v3.0.4.mod"
+hash = "2989f8b800605890ad40cf49109b0b6a972bda79d92df236d40ddb798093127e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v3/@v/v3.0.5.mod"
+hash = "4bf9de8891d4d71507d92568022f8241fb828d8d0a6c9204c130bf030f3e3b2f"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v3/@v/v3.0.5.zip"
+hash = "f2d70caa35f66283aec58b889af8c5f07c374c5934be27a738c1215263e19205"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.0.0-20190308221718-c2843e01d9a2.mod"
+hash = "33ed070a5a66e0960685ac5386440e1b59899e74d8a38a1180685e72a2195ded"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.0.0-20191011191535-87dc89f01550.mod"
+hash = "3ab9f01f4610fe7b39bd85d68e8d97825351e7e282c39cda41457c2a276f3be3"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.0.0-20210921155107-089bfa567519.mod"
+hash = "cd6311612a2aa4d0d7e03c41b3aa1fbc2d5f895ab3f61089fab80bfe9f8f5485"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.13.0.mod"
+hash = "e7f36ee9caaaade76b7565fc68622dcc8fdaf6d05ddee3e7d5ccae49688d9f4d"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.19.0.mod"
+hash = "f8b595e5c961093c6877b96af679f43322254a53087b11fd2645642e693befd5"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.23.0.mod"
+hash = "8bbec6d5cc172af24a4924d0566557a2a65cb4accacc119bdebef2b62e481825"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.33.0.mod"
+hash = "f6dad481462711b0c41f147aa175087f3656591c59336242fdc9fae95d0fc59e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.58.0.mod"
+hash = "938883ec4a74e7fc05c46269e924dda334c2b7ca7ca219e4d27ca56d1891ccd3"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.58.0.zip"
+hash = "b0a45594cda20ddb4264d84aeff9b588b8570bf6a2833c51a0b821734a298d95"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/exp/@v/v0.0.0-20260603202125-055de637280b.mod"
+hash = "67ee078e135ada2cf6ad000b3bf7ce46d7f921b5d3167feaebab0a6a18775597"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/exp/@v/v0.0.0-20260603202125-055de637280b.zip"
+hash = "58fe5c8604984923267e1cd7b9709fe37e1491c4a18df8f97adb38cc6d1b6cbf"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.12.0.mod"
+hash = "624567459c6e9947ac4abde0b7034ee61dcbb6a9373f5970094c0bb3e8121964"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.15.0.mod"
+hash = "5c4ac0310a25330757039ccf3a98e75fefdbcb7d444ddd049230003a44945bde"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.17.0.mod"
+hash = "5c4ac0310a25330757039ccf3a98e75fefdbcb7d444ddd049230003a44945bde"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.4.2.mod"
+hash = "b288f088fd851885a6d348339e2f588e58a94e6c76e5e634ae1d67c2749eb413"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.42.0.mod"
+hash = "92defdc3237bf4f850e9e5c7d7ad6d06b9ef6a10caa12c2c8e54150a4c370270"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.42.0.zip"
+hash = "2770e372e42c30dd498d63bb094fe257edfad6882c611f8e0d82925feac159f3"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.6.0-dev.0.20220419223038-86c51ed26bb4.mod"
+hash = "42d19023ff8f2eae700bc5495f371ecd998a22d19ba985d0af5f69900b254083"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.8.0.mod"
+hash = "624567459c6e9947ac4abde0b7034ee61dcbb6a9373f5970094c0bb3e8121964"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20190404232315-eb5bcb51f2a3.mod"
+hash = "f7046769daac02beb57cbcc481280df59fb403c96fe8262282aba858c7f7fa4d"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20190620200207-3b0461eec859.mod"
+hash = "e6efdaf78a29503f080cf6d2615e289cfb1d9e3ab7d570f53668eca2b4ab41da"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20210226172049-e18ecbb05110.mod"
+hash = "fef5896d103a0bce5055fdb5e96e830944334792437865347718edceb633348a"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20210405180319-a5a99cb37ef4.mod"
+hash = "f6b0f9968f5a7d986fcb57ebe2a14095118bbd1cbf6785d003f7afd711dcb1bd"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20220722155237-a158d28d115b.mod"
+hash = "b315c52647d2da2f76e5cdb9d367e1d6727784236a9bffb612192b19b10a128d"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.10.0.mod"
+hash = "d3b7e236ff09e6322be489170216e018d3221862f1a053dcb63e53eab8533c17"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.15.0.mod"
+hash = "3d10646d6f08d8e8a856d6f22f2cd706c3e2be0112eb777263cfd1392c76e4b4"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.21.0.mod"
+hash = "0eef3e9fe7f668be5b4d24c8f1251c6c502d1168953c8081ac9dc3f399c64f06"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.25.0.mod"
+hash = "137ee52b54c10b479ebe6b887a0206fb4f54581f54ba293b7f4bb682cf529f67"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.6.0.mod"
+hash = "41ec76ea2172f3ee3031e38f9a535939a584d6bb35ef480854fdcb8c2026701b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.61.0.mod"
+hash = "7bbcec6b6af859939ec01bbe5234e556c867bf80e171abc23ad16c2c8e3951fe"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.61.0.zip"
+hash = "f6843a98d608298e48a6ca287292c9a6fae066284050ce174d5ffb781c9b3dcf"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/oauth2/@v/v0.37.0.mod"
+hash = "90facdcd7c6602d3a28dbaa32354a0398d22bbaea3b48ca94aa2235fb427358b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/oauth2/@v/v0.37.0.zip"
+hash = "82b0472ff31d57867bfb95e28c2906acd54764949a215b6a01bda40f4ae4c3bd"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.0.0-20190423024810-112230192c58.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.0.0-20210220032951-036812b2e83c.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.0.0-20220722155255-886fb9371eb4.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.1.0.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.11.0.mod"
+hash = "700e5db00dd26aa19a17dce5fc552436d60f68c5606c85b821f24c3d6072a151"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.24.0.mod"
+hash = "febf4fed5dc12c0de24528f7065bf071cc74a2424070194aaf24617b91066cda"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.24.0.zip"
+hash = "ca3fcf3ea8259e75891f7947e1a816a5b89402c542d45d8bbbd9e061b0c58019"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.3.0.mod"
+hash = "ed0ff0c5081a754cfcbe768cbcf60c63975b35d76e7d7b99c5ac9bfa6d982851"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.6.0.mod"
+hash = "700e5db00dd26aa19a17dce5fc552436d60f68c5606c85b821f24c3d6072a151"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.7.0.mod"
+hash = "700e5db00dd26aa19a17dce5fc552436d60f68c5606c85b821f24c3d6072a151"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20181122145206-62eef0e2fa9b.mod"
+hash = "8969115e4a39108848324e79a1bd8a8445230e6e3aaccbe9f8057fb50fffc8c1"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20190215142949-d0b11bdaac8a.mod"
+hash = "8969115e4a39108848324e79a1bd8a8445230e6e3aaccbe9f8057fb50fffc8c1"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20190412213103-97732733099d.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20190916202348-b4ddaad3f8a3.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20201119102817-f84b799fce68.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20201204225414-ed752295db88.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20210330210617-4fbd30eecc44.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20210510120138-977fb7262007.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20210615035016-665e8c7367d1.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20220310020820-b874c991c1a5.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20220520151302-bc2c85ada10a.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20220722155257-8c9f86f7a55f.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20220908164124-27713097b956.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.1.0.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.10.0.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.12.0.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.17.0.mod"
+hash = "d227b325f621f4ebe28d39ba773ea99b870f393b7c09c34592c365b16dd560de"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.2.0.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.20.0.mod"
+hash = "d227b325f621f4ebe28d39ba773ea99b870f393b7c09c34592c365b16dd560de"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.30.0.mod"
+hash = "d227b325f621f4ebe28d39ba773ea99b870f393b7c09c34592c365b16dd560de"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.5.0.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.50.0.mod"
+hash = "9522f4c9806d1c26586ea80fa56292929bd295865e71981927f52996c6b1c831"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.50.0.zip"
+hash = "b115e8a144a7c9d1df3ffb8af20b283e162844b5b624a97ee342955cca69b9e6"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.8.0.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/telemetry/@v/v0.0.0-20240228155512-f48c80bd79b2.mod"
+hash = "804303f8b1c302436bc448c6517cf3f32216611f1c7ffd72b52df2a69565a5c6"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.0.0-20201126162022-7de9c90e9dd1.mod"
+hash = "4cbab14f7706771b271d995a1b3cc131fe5a246aadc7ee6d1ba6f0bd894781fa"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.0.0-20210927222741-03fcf44c2211.mod"
+hash = "740794e2914f5cc87e25656c5843222b2c65665821205f45632a0477c8d3f79b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.12.0.mod"
+hash = "c2920658974c99c805278f9acc84436266f0f75d35713a088c1f340e2645335d"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.17.0.mod"
+hash = "dbea02254aac2cf3fd0f72c7c602e543c5fbad2d00dafc2f819c28a935258199"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.20.0.mod"
+hash = "a68a6fd2ea79a03b216a92093e043a027bef46e275f4ce0ca4d221ddfd244f01"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.29.0.mod"
+hash = "d9fe2c313121a1a0f1ea8028e6c4bfbd8afbd8f34e67eacfd2d1d37964a4c89d"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.47.0.mod"
+hash = "cfc437810b8822bf57ca3ea4e39ebd418dd5671d72f2b110ce5a3164fa541b0b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.47.0.zip"
+hash = "d990d5ab94dfa41ba980645b721bba7490064337a01bb03e6cacace70e8df0bf"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.5.0.mod"
+hash = "0d6f58228aadc1a6528e6755da018516566e3ae5c5201f7ade1773f56fa8d934"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.8.0.mod"
+hash = "5d362d6a83453f7024725e824c05c5949624ef8f4cb13f5d7e3d4b7f1ca0b327"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.13.0.mod"
+hash = "151e6a1839491c4b50dfe9c33451f06328d5518bd8ee4a0061de02b7ad332fb2"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.14.0.mod"
+hash = "971579f17e9abc5926ab76214f533bd517cf4925c885243ac4755a1a0a7c69ef"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.15.0.mod"
+hash = "971579f17e9abc5926ab76214f533bd517cf4925c885243ac4755a1a0a7c69ef"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.22.0.mod"
+hash = "b26a1f71dc41b9992bafec38867987652d1293d046c652df549eed687149d862"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.3.0.mod"
+hash = "36879d586fd8001e84da8787190a11e4f78749e2a81dfe8b9b6931899fff31cf"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.3.3.mod"
+hash = "fbb7a88ed140515e790eca7a10ffd319c9786b11c6a6c7e59f80f7fb37bb4542"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.3.7.mod"
+hash = "c45d669089427bc4635d07b185f9b9680332d1c48c75b3c49cb715b81a04a5b0"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.43.0.mod"
+hash = "63270b8ca6290a720212e1d6e58b8d12a8aa315a1cb960411d7ec2998c0aab59"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.43.0.zip"
+hash = "b75131f628f6e2e4892fd638d33127e952a5027775e0162b94ba069cb4e13863"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.7.0.mod"
+hash = "15929e76fce04aea4c92a354426bb43370684645a4ee03f2e75d0c2eb1466304"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.9.0.mod"
+hash = "436f592e77b593b02fbea374e23ad3369c8623ff0d29c91de7de1e6672db9a41"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20180917221912-90fa682c2a6e.mod"
+hash = "a0e02f0678fe62dc3c4b4bc77fa912c9b70de10fa9f7cf2f7aad0337392b52af"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20191119224855-298f0cb1881e.mod"
+hash = "88d479265f886f5e598d76c003d0f257b42dbf1b895d820a12b5ab0b3501aca1"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.1.1.mod"
+hash = "03697605374ee3b0fa9b502ea456d9c6ae1835dac22e35baa2a99c4058a0fe31"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.1.12.mod"
+hash = "2a8b9365898f0822face65ba089a1353e68a65d342f300ca317cceccde6421f3"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.13.0.mod"
+hash = "142b3416b00e8213b409e279a434b97a6ce09531c914c1b4717878157d579a3f"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.21.1-0.20240508182429-e35e4ccd0d2d.mod"
+hash = "4525dad4f5723d1e409f6a398c1ae7fd5e2c637d43a5caeb49844077b91c9eeb"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.52.0.mod"
+hash = "b4272bcb2c99901b1878e04a56c8a584ac1dce9d5844a3c1cc68a627546fe6fe"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.52.0.zip"
+hash = "90b2a941aa5f2fe87564b8e38c3f03796de2e3597b7f4c52a9a6a53201b32c48"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.6.0.mod"
+hash = "830ed78dcd3e9927c412e2641230308447749d513d31024d276e2443b2016609"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/xerrors/@v/v0.0.0-20190717185122-a985d3407aa7.mod"
+hash = "aa5e3ec9bb7b9f681609efac019d9de1a7ba7719248ff1eaa27e78882db3d7f5"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/xerrors/@v/v0.0.0-20191011141410-1b5146add898.mod"
+hash = "aa5e3ec9bb7b9f681609efac019d9de1a7ba7719248ff1eaa27e78882db3d7f5"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/golang.org/x/xerrors/@v/v0.0.0-20200804184101-5ec99f83aff1.mod"
+hash = "aa5e3ec9bb7b9f681609efac019d9de1a7ba7719248ff1eaa27e78882db3d7f5"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/gonum.org/v1/gonum/@v/v0.17.0.mod"
+hash = "8a17681ea0d86cd2de00b2a87745287f5a8d7a0ad55ec0c26c5b52f3552d30e7"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/gonum.org/v1/gonum/@v/v0.17.0.zip"
+hash = "dadeb3d260548de27375f7188bdfd5a175110120fd8ee8085a63b0dff2cae501"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/googleapis/api/@v/v0.0.0-20260825221802-da73d73af1c5.mod"
+hash = "dfaf1fe308190f255fcc7b4d8d5eec92ce162f90dc6bf36ed2e0642fb37840f3"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/googleapis/api/@v/v0.0.0-20260825221802-da73d73af1c5.zip"
+hash = "3fd3154433fa2854341abb63f1bc4d834767e59e280dfa7a26fe2c951ea4a830"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/googleapis/rpc/@v/v0.0.0-20260825221802-da73d73af1c5.mod"
+hash = "0e8d084d06c6b1e680b6c9d86b4c9ac5f7e07cd70e624730daafe406e48de062"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/googleapis/rpc/@v/v0.0.0-20260825221802-da73d73af1c5.zip"
+hash = "fa524d4bd3d27a627e34b376c4f163b3d050142c85f92b4e42bdee988d8275a5"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.84.0.mod"
+hash = "69aa2c57344f551512cc2e3d0d9eac8ca364334963f952ca4fb152e07239b1c4"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.84.0.zip"
+hash = "a14bebefbac1ec115d9e1f8042006c185d65adf43a91644f3e58df0688831b95"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.mod"
+hash = "a75c105a852fbd8da8d8cfac09c2eab9a206cfd27ed37c973737e23f632ca96e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip"
+hash = "68f8a3174aff42950fd9bd02c11b45c6986eb8060508d124d1c3dd6bf86b9be6"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/gopkg.in/check.v1/@v/v0.0.0-20161208181325-20d25e280405.mod"
+hash = "5c306e0d633cd66a11b40e2e5fbbc6da42110db7d72ea3c1524ceb45ee40c33f"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/gopkg.in/check.v1/@v/v1.0.0-20201130134442-10cb98267c6c.mod"
+hash = "6e6e2fca40eb8fe1455e6a08cd39833c7c2e9a2341a81fb181b89d0b1c725f48"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/gopkg.in/check.v1/@v/v1.0.0-20201130134442-10cb98267c6c.zip"
+hash = "f555684e5c5dacc2850dddb345fef1b8f93f546b72685589789da6d2b062710e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/gopkg.in/inf.v0/@v/v0.9.1.mod"
+hash = "ff919638534d3e5b7df9a4283eeb633040e6d206b200a18a47f9c7ff3c4bfabe"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/gopkg.in/inf.v0/@v/v0.9.1.zip"
+hash = "08abac18c95cc43b725d4925f63309398d618beab68b4669659b61255e5374a0"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/gopkg.in/tomb.v1/@v/v1.0.0-20141024135613-dd632973f1e7.mod"
+hash = "3663081d0d18fd2eccbdbe45e90193d3194d587441f7afafb33674d68702e0aa"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/gopkg.in/tomb.v1/@v/v1.0.0-20141024135613-dd632973f1e7.zip"
+hash = "34898dc0e38ba7a792ab74a3e0fa113116313fd9142ffb444b011fd392762186"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v3/@v/v3.0.0-20200313102051-9f266ea9e77c.mod"
+hash = "21579860a20306fcf43b1bd234d1fba319499c77611b71c05f9bf3ba90dab939"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v3/@v/v3.0.1.mod"
+hash = "21579860a20306fcf43b1bd234d1fba319499c77611b71c05f9bf3ba90dab939"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v3/@v/v3.0.1.zip"
+hash = "aab8fbc4e6300ea08e6afe1caea18a21c90c79f489f52c53e2f20431f1a9a015"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/gotest.tools/v3/@v/v3.5.2.mod"
+hash = "e9353cd880d398afaacb0ba54e12575213b975f3cd7991d7b42aa3bfe5f6f9d6"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/gotest.tools/v3/@v/v3.5.2.zip"
+hash = "d7c40ae135e4a34dee9ca4847ad18208f138847721e693647b897259287a1d4b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/pgregory.net/rapid/@v/v1.2.0.mod"
+hash = "ee8075a2450643e4e6f830507e2170838f54c8f616c25982fcfc11a4e1d63010"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/pgregory.net/rapid/@v/v1.2.0.zip"
+hash = "c48fcf01d3621eb8fde71a0cfa46c3c1bb12cc5a038951bbef903b16916ae64a"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/yaml/@v/v1.6.0.mod"
+hash = "4e3c3c1d49a6652440ff70fb475e54ae46be2cab63cc46721b3c02fd9cca985e"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/yaml/@v/v1.6.0.zip"
+hash = "cf88648a471581817b00a42ee8d24fd73eb0e3503998cf46d8e63787e11e5052"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/src.elv.sh/@v/v0.16.0-rc1.0.20220116211855-fda62502ad7f.mod"
+hash = "22624d0957b5b40e6336af09a0cd9b2091aa46a0edba4b1d58a030a4e68d5a22"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/src.elv.sh/@v/v0.16.0-rc1.0.20220116211855-fda62502ad7f.zip"
+hash = "79d1203864ce9972972c4b75b48132d687453374bc63c872614725f26a22d53b"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/tags.cncf.io/container-device-interface/@v/v1.1.0.mod"
+hash = "585da8db9d61587a837b5682d63140ac8e650d5b98e8d06dde6c9fd16aa3a433"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/tags.cncf.io/container-device-interface/@v/v1.1.0.zip"
+hash = "1e5cd303b687e2c0ae4d6c6bd64d08b35ff78584ea08246125fd97ca879d52f1"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/tags.cncf.io/container-device-interface/specs-go/@v/v1.1.1.mod"
+hash = "96cd355cd4fc105709117a579d39bd6dafa23591ed204ba0e12f052c94f87154"
+
+[[podman.sources]]
+url = "https://proxy.golang.org/tags.cncf.io/container-device-interface/specs-go/@v/v1.1.1.zip"
+hash = "e3d3c8efa788f934af18f280b90bfc71507ceff2c2b3de8d1635ca8b58afe506"

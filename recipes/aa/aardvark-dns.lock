@@ -1,0 +1,9 @@
+[aardvark-dns]
+style = "cargo"
+record = "5e4509f5a8f1672ea7fafadccd22b1c720814745535f87ff7b145b0c47d7d3da"
+from = "513d1c30e003799c68bea292d5ae167856c45728a1c7ea3b1d8e16de5a48ff3a"
+deps = ["rust-bin"]
+
+[[aardvark-dns.sources]]
+url = "https://github.com/containers/aardvark-dns/archive/v2.1.0/aardvark-dns-2.1.0.tar.gz"
+hash = "daf871488603e659b0501224cf0731ac317809b1d1701fc061cb4f6ae39a894f"

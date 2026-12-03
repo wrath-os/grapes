@@ -1,0 +1,9 @@
+[jansson]
+style = "autotools"
+record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
+from = "c6b231b0faf499e7bc773cf3e9bf526e74a74c7a45053079cdc6c5b137c27eea"
+deps = []
+
+[[jansson.sources]]
+url = "https://github.com/akheron/jansson/releases/download/v2.15.1/jansson-2.15.1.tar.gz"
+hash = "0c7114dc0b2d22a670724a1f95922029d7077c19dbf79a584cb8084d2f267f2f"

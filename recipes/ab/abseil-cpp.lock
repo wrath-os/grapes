@@ -1,0 +1,9 @@
+[abseil-cpp]
+style = "cmake"
+record = "948f66a6d24fe9e25ff13d0a04d4ac27334cfd912a36079f8474ecc57de04ea0"
+from = "bdbbfead2d3fb19549f8b4a8bbab8806160de276cfeb41722f93863c3074e71d"
+deps = ["cmake", "ninja", "pkgconf"]
+
+[[abseil-cpp.sources]]
+url = "https://github.com/abseil/abseil-cpp/archive/20260817.0/abseil-cpp-20260817.0.tar.gz"
+hash = "f7e05179df39c45434cad433f5783840bb3788ef322976f9138bc6b72b3a107d"
