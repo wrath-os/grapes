@@ -1,0 +1,9 @@
+[ocaml]
+style = "autotools"
+record = "cbe6454830dbf8aa5683b4ffbd7884251c7bf47905892f0623c798078384c167"
+from = "388bfa0e72bc7da4372408ab98e2405a8604ff25b89006b866148bc21e6cbe68"
+deps = []
+
+[[ocaml.sources]]
+url = "https://github.com/ocaml/ocaml/archive/5.5.2/ocaml-5.5.2.tar.gz"
+hash = "bb3ffef5e4fce4f04915b9f254f570663311e1f227fd669aa87a5ef7de9a1523"

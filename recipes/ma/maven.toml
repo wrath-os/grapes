@@ -1,0 +1,20 @@
+# Maven, as Apache ships it: Java libraries and the scripts that start them.
+[[package]]
+id = "maven"
+version = "3.10.2"
+scope = "runtime"
+deps = ["openjdk"]
+runtime_deps = ["openjdk"]
+sources = [{ url = "https://dlcdn.apache.org/maven/maven-3/{version}/binaries/apache-maven-{version}-bin.tar.gz" }]
+smoke = ["bin/mvn --version"]
+script = '''
+mkdir -p $DEST$PREFIX/lib/maven $DEST$PREFIX/bin
+cp -r . $DEST$PREFIX/lib/maven/
+# It runs with our JDK unless JAVA_HOME names another.
+cat > $DEST$PREFIX/bin/mvn <<SH
+#!/bin/sh
+export JAVA_HOME="\${JAVA_HOME:-$WRATH_DEP_openjdk/lib/openjdk}"
+exec $PREFIX/lib/maven/bin/mvn "\$@"
+SH
+chmod +x $DEST$PREFIX/bin/mvn
+'''

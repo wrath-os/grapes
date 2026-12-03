@@ -1,0 +1,9 @@
+[tcl]
+style = "autotools"
+record = "451501839d20c05e49d2b5370f2df67a1a7d603e289844f9b5ff4bbf57abe58c"
+from = "40944cdbdb0135fe864e752888204bc4dfcd63279591743d5494eb949facb65a"
+deps = []
+
+[[tcl.sources]]
+url = "https://downloads.sourceforge.net/project/tcl/Tcl/9.1.0/tcl9.1.0-src.tar.gz"
+hash = "536c45543f64d6eb11832d97ba3494aacff046fbc5040273bd55258d0e448ff1"

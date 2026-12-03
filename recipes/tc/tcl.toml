@@ -1,0 +1,12 @@
+[[package]]
+id = "tcl"
+version = "9.1.0"
+scope = "runtime"
+deps = ["zlib"]
+sources = [{ url = "https://downloads.sourceforge.net/project/tcl/Tcl/{version}/tcl{version}-src.tar.gz" }]
+smoke = ["echo 'puts [expr {1 + 1}]' | bin/tclsh9.1"]
+
+[package.autotools]
+source = "unix"
+args = ["--enable-shared", "--disable-rpath"]
+install = "ln -s tclsh9.1 $DEST$PREFIX/bin/tclsh\n"

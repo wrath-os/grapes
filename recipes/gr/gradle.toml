@@ -1,0 +1,20 @@
+# Gradle, as its project ships it: Java libraries and the script that starts them.
+[[package]]
+id = "gradle"
+version = "9.9.3"
+scope = "runtime"
+deps = ["openjdk"]
+runtime_deps = ["openjdk"]
+sources = [{ url = "https://services.gradle.org/distributions/gradle-{version}-bin.zip" }]
+smoke = ["HOME=/tmp bin/gradle --version --no-daemon"]
+script = '''
+mkdir -p $DEST$PREFIX/lib/gradle $DEST$PREFIX/bin
+cp -r . $DEST$PREFIX/lib/gradle/
+# It runs with our JDK unless JAVA_HOME names another.
+cat > $DEST$PREFIX/bin/gradle <<SH
+#!/bin/sh
+export JAVA_HOME="\${JAVA_HOME:-$WRATH_DEP_openjdk/lib/openjdk}"
+exec $PREFIX/lib/gradle/bin/gradle "\$@"
+SH
+chmod +x $DEST$PREFIX/bin/gradle
+'''

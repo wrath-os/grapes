@@ -1032,6 +1032,8 @@ style (Starlark), the builder (Rust), or the recipe.
   finds through pkg-config to their full paths, adds their directories to the run path to build
   with, and takes those directories out again as it installs, along with the same entries our
   compiler wrapper gave the program.
+- **Why only qemu:** our meson recipe already turns this off; qemu builds with the meson it
+  carries.
 - **What we did:** qemu's LDFLAGS name the wrapper's run path entries, which meson leaves.
 - **What would prevent it:** a check after every build that each program finds the libraries it
   needs; the smokes found this one only because they ran the programs.
@@ -1054,3 +1056,63 @@ style (Starlark), the builder (Rust), or the recipe.
   `silent_for`.
 - **Belongs in:** wrath's checks.
 - **Status:** worked around.
+
+### A program only its owner can run
+- **Seen in:** meson, whose zipapp is installed with owner-only execute (0744), so the repro VM's
+  second build, run as another user, couldn't start it, and nor could another user here.
+- **What we did:** nothing yet; it goes in with the next full rebuild, since everything meson
+  builds would rebuild.
+- **What would prevent it:** the store giving every file its owner can execute to everyone, as
+  it settles a build.
+- **Belongs in:** wrath's fixups.
+- **Status:** open.
+
+### Builds that record the machine they ran on
+- **Seen in:** php, whose configure puts `uname -a` in its binaries; emacs, which records its host
+  and build time unless configured with `--disable-build-details`.
+- **What we did:** php's `PHP_UNAME` and `PHP_BUILD_SYSTEM` are set; emacs has the flag.
+- **What would prevent it:** the repro VM, which found both; `uname` in the build sandbox saying
+  the same thing everywhere would stop the first kind before it starts.
+- **Belongs in:** recipes, and maybe the sandbox.
+- **Status:** fixed.
+
+### Files packed in the order a directory lists them
+- **Seen in:** kitty, which links its base64 codecs in `glob` order, and php's `phar.phar`, which
+  packs files in directory order. Both changed between the host and the repro VM.
+- **What we did:** kitty's glob is sorted; php's archive tool is left out, the extension stays.
+- **What would prevent it:** a build directory whose listing order is the same everywhere, such
+  as one filesystem for every build.
+- **Belongs in:** the sandbox.
+- **Status:** worked around.
+
+### Debug info that changes, stripped but kept in the build id
+- **Seen in:** slang, whose libraries matched between builds except for their build ids, which
+  the linker works out over debug info that wrath strips afterwards.
+- **What we did:** slang builds without debug info.
+- **What would prevent it:** working out build ids again once debug info is stripped.
+- **Belongs in:** wrath's fixups.
+- **Status:** worked around.
+
+### Erlang terms encoded in the order they were built up
+- **Seen in:** elixir, whose modules' docs chunks held the same terms with maps in a different
+  order from one build to the next.
+- **What we did:** `ERL_COMPILER_OPTIONS=deterministic`, which elixir passes on to its chunks.
+- **Belongs in:** the recipe, and any other recipe that compiles Erlang or Elixir.
+- **Status:** fixed.
+
+### Emacs's dump
+- **Seen in:** emacs, whose `.pdmp` came out different on every build: over a million bytes at
+  first, from tables laid out by memory address and from the time collecting garbage took.
+- **What we did:** the dumping Emacs runs with `setarch -R`, and the dump stores `gc-elapsed` as
+  0, which Emacs sets again as it starts. Two values still differ, 8 bytes near the start and 2
+  near the end, which look like a hash or a random seed.
+- **What would prevent it:** finding those two; until then emacs doesn't reproduce.
+- **Belongs in:** the recipe.
+- **Status:** open.
+
+### Repro kept files from earlier runs
+- **Seen in:** `work/diffs/emacs`, which held the differing files from each run, so the newest
+  had to be picked out by time.
+- **What would prevent it:** repro clearing a package's diffs before it writes new ones.
+- **Belongs in:** wrath's repro.
+- **Status:** open.

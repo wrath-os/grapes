@@ -1,0 +1,9 @@
+[php]
+style = "autotools"
+record = "d6affefa384f310dfb06f2752719dec76dd120cfe6c933f08b3e54591e672854"
+from = "56e04e7af62b6fd22a06e1cfe5d860bdde2993740dba7cdaad872aee42fecf06"
+deps = []
+
+[[php.sources]]
+url = "https://www.php.net/distributions/php-8.6.0.tar.xz"
+hash = "5f84beaa3d763aee1e4feed99bf54ec692c383b322e25626807b589238c3a087"

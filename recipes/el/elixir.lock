@@ -1,0 +1,5 @@
+[elixir]
+
+[[elixir.sources]]
+url = "https://github.com/elixir-lang/elixir/archive/v1.20.5/elixir-1.20.5.tar.gz"
+hash = "3d99f2e129418800817e0e5a3ce4812c34537a32d50e37578189e90c79de7062"

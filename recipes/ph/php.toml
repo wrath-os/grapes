@@ -1,0 +1,40 @@
+[[package]]
+id = "php"
+version = "8.6.0"
+scope = "runtime"
+deps = [
+  "pkgconf", "libxml2", "sqlite", "openssl", "zlib", "curl", "pcre2", "readline", "ncurses",
+]
+propagates = ["libxml2"]
+sources = [{ url = "https://www.php.net/distributions/php-{version}.tar.xz" }]
+smoke = [
+  "bin/php --version",
+  '''bin/php -r 'echo json_encode([1 + 1, mb_strlen("åäö")]), PHP_EOL;' ''',
+  "bin/php -m | grep -qx pdo_sqlite",
+]
+
+[package.autotools]
+# Its configure records `uname -a` in the binaries unless these say otherwise.
+env = { PHP_UNAME = "Linux", PHP_BUILD_SYSTEM = "Linux" }
+args = [
+  "--mandir=$PREFIX/share/man",
+  "--with-config-file-path=/etc/php",
+  "--with-config-file-scan-dir=/etc/php/conf.d",
+  "--enable-fpm",
+  "--with-openssl",
+  "--with-zlib",
+  "--with-curl",
+  "--with-readline",
+  "--with-external-pcre",
+  "--with-sqlite3",
+  "--with-pdo-sqlite",
+  "--enable-mbstring",
+  # mbstring's regular expressions need oniguruma, which nothing else here uses.
+  "--disable-mbregex",
+  "--enable-bcmath",
+  "--enable-pcntl",
+  "--enable-sockets",
+]
+# phar.phar, the archive tool, packs its files in the order the directory lists them, which isn't
+# the same from one filesystem to the next. The phar extension stays.
+install = "rm $DEST$PREFIX/bin/phar $DEST$PREFIX/bin/phar.phar $DEST$PREFIX/share/man/man1/phar*\n"
