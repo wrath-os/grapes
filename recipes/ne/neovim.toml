@@ -23,9 +23,16 @@ sources = [
   { url = "https://github.com/tree-sitter-grammars/tree-sitter-markdown/archive/v0.5.3.tar.gz", into = ".deps/build/src/treesitter_markdown" },
 ]
 script = '''
+# The API metadata and the Lua bytecode built into nvim come out in the order of Lua tables, which
+# LuaJIT seeds at random. A LuaJIT of its own, from the same source with a fixed seed, makes them,
+# so each build writes them the same; nvim's own LuaJIT keeps its random seed.
+cp -r .deps/build/src/luajit /build/codegen-luajit
+make -C /build/codegen-luajit -j$NPROC \
+  XCFLAGS="-DLUAJIT_SECURITY_PRNG=0 -DLUAJIT_SECURITY_STRID=0"
 cmake -S cmake.deps -B .deps -G Ninja -D USE_EXISTING_SRC_DIR=ON
 cmake --build .deps
-cmake -B build -G Ninja -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=$PREFIX
+cmake -B build -G Ninja -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=$PREFIX \
+  -D LUA_PRG=/build/codegen-luajit/src/luajit
 cmake --build build
 DESTDIR=$DEST cmake --install build
 '''

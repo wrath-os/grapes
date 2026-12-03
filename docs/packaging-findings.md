@@ -871,9 +871,11 @@ style (Starlark), the builder (Rust), or the recipe.
 - **Seen in:** neovim under `wrath dev repro`: `bin/nvim` embeds API metadata that its build
   generates with LuaJIT, and LuaJIT seeds its string hashing randomly, so the keys come out in
   another order each build.
-- **What we did:** nothing yet. Turning off LuaJIT's seeded PRNG would also weaken the editor's
-  runtime, and upstream says it isn't a dependable way to fix iteration order.
-- **What would prevent it:** generating the metadata with a Lua whose table order is fixed, or
-  sorting keys before encoding.
-- **Belongs in:** the neovim recipe, or upstream.
-- **Status:** open.
+- **What we did:** the recipe builds a second LuaJIT, used only while building, with a fixed seed.
+  A fixed seed alone wasn't enough: tables keyed by tables or functions are ordered by address,
+  which changes which strings are made when, and so the order of every table after. Builds now
+  run with their memory at the same addresses, which settles that. nvim's own LuaJIT is untouched.
+- **What would prevent it:** done in the sandbox, for every build: fixed addresses, and Perl's and
+  Python's hash seeds set.
+- **Belongs in:** the sandbox and the recipe.
+- **Status:** fixed.
