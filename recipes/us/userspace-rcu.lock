@@ -1,0 +1,9 @@
+[userspace-rcu]
+style = "autotools"
+record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
+from = "36285085f28091cc4210d94d6171f3c152b5f487c93505a62b0b16059f342950"
+deps = []
+
+[[userspace-rcu.sources]]
+url = "https://lttng.org/files/urcu/userspace-rcu-0.15.7.tar.bz2"
+hash = "2556b83adc0f9b3ac8024e613e17d014d04c4c49110604ce55fcb14eae32edd3"

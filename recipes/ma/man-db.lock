@@ -1,0 +1,9 @@
+[man-db]
+style = "autotools"
+record = "4d85074002300bca6840106adfe2cf3472cc558a69e0457c0135abb44a61326b"
+from = "c53e25b289fbf56ffc54ccb7afc4d7db4bf9a0908ed9323799bdd29da46acfd5"
+deps = []
+
+[[man-db.sources]]
+url = "https://download.savannah.gnu.org/releases/man-db/man-db-2.13.3.tar.xz"
+hash = "7c10ac705433c740af91264fc29eee471090ead63a408541ab9736284a8c9deb"

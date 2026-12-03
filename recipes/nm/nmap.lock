@@ -1,0 +1,9 @@
+[nmap]
+style = "autotools"
+record = "130104132fba4a4b5c81270eefecb0aa29acb846f63d1a30a6976aec05e928e2"
+from = "9f001453ce6c96b4fddba8b3e092cb47a398c379ccf3ada095ba64f8466ba7f5"
+deps = []
+
+[[nmap.sources]]
+url = "https://nmap.org/dist/nmap-7.993.tar.bz2"
+hash = "270e55f04915bfcecb5db8feb959d4c5ba86a48c094520a4f1c07571e1c79c59"

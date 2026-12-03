@@ -1,0 +1,17 @@
+[[package]]
+id = "graphviz"
+version = "16.1.2"
+scope = "runtime"
+# Its libraries find their plugins beside them, in lib/graphviz.
+whole = true
+deps = ["cairo", "pango", "expat", "zlib", "libpng", "freetype", "fontconfig", "libtool", "pkgconf"]
+sources = [{ url = "https://gitlab.com/api/v4/projects/4207231/packages/generic/graphviz-releases/{version}/graphviz-{version}.tar.xz" }]
+smoke = ["bin/dot -V", "echo 'digraph { a -> b }' | bin/dot -Tsvg", "echo 'digraph { a -> b }' | bin/dot -Tpng -o /dev/null"]
+
+[package.autotools]
+args = ["--without-x", "--disable-java", "--disable-perl", "--disable-python", "--disable-tcl", "--disable-lua"]
+# Plugins are found through a list `dot -c` writes beside them, as a distribution's install hook
+# would run it.
+install = '''
+GVBINDIR=$DEST$PREFIX/lib/graphviz LD_LIBRARY_PATH=$DEST$PREFIX/lib $DEST$PREFIX/bin/dot -c
+'''

@@ -1,0 +1,9 @@
+[libuv]
+style = "cmake"
+record = "4d937637a19591ad2f40e03034e1cb77783f8873f31af559a64c5b523467e1c5"
+from = "9dae9a34c26b70e98331cfd648b8439b0e2f36511fa439eff90e4f8a75e30915"
+deps = ["cmake", "ninja", "pkgconf"]
+
+[[libuv.sources]]
+url = "https://dist.libuv.org/dist/v1.53.0/libuv-v1.53.0.tar.gz"
+hash = "cb0d6dd2128d5a95bd242c6cc982a24fe608fa93da57b6b4ec763b0018c53e64"

@@ -1,0 +1,9 @@
+[gdb]
+style = "autotools"
+record = "6fb9583dca99fa0dcada3eee3e54b5d7ba97f2f437b05161cc5d75261f98bf12"
+from = "1345de0d568cdc441bd2c4f271a19ba55ee3e0bbf2e7a4885d776ab047735fd7"
+deps = []
+
+[[gdb.sources]]
+url = "https://ftp.gnu.org/gnu/gdb/gdb-18.1.tar.xz"
+hash = "cd9fc3fe2b47743840e42c1592d3d87f8302eb18639c0b8b4ba0898002e2348f"

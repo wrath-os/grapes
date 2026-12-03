@@ -1,0 +1,9 @@
+[groff]
+style = "autotools"
+record = "9aa313f08cda9d8296348bf14a2bbc7bcf4a600abb4ec6562f057921997b60fc"
+from = "21c4d8971e399f0edd7ce7db5f177725dba7c858c08ed0d113cecf5d95e15409"
+deps = []
+
+[[groff.sources]]
+url = "https://ftp.gnu.org/gnu/groff/groff-1.25.0.tar.gz"
+hash = "24d103a07eb79e418963bce206c8771b649871f83bda2fd4c2e65529c1c56921"

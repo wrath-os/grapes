@@ -879,3 +879,60 @@ style (Starlark), the builder (Rust), or the recipe.
   Python's hash seeds set.
 - **Belongs in:** the sandbox and the recipe.
 - **Status:** fixed.
+
+### ncurses makes `bool` a macro in C++
+- **Seen in:** gdb: `curses.h` defines `bool` as `unsigned char` for C++ code, so gdb's own
+  `bool` declarations clash with the ones after the header.
+- **What we did:** gdb builds with `-DNCURSES_ENABLE_STDBOOL_H=1`. The cause is ncurses being
+  configured without C++, which leaves its C++ check at "no".
+- **What would prevent it:** ncurses configured with its C++ check (`--with-cxx`, still without the
+  binding). That rebuilds most packages, so it waits for the next full rebuild.
+- **Belongs in:** the ncurses recipe.
+- **Status:** worked around in gdb.
+
+### Plugins that a split puts away from their library
+- **Seen in:** graphviz: `libgvc` looks for plugins in `lib/graphviz` beside itself, and the split
+  put the plugins in one output and the library in another, so `dot` found no formats.
+- **What we did:** `whole = true`, and `dot -c` at install to write the plugin list.
+- **What would prevent it:** a check that a package's `lib/<name>/` of shared objects stays with
+  its libraries, or a smoke that uses a plugin, as graphviz's now does.
+- **Belongs in:** split.
+- **Status:** fixed in the recipe.
+
+### Modules found through `.la` files
+- **Seen in:** imagemagick: with `--with-modules` it finds its coders by their `.la` files, which
+  installs don't keep, so it read no formats at all.
+- **What we did:** coders built into the library (no `--with-modules`).
+- **What would prevent it:** a smoke that reads and writes a file, not only `-version`.
+- **Belongs in:** the recipe.
+- **Status:** fixed.
+
+### A program that runs another by name
+- **Seen in:** man-db runs `nroff` and `tbl` by name, so `man` failed wherever groff wasn't on
+  `PATH`.
+- **What we did:** man-db's configure gets each groff program's full path, so the package refers to
+  groff and brings it along.
+- **What would prevent it:** smokes that do the program's job, run without its dependencies on
+  `PATH`, which is how they run.
+- **Belongs in:** the recipe.
+- **Status:** fixed.
+
+### gdb's gnulib replacements differ between builds
+- **Seen in:** gdb under `wrath dev repro`: `rpl_getcwd` and `rpl_strerror_r` in `bin/gdb` and
+  `bin/gdbserver` compile to other code in the second build. gnulib's check of getcwd with long
+  names answered differently in the VM, but pinning it (`gl_cv_func_getcwd_path_max=yes`) wasn't
+  enough. The configure logs interleave under parallel make, which hides the next difference.
+- **What we did:** nothing yet; gdb doesn't reproduce.
+- **What would prevent it:** repro keeping each configure's `config.log` and `config.h` from both
+  builds, so the differing results are a diff away.
+- **Belongs in:** repro, then the recipe.
+- **Status:** open.
+
+### tar can't open .tar.bz2 without lbzip2
+- **Seen in:** `wrath dev repro` of nmap and userspace-rcu: listing their `.tar.bz2` sources in the
+  VM failed with `lbzip2: Cannot exec`. tar's configure found lbzip2 where it was built and made it
+  the program for `-j`, so on a machine without lbzip2, `tar xjf` fails.
+- **What we did:** nothing yet; tar is in the toolchain, so changing it rebuilds everything.
+- **What would prevent it:** tar configured with `--with-bzip2=bzip2`, in the next full rebuild.
+- **Belongs in:** the tar recipe.
+- **Status:** held for the next full rebuild.

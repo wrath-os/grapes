@@ -1,0 +1,11 @@
+[[package]]
+id = "imagemagick"
+version = "7.1.2-36"
+scope = "runtime"
+propagates = ["libwebp"]
+deps = ["libpng", "libjpeg-turbo", "libtiff", "libwebp", "libjxl", "lcms2", "freetype", "fontconfig", "zlib", "xz", "zstd", "pkgconf"]
+sources = [{ url = "https://github.com/ImageMagick/ImageMagick/archive/{version}.tar.gz" }]
+smoke = ["bin/magick -version", "bin/magick -size 8x8 xc:red /build/red.png && bin/magick /build/red.png /build/red.webp"]
+
+[package.autotools]
+args = ["--without-x", "--disable-static", "--disable-openmp"]

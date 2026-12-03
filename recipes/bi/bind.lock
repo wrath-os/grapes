@@ -1,0 +1,9 @@
+[bind]
+style = "autotools"
+record = "c6c489eea8b601c3c816ffbaa0af78b44c4372245b567022b383f0953bcef6e1"
+from = "00f9e3094688b45bf7f2ef1c2c1dfdd585923b7063190c71f06dae35e33fb6c1"
+deps = []
+
+[[bind.sources]]
+url = "https://downloads.isc.org/isc/bind9/9.20.31/bind-9.20.31.tar.xz"
+hash = "9bfecd503ec79209d321053689c794da9f8dba993a24e9cd6bd7aa87cdf4122f"

@@ -1,0 +1,26 @@
+[[package]]
+id = "man-db"
+version = "2.13.3"
+scope = "runtime"
+deps = ["libpipeline", "gdbm", "groff", "zlib", "pkgconf"]
+sources = [{ url = "https://download.savannah.gnu.org/releases/man-db/man-db-{version}.tar.xz" }]
+smoke = ["bin/man --version", "printf '.TH T 1\\n.SH NAME\\nt \\- a test\\n' > /build/t.1 && bin/man -l /build/t.1 | grep -q 'a test'"]
+
+[package.autotools]
+args = [
+  # groff's programs by path, so pages show without groff installed beside it.
+  "nroff=$WRATH_DEP_groff/bin/nroff",
+  "groff=$WRATH_DEP_groff/bin/groff",
+  "troff=$WRATH_DEP_groff/bin/troff",
+  "eqn=$WRATH_DEP_groff/bin/eqn",
+  "neqn=$WRATH_DEP_groff/bin/neqn",
+  "tbl=$WRATH_DEP_groff/bin/tbl",
+  "pic=$WRATH_DEP_groff/bin/pic",
+  "refer=$WRATH_DEP_groff/bin/refer",
+  "--with-db=gdbm",
+  "--disable-setuid",
+  "--disable-cache-owner",
+  "--sysconfdir=/etc",
+  "--with-systemdtmpfilesdir=$PREFIX/lib/tmpfiles.d",
+  "--with-systemdsystemunitdir=$PREFIX/lib/systemd/system",
+]

@@ -1,0 +1,8 @@
+[[package]]
+id = "libuv"
+version = "1.53.0"
+scope = "runtime"
+sources = [{ url = "https://dist.libuv.org/dist/v{version}/libuv-v{version}.tar.gz" }]
+
+[package.cmake]
+args = ["-DLIBUV_BUILD_TESTS=OFF", "-DBUILD_SHARED_LIBS=ON"]

@@ -1,0 +1,10 @@
+[[package]]
+id = "groff"
+version = "1.25.0"
+scope = "runtime"
+deps = ["perl", "m4"]
+sources = [{ url = "https://ftp.gnu.org/gnu/groff/groff-{version}.tar.gz" }]
+smoke = ["bin/groff --version", "echo '.TH T 1' | bin/groff -man -Tutf8"]
+
+[package.autotools]
+args = ["--without-x", "--without-doc"]

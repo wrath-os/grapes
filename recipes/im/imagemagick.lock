@@ -1,0 +1,9 @@
+[imagemagick]
+style = "autotools"
+record = "6fde13b1b6bccd95750b275b2a20e771f354671e42afca76f43fc945435d47dc"
+from = "9281410c593bb9ac31785655e71901bbe565cc6e00494a56a52d16beea01ec98"
+deps = []
+
+[[imagemagick.sources]]
+url = "https://github.com/ImageMagick/ImageMagick/archive/7.1.2-36.tar.gz"
+hash = "5ba807e38a6bcb7c3c96a166485e270c5017aaa6b166f0440dc4b2badf6e6167"

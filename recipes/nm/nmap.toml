@@ -1,0 +1,10 @@
+[[package]]
+id = "nmap"
+version = "7.993"
+scope = "runtime"
+deps = ["openssl", "libpcap", "pcre2", "zlib"]
+sources = [{ url = "https://nmap.org/dist/nmap-{version}.tar.bz2" }]
+smoke = ["bin/nmap --version", "bin/ncat --version"]
+
+[package.autotools]
+args = ["--without-zenmap", "--without-ndiff", "--with-liblua=included", "--with-libssh2=no"]

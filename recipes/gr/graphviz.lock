@@ -1,0 +1,9 @@
+[graphviz]
+style = "autotools"
+record = "a22760a9855f507b4f268b255de8640a47dd6188a7199511e8bbd7c0b51fc39c"
+from = "3fd7c34284e9b7519df5c461b1a2c653cac99d3f64424301d8c760fbdcf43c66"
+deps = []
+
+[[graphviz.sources]]
+url = "https://gitlab.com/api/v4/projects/4207231/packages/generic/graphviz-releases/16.1.2/graphviz-16.1.2.tar.xz"
+hash = "9780938f03659e2effbbfbbaec94940108e794199b73196fa339ca911890e8c9"
