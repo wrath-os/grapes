@@ -1,0 +1,9 @@
+[simde]
+style = "meson"
+record = "50fab24ef3ae0bd7ccd84238013f10fe1ef1cfb2bb402081b9483b2b8fc202a0"
+from = "e8dc308c8b1a55a8d32350cf45ff0c155a2e113d1415717e2562ac669dd6a712"
+deps = ["pkgconf"]
+
+[[simde.sources]]
+url = "https://github.com/simd-everywhere/simde/archive/v0.8.2/simde-0.8.2.tar.gz"
+hash = "ed2a3268658f2f2a9b5367628a85ccd4cf9516460ed8604eed369653d49b25fb"

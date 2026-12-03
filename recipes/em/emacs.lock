@@ -1,0 +1,9 @@
+[emacs]
+style = "autotools"
+record = "6296936ab1d7fae0815f3a8f178a52449940711683a03678edd08718cf605146"
+from = "be14860c7163ca8cad689f340258f6f7f65259ab24331053c905809d64c8f59b"
+deps = []
+
+[[emacs.sources]]
+url = "https://ftp.gnu.org/gnu/emacs/emacs-31.1.tar.xz"
+hash = "1da5790d9580c81932b5bf700633114468da7b3412d69faa767daebf974f4586"

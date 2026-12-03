@@ -1,0 +1,33 @@
+[[package]]
+id = "openjdk"
+version = "25.0.5.1"
+scope = "runtime"
+deps = [
+  "temurin-bin", "autoconf", "pkgconf", "zip", "unzip", "file", "libcups", "alsa-lib",
+  "fontconfig", "freetype", "harfbuzz", "libpng", "libjpeg-turbo", "giflib", "lcms2", "zlib",
+  "libX11", "libXext", "libXrender", "libXrandr", "libXi", "libXtst", "libXt",
+]
+sources = [{ url = "https://github.com/openjdk/jdk25u/archive/jdk-{version}-ga/jdk25u-jdk-{version}-ga.tar.gz" }]
+smoke = [
+  "bin/java -version",
+  "printf 'class H { public static void main(String[] a) { System.out.println(1 + 1); } }' > /tmp/H.java && bin/java /tmp/H.java",
+]
+script = '''
+# Builds here are dated 1970, which a jar (a zip) can't hold, so the source date is 1980-01-01,
+# the earliest it can.
+bash configure --prefix=$PREFIX \
+  --with-boot-jdk=$WRATH_DEP_temurin_bin/lib/temurin-bin \
+  --with-version-string={version} --with-vendor-name=wrath \
+  --with-native-debug-symbols=none --disable-warnings-as-errors \
+  --with-stdc++lib=dynamic --with-zlib=system --with-libjpeg=system --with-giflib=system \
+  --with-libpng=system --with-lcms=system --with-harfbuzz=system \
+  --with-jobs=$NPROC \
+  --with-source-date=315532802
+make images
+mkdir -p $DEST$PREFIX/lib
+cp -r build/*/images/jdk $DEST$PREFIX/lib/openjdk
+mkdir -p $DEST$PREFIX/bin
+for program in $DEST$PREFIX/lib/openjdk/bin/*; do
+  ln -s ../lib/openjdk/bin/$(basename $program) $DEST$PREFIX/bin/
+done
+'''

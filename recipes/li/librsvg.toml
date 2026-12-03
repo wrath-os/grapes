@@ -1,5 +1,5 @@
-# SVG drawing, in Rust, built by Meson calling Cargo and cargo-c. Only the library: no pixbuf
-# loader, no rsvg-convert, no introspection.
+# SVG drawing, in Rust, built by Meson calling Cargo and cargo-c. The library with its pixbuf
+# functions, which Emacs draws SVG with; no pixbuf loader, no rsvg-convert, no introspection.
 [[package]]
 id = "librsvg"
 version = "2.62.4"
@@ -14,7 +14,7 @@ sources = [{ url = "https://download.gnome.org/sources/librsvg/{series}/librsvg-
 vendor_only = true
 install = '''
 meson setup /build/b . --prefix=$PREFIX --libdir=lib --buildtype=release -D introspection=disabled \
-    -D pixbuf=disabled -D pixbuf-loader=disabled -D rsvg-convert=disabled -D docs=disabled \
+    -D pixbuf=enabled -D pixbuf-loader=disabled -D rsvg-convert=disabled -D docs=disabled \
     -D vala=disabled -D tests=false -D avif=disabled
 ninja -C /build/b -j$NPROC
 DESTDIR=$DEST ninja -C /build/b install

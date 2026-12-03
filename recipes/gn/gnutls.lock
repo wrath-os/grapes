@@ -1,0 +1,9 @@
+[gnutls]
+style = "autotools"
+record = "cf8254388a2b9a91a30561ae2ae755c1a7fff73a809d0a838029c1624ada7b22"
+from = "be4ed1dbe8d55f3311d965ee9d642d66f45f452d29915a6ef69e5883db2e5d28"
+deps = []
+
+[[gnutls.sources]]
+url = "https://www.gnupg.org/ftp/gcrypt/gnutls/v3.8/gnutls-3.8.14.tar.xz"
+hash = "7e2d258071f5db9620aa7ff34259331d004f7beafa3eb18560cfaf60acfbf02a"

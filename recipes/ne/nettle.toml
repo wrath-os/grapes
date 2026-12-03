@@ -1,0 +1,10 @@
+[[package]]
+id = "nettle"
+version = "4.0"
+scope = "runtime"
+deps = ["gmp-lib", "m4"]
+sources = [{ url = "https://ftp.gnu.org/gnu/nettle/nettle-{version}.tar.gz" }]
+smoke = ["bin/nettle-hash -a sha256 /dev/null"]
+
+[package.autotools]
+args = ["--disable-static", "--disable-documentation", "--libdir=$PREFIX/lib"]

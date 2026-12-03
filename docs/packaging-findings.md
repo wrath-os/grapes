@@ -967,3 +967,90 @@ style (Starlark), the builder (Rust), or the recipe.
   how these showed up.
 - **Belongs in:** the kernel recipe and scenarios.
 - **Status:** fixed.
+
+### `{version}` in a script stayed as written
+- **Seen in:** passt and conmon, whose `pasta --version` and `conmon --version` said `{version}`;
+  found when openjdk's configure refused `{version}` as a version string.
+- **What we did:** wrath fills in `{version}` in scripts and in what a style makes from its
+  options, as it does in sources, leaving a shell's `${version}` alone.
+- **What would prevent it:** version smokes that compare the version; passt's and conmon's would
+  have caught it.
+- **Belongs in:** wrath.
+- **Status:** fixed.
+
+### A `.pc` file's comment read as a requirement
+- **Seen in:** nettle, whose `hogweed.pc` says `Requires: # nettle`.
+- **What we did:** wrath reads `#` to the end of a line as a comment, as pkg-config does.
+- **Belongs in:** wrath.
+- **Status:** fixed.
+
+### Headers that include something only another compiler sees
+- **Seen in:** simde, whose `debug-trap.h` includes `<builtins.h>` under `#elif defined(__xlC__)`,
+  which wrath resolved to bash's headers and so asked simde to propagate bash.
+- **What we did:** the header check counts only includes outside `#if`, `#elif` and `#else`
+  branches; those under `#ifdef` and `#ifndef`, such as include guards, still count.
+- **Belongs in:** wrath.
+- **Status:** fixed.
+
+### Python build tools that want setuptools as a distribution
+- **Seen in:** qemu, whose configure installs its `qemu.qmp` wheel, which needs setuptools and
+  wheel visible to pip. Our setuptools is on `PYTHONPATH`, which pip doesn't count.
+- **What we did:** qemu's tooling group is trimmed; the build uses none of it.
+- **What would prevent it:** setuptools installed with its `dist-info`, once more than one
+  project needs it.
+- **Belongs in:** the setuptools recipe.
+- **Status:** worked around.
+
+### kitty compiles its shaders with Slang
+- **Seen in:** kitty 0.51, whose build runs `slangc`, and Slang, whose archives leave out the
+  libraries it builds its own copies of as submodules.
+- **What we did:** Slang from source with each submodule it needs at the pinned commit.
+- **What would prevent it:** a way for a source to say "this archive and its submodules", so the
+  commits aren't copied by hand from `.gitmodules`.
+- **Belongs in:** wrath's sources.
+- **Status:** worked around.
+
+### A lock kept what a style made before wrath changed it
+- **Seen in:** slang and kitty, whose locks were recorded before wrath filled in `{version}` in
+  what styles make. The style and sources were the same, so the lock looked current, and the
+  build refused the new record.
+- **What we did:** recorded those locks again.
+- **What would prevent it:** what a lock records it was made from including wrath's own changes
+  to a style's output, such as a version of that step.
+- **Belongs in:** wrath's locks.
+- **Status:** worked around.
+
+### A jar can't hold a date before 1980
+- **Seen in:** openjdk, whose `jar` refused the 1970 date builds have here.
+- **What we did:** openjdk's source date is the earliest a zip can hold.
+- **What would prevent it:** nothing general; zip tools that refuse old dates need theirs set.
+- **Belongs in:** the recipe.
+- **Status:** fixed.
+
+### Meson's install took libraries out of qemu's run path
+- **Seen in:** qemu, whose programs couldn't find glib, then libpng. Meson resolves libraries it
+  finds through pkg-config to their full paths, adds their directories to the run path to build
+  with, and takes those directories out again as it installs, along with the same entries our
+  compiler wrapper gave the program.
+- **What we did:** qemu's LDFLAGS name the wrapper's run path entries, which meson leaves.
+- **What would prevent it:** a check after every build that each program finds the libraries it
+  needs; the smokes found this one only because they ran the programs.
+- **Belongs in:** wrath's checks.
+- **Status:** worked around.
+
+### A style's `env` escapes backslashes
+- **Seen in:** qemu, whose `env` value used `printf '%s\n'` inside `$(...)`; the style's quoting
+  turned `\n` into `\\n`, so the command found nothing and the build came out unchanged.
+- **What we did:** the export is in `prepare`, which is shell as written.
+- **What would prevent it:** documenting that `env` values are for variables, not commands.
+- **Belongs in:** the style option docs.
+- **Status:** worked around.
+
+### A smoke that never ends
+- **Seen in:** qemu, whose QMP smoke waited half an hour: qemu doesn't quit when the monitor's
+  input ends.
+- **What we did:** the smoke asks qemu to quit over QMP, under `timeout`.
+- **What would prevent it:** smokes having a time limit of their own, as builds have
+  `silent_for`.
+- **Belongs in:** wrath's checks.
+- **Status:** worked around.

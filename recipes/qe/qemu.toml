@@ -1,0 +1,39 @@
+[[package]]
+id = "qemu"
+version = "11.1.4"
+scope = "runtime"
+deps = [
+  "meson", "ninja", "pkgconf", "python3", "flex", "bison", "glib", "pixman", "zlib", "zstd",
+  "dtc", "libslirp", "libseccomp", "libcap", "gtk3", "libepoxy", "mesa", "ncurses", "libusb",
+]
+propagates = ["glib"]
+sources = [{ url = "https://download.qemu.org/qemu-{version}.tar.xz" }]
+smoke = [
+  "bin/qemu-system-* --version",
+  "bin/qemu-img create -f qcow2 /tmp/disk.qcow2 1M",
+  "echo '{\"execute\":\"qmp_capabilities\"}{\"execute\":\"quit\"}' | timeout 60 bin/qemu-system-* -machine none -nodefaults -display none -qmp stdio",
+]
+
+[package.autotools]
+prepare = '''
+# Meson's install strips the run path entries it added for libraries found by full path, and
+# with them the ones our compiler gives every program. It keeps the entries LDFLAGS names.
+export LDFLAGS="$(printf '%s\n' $WRATH_LINK_FLAGS | grep '^-Wl,-rpath,' | paste -sd ' ')"
+# Configure installs the tooling group (qemu.qmp, needing setuptools and wheel to install) for
+# tests and scripts; the build itself uses none of it.
+sed -i '/^\[tooling\]/,/^\[/{/^"\(qemu\|setuptools\|wheel\)/d}' pythondeps.toml
+'''
+args = [
+  "--target-list=$WRATH_ARCH-softmmu",
+  "--enable-kvm",
+  "--enable-slirp",
+  "--enable-fdt=system",
+  "--enable-gtk",
+  "--enable-opengl",
+  "--enable-seccomp",
+  "--enable-tools",
+  "--disable-docs",
+  "--disable-rust",
+  "--disable-werror",
+  "--disable-download",
+]

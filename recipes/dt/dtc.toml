@@ -1,0 +1,10 @@
+[[package]]
+id = "dtc"
+version = "1.8.1"
+scope = "runtime"
+deps = ["meson", "ninja", "pkgconf", "flex", "bison"]
+sources = [{ url = "https://mirrors.edge.kernel.org/pub/software/utils/dtc/dtc-{version}.tar.xz" }]
+smoke = ["bin/dtc --version"]
+
+[package.meson]
+args = ["-D python=disabled", "-D tests=false", "-D yaml=disabled", "-D valgrind=disabled"]

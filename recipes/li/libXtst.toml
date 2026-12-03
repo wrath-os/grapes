@@ -1,0 +1,9 @@
+[[package]]
+id = "libXtst"
+version = "1.2.6"
+scope = "runtime"
+deps = ["pkgconf", "xorgproto", "libX11", "libXext", "libXi"]
+sources = [{ url = "https://www.x.org/archive/individual/lib/libXtst-{version}.tar.xz" }]
+
+[package.autotools]
+args = ["--disable-static", "--disable-specs", "--without-xmlto", "--without-fop"]

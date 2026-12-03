@@ -1,0 +1,17 @@
+[[package]]
+id = "gnutls"
+version = "3.8.14"
+scope = "runtime"
+deps = ["pkgconf", "nettle", "gmp-lib", "libtasn1", "libunistring", "p11-kit", "zlib", "zstd"]
+propagates = ["nettle", "libtasn1", "libunistring", "p11-kit"]
+sources = [{ url = "https://www.gnupg.org/ftp/gcrypt/gnutls/v{series}/gnutls-{version}.tar.xz" }]
+smoke = ["bin/gnutls-cli --version", "bin/certtool --version"]
+
+[package.autotools]
+args = [
+  "--disable-static",
+  "--disable-doc",
+  "--disable-tests",
+  "--without-idn",
+  "--with-default-trust-store-file=/etc/ssl/certs/ca-certificates.crt",
+]

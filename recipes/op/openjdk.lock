@@ -1,0 +1,5 @@
+[openjdk]
+
+[[openjdk.sources]]
+url = "https://github.com/openjdk/jdk25u/archive/jdk-25.0.5.1-ga/jdk25u-jdk-25.0.5.1-ga.tar.gz"
+hash = "b4a28f325bc5f38f87c13489a5825613bba78a0e55ebe4202a993e982c62922e"

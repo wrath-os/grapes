@@ -1,0 +1,9 @@
+[qemu]
+style = "autotools"
+record = "1b5c1c870b3e35748f0699963a4981cc416c7e50e99143f61f3620f4401cfc64"
+from = "6664754d240e16d3c776cb2c3328ab05300aadf068a6439c538bd8832d264f10"
+deps = []
+
+[[qemu.sources]]
+url = "https://download.qemu.org/qemu-11.1.4.tar.xz"
+hash = "2ec793f6eb71425797906837e05f7539df2ba580810d5bcfcbb06f2dc9b07458"

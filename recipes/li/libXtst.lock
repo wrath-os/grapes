@@ -1,0 +1,9 @@
+[libXtst]
+style = "autotools"
+record = "b62f632777a6fa491e6cdc48072c967f3f44e772be9fc34173ca01386071d5f6"
+from = "33f9bc77354db28642492b162f50de3fb7936531edb325c986e8cb95be1a1d1a"
+deps = []
+
+[[libXtst.sources]]
+url = "https://www.x.org/archive/individual/lib/libXtst-1.2.6.tar.xz"
+hash = "f94f0b37c07d80d877f3eda2c2405cc7e62aa9842f6310354aa349e3d66a4fe5"

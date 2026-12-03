@@ -1,0 +1,34 @@
+[[package]]
+id = "kitty"
+version = "0.51.1"
+scope = "runtime"
+deps = [
+  "pkgconf", "python3", "harfbuzz", "fontconfig", "freetype", "cairo", "libpng", "lcms2",
+  "xxhash", "simde", "openssl", "zlib", "dbus", "wayland", "wayland-protocols", "libxkbcommon",
+  "libxkbcommon-x11", "libX11", "libXrandr", "libXinerama", "libXcursor", "libXi", "libxcb",
+  "mesa", "ncurses", "slang",
+]
+sources = [
+  { url = "https://github.com/kovidgoyal/kitty/releases/download/v{version}/kitty-{version}.tar.xz" },
+  # kitty bundles the symbols font it falls back to; its build copies it from fonts/, which
+  # `before` fills from this archive.
+  { url = "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/NerdFontsSymbolsOnly.tar.xz", into = "symbols" },
+]
+smoke = ["bin/kitty --version", "bin/kitten --version"]
+
+[package.go]
+# The style fetches the Go modules, and setup.py, run in `before`, builds the terminal and its
+# kitten with them. The style's own build of ./tools/cmd then has nothing left to do, and the
+# `cmd` it installs is removed.
+packages = ["./tools/cmd"]
+env = { CGO_ENABLED = "1" }
+before = '''
+mkdir -p fonts && cp symbols/SymbolsNerdFontMono-Regular.ttf fonts/
+# Mesa here has no GLX, so no gl.pc; kitty loads OpenGL through EGL as it runs.
+sed -i "s/pkg_config('gl', '--libs')/[]/" setup.py
+# It links the base64 codecs in the order the directory lists them.
+sed -i "s|glob.glob('3rdparty/base64/lib/arch/\*/codec.c')|sorted(&)|" setup.py
+python3 setup.py linux-package --prefix=$DEST$PREFIX --update-check-interval=0 \
+  --vcs-rev=v{version} --verbose
+'''
+install = "rm $DEST$PREFIX/bin/cmd\n"

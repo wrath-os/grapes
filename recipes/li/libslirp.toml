@@ -1,0 +1,9 @@
+[[package]]
+id = "libslirp"
+version = "4.9.8"
+scope = "runtime"
+deps = ["meson", "ninja", "pkgconf", "glib"]
+sources = [{ url = "https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v{version}/libslirp-v{version}.tar.gz" }]
+
+[package.meson]
+args = []

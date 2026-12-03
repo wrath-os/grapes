@@ -1,0 +1,41 @@
+[[package]]
+id = "emacs"
+version = "31.1"
+scope = "runtime"
+deps = [
+  "pkgconf", "texinfo", "ncurses", "gmp-lib", "gnutls", "libxml2", "sqlite", "tree-sitter",
+  "zlib", "gtk3", "cairo", "harfbuzz", "freetype", "fontconfig", "libpng", "libjpeg-turbo",
+  "libtiff", "giflib", "libwebp", "librsvg", "dbus", "systemd", "util-linux",
+]
+sources = [{ url = "https://ftp.gnu.org/gnu/emacs/emacs-{version}.tar.xz" }]
+smoke = [
+  "bin/emacs --version",
+  "bin/emacs --batch --eval '(progn (require (quote treesit)) (princ (treesit-available-p)))'",
+  "bin/emacs --batch --eval '(princ (gnutls-available-p))'",
+]
+
+[package.autotools]
+prepare = '''
+# The dump Emacs starts from lays out some tables by where things were in memory, which moves
+# from run to run unless the dumping Emacs runs without address randomization.
+sed -i 's|^RUN_TEMACS = ./temacs|RUN_TEMACS = setarch -R ./temacs|' src/Makefile.in
+# It also keeps how long collecting garbage took and the kernel's release, which Emacs sets
+# again as it starts.
+sed -i '/^  while (number_finalizers_run);$/a\  Vgc_elapsed = make_float (0.0);' src/pdumper.c
+sed -i '/^  while (number_finalizers_run);$/a\  Voperating_system_release = Qnil;' src/pdumper.c
+'''
+args = [
+  "--with-pgtk",
+  "--with-native-compilation=no",
+  "--with-tree-sitter",
+  "--with-gnutls",
+  "--with-sqlite3",
+  "--with-modules",
+  "--without-pop",
+  "--without-mailutils",
+  "--without-selinux",
+  "--without-gconf",
+  "--without-gsettings",
+  # Leaves out the host name and time it was built on.
+  "--disable-build-details",
+]

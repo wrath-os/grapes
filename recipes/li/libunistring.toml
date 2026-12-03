@@ -1,0 +1,8 @@
+[[package]]
+id = "libunistring"
+version = "1.5"
+scope = "runtime"
+sources = [{ url = "https://ftp.gnu.org/gnu/libunistring/libunistring-{version}.tar.xz" }]
+
+[package.autotools]
+args = ["--disable-static"]

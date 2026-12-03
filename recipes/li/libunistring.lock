@@ -1,0 +1,9 @@
+[libunistring]
+style = "autotools"
+record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
+from = "9b4af0ca70b6fe54ed99a2801f05b17d7718a47d350d94faa4d805ed07177864"
+deps = []
+
+[[libunistring.sources]]
+url = "https://ftp.gnu.org/gnu/libunistring/libunistring-1.5.tar.xz"
+hash = "fe89007a8a414ae4790b816b86859e877d3ab135db3c37f06541ff7e85ac344b"

@@ -1,0 +1,28 @@
+# The JDK Adoptium builds, which OpenJDK needs to build itself.
+# Its release tag in the source spells the version with `+` where `version` has `_`; change both.
+[[package]]
+id = "temurin-bin"
+version = "25.0.5.1_2"
+scope = "runtime"
+# The JDK finds its libraries and modules relative to its programs.
+whole = true
+deps = ["zlib"]
+arch_names = { x86_64 = "x64", aarch64 = "aarch64" }
+sources = [{ url = "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-jdk_{arch_name}_linux_hotspot_{version}.tar.gz" }]
+smoke = ["bin/java -version"]
+script = '''
+mkdir -p $DEST$PREFIX/lib/temurin-bin $DEST$PREFIX/bin
+cp -r . $DEST$PREFIX/lib/temurin-bin/
+# Its programs were linked for a system with /lib64, so each is pointed at our loader, and its
+# libraries look beside themselves, where the JVM already is when the launcher loads them.
+find $DEST$PREFIX/lib/temurin-bin -type f | while read -r file; do
+    [ "$(head -c 4 "$file" | od -An -c | tr -d ' ')" = '177ELF' ] || continue
+    chmod u+w "$file"
+    $WRATH_SEED/bin/patchelf --force-rpath \
+        --set-rpath "\$ORIGIN:\$ORIGIN/../lib:$WRATH_LIB_gcc/lib:$WRATH_LIB_glibc/lib:$WRATH_LIB_zlib/lib" "$file"
+    if $WRATH_SEED/bin/readelf -l "$file" | grep -q 'program interpreter'; then
+        $WRATH_SEED/bin/patchelf --set-interpreter $WRATH_LOADER "$file"
+    fi
+done
+ln -s ../lib/temurin-bin/bin/java ../lib/temurin-bin/bin/javac $DEST$PREFIX/bin/
+'''

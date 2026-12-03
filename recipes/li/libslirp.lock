@@ -1,0 +1,9 @@
+[libslirp]
+style = "meson"
+record = "6ddc630584e95d71a1d7b6046b98b687dc0cf142468f053f9e433e4732863bab"
+from = "d6f6470c350c64240dbd939fd2a3cf729e64edde1d0594a86625fbc144f95623"
+deps = []
+
+[[libslirp.sources]]
+url = "https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v4.9.8/libslirp-v4.9.8.tar.gz"
+hash = "8e6419aba575d9b35a188ae3c1f2c4ba5140469100823561122bd890e5b94bae"

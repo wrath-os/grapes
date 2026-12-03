@@ -1,0 +1,9 @@
+[libXinerama]
+style = "autotools"
+record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
+from = "ec745ca947950ab6219791da40865105896fbe8eaf83ca374b72f129e4ab6a9b"
+deps = []
+
+[[libXinerama.sources]]
+url = "https://www.x.org/archive/individual/lib/libXinerama-1.1.6.tar.xz"
+hash = "d00fc1599c303dc5cbc122b8068bdc7405d6fcb19060f4597fc51bd3a8be51d7"

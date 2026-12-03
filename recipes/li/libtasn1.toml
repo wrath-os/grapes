@@ -1,0 +1,8 @@
+[[package]]
+id = "libtasn1"
+version = "4.21.0"
+scope = "runtime"
+sources = [{ url = "https://ftp.gnu.org/gnu/libtasn1/libtasn1-{version}.tar.gz" }]
+
+[package.autotools]
+args = ["--disable-static", "--disable-doc"]

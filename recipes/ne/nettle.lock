@@ -1,0 +1,9 @@
+[nettle]
+style = "autotools"
+record = "a056a216318b835d2d3a73b680e4d9a1c17253b0cbbfd29e9c1caaa85f947cfd"
+from = "3bf2f0bdfbc7ec6b41d8e35e9049a85c9a7657de4736af723261069d182eaf5e"
+deps = []
+
+[[nettle.sources]]
+url = "https://ftp.gnu.org/gnu/nettle/nettle-4.0.tar.gz"
+hash = "3addbc00da01846b232fb3bc453538ea5468da43033f21bb345cb1e9073f5094"

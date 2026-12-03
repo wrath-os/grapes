@@ -1,0 +1,41 @@
+# The Slang shader compiler. Its archives leave out the libraries it builds its own copies of, as
+# submodules, so each comes at the commit the release pins.
+[[package]]
+id = "slang"
+version = "2026.14.1"
+scope = "runtime"
+deps = ["cmake", "ninja", "python3"]
+sources = [
+  { url = "https://github.com/shader-slang/slang/archive/v{version}/slang-{version}.tar.gz" },
+  { url = "https://github.com/KhronosGroup/glslang/archive/d1f52c8993a501bd52d4fbd044bfeb9ecdceb9f4.tar.gz", into = "external/glslang" },
+  { url = "https://github.com/KhronosGroup/SPIRV-Tools/archive/0d6fd73ca73830ccab5fa1f00ed5ed40124e2c55.tar.gz", into = "external/spirv-tools" },
+  { url = "https://github.com/KhronosGroup/SPIRV-Headers/archive/29981f65241605e08b0ede4cfeb999fe3b723c6a.tar.gz", into = "external/spirv-headers" },
+  { url = "https://github.com/richgel999/miniz/archive/6ef6c68f4fcbb8287aa8edf9c6670804932f41c6.tar.gz", into = "external/miniz" },
+  { url = "https://github.com/lz4/lz4/archive/7f71be01f2c6f6b2c3cddb67eef8c38eab12ffd4.tar.gz", into = "external/lz4" },
+  { url = "https://github.com/martinus/unordered_dense/archive/73f3cbb237e84d483afafc743f1f14ec53e12314.tar.gz", into = "external/unordered_dense" },
+  { url = "https://github.com/KhronosGroup/Vulkan-Headers/archive/387259ecf4b0fe0cfac161b1d0b0a74e42796710.tar.gz", into = "external/vulkan" },
+  { url = "https://github.com/lua/lua/archive/3fe7be956f23385aa1950dc31e2f25127ccfc0ea.tar.gz", into = "external/lua" },
+  { url = "https://github.com/swiftlang/swift-cmark/archive/924936d0427cb25a61169739a7660230bffa6ea6.tar.gz", into = "external/cmark" },
+  { url = "https://github.com/fastfloat/fast_float/archive/e0b53eaf63c6d00e0725788ef1dbb759aa321d79.tar.gz", into = "external/fast_float" },
+  { url = "https://github.com/microsoft/mimalloc/archive/8c532c32c3c96e5ba1f2283e032f69ead8add00f.tar.gz", into = "external/mimalloc" },
+]
+smoke = ["bin/slangc -v"]
+
+[package.cmake]
+# Its version comes from git, or from this file in an archive git made.
+prepare = "echo v{version} > cmake/slang_git_version"
+args = [
+  "-D SLANG_ENABLE_SLANG_RHI=OFF",
+  "-D SLANG_ENABLE_GFX=OFF",
+  "-D SLANG_ENABLE_TESTS=OFF",
+  "-D SLANG_ENABLE_EXAMPLES=OFF",
+  "-D SLANG_ENABLE_REPLAYER=OFF",
+  "-D SLANG_ENABLE_SLANGRT=OFF",
+  "-D SLANG_SLANG_LLVM_FLAVOR=DISABLE",
+  "-D SLANG_ENABLE_DXIL=OFF",
+  "-D SLANG_LIB_TYPE=SHARED",
+  # Its debug info, stripped once built, changes from one build to the next, and with it the
+  # build ids the linker works out from it.
+  "-D SLANG_ENABLE_RELEASE_DEBUG_INFO=OFF",
+  "-D SLANG_ENABLE_SPLIT_DEBUG_INFO=OFF",
+]

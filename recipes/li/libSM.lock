@@ -1,0 +1,9 @@
+[libSM]
+style = "autotools"
+record = "b62f632777a6fa491e6cdc48072c967f3f44e772be9fc34173ca01386071d5f6"
+from = "9afd121f3c5648760fd9ba131ed55c6cd62dd0eb73c69d6400a6b6437567a40c"
+deps = []
+
+[[libSM.sources]]
+url = "https://www.x.org/archive/individual/lib/libSM-1.2.6.tar.xz"
+hash = "be7c0abdb15cbfd29ac62573c1c82e877f9d4047ad15321e7ea97d1e43d835be"

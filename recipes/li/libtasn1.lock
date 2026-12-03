@@ -1,0 +1,9 @@
+[libtasn1]
+style = "autotools"
+record = "ebee122cd0738570ce6f6ef7ad3d69cd60b95037d528d404078b585b188a798d"
+from = "d1c408b7d1189dad2485bcd5ab40bb71f368256d596a48310e72862fa8822f33"
+deps = []
+
+[[libtasn1.sources]]
+url = "https://ftp.gnu.org/gnu/libtasn1/libtasn1-4.21.0.tar.gz"
+hash = "1d8a444a223cc5464240777346e125de51d8e6abf0b8bac742ac84609167dc87"

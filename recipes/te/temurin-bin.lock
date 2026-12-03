@@ -1,0 +1,9 @@
+[temurin-bin]
+style = "prebuilt"
+record = "ef635eef9aea100d13e08026b67301b9b122cf23c1cec3536335c3b3d6220971"
+from = "8fcb4cfb6ccf477dfdabad90a5f2e75d8bed7c31fd0524a47dac3ce0f32efaa6"
+deps = ["patchelf"]
+
+[[temurin-bin.sources]]
+url = "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.5.1%2B2/OpenJDK25U-jdk_x64_linux_hotspot_25.0.5.1_2.tar.gz"
+hash = "760f91b22c3efc9bd1b64ff950598231be82928cc807e30691a0e7a2995a62c0"

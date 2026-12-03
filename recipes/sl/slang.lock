@@ -1,0 +1,53 @@
+[slang]
+style = "cmake"
+record = "15cf18c0d4341ca706d85f76ae80fbe58fe85f3201d1ffb221662a5c8d03fbb5"
+from = "6d2032ded531b6a4e8c159f15a66060f923e3c135a1686b71962435648311e2c"
+deps = ["pkgconf"]
+
+[[slang.sources]]
+url = "https://github.com/KhronosGroup/SPIRV-Headers/archive/29981f65241605e08b0ede4cfeb999fe3b723c6a.tar.gz"
+hash = "232899f1ad4104fb5bc377b94596c7621575eee62ad9a9e8f929b63a7dd8a7ad"
+
+[[slang.sources]]
+url = "https://github.com/KhronosGroup/SPIRV-Tools/archive/0d6fd73ca73830ccab5fa1f00ed5ed40124e2c55.tar.gz"
+hash = "20219c0962dffb0d7644bb3116a5923cfcf0526a569baa0b2a17343dd2fa6e5d"
+
+[[slang.sources]]
+url = "https://github.com/KhronosGroup/Vulkan-Headers/archive/387259ecf4b0fe0cfac161b1d0b0a74e42796710.tar.gz"
+hash = "d90e6eb2ed69efce8cf49793404b09fbdb7066ea2b624f3f3ea3c8dbc5fa52a0"
+
+[[slang.sources]]
+url = "https://github.com/KhronosGroup/glslang/archive/d1f52c8993a501bd52d4fbd044bfeb9ecdceb9f4.tar.gz"
+hash = "d914157124abcec9e7d3bd8ba99f023d4cada87e67f38a3b76e4b70c15fd2c07"
+
+[[slang.sources]]
+url = "https://github.com/fastfloat/fast_float/archive/e0b53eaf63c6d00e0725788ef1dbb759aa321d79.tar.gz"
+hash = "f6259a3543e75ae705ec80835d1568622b444d389922dcc314af7250c26e8643"
+
+[[slang.sources]]
+url = "https://github.com/lua/lua/archive/3fe7be956f23385aa1950dc31e2f25127ccfc0ea.tar.gz"
+hash = "4776526f89abeea61cce41a056577859180dbb2d4cb6c1dad00955872a1007bb"
+
+[[slang.sources]]
+url = "https://github.com/lz4/lz4/archive/7f71be01f2c6f6b2c3cddb67eef8c38eab12ffd4.tar.gz"
+hash = "199498e55cbc1f48cd60617c4e5e911da69759bb3e60f7ff8563b31bcf00db05"
+
+[[slang.sources]]
+url = "https://github.com/martinus/unordered_dense/archive/73f3cbb237e84d483afafc743f1f14ec53e12314.tar.gz"
+hash = "16188ed4804a670f6b00637a53e135190668dddc12b10f5233e20b403b9df9e2"
+
+[[slang.sources]]
+url = "https://github.com/microsoft/mimalloc/archive/8c532c32c3c96e5ba1f2283e032f69ead8add00f.tar.gz"
+hash = "5b419de5ed9273f63b8537d26ff9d49549808224036f483589ed8524a56461f7"
+
+[[slang.sources]]
+url = "https://github.com/richgel999/miniz/archive/6ef6c68f4fcbb8287aa8edf9c6670804932f41c6.tar.gz"
+hash = "d9ef3c09f98b0dba3aa60e520284ed54042b0baa86116312be3f36e26393ae27"
+
+[[slang.sources]]
+url = "https://github.com/shader-slang/slang/archive/v2026.14.1/slang-2026.14.1.tar.gz"
+hash = "2198fa78c65a97118b0b2d4ba63567fa420f02777c3e61a2cc43c4e24268d9e5"
+
+[[slang.sources]]
+url = "https://github.com/swiftlang/swift-cmark/archive/924936d0427cb25a61169739a7660230bffa6ea6.tar.gz"
+hash = "1c51659bd47c34df1c8976f893adc43ba039a98f6eac4fa95d53d1e08ba6072a"

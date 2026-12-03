@@ -1,0 +1,9 @@
+[libICE]
+style = "autotools"
+record = "b62f632777a6fa491e6cdc48072c967f3f44e772be9fc34173ca01386071d5f6"
+from = "5bf6bddc7a2aaafba448e60346567bcfd50bc07e72dd95b346b9a46d4687a436"
+deps = []
+
+[[libICE.sources]]
+url = "https://www.x.org/archive/individual/lib/libICE-1.1.2.tar.xz"
+hash = "974e4ed414225eb3c716985df9709f4da8d22a67a2890066bc6dfc89ad298625"

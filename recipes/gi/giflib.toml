@@ -1,0 +1,10 @@
+[[package]]
+id = "giflib"
+version = "5.2.2"
+scope = "runtime"
+sources = [{ url = "https://downloads.sourceforge.net/project/giflib/giflib-5.x/giflib-{version}.tar.gz" }]
+script = '''
+make -j$NPROC libgif.so libgif.a
+make install-include install-lib PREFIX=$PREFIX DESTDIR=$DEST
+rm $DEST$PREFIX/lib/libgif.a
+'''

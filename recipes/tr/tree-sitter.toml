@@ -1,0 +1,10 @@
+[[package]]
+id = "tree-sitter"
+version = "0.27.2"
+scope = "runtime"
+sources = [{ url = "https://github.com/tree-sitter/tree-sitter/archive/v{version}/tree-sitter-{version}.tar.gz" }]
+script = '''
+make -j$NPROC PREFIX=$PREFIX
+make install PREFIX=$PREFIX DESTDIR=$DEST
+rm $DEST$PREFIX/lib/libtree-sitter.a
+'''

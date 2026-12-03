@@ -1,0 +1,12 @@
+[[package]]
+id = "zip"
+version = "3.0"
+scope = "runtime"
+sources = [{ url = "https://downloads.sourceforge.net/project/infozip/Zip%203.x%20%28latest%29/{version}/zip30.tar.gz" }]
+smoke = ["bin/zip -v"]
+script = '''
+# Old C: its configure tests call undeclared functions, which C23 refuses, and its sources then
+# declare memset and the like themselves, so it builds as gnu89.
+make -f unix/Makefile -j$NPROC CC="cc -std=gnu89" prefix=$PREFIX generic
+make -f unix/Makefile install prefix=$DEST$PREFIX MANDIR=$DEST$PREFIX/share/man/man1
+'''

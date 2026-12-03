@@ -1,0 +1,9 @@
+[dtc]
+style = "meson"
+record = "dcf6bd03009ddd2cedfa45315ba88c2f92f7267fbf940d746b42246cf3ec8ec6"
+from = "78d53c87293684ae882213f1c402419726cd016d61293d8292899a2762ff0507"
+deps = []
+
+[[dtc.sources]]
+url = "https://mirrors.edge.kernel.org/pub/software/utils/dtc/dtc-1.8.1.tar.xz"
+hash = "23526015a6f1550e0541a53fe7acea1b5a11e3697cdf3a3bdc076abc38f6045d"

@@ -1,0 +1,9 @@
+[libXt]
+style = "autotools"
+record = "b62f632777a6fa491e6cdc48072c967f3f44e772be9fc34173ca01386071d5f6"
+from = "8a783a81ab67ec634580486dad9038f2eb49c13d053118ac454c03d6b57e03af"
+deps = []
+
+[[libXt.sources]]
+url = "https://www.x.org/archive/individual/lib/libXt-1.3.1.tar.xz"
+hash = "e0a774b33324f4d4c05b199ea45050f87206586d81655f8bef4dba434d931288"
