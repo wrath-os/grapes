@@ -3,3 +3,9 @@ size = 12
 
 [programs.alacritty.settings.window]
 opacity = 0.95
+
+[programs.rbw.settings]
+email = "ann@example.org"
+base_url = "https://vault.example.org"
+lock_timeout = 36000
+pinentry = "pinentry-auto"

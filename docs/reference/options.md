@@ -279,12 +279,18 @@
 - `security.pam.services.<name>.password`: a list of items that are each a table, default [].
 - `security.pam.services.<name>.session`: a list of items that are each a table, default [].
 
+### podman
+
+- `programs.podman.enable`: a boolean, default false. Whether it's on.
+- `programs.podman.search_registries`: a list of items that are each a string, default ["docker.io"]. Registries a short image name such as `alpine` is looked for in, in order.
+
 ### program-settings
 
 - `programs.alacritty.settings`: any value, optional. Written as toml to `/etc/xdg/alacritty/alacritty.toml`, where alacritty reads it.
 - `programs.chromium.policies`: any value, optional. Written as json to `/etc/chromium/policies/managed/wrath.json`, where chromium reads it.
 - `programs.chromium.recommended`: any value, optional. Written as json to `/etc/chromium/policies/recommended/wrath.json`, where chromium reads it.
 - `users.<name>.programs.alacritty.settings`: any value, optional. Written as toml to `alacritty/alacritty.toml`, where alacritty reads it.
+- `users.<name>.programs.rbw.settings`: any value, optional. Written as json to `rbw/config.json`, where rbw reads it.
 
 ### restic
 

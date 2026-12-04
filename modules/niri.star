@@ -92,6 +92,8 @@ def render(ctx: Context) -> None:
         "xdg-desktop-portal-gtk",
         "xdg-desktop-portal-wlr",
         "gnome-keyring",
+        # The prompter GNOME Keyring and pinentry-gnome3 ask for passwords through.
+        "gcr3",
         # The accessibility bus GTK programs ask for, started by D-Bus.
         "at-spi2-core",
         # Batteries, peripherals' charge and keyboard backlights, which bars and audio ask about.

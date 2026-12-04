@@ -6,11 +6,12 @@ track = "3.41."
 scope = "runtime"
 deps = [
   "meson", "ninja", "pkgconf", "python3", "glib",
-  "libgcrypt", "p11-kit", "systemd", "gettext", "openssh",
+  "libgcrypt", "p11-kit", "systemd", "gettext", "openssh", "gtk3",
 ]
 sources = [{ url = "https://download.gnome.org/sources/gcr/{series}/gcr-{version}.tar.xz" }]
 
-# The certificate and key library GNOME Keyring uses, without its GTK widgets.
+# The certificate and key library GNOME Keyring uses, and the prompter that asks for passwords
+# for it and for pinentry-gnome3, which D-Bus starts.
 # It asks where ssh-add is even with its SSH agent off.
 [package.meson]
 prepare = '''
@@ -18,6 +19,6 @@ prepare = '''
 sed -i "/^meson.add_install_script('meson_post_install.py',/,/^)/d" meson.build
 '''
 args = [
-  "-D gtk=false", "-D introspection=false", "-D gtk_doc=false", "-D ssh_agent=false",
+  "-D gtk=true","-D introspection=false", "-D gtk_doc=false", "-D ssh_agent=false",
   "-D systemd=enabled", "-D gpg_path=/run/system/bin/gpg",
 ]

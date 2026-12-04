@@ -26,4 +26,10 @@ SETTINGS = {
             "format": "json",
         },
     },
+    "rbw": {
+        "settings": {
+            "file": "rbw/config.json",
+            "format": "json",
+        },
+    },
 }

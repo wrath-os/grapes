@@ -1,7 +1,7 @@
 [pinentry]
 style = "autotools"
-record = "2d3bb37d24d5db6f59c7e04c9284f0cc809b808377705c051cd4b299f472372c"
-from = "3c3bf95f5c42efd45b4fc4c7a686a487bb73a8213c407f85c3e087675fda236f"
+record = "9d3dec60f37ebd0dd8587a1d9fa7f9375b036e2b9fa9314f5331e4ed8e6af2c4"
+from = "84bcb2127d0e1bbbc08fca6f473384d08d39013b69afdb3382a820513e65f216"
 deps = []
 
 [[pinentry.sources]]

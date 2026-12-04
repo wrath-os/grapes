@@ -2,14 +2,34 @@
 id = "pinentry"
 version = "1.3.3"
 scope = "runtime"
-deps = ["libassuan", "libgpg-error", "ncurses"]
+deps = ["pkgconf", "libassuan", "libgpg-error", "ncurses", "glib", "gcr3"]
 sources = [{ url = "https://gnupg.org/ftp/gcrypt/pinentry/pinentry-{version}.tar.bz2" }]
-smoke = ["bin/pinentry --version"]
+smoke = [
+  "bin/pinentry --version",
+  "bin/pinentry-gnome3 --version",
+  "printf 'GETINFO version\\nBYE\\n' | bin/pinentry-auto | grep -q '^D [0-9]'",
+]
 
-# The terminal's pinentry; desktop ones wait for their toolkits.
+# The terminal's pinentry and GNOME's, which asks through gcr's prompter over D-Bus.
 [package.autotools]
 args = [
-  "--enable-pinentry-tty", "--enable-pinentry-curses", "--disable-pinentry-gtk2",
-  "--disable-pinentry-gnome3", "--disable-pinentry-qt", "--disable-pinentry-qt5",
+  "--enable-pinentry-tty", "--enable-pinentry-curses", "--enable-pinentry-gnome3",
+  "--disable-pinentry-gtk2", "--disable-pinentry-qt", "--disable-pinentry-qt5",
   "--disable-pinentry-emacs", "--disable-libsecret", "--disable-fallback-curses",
 ]
+# pinentry-auto asks on the caller's terminal when it passes one and in a dialog otherwise.
+# Display variables can't decide it: a terminal multiplexer keeps the environment it started
+# with, so a pane reattached over ssh still names a display nobody is looking at.
+install = '''
+cat > $DEST$PREFIX/bin/pinentry-auto <<'SH'
+#!/bin/sh
+for arg in "$@"; do
+  case $arg in
+    --ttyname | -T) exec @PREFIX@/bin/pinentry-curses "$@" ;;
+  esac
+done
+exec @PREFIX@/bin/pinentry-gnome3 "$@"
+SH
+sed -i "s|@PREFIX@|$PREFIX|g" $DEST$PREFIX/bin/pinentry-auto
+chmod +x $DEST$PREFIX/bin/pinentry-auto
+'''
