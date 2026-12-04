@@ -1,0 +1,5 @@
+[xdg-utils]
+
+[[xdg-utils.sources]]
+url = "https://gitlab.freedesktop.org/xdg/xdg-utils/-/archive/v1.2.1/xdg-utils-v1.2.1.tar.gz"
+hash = "f6b648c064464c2636884c05746e80428110a576f8daacf46ef2e554dcfdae75"
