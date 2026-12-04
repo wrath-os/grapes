@@ -6,20 +6,24 @@ sources = [{ url = "https://gitlab.freedesktop.org/xdg/xdg-utils/-/archive/v{ver
 smoke = [
   "bin/xdg-open --version | grep -q {version}",
   # A link opens with the user's default, as a browser records it in mimeapps.list, when there's
-  # a display to open it on.
-  '''h=$(mktemp -d) && mkdir $h/applications && printf '[Default Applications]\nx-scheme-handler/https=web.desktop\n' > $h/mimeapps.list && printf '#!/bin/sh\necho "$1" > %s/opened\n' $h > $h/web && chmod +x $h/web && printf '[Desktop Entry]\nType=Application\nName=web\nExec=%s/web %%u\n' $h > $h/applications/web.desktop && WAYLAND_DISPLAY=wayland-0 XDG_CONFIG_HOME=$h XDG_DATA_HOME=$h bin/xdg-open https://example.org && grep -q https://example.org $h/opened''',
+  # a display to open it on, and xdg-open returns while the browser keeps running.
+  '''h=$(mktemp -d) && mkdir $h/applications && printf '[Default Applications]\nx-scheme-handler/https=web.desktop\n' > $h/mimeapps.list && printf '#!/bin/sh\necho "$1" > %s/opened\nexec sleep 20 </dev/null >/dev/null 2>&1\n' $h > $h/web && chmod +x $h/web && printf '[Desktop Entry]\nType=Application\nName=web\nExec=%s/web %%u\n' $h > $h/applications/web.desktop && WAYLAND_DISPLAY=wayland-0 XDG_CONFIG_HOME=$h XDG_DATA_HOME=$h timeout 10 bin/xdg-open https://example.org && for i in 1 2 3 4 5; do test -s $h/opened && break; sleep 1; done && grep -q https://example.org $h/opened''',
 ]
 # xdg-open, which programs open links and files with, by the desktop's default for each.
 # Upstream writes each script's help from its manual with xmlto; the scripts are built here
 # without it, so `--help` names only the synopsis. The scripts ask xdg-mime for defaults by
-# where it's installed, as a program can start them with a PATH that lacks it.
+# where it's installed, as a program can start them with a PATH that lacks it. xdg-open leaves
+# what it starts running and returns, as desktops' openers do: a program waiting for it, such
+# as one taking a login's answer from the browser, would otherwise wait until the browser quits.
 script = '''
 cd scripts
 for s in xdg-open xdg-mime xdg-settings xdg-email xdg-desktop-menu xdg-desktop-icon \
   xdg-icon-resource xdg-screensaver; do
   : > $s.txt
   awk -f generate-help-script.awk $s.in | sed -e "s/@NAME@/$s/g" \
-    -e "s#\(\$(\|^ *\)xdg-mime \(query\|default\) #\1$PREFIX/bin/xdg-mime \2 #" > $s
+    -e "s#\(\$(\|^ *\)xdg-mime \(query\|default\) #\1$PREFIX/bin/xdg-mime \2 #" \
+    -e 's/^\( *\)env "\$command" "\$@"$/\1env "$command" "$@" \&/' > $s
   install -Dm755 $s $DEST$PREFIX/bin/$s
 done
+grep -q 'env "$command" "$@" &' xdg-open
 '''
