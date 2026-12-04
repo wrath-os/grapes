@@ -290,7 +290,11 @@
 - `programs.chromium.policies`: any value, optional. Written as json to `/etc/chromium/policies/managed/wrath.json`, where chromium reads it.
 - `programs.chromium.recommended`: any value, optional. Written as json to `/etc/chromium/policies/recommended/wrath.json`, where chromium reads it.
 - `users.<name>.programs.alacritty.settings`: any value, optional. Written as toml to `alacritty/alacritty.toml`, where alacritty reads it.
-- `users.<name>.programs.rbw.settings`: any value, optional. Written as json to `rbw/config.json`, where rbw reads it.
+
+### rbw
+
+- `users.<name>.programs.rbw.enable`: a boolean, default false.
+- `users.<name>.programs.rbw.settings`: any value, default {}. rbw's settings, such as `email`, `base_url` and `lock_timeout`. `pinentry` defaults to `pinentry-auto` on a desktop and `pinentry-curses` elsewhere.
 
 ### restic
 

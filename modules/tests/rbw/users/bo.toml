@@ -1,0 +1,4 @@
+[programs.rbw]
+enable = true
+settings.email = "bo@example.org"
+settings.pinentry = "pinentry-tty"

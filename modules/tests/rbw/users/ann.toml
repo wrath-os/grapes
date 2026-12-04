@@ -1,0 +1,5 @@
+[programs.rbw]
+enable = true
+settings.email = "ann@example.org"
+settings.base_url = "https://vault.example.org"
+settings.lock_timeout = 36000

@@ -2,3 +2,7 @@
 layout.gaps = 4
 binds."Mod+Return".spawn = "alacritty"
 binds.XF86AudioMute = { allow-when-locked = true, spawn = ["wpctl", "set-mute", "@DEFAULT_AUDIO_SINK@", "toggle"] }
+
+# On a desktop, rbw asks for the password with pinentry-auto.
+[programs.rbw]
+enable = true

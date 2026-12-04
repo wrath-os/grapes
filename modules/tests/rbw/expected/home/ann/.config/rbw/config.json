@@ -2,5 +2,5 @@
   "base_url": "https://vault.example.org",
   "email": "ann@example.org",
   "lock_timeout": 36000,
-  "pinentry": "pinentry-auto"
+  "pinentry": "pinentry-curses"
 }
