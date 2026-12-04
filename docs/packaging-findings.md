@@ -883,12 +883,14 @@ style (Starlark), the builder (Rust), or the recipe.
 ### ncurses makes `bool` a macro in C++
 - **Seen in:** gdb: `curses.h` defines `bool` as `unsigned char` for C++ code, so gdb's own
   `bool` declarations clash with the ones after the header.
-- **What we did:** gdb builds with `-DNCURSES_ENABLE_STDBOOL_H=1`. The cause is ncurses being
-  configured without C++, which leaves its C++ check at "no".
-- **What would prevent it:** ncurses configured with its C++ check (`--with-cxx`, still without the
-  binding). That rebuilds most packages, so it waits for the next full rebuild.
+- **What we did:** ncurses gives C++ the compiler's `bool` only when its C++ check finds one
+  and the C compiler has none. C23 has one, so it never did. Its recipe now runs the C++ check
+  (`--with-cxx`, still without the binding) and tells configure C has no `bool`
+  (`cf_cv_cc_bool_type=0`), which changes nothing for C. gdb's `-DNCURSES_ENABLE_STDBOOL_H=1`
+  went.
+- **What would prevent it:** nothing more; any C++ program with curses now gets it right.
 - **Belongs in:** the ncurses recipe.
-- **Status:** worked around in gdb.
+- **Status:** fixed.
 
 ### Plugins that a split puts away from their library
 - **Seen in:** graphviz: `libgvc` looks for plugins in `lib/graphviz` beside itself, and the split
@@ -932,10 +934,11 @@ style (Starlark), the builder (Rust), or the recipe.
 - **Seen in:** `wrath dev repro` of nmap and userspace-rcu: listing their `.tar.bz2` sources in the
   VM failed with `lbzip2: Cannot exec`. tar's configure found lbzip2 where it was built and made it
   the program for `-j`, so on a machine without lbzip2, `tar xjf` fails.
-- **What we did:** nothing yet; tar is in the toolchain, so changing it rebuilds everything.
-- **What would prevent it:** tar configured with `--with-bzip2=bzip2`, in the next full rebuild.
-- **Belongs in:** the tar recipe.
-- **Status:** held for the next full rebuild.
+- **What we did:** tar configured with `--with-bzip2=bzip2`, and bzip2 in every system's base
+  packages. tar falls back on lbzip2 when bzip2 is missing, so its error names lbzip2 either way.
+- **What would prevent it:** nothing more; repro lists `.tar.bz2` sources in the VM.
+- **Belongs in:** the tar recipe and the base system.
+- **Status:** fixed.
 
 ### CMake projects that download what they can't find
 - **Seen in:** protobuf: abseil-cpp was only in `propagates`, which gives it to what depends on
@@ -1061,12 +1064,11 @@ style (Starlark), the builder (Rust), or the recipe.
 ### A program only its owner can run
 - **Seen in:** meson, whose zipapp is installed with owner-only execute (0744), so the repro VM's
   second build, run as another user, couldn't start it, and nor could another user here.
-- **What we did:** nothing yet; it goes in with the next full rebuild, since everything meson
-  builds would rebuild.
+- **What we did:** meson's recipe makes it 755.
 - **What would prevent it:** the store giving every file its owner can execute to everyone, as
   it settles a build.
 - **Belongs in:** wrath's fixups.
-- **Status:** open.
+- **Status:** fixed in the recipe; the general fix is open.
 
 ### Builds that record the machine they ran on
 - **Seen in:** php, whose configure puts `uname -a` in its binaries; emacs, which records its host

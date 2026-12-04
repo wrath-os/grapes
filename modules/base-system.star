@@ -10,6 +10,8 @@ PACKAGES = [
     "bash",
     "bc",
     "bubblewrap",
+    # What tar opens a .tar.bz2 with, as a build's sources do.
+    "bzip2",
     "ca-certificates",
     "coreutils",
     "diffutils",

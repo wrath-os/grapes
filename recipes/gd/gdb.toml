@@ -7,9 +7,6 @@ sources = [{ url = "https://ftp.gnu.org/gnu/gdb/gdb-{version}.tar.xz" }]
 smoke = ["bin/gdb --version", "bin/gdb -batch -ex 'python print(1 + 1)'"]
 
 [package.autotools]
-# ncurses was configured without C++, so its header makes `bool` a macro that C++ code trips over;
-# this lets it use the compiler's own.
-cxxflags = ["-DNCURSES_ENABLE_STDBOOL_H=1"]
 args = [
   "--with-system-readline",
   "--with-system-zlib",
