@@ -1,0 +1,14 @@
+{
+  "allow": [
+    {
+      "from": "local:ada",
+      "verbs": [
+        "hello",
+        "provide"
+      ]
+    }
+  ],
+  "provide": {
+    "build": "fetched"
+  }
+}

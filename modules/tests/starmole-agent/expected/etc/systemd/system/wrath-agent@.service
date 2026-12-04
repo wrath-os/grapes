@@ -1,5 +1,5 @@
 [Unit]
-Description=wrath agent for a caller
+Description=wrath agent for a caller (starmole)
 X-RestartIfChanged=false
 
 [Service]

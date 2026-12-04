@@ -5,6 +5,16 @@
       "verbs": [
         "*"
       ]
+    },
+    {
+      "from": "local:john",
+      "verbs": [
+        "hello",
+        "provide"
+      ]
     }
-  ]
+  ],
+  "provide": {
+    "build": "yes"
+  }
 }

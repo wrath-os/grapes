@@ -1,0 +1,10 @@
+[system]
+hostname = "box"
+
+[users.ada]
+
+[users.backup]
+system = true
+
+[agent.provide]
+build = "fetched"
