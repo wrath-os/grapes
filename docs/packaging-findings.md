@@ -1038,7 +1038,8 @@ style (Starlark), the builder (Rust), or the recipe.
 - **What would prevent it:** a check after every build that each program finds the libraries it
   needs; the smokes found this one only because they ran the programs.
 - **Belongs in:** wrath's checks.
-- **Status:** worked around.
+- **Status:** worked around; `--check` now asks the loader about every program in `bin` and
+  `libexec` and fails on any library it can't find.
 
 ### A style's `env` escapes backslashes
 - **Seen in:** qemu, whose `env` value used `printf '%s\n'` inside `$(...)`; the style's quoting
@@ -1103,9 +1104,10 @@ style (Starlark), the builder (Rust), or the recipe.
 ### Emacs's dump
 - **Seen in:** emacs, whose `.pdmp` came out different on every build: over a million bytes at
   first, from tables laid out by memory address and from the time collecting garbage took.
-- **What we did:** the dumping Emacs runs with `setarch -R`, and the dump stores `gc-elapsed` as
-  0, which Emacs sets again as it starts. Two values still differ, 8 bytes near the start and 2
-  near the end, which look like a hash or a random seed.
+- **What we did:** the dumping Emacs runs with `setarch -R`, and the dump leaves out
+  `gc-elapsed` and `operating-system-release` (the kernel's version), which Emacs sets again as
+  it starts. Two values still differ, 8 bytes near the start and 2 near the end, which look like
+  a hash or a random seed.
 - **What would prevent it:** finding those two; until then emacs doesn't reproduce.
 - **Belongs in:** the recipe.
 - **Status:** open.
@@ -1115,4 +1117,15 @@ style (Starlark), the builder (Rust), or the recipe.
   had to be picked out by time.
 - **What would prevent it:** repro clearing a package's diffs before it writes new ones.
 - **Belongs in:** wrath's repro.
+- **Status:** fixed: repro clears a package's diffs before it compares it.
+
+### glib's own tests fail in the check sandbox
+- **Seen in:** `wrath build glib --check`: 3 of 354 fail. GDateTime's tests find no zones, one
+  D-Bus test wants `/etc/machine-id`, which builds don't get, and the X11 autolaunch test
+  writes something to stderr it doesn't expect.
+- **What we tried:** tzdata as a `check_deps`, which expects tools under `bin/` and fails on a
+  package that has only data.
+- **What would prevent it:** `check_deps` putting data packages into the view as well, and a
+  fixed machine id for check steps only.
+- **Belongs in:** wrath's checks.
 - **Status:** open.
