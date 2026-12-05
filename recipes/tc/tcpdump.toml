@@ -1,6 +1,7 @@
 [[package]]
 id = "tcpdump"
 version = "4.99.7"
+description = "Command-line network packet analyzer"
 scope = "runtime"
 deps = ["libpcap", "openssl"]
 sources = [{ url = "https://www.tcpdump.org/release/tcpdump-{version}.tar.xz" }]

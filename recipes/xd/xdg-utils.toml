@@ -1,6 +1,7 @@
 [[package]]
 id = "xdg-utils"
 version = "1.2.1"
+description = "Command-line tools for desktop integration"
 scope = "runtime"
 sources = [{ url = "https://gitlab.freedesktop.org/xdg/xdg-utils/-/archive/v{version}/xdg-utils-v{version}.tar.gz" }]
 smoke = [

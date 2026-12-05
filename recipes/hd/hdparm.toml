@@ -1,6 +1,7 @@
 [[package]]
 id = "hdparm"
 version = "9.65"
+description = "Tool for reading and setting hard disk parameters"
 scope = "runtime"
 sources = [{ url = "https://downloads.sourceforge.net/project/hdparm/hdparm/hdparm-{version}.tar.gz" }]
 script = '''

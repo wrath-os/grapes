@@ -2,6 +2,7 @@
 [[package]]
 id = "harfbuzz-gir"
 version = "15.1.0"
+description = "Introspection data for the HarfBuzz text shaping library"
 scope = "runtime"
 deps = [
   "meson", "ninja", "pkgconf", "python3", "freetype", "glib", "gobject-introspection",

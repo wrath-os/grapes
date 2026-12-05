@@ -3,6 +3,7 @@
 [[package]]
 id = "helix"
 version = "25.07.1"
+description = "Modal text editor with built-in language server support"
 scope = "runtime"
 sources = [{ url = "https://github.com/helix-editor/helix/archive/{version}/helix-{version}.tar.gz" }]
 smoke = ["bin/hx --version"]

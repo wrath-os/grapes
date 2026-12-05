@@ -1,6 +1,7 @@
 [[package]]
 id = "swaylock"
 version = "1.8.6"
+description = "Screen locker for Wayland"
 scope = "runtime"
 deps = ["cairo", "gdk-pixbuf", "libxkbcommon", "wayland", "wayland-protocols", "linux-pam"]
 sources = [{ url = "https://github.com/swaywm/swaylock/releases/download/v{version}/swaylock-{version}.tar.gz" }]

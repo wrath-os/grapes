@@ -1,6 +1,7 @@
 [[package]]
 id = "tzdata"
 version = "2026f"
+description = "Database of time zones"
 scope = "runtime"
 sources = [{ url = "https://data.iana.org/time-zones/releases/tzdata{version}.tar.gz" }]
 smoke = ["test -s share/zoneinfo/Europe/Stockholm", "test -s share/zoneinfo/UTC"]

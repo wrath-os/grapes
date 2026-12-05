@@ -1,6 +1,7 @@
 [[package]]
 id = "tree"
 version = "2.3.2"
+description = "Lists directory contents as an indented tree"
 scope = "runtime"
 sources = [{ url = "https://gitlab.com/OldManProgrammer/unix-tree/-/archive/{version}/unix-tree-{version}.tar.gz" }]
 script = '''

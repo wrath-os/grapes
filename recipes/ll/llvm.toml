@@ -1,6 +1,7 @@
 [[package]]
 id = "llvm"
 version = "23.1.5"
+description = "LLVM compiler infrastructure with the Clang C and C++ compiler"
 scope = "runtime"
 # clang finds its own headers relative to libclang.
 whole = true

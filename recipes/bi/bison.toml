@@ -1,6 +1,7 @@
 [[package]]
 id = "bison"
 version = "3.8.2"
+description = "Parser generator used while bootstrapping the toolchain"
 scope = "boot"
 toolchain = "seed"
 deps = ["wrapper", "seed", "m4"]

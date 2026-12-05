@@ -1,6 +1,7 @@
 [[package]]
 id = "pango"
 version = "1.56.4"
+description = "Library for laying out and rendering text"
 hold = { below = "1.58", reason = "1.58 needs glib 2.88" }
 scope = "runtime"
 deps = [

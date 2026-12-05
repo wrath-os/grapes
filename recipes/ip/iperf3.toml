@@ -1,6 +1,7 @@
 [[package]]
 id = "iperf3"
 version = "3.22"
+description = "Network bandwidth measurement tool"
 scope = "runtime"
 deps = ["openssl"]
 sources = [{ url = "https://downloads.es.net/pub/iperf/iperf-{version}.tar.gz" }]

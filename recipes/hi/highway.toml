@@ -1,6 +1,7 @@
 [[package]]
 id = "highway"
 version = "1.4.0"
+description = "C++ library for portable SIMD vector operations"
 scope = "runtime"
 sources = [{ url = "https://github.com/google/highway/archive/{version}/highway-{version}.tar.gz" }]
 

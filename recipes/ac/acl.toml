@@ -1,6 +1,7 @@
 [[package]]
 id = "acl"
 version = "2.3.2"
+description = "Tools and library for file access control lists"
 scope = "runtime"
 deps = ["attr"]
 sources = [{ url = "https://download.savannah.gnu.org/releases/acl/acl-{version}.tar.xz" }]

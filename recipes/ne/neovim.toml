@@ -3,6 +3,7 @@
 [[package]]
 id = "neovim"
 version = "0.12.7"
+description = "Vim-based terminal text editor, extensible with Lua"
 scope = "runtime"
 deps = ["cmake", "ninja", "gettext", "pkgconf"]
 sources = [

@@ -1,6 +1,7 @@
 [[package]]
 id = "delta"
 version = "0.20.1"
+description = "Syntax-highlighting pager for Git and diff output"
 scope = "runtime"
 sources = [{ url = "https://github.com/dandavison/delta/archive/{version}/delta-{version}.tar.gz" }]
 smoke = ["bin/delta --version"]

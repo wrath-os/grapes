@@ -1,6 +1,7 @@
 [[package]]
 id = "pyelftools"
 version = "0.32"
+description = "Python library for reading ELF and DWARF files"
 scope = "runtime"
 sources = [{ url = "https://files.pythonhosted.org/packages/source/p/pyelftools/pyelftools-{version}.tar.gz" }]
 script = '''

@@ -1,5 +1,6 @@
 [[package]]
 id = "wrath"
+description = "Declarative system configuration tool, with the agent VM tests drive"
 scope = "runtime"
 deps = ["rust-bin"]
 sources = [{ url = "tree:@wrath", include = ["Cargo.toml", "Cargo.lock", "crates"] }]

@@ -1,6 +1,7 @@
 [[package]]
 id = "sed"
 version = "4.9"
+description = "Stream editor for filtering and transforming text"
 scope = "runtime"
 toolchain = "compilers"
 sources = [{ url = "https://ftp.gnu.org/gnu/sed/sed-{version}.tar.xz" }]

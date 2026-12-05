@@ -1,6 +1,7 @@
 [[package]]
 id = "diffutils"
 version = "3.12"
+description = "GNU tools for comparing files"
 scope = "runtime"
 toolchain = "compilers"
 sources = [{ url = "https://ftp.gnu.org/gnu/diffutils/diffutils-{version}.tar.xz" }]

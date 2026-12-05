@@ -1,5 +1,6 @@
 [[package]]
 id = "wrapper"
+description = "Wrapper around the seed's GCC that sets loader and library paths"
 scope = "boot"
 toolchain = "seed"
 wrap = false

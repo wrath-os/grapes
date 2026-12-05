@@ -1,6 +1,7 @@
 [[package]]
 id = "upower"
 version = "1.91.5"
+description = "Service that reports battery and power state over D-Bus"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "glib", "libgudev", "systemd"]
 sources = [{ url = "https://gitlab.freedesktop.org/upower/upower/-/archive/v{version}/upower-v{version}.tar.bz2" }]

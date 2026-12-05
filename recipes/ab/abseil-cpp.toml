@@ -1,6 +1,7 @@
 [[package]]
 id = "abseil-cpp"
 version = "20260817.0"
+description = "Collection of C++ libraries from Google"
 scope = "runtime"
 sources = [{ url = "https://github.com/abseil/abseil-cpp/archive/{version}/abseil-cpp-{version}.tar.gz" }]
 

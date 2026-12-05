@@ -1,6 +1,7 @@
 [[package]]
 id = "libtasn1"
 version = "4.21.0"
+description = "Library for ASN.1 structures and DER encoding"
 scope = "runtime"
 sources = [{ url = "https://ftp.gnu.org/gnu/libtasn1/libtasn1-{version}.tar.gz" }]
 

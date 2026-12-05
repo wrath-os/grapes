@@ -1,6 +1,7 @@
 [[package]]
 id = "wl-clipboard"
 version = "2.3.0"
+description = "Clipboard commands for Wayland"
 scope = "runtime"
 deps = ["wayland", "wayland-protocols"]
 sources = [{ url = "https://github.com/bugaevc/wl-clipboard/archive/v{version}/wl-clipboard-{version}.tar.gz" }]

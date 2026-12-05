@@ -1,6 +1,7 @@
 [[package]]
 id = "libXcursor"
 version = "1.2.3"
+description = "X11 library for loading and managing cursors"
 scope = "runtime"
 deps = ["pkgconf", "xorgproto", "libX11", "libXrender", "libXfixes"]
 sources = [{ url = "https://www.x.org/archive/individual/lib/libXcursor-{version}.tar.xz" }]

@@ -1,6 +1,7 @@
 [[package]]
 id = "fuzzel"
 version = "1.12.0"
+description = "Application launcher for Wayland"
 scope = "runtime"
 deps = [
   "meson", "ninja", "pkgconf", "tllist", "fcft", "pixman", "libxkbcommon", "wayland",

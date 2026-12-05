@@ -1,6 +1,7 @@
 [[package]]
 id = "device-mapper"
 version = "2.03.30"
+description = "Linux device mapper library and dmsetup tool"
 scope = "runtime"
 deps = ["util-linux", "pkgconf", "libudev"]
 sources = [{ url = "https://sourceware.org/pub/lvm2/LVM2.{version}.tgz" }]

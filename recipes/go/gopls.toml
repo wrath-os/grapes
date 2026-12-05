@@ -2,6 +2,7 @@
 [[package]]
 id = "gopls"
 version = "0.24.0"
+description = "Language server for Go"
 scope = "runtime"
 sources = [{ url = "https://github.com/golang/tools/archive/gopls/v{version}/tools-gopls-v{version}.tar.gz" }]
 smoke = ["bin/gopls version"]

@@ -1,6 +1,7 @@
 [[package]]
 id = "patch"
 version = "2.8"
+description = "Applies diff files to source files"
 scope = "runtime"
 toolchain = "compilers"
 sources = [{ url = "https://ftp.gnu.org/gnu/patch/patch-{version}.tar.xz" }]

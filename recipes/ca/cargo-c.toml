@@ -2,6 +2,7 @@
 [[package]]
 id = "cargo-c"
 version = "0.10.26+cargo-0.100.0"
+description = "Builds and installs Rust crates as C libraries"
 scope = "runtime"
 deps = ["rust-bin", "pkgconf", "openssl", "zlib", "curl"]
 # The crate as published, which has the lock the repository leaves out.

@@ -1,6 +1,7 @@
 [[package]]
 id = "go"
 version = "1.27.4"
+description = "Compiler and tools for the Go programming language"
 scope = "runtime"
 whole = true
 arch_names = { x86_64 = "amd64", aarch64 = "arm64" }

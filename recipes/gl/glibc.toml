@@ -1,6 +1,7 @@
 [[package]]
 id = "glibc"
 version = "2.42"
+description = "Standard C library and dynamic loader of the system"
 scope = "runtime"
 toolchain = "seed"
 deps = [

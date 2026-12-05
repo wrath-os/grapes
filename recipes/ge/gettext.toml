@@ -1,6 +1,7 @@
 [[package]]
 id = "gettext"
 version = "0.26"
+description = "Tools and libraries for translating program messages"
 scope = "runtime"
 deps = ["ncurses", "libxml2", "expat"]
 sources = [{ url = "https://ftp.gnu.org/gnu/gettext/gettext-{version}.tar.xz" }]

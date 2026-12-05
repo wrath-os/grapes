@@ -1,6 +1,7 @@
 [[package]]
 id = "pango-gir"
 version = "1.56.4"
+description = "Introspection data of Pango, for using it from other languages"
 scope = "runtime"
 deps = [
   "meson", "ninja", "pkgconf", "python3", "harfbuzz", "fribidi", "cairo",

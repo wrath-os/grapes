@@ -2,6 +2,7 @@
 [[package]]
 id = "libical"
 version = "4.0.7"
+description = "Library for iCalendar data, the format of calendar events"
 scope = "runtime"
 deps = ["perl"]
 sources = [{ url = "https://github.com/libical/libical/archive/v{version}/libical-{version}.tar.gz" }]

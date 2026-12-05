@@ -1,6 +1,7 @@
 [[package]]
 id = "libdisplay-info"
 version = "0.3.0"
+description = "Library for reading EDID and DisplayID data from monitors"
 hold = { below = "0.4", reason = "Smithay, in niri, takes versions below 0.4" }
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "hwdata", "python3"]

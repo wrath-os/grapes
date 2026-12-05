@@ -1,6 +1,7 @@
 [[package]]
 id = "popt"
 version = "1.19"
+description = "Library for parsing command-line options"
 scope = "runtime"
 sources = [{ url = "http://ftp.rpm.org/popt/releases/popt-1.x/popt-{version}.tar.gz" }]
 

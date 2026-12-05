@@ -1,6 +1,7 @@
 [[package]]
 id = "kubectl"
 version = "1.37.3"
+description = "Command-line client for Kubernetes"
 scope = "runtime"
 sources = [{ url = "https://github.com/kubernetes/kubernetes/archive/v{version}/kubernetes-{version}.tar.gz" }]
 smoke = ["bin/kubectl version --client"]
@@ -12,6 +13,7 @@ ldflags = "-X k8s.io/component-base/version.gitVersion=v1.37.3 -X k8s.io/compone
 [[package]]
 id = "kubelet"
 version = "1.37.3"
+description = "Kubernetes node agent, with kubeadm for setting up clusters"
 scope = "runtime"
 sources = [{ url = "https://github.com/kubernetes/kubernetes/archive/v{version}/kubernetes-{version}.tar.gz" }]
 smoke = ["bin/kubelet --version", "bin/kubeadm version -o short"]

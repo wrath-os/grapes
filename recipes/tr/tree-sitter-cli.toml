@@ -1,6 +1,7 @@
 [[package]]
 id = "tree-sitter-cli"
 version = "0.27.2"
+description = "Command-line tool for building and testing tree-sitter parsers"
 scope = "runtime"
 sources = [{ url = "https://github.com/tree-sitter/tree-sitter/archive/v{version}/tree-sitter-{version}.tar.gz" }]
 smoke = ["bin/tree-sitter --version"]

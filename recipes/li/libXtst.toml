@@ -1,6 +1,7 @@
 [[package]]
 id = "libXtst"
 version = "1.2.6"
+description = "X11 client library for the XTEST and RECORD extensions"
 scope = "runtime"
 deps = ["pkgconf", "xorgproto", "libX11", "libXext", "libXi"]
 sources = [{ url = "https://www.x.org/archive/individual/lib/libXtst-{version}.tar.xz" }]

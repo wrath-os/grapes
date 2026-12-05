@@ -1,6 +1,7 @@
 [[package]]
 id = "nasm"
 version = "3.02"
+description = "Assembler for Intel and AMD processors"
 scope = "runtime"
 sources = [{ url = "https://www.nasm.us/pub/nasm/releasebuilds/{version}/nasm-{version}.tar.xz" }]
 smoke = ["bin/nasm -v"]

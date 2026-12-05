@@ -1,6 +1,7 @@
 [[package]]
 id = "gdk-pixbuf-gir"
 version = "2.44.8"
+description = "Introspection data for the gdk-pixbuf image library"
 scope = "runtime"
 deps = [
   "meson", "ninja", "pkgconf", "python3", "glib", "libpng", "gobject-introspection",

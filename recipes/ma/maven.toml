@@ -2,6 +2,7 @@
 [[package]]
 id = "maven"
 version = "3.10.2"
+description = "Build and dependency management tool for Java projects"
 scope = "runtime"
 deps = ["openjdk"]
 runtime_deps = ["openjdk"]

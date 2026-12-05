@@ -1,6 +1,7 @@
 [[package]]
 id = "bc"
 version = "7.0.3"
+description = "Arbitrary precision calculator language"
 scope = "runtime"
 sources = [{ url = "https://github.com/gavinhoward/bc/releases/download/{version}/bc-{version}.tar.xz" }]
 smoke = ["bin/bc --version"]

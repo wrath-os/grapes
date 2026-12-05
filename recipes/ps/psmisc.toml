@@ -1,6 +1,7 @@
 [[package]]
 id = "psmisc"
 version = "23.7"
+description = "Process tools including killall, fuser and pstree"
 scope = "runtime"
 deps = ["ncurses"]
 sources = [{ url = "https://sourceforge.net/projects/psmisc/files/psmisc/psmisc-{version}.tar.xz/download" }]

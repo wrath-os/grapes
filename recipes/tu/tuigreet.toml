@@ -1,6 +1,7 @@
 [[package]]
 id = "tuigreet"
 version = "0.9.1"
+description = "Terminal login greeter for greetd"
 scope = "runtime"
 deps = ["rust-bin"]
 sources = [{ url = "https://github.com/tuigreet/tuigreet/archive/{version}/tuigreet-{version}.tar.gz" }]

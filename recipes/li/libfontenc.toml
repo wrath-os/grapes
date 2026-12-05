@@ -1,6 +1,7 @@
 [[package]]
 id = "libfontenc"
 version = "1.1.9"
+description = "X11 library for font encoding"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "xorgproto", "zlib"]
 sources = [{ url = "https://www.x.org/archive/individual/lib/libfontenc-{version}.tar.xz" }]

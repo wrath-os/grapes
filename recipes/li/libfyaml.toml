@@ -2,6 +2,7 @@
 [[package]]
 id = "libfyaml"
 version = "0.9.3"
+description = "YAML 1.2 parser and emitter library"
 scope = "runtime"
 deps = ["cmake", "ninja"]
 sources = [{ url = "https://github.com/pantoniou/libfyaml/archive/v{version}/libfyaml-{version}.tar.gz" }]

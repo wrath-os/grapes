@@ -1,6 +1,7 @@
 [[package]]
 id = "groff"
 version = "1.25.0"
+description = "Document formatter that typesets man pages"
 scope = "runtime"
 deps = ["perl", "m4"]
 sources = [{ url = "https://ftp.gnu.org/gnu/groff/groff-{version}.tar.gz" }]

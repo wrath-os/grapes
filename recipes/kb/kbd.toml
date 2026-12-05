@@ -1,6 +1,7 @@
 [[package]]
 id = "kbd"
 version = "2.8.0"
+description = "Console keyboard maps, fonts and tools"
 scope = "runtime"
 deps = ["pkgconf", "flex", "bison-final", "m4-final", "autoconf", "automake", "perl"]
 sources = [{ url = "https://www.kernel.org/pub/linux/utils/kbd/kbd-{version}.tar.xz" }]

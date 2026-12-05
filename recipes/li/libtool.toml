@@ -1,6 +1,7 @@
 [[package]]
 id = "libtool"
 version = "2.5.4"
+description = "GNU script for building shared libraries portably"
 scope = "runtime"
 deps = ["m4-final"]
 sources = [{ url = "https://ftp.gnu.org/gnu/libtool/libtool-{version}.tar.xz" }]

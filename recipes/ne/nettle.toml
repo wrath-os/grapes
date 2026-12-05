@@ -1,6 +1,7 @@
 [[package]]
 id = "nettle"
 version = "4.0"
+description = "Low-level cryptographic library"
 scope = "runtime"
 deps = ["gmp-lib", "m4"]
 sources = [{ url = "https://ftp.gnu.org/gnu/nettle/nettle-{version}.tar.gz" }]

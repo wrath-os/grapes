@@ -1,6 +1,7 @@
 [[package]]
 id = "xkbcomp"
 version = "1.5.0"
+description = "Compiler for XKB keyboard layouts"
 scope = "runtime"
 deps = [
   "meson", "ninja", "pkgconf", "bison-final", "m4-final", "libxkbfile",

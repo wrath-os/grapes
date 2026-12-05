@@ -1,6 +1,7 @@
 [[package]]
 id = "chezmoi"
 version = "2.74.1"
+description = "Dotfile manager for keeping several machines in step"
 scope = "runtime"
 sources = [{ url = "https://github.com/twpayne/chezmoi/archive/v{version}/chezmoi-{version}.tar.gz" }]
 smoke = ["bin/chezmoi --version"]

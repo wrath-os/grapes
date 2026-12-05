@@ -3,6 +3,7 @@
 [[package]]
 id = "zig-bin"
 version = "0.17.1"
+description = "Prebuilt Zig compiler"
 scope = "runtime"
 whole = true
 sources = [{ url = "https://ziglang.org/download/{version}/zig-{arch}-{os}-{version}.tar.xz" }]

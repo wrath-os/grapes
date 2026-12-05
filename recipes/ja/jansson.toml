@@ -1,6 +1,7 @@
 [[package]]
 id = "jansson"
 version = "2.15.1"
+description = "C library for encoding and decoding JSON"
 scope = "runtime"
 sources = [{ url = "https://github.com/akheron/jansson/releases/download/v{version}/jansson-{version}.tar.gz" }]
 

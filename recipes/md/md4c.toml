@@ -1,6 +1,7 @@
 [[package]]
 id = "md4c"
 version = "0.5.3"
+description = "Markdown parser library in C"
 scope = "runtime"
 sources = [{ url = "https://github.com/mity/md4c/archive/release-{version}/md4c-release-{version}.tar.gz" }]
 

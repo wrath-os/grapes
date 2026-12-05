@@ -1,6 +1,7 @@
 [[package]]
 id = "coreutils"
 version = "9.7"
+description = "GNU basic file, shell and text utilities"
 scope = "runtime"
 toolchain = "compilers"
 sources = [{ url = "https://ftp.gnu.org/gnu/coreutils/coreutils-{version}.tar.xz" }]

@@ -2,6 +2,7 @@
 [[package]]
 id = "simde"
 version = "0.8.2"
+description = "Portable SIMD intrinsics, as headers"
 scope = "runtime"
 deps = ["meson", "ninja"]
 sources = [{ url = "https://github.com/simd-everywhere/simde/archive/v{version}/simde-{version}.tar.gz" }]

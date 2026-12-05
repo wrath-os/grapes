@@ -1,6 +1,7 @@
 [[package]]
 id = "harfbuzz"
 version = "15.1.0"
+description = "Text shaping library"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "python3", "freetype", "glib"]
 sources = [{ url = "https://github.com/harfbuzz/harfbuzz/releases/download/{version}/harfbuzz-{version}.tar.xz" }]

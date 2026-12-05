@@ -1,6 +1,7 @@
 [[package]]
 id = "grep"
 version = "3.12"
+description = "Searches files for lines matching a pattern"
 scope = "runtime"
 toolchain = "compilers"
 sources = [{ url = "https://ftp.gnu.org/gnu/grep/grep-{version}.tar.xz" }]

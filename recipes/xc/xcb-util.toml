@@ -1,6 +1,7 @@
 [[package]]
 id = "xcb-util"
 version = "0.4.1"
+description = "Base utility library for XCB"
 scope = "runtime"
 deps = ["pkgconf", "libxcb"]
 sources = [{ url = "https://www.x.org/archive/individual/xcb/xcb-util-{version}.tar.xz" }]
@@ -11,6 +12,7 @@ args = ["--disable-static"]
 [[package]]
 id = "xcb-util-renderutil"
 version = "0.3.10"
+description = "XCB utility library for the Render extension"
 scope = "runtime"
 deps = ["pkgconf", "libxcb"]
 sources = [{ url = "https://www.x.org/archive/individual/xcb/xcb-util-renderutil-{version}.tar.xz" }]
@@ -21,6 +23,7 @@ args = ["--disable-static"]
 [[package]]
 id = "xcb-util-image"
 version = "0.4.1"
+description = "XCB utility library for image handling"
 scope = "runtime"
 deps = ["pkgconf", "xcb-util"]
 sources = [{ url = "https://www.x.org/archive/individual/xcb/xcb-util-image-{version}.tar.xz" }]
@@ -31,6 +34,7 @@ args = ["--disable-static"]
 [[package]]
 id = "xcb-util-cursor"
 version = "0.1.6"
+description = "XCB utility library for loading cursors"
 scope = "runtime"
 deps = [
   "pkgconf", "m4-final", "xcb-util", "xcb-util-renderutil", "xcb-util-image",

@@ -3,6 +3,7 @@
 [[package]]
 id = "stb"
 version = "4e9b368"
+description = "Single-header libraries for images, fonts and more, in C"
 scope = "runtime"
 sources = [{ url = "https://github.com/nothings/stb/archive/4e9b368bfc071e97206ea5c6adba68dd0cbf8897.tar.gz" }]
 # Headers its users need, so a move upstream fails here and not two packages later.

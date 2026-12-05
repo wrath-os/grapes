@@ -1,6 +1,7 @@
 [[package]]
 id = "libgudev"
 version = "238"
+description = "GObject library for listening to udev device events"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "glib", "systemd"]
 sources = [{ url = "https://download.gnome.org/sources/libgudev/{version}/libgudev-{version}.tar.xz" }]

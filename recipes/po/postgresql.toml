@@ -1,6 +1,7 @@
 [[package]]
 id = "postgresql"
 version = "19.0"
+description = "Relational database server"
 scope = "runtime"
 deps = [
   "meson", "ninja", "pkgconf", "perl", "bison", "flex",

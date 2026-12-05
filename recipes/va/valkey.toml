@@ -1,6 +1,7 @@
 [[package]]
 id = "valkey"
 version = "9.2.1"
+description = "In-memory key-value database"
 scope = "runtime"
 deps = ["pkgconf", "openssl", "systemd"]
 sources = [{ url = "https://github.com/valkey-io/valkey/archive/{version}/valkey-{version}.tar.gz" }]

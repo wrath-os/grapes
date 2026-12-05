@@ -1,6 +1,7 @@
 [[package]]
 id = "opentofu"
 version = "1.13.9"
+description = "Infrastructure provisioning tool driven by declarative files"
 scope = "runtime"
 sources = [{ url = "https://github.com/opentofu/opentofu/archive/v{version}/opentofu-{version}.tar.gz" }]
 smoke = ["bin/tofu version"]

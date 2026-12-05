@@ -4,6 +4,7 @@
 [[package]]
 id = "ghostty"
 version = "1.4.0"
+description = "Terminal emulator using the GPU"
 scope = "runtime"
 deps = [
   "gtk4", "libadwaita", "gtk4-layer-shell", "fontconfig", "freetype", "harfbuzz", "glslang",

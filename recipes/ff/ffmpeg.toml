@@ -1,6 +1,7 @@
 [[package]]
 id = "ffmpeg"
 version = "9.0.2"
+description = "Tools and libraries for recording, converting and streaming media"
 scope = "runtime"
 deps = ["nasm", "pkgconf", "dav1d", "libdrm", "zlib"]
 sources = [{ url = "https://ffmpeg.org/releases/ffmpeg-{version}.tar.xz" }]

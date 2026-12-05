@@ -1,6 +1,7 @@
 [[package]]
 id = "wireguard-tools"
 version = "1.0.20260223"
+description = "Command-line tools for setting up WireGuard tunnels"
 scope = "runtime"
 sources = [{ url = "https://git.zx2c4.com/wireguard-tools/snapshot/wireguard-tools-{version}.tar.xz" }]
 script = '''

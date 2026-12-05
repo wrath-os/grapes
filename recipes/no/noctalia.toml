@@ -1,6 +1,7 @@
 [[package]]
 id = "noctalia"
 version = "5.4.1"
+description = "Desktop shell for Wayland compositors, with bar, launcher and clock"
 scope = "runtime"
 deps = [
   "sdbus-cpp", "wayland", "wayland-protocols", "mesa", "freetype", "fontconfig", "cairo",

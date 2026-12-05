@@ -3,6 +3,7 @@
 [[package]]
 id = "starmole"
 version = "0.1.0"
+description = "Mesh of machines that reach each other by name"
 scope = "runtime"
 sources = [{ url = "git+https://github.com/starmole-dev/starmole#8e567de2367debf19a44eb0ae0ead8d5c3234a61" }]
 smoke = ["bin/starmole --help"]

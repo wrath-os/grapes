@@ -2,6 +2,7 @@
 [[package]]
 id = "firefox"
 version = "160.0"
+description = "Web browser from Mozilla"
 scope = "runtime"
 deps = [
   "gtk3", "glib", "at-spi2-core", "cairo", "pango", "gdk-pixbuf", "dbus", "fontconfig",

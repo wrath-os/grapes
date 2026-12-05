@@ -1,6 +1,7 @@
 [[package]]
 id = "cni-plugins"
 version = "1.10.0"
+description = "Network plugins for container runtimes"
 scope = "runtime"
 sources = [{ url = "https://github.com/containernetworking/plugins/archive/v{version}/plugins-{version}.tar.gz" }]
 smoke = ["libexec/cni/bridge --version"]

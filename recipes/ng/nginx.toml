@@ -1,6 +1,7 @@
 [[package]]
 id = "nginx"
 version = "1.28.0"
+description = "Web server and reverse proxy"
 scope = "runtime"
 deps = ["pcre2", "zlib"]
 sources = [{ url = "https://nginx.org/download/nginx-{version}.tar.gz" }]

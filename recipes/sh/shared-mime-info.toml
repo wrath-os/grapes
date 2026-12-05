@@ -1,6 +1,7 @@
 [[package]]
 id = "shared-mime-info"
 version = "2.5.1"
+description = "Database of file types and their MIME names"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "glib", "libxml2", "gettext"]
 # The MIME database is made from every package's types with each generation.

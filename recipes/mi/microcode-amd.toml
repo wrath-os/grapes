@@ -1,6 +1,7 @@
 [[package]]
 id = "microcode-amd"
 version = "20250917"
+description = "AMD CPU microcode updates, loaded early from the initrd"
 scope = "runtime"
 whole = true
 sources = [{ url = "https://cdn.kernel.org/pub/linux/kernel/firmware/linux-firmware-{version}.tar.xz" }]

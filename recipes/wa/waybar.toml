@@ -1,6 +1,7 @@
 [[package]]
 id = "waybar"
 version = "0.16.0"
+description = "Status bar for Wayland compositors"
 scope = "runtime"
 deps = [
   "gtkmm3", "gtk-layer-shell", "spdlog", "jsoncpp", "wayland-protocols", "libinput",

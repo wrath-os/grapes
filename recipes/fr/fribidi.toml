@@ -1,6 +1,7 @@
 [[package]]
 id = "fribidi"
 version = "1.0.18"
+description = "Library for the Unicode bidirectional text algorithm"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf"]
 sources = [{ url = "https://github.com/fribidi/fribidi/releases/download/v{version}/fribidi-{version}.tar.xz" }]

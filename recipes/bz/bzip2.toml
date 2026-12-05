@@ -1,6 +1,7 @@
 [[package]]
 id = "bzip2"
 version = "1.0.8"
+description = "Block-sorting file compressor"
 scope = "runtime"
 toolchain = "compilers"
 sources = [{ url = "https://www.sourceware.org/pub/bzip2/bzip2-{version}.tar.gz" }]

@@ -1,6 +1,7 @@
 [[package]]
 id = "smartmontools"
 version = "7.5"
+description = "Reads disk health data over SMART"
 scope = "runtime"
 sources = [{ url = "https://github.com/smartmontools/smartmontools/releases/download/RELEASE_7_5/smartmontools-{version}.tar.gz" }]
 smoke = ["sbin/smartctl --version"]

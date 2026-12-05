@@ -1,6 +1,7 @@
 [[package]]
 id = "openssh"
 version = "10.0p1"
+description = "Remote login and file transfer over SSH"
 scope = "runtime"
 deps = ["openssl", "zlib", "linux-pam", "libxcrypt"]
 sources = [{ url = "https://cdn.openbsd.org/pub/OpenBSD/OpenSSH/portable/openssh-{version}.tar.gz" }]

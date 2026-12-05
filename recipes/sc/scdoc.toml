@@ -1,6 +1,7 @@
 [[package]]
 id = "scdoc"
 version = "1.11.3"
+description = "Generates man pages from a small markup language"
 scope = "runtime"
 sources = [{ url = "https://git.sr.ht/~sircmpwn/scdoc/archive/{version}.tar.gz" }]
 script = '''

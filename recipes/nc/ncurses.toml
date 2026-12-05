@@ -1,6 +1,7 @@
 [[package]]
 id = "ncurses"
 version = "6.5"
+description = "Library for text-based terminal user interfaces"
 scope = "runtime"
 toolchain = "compilers"
 sources = [{ url = "https://ftp.gnu.org/gnu/ncurses/ncurses-{version}.tar.gz" }]

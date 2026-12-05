@@ -1,6 +1,7 @@
 [[package]]
 id = "inter"
 version = "2026.11.11"
+description = "Typeface designed for user interfaces"
 scope = "runtime"
 sources = [
   { url = "https://raw.githubusercontent.com/google/fonts/c30b221beb0c1da59d563feb91ec8656a1fa972a/ofl/inter/Inter%5Bopsz,wght%5D.ttf", into = "Inter.ttf", file = true },

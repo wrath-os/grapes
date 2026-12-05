@@ -1,6 +1,7 @@
 [[package]]
 id = "swayidle"
 version = "1.9.1"
+description = "Idle manager for Wayland compositors"
 scope = "runtime"
 deps = ["wayland", "wayland-protocols", "systemd"]
 sources = [{ url = "https://github.com/swaywm/swayidle/releases/download/v{version}/swayidle-{version}.tar.gz" }]

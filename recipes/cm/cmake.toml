@@ -1,6 +1,7 @@
 [[package]]
 id = "cmake"
 version = "4.1.0"
+description = "Cross-platform build system generator"
 scope = "runtime"
 toolchain = "compilers"
 sources = [{ url = "https://cmake.org/files/v4.1/cmake-{version}.tar.gz" }]

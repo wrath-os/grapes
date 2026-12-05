@@ -1,6 +1,7 @@
 [[package]]
 id = "kanshi"
 version = "1.7.0"
+description = "Switches monitor layouts as displays are plugged in"
 scope = "runtime"
 deps = ["wayland", "libscfg"]
 sources = [{ url = "https://git.sr.ht/~emersion/kanshi/archive/v{version}.tar.gz" }]

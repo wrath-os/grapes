@@ -1,6 +1,7 @@
 [[package]]
 id = "gdbm"
 version = "1.26"
+description = "Library for key-value databases stored in files"
 scope = "runtime"
 deps = ["readline"]
 sources = [{ url = "https://ftp.gnu.org/gnu/gdbm/gdbm-{version}.tar.gz" }]

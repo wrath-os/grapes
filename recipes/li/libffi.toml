@@ -1,6 +1,7 @@
 [[package]]
 id = "libffi"
 version = "3.5.2"
+description = "Foreign function interface library for calling C functions at runtime"
 scope = "runtime"
 toolchain = "compilers"
 # What gcc's -march calls each target's baseline, so libffi doesn't tune for the build machine.

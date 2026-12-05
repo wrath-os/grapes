@@ -1,6 +1,7 @@
 [[package]]
 id = "greetd"
 version = "0.10.3"
+description = "Login manager daemon that runs any greeter"
 scope = "runtime"
 deps = ["rust-bin", "linux-pam"]
 sources = [{ url = "https://git.sr.ht/~kennylevinsen/greetd/archive/{version}.tar.gz" }]

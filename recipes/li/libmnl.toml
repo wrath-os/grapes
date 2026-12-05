@@ -1,6 +1,7 @@
 [[package]]
 id = "libmnl"
 version = "1.0.5"
+description = "Minimal library for netlink socket programming"
 scope = "runtime"
 sources = [{ url = "https://www.netfilter.org/pub/libmnl/libmnl-{version}.tar.bz2" }]
 

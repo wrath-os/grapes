@@ -1,6 +1,7 @@
 [[package]]
 id = "xz"
 version = "5.8.1"
+description = "LZMA compression library and tools"
 scope = "runtime"
 toolchain = "compilers"
 sources = [{ url = "https://github.com/tukaani-project/xz/releases/download/v{version}/xz-{version}.tar.xz" }]

@@ -1,6 +1,7 @@
 [[package]]
 id = "poppler"
 version = "26.11.0"
+description = "Library and tools for rendering PDF documents"
 scope = "runtime"
 deps = [
   "python3", "cairo", "glib", "fontconfig", "freetype", "harfbuzz", "libjpeg-turbo", "libpng",

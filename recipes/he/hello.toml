@@ -1,5 +1,6 @@
 [[package]]
 id = "hello"
+description = "Program that prints a greeting, a test of the build"
 scope = "runtime"
 toolchain = "seed"
 deps = [

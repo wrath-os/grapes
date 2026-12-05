@@ -1,6 +1,7 @@
 [[package]]
 id = "gptfdisk"
 version = "1.0.10"
+description = "Partition table editors for GPT disks (gdisk, sgdisk)"
 scope = "runtime"
 deps = ["popt", "util-linux", "ncurses"]
 sources = [{ url = "https://downloads.sourceforge.net/project/gptfdisk/gptfdisk/{version}/gptfdisk-{version}.tar.gz" }]

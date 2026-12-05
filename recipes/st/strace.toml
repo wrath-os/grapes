@@ -1,6 +1,7 @@
 [[package]]
 id = "strace"
 version = "7.3"
+description = "Traces the system calls of a process"
 scope = "runtime"
 sources = [{ url = "https://github.com/strace/strace/releases/download/v{version}/strace-{version}.tar.xz" }]
 smoke = ["bin/strace -V"]

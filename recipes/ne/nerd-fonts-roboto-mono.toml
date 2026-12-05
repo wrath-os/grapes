@@ -1,6 +1,7 @@
 [[package]]
 id = "nerd-fonts-roboto-mono"
 version = "3.5.1"
+description = "Roboto Mono font patched with icon glyphs"
 scope = "runtime"
 sources = [{ url = "https://github.com/ryanoasis/nerd-fonts/releases/download/v{version}/RobotoMono.tar.xz" }]
 script = '''

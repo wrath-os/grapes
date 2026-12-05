@@ -2,6 +2,7 @@
 [[package]]
 id = "tomlplusplus"
 version = "3.4.0"
+description = "TOML parser and serializer for C++, as headers"
 scope = "runtime"
 # Its build writes CMake package files too, with cmake.
 deps = ["cmake"]

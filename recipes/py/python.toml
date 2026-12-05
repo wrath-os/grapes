@@ -1,6 +1,7 @@
 [[package]]
 id = "python"
 version = "3.13.7"
+description = "Python built by the seed, for building other boot packages"
 scope = "boot"
 toolchain = "seed"
 deps = ["wrapper", "seed"]

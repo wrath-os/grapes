@@ -2,6 +2,7 @@
 [[package]]
 id = "gtk4-gir"
 version = "4.22.5"
+description = "Introspection data for GTK 4 (Gtk, Gdk and Gsk)"
 scope = "runtime"
 deps = [
   "python3", "pango", "gdk-pixbuf", "libepoxy", "graphene", "libpng", "libjpeg-turbo",

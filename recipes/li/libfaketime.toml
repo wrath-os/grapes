@@ -1,6 +1,7 @@
 [[package]]
 id = "libfaketime"
 version = "0.9.14"
+description = "Library that fakes the system time seen by programs"
 scope = "runtime"
 sources = [{ url = "https://github.com/wolfcw/libfaketime/archive/v{version}/libfaketime-{version}.tar.gz" }]
 script = '''

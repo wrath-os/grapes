@@ -1,6 +1,7 @@
 [[package]]
 id = "flex"
 version = "2.6.4"
+description = "Lexical analyzer generator"
 scope = "runtime"
 deps = ["m4-final"]
 propagates = ["m4-final"]

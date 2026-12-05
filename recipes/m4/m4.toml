@@ -1,6 +1,7 @@
 [[package]]
 id = "m4"
 version = "1.4.20"
+description = "GNU macro processor built by the seed, for bootstrapping"
 scope = "boot"
 toolchain = "seed"
 deps = ["wrapper", "seed"]

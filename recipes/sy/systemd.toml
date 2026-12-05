@@ -1,6 +1,7 @@
 [[package]]
 id = "systemd"
 version = "262.2"
+description = "System and service manager, with its tools and libraries"
 scope = "runtime"
 deps = [
     "meson", "ninja", "python3", "markupsafe", "jinja2", "pyelftools", "pkgconf", "gperf", "libcap",

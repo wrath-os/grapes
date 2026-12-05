@@ -1,6 +1,7 @@
 [[package]]
 id = "perl"
 version = "5.42.0"
+description = "Perl scripting language interpreter"
 scope = "runtime"
 toolchain = "compilers"
 deps = ["zlib", "bzip2"]

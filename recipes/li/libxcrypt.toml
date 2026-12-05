@@ -1,6 +1,7 @@
 [[package]]
 id = "libxcrypt"
 version = "4.4.38"
+description = "Library for hashing passwords, with crypt() and friends"
 scope = "runtime"
 deps = ["perl"]
 sources = [{ url = "https://github.com/besser82/libxcrypt/releases/download/v{version}/libxcrypt-{version}.tar.xz" }]

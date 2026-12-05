@@ -1,6 +1,7 @@
 [[package]]
 id = "prometheus"
 version = "3.16.0"
+description = "Monitoring system and time series database"
 scope = "runtime"
 deps = ["prometheus-web-ui"]
 sources = [{ url = "https://github.com/prometheus/prometheus/archive/v{version}/prometheus-{version}.tar.gz" }]

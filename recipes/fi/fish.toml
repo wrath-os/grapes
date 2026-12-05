@@ -1,6 +1,7 @@
 [[package]]
 id = "fish"
 version = "4.9.3"
+description = "Shell with autosuggestions and syntax highlighting"
 scope = "runtime"
 deps = ["pcre2", "pkgconf"]
 sources = [{ url = "https://github.com/fish-shell/fish-shell/releases/download/{version}/fish-{version}.tar.xz" }]

@@ -1,6 +1,7 @@
 [[package]]
 id = "libtiff"
 version = "4.7.2"
+description = "Library and tools for reading and writing TIFF images"
 scope = "runtime"
 deps = ["zlib", "libjpeg-turbo", "zstd", "xz"]
 sources = [{ url = "https://download.osgeo.org/libtiff/tiff-{version}.tar.xz" }]

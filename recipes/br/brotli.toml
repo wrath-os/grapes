@@ -1,6 +1,7 @@
 [[package]]
 id = "brotli"
 version = "1.2.1"
+description = "Brotli compression library and command-line tool"
 scope = "runtime"
 sources = [{ url = "https://github.com/google/brotli/archive/v{version}/brotli-{version}.tar.gz" }]
 

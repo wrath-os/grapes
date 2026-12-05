@@ -1,6 +1,8 @@
 [[package]]
 id = "jq"
 version = "1.8.1"
+description = "Command-line JSON processor"
+homepage = "https://jqlang.org"
 scope = "runtime"
 sources = [{ url = "https://github.com/jqlang/jq/releases/download/jq-{version}/jq-{version}.tar.gz" }]
 smoke = ["bin/jq --version", "echo '{\"a\":1}' | bin/jq -e .a"]

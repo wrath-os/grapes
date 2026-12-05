@@ -3,6 +3,7 @@
 [[package]]
 id = "slang"
 version = "2026.14.1"
+description = "Compiler for the Slang shader language"
 scope = "runtime"
 deps = ["cmake", "ninja", "python3"]
 sources = [

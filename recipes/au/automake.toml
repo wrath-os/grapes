@@ -1,6 +1,7 @@
 [[package]]
 id = "automake"
 version = "1.18.1"
+description = "Generator of Makefile.in files for GNU build systems"
 scope = "runtime"
 deps = ["autoconf", "m4-final", "perl"]
 sources = [{ url = "https://ftp.gnu.org/gnu/automake/automake-{version}.tar.xz" }]

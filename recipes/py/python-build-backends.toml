@@ -3,6 +3,7 @@
 [[package]]
 id = "python-build-backends"
 version = "1"
+description = "Build backends for Python packages published as sources"
 scope = "runtime"
 sources = [{ url = "tree:recipes/py/python-build-backends", include = ["pyproject.toml", "uv.lock"] }]
 smoke = [

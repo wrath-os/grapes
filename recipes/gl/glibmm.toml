@@ -1,6 +1,7 @@
 [[package]]
 id = "glibmm"
 version = "2.66.10"
+description = "C++ bindings for GLib"
 track = "2.66."
 scope = "runtime"
 deps = ["glib", "libsigc++"]

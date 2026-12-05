@@ -1,6 +1,7 @@
 [[package]]
 id = "passt"
 version = "2026_10_02.cba3570"
+description = "User-space networking for virtual machines and containers"
 scope = "runtime"
 sources = [{ url = "https://passt.top/passt/snapshot/passt-{version}.tar.xz" }]
 smoke = ["bin/pasta --version", "bin/passt --version"]

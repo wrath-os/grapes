@@ -1,6 +1,7 @@
 [[package]]
 id = "libsigc++"
 version = "2.12.1"
+description = "Typesafe callback and signal library for C++"
 # gtkmm 3 needs the 2 series; 3 is gtkmm 4's.
 track = "2."
 scope = "runtime"

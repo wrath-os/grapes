@@ -1,6 +1,7 @@
 [[package]]
 id = "nano"
 version = "8.4"
+description = "Small terminal text editor"
 scope = "runtime"
 deps = ["ncurses"]
 sources = [{ url = "https://www.nano-editor.org/dist/v8/nano-{version}.tar.xz" }]

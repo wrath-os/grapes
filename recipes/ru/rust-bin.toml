@@ -1,6 +1,7 @@
 [[package]]
 id = "rust-bin"
 version = "1.99.1"
+description = "Prebuilt Rust compiler and Cargo"
 scope = "runtime"
 # rustc finds its standard library relative to librustc_driver.
 whole = true

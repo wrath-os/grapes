@@ -1,6 +1,7 @@
 [[package]]
 id = "lz4"
 version = "1.10.0"
+description = "Compression library and command-line tool for the LZ4 format"
 scope = "runtime"
 sources = [{ url = "https://github.com/lz4/lz4/releases/download/v{version}/lz4-{version}.tar.gz" }]
 script = '''

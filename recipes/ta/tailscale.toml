@@ -1,6 +1,7 @@
 [[package]]
 id = "tailscale"
 version = "1.86.2"
+description = "Mesh VPN built on WireGuard"
 scope = "runtime"
 deps = ["go"]
 sources = [{ url = "https://github.com/tailscale/tailscale/archive/v{version}/tailscale-{version}.tar.gz" }]

@@ -1,6 +1,7 @@
 [[package]]
 id = "libuv"
 version = "1.53.0"
+description = "Cross-platform asynchronous I/O library"
 scope = "runtime"
 sources = [{ url = "https://dist.libuv.org/dist/v{version}/libuv-v{version}.tar.gz" }]
 

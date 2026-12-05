@@ -1,6 +1,7 @@
 [[package]]
 id = "pipewire"
 version = "1.6.11"
+description = "Audio and video server for the desktop"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "python3", "alsa-lib", "dbus", "glib", "bluez", "sbc"]
 sources = [{ url = "https://gitlab.freedesktop.org/pipewire/pipewire/-/archive/{version}/pipewire-{version}.tar.gz" }]

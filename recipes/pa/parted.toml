@@ -1,6 +1,7 @@
 [[package]]
 id = "parted"
 version = "3.8"
+description = "Disk partition editor"
 scope = "runtime"
 deps = ["util-linux", "readline", "ncurses", "pkgconf"]
 sources = [{ url = "https://ftp.gnu.org/gnu/parted/parted-{version}.tar.xz" }]

@@ -2,6 +2,7 @@
 [[package]]
 id = "sdbus-cpp"
 version = "2.3.1"
+description = "C++ bindings for sd-bus, the D-Bus library of systemd"
 scope = "runtime"
 deps = ["systemd"]
 sources = [{ url = "https://github.com/Kistler-Group/sdbus-cpp/archive/v{version}/sdbus-cpp-{version}.tar.gz" }]

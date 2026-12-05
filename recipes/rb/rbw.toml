@@ -2,6 +2,7 @@
 [[package]]
 id = "rbw"
 version = "1.15.0"
+description = "Bitwarden client for the command line"
 scope = "runtime"
 sources = [{ url = "https://github.com/doy/rbw/archive/{version}/rbw-{version}.tar.gz" }]
 smoke = ["bin/rbw --version", "bin/rbw-agent --help"]

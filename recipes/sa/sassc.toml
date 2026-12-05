@@ -3,6 +3,7 @@
 [[package]]
 id = "sassc"
 version = "3.6.2"
+description = "Compiler from Sass to CSS"
 scope = "runtime"
 sources = [
   { url = "https://github.com/sass/sassc/archive/{version}/sassc-{version}.tar.gz" },

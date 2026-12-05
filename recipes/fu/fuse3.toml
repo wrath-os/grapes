@@ -1,6 +1,7 @@
 [[package]]
 id = "fuse3"
 version = "3.18.3"
+description = "Library and tools for file systems in user space"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf"]
 sources = [{ url = "https://github.com/libfuse/libfuse/releases/download/fuse-{version}/fuse-{version}.tar.gz" }]

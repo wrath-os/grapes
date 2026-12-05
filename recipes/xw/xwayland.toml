@@ -1,6 +1,7 @@
 [[package]]
 id = "xwayland"
 version = "24.1.15"
+description = "X11 server that runs inside a Wayland session"
 scope = "runtime"
 deps = [
   "meson", "ninja", "pkgconf", "xtrans", "pixman", "libXfont2",
@@ -24,6 +25,7 @@ args = [
 [[package]]
 id = "xwayland-satellite"
 version = "0.8.3"
+description = "Runs X11 programs in Wayland compositors without their own X server"
 scope = "runtime"
 deps = [
   "rust-bin", "pkgconf", "llvm", "xcb-util-cursor", "xcb-util",

@@ -1,6 +1,7 @@
 [[package]]
 id = "foot"
 version = "1.28.0"
+description = "Terminal emulator for Wayland"
 scope = "runtime"
 deps = ["fcft", "libxkbcommon", "wayland", "wayland-protocols"]
 sources = [{ url = "https://codeberg.org/dnkl/foot/archive/{version}.tar.gz" }]

@@ -1,6 +1,7 @@
 [[package]]
 id = "gnome-keyring"
 version = "51.1"
+description = "Secrets service for passwords and keys, unlocked at login"
 scope = "runtime"
 deps = [
   "meson", "ninja", "pkgconf", "python3",

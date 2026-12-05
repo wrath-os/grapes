@@ -1,6 +1,7 @@
 [[package]]
 id = "gtk-layer-shell"
 version = "0.10.1"
+description = "Library for putting GTK 3 windows on Wayland layers, like bars"
 scope = "runtime"
 deps = ["gtk3", "wayland-protocols"]
 sources = [{ url = "https://github.com/wmww/gtk-layer-shell/archive/v{version}/gtk-layer-shell-{version}.tar.gz" }]

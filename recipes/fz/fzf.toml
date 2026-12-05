@@ -1,6 +1,7 @@
 [[package]]
 id = "fzf"
 version = "0.75.0"
+description = "Fuzzy finder for the command line"
 scope = "runtime"
 sources = [{ url = "https://github.com/junegunn/fzf/archive/v{version}/fzf-{version}.tar.gz" }]
 smoke = ["bin/fzf --version", "sh: printf 'a\\nb\\n' | $OUT/bin/fzf --filter b"]

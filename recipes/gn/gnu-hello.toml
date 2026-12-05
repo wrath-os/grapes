@@ -1,6 +1,7 @@
 [[package]]
 id = "gnu-hello"
 version = "2.12.2"
+description = "Program that prints a greeting, GNU's example package"
 scope = "runtime"
 sources = [{ url = "https://ftp.gnu.org/gnu/hello/hello-{version}.tar.gz" }]
 smoke = ["bin/hello --version"]

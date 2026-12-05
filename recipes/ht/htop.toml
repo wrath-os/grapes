@@ -1,6 +1,7 @@
 [[package]]
 id = "htop"
 version = "3.5.3"
+description = "Interactive process viewer for the terminal"
 scope = "runtime"
 deps = ["ncurses", "pkgconf"]
 sources = [{ url = "https://github.com/htop-dev/htop/releases/download/{version}/htop-{version}.tar.xz" }]

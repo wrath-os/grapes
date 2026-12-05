@@ -1,6 +1,7 @@
 [[package]]
 id = "libslirp"
 version = "4.9.8"
+description = "User-mode TCP/IP stack for virtual machine networking"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "glib"]
 sources = [{ url = "https://gitlab.freedesktop.org/slirp/libslirp/-/archive/v{version}/libslirp-v{version}.tar.gz" }]

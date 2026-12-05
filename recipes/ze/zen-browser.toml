@@ -4,6 +4,7 @@
 [[package]]
 id = "zen-browser"
 version = "1.24.2b"
+description = "Web browser built on Firefox"
 scope = "runtime"
 deps = [
   "gtk3", "glib", "at-spi2-core", "cairo", "pango", "gdk-pixbuf", "dbus", "fontconfig",

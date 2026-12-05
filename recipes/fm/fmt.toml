@@ -1,6 +1,7 @@
 [[package]]
 id = "fmt"
 version = "12.2.1"
+description = "C++ text formatting library"
 scope = "runtime"
 sources = [{ url = "https://github.com/fmtlib/fmt/archive/{version}/fmt-{version}.tar.gz" }]
 

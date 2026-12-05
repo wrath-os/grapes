@@ -1,6 +1,7 @@
 [[package]]
 id = "yt-dlp"
 version = "2026.11.23"
+description = "Downloads video and audio from many websites"
 scope = "runtime"
 sources = [{ url = "https://github.com/yt-dlp/yt-dlp/archive/{version}/yt-dlp-{version}.tar.gz" }]
 smoke = ["sh: $OUT/bin/yt-dlp -v --simulate ytsearch0:x 2>&1 | grep 'Optional libraries' | grep -q 'Cryptodome.*brotli.*requests'"]

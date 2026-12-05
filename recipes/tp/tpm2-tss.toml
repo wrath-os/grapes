@@ -1,6 +1,7 @@
 [[package]]
 id = "tpm2-tss"
 version = "4.2.1"
+description = "Software stack for TPM 2.0 chips"
 scope = "runtime"
 deps = ["openssl", "pkgconf"]
 sources = [{ url = "https://github.com/tpm2-software/tpm2-tss/releases/download/{version}/tpm2-tss-{version}.tar.gz" }]

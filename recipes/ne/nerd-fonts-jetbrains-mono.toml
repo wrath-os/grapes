@@ -1,6 +1,7 @@
 [[package]]
 id = "nerd-fonts-jetbrains-mono"
 version = "3.5.1"
+description = "JetBrains Mono font patched with icon glyphs"
 scope = "runtime"
 sources = [{ url = "https://github.com/ryanoasis/nerd-fonts/releases/download/v{version}/JetBrainsMono.tar.xz" }]
 script = '''

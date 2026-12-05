@@ -1,6 +1,7 @@
 [[package]]
 id = "xtrans"
 version = "1.6.0"
+description = "X network transport code, as source files"
 scope = "runtime"
 deps = ["pkgconf", "xorgproto"]
 propagates = ["xorgproto"]

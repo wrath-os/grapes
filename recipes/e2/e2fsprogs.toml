@@ -1,6 +1,7 @@
 [[package]]
 id = "e2fsprogs"
 version = "1.47.3"
+description = "Tools for ext2, ext3 and ext4 file systems"
 scope = "runtime"
 deps = ["pkgconf", "util-linux"]
 sources = [{ url = "https://downloads.sourceforge.net/project/e2fsprogs/e2fsprogs/v{version}/e2fsprogs-{version}.tar.gz" }]

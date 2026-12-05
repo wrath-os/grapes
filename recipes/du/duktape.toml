@@ -1,6 +1,7 @@
 [[package]]
 id = "duktape"
 version = "2.7.0"
+description = "Embeddable JavaScript engine"
 scope = "runtime"
 sources = [{ url = "https://duktape.org/duktape-{version}.tar.xz" }]
 script = '''

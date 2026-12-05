@@ -1,6 +1,7 @@
 [[package]]
 id = "dtc"
 version = "1.8.1"
+description = "Device tree compiler"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "flex", "bison"]
 sources = [{ url = "https://mirrors.edge.kernel.org/pub/software/utils/dtc/dtc-{version}.tar.xz" }]

@@ -1,6 +1,7 @@
 [[package]]
 id = "containerd"
 version = "2.4.2"
+description = "Container runtime daemon"
 scope = "runtime"
 sources = [{ url = "https://github.com/containerd/containerd/archive/v{version}/containerd-{version}.tar.gz" }]
 smoke = ["bin/containerd --version", "bin/ctr --version"]

@@ -1,6 +1,7 @@
 [[package]]
 id = "libudev"
 version = "257.8"
+description = "Systemd's udev library alone, for device-mapper"
 scope = "runtime"
 deps = [
     "meson", "ninja", "python3", "markupsafe", "jinja2", "pyelftools", "pkgconf", "gperf", "libcap", "util-linux",

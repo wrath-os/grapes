@@ -1,6 +1,7 @@
 [[package]]
 id = "foreign-hello"
 version = "1"
+description = "Test program built elsewhere, for running foreign binaries"
 scope = "runtime"
 wrap = false
 files = ["foreign-hello.cc"]

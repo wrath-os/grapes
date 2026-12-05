@@ -1,6 +1,7 @@
 [[package]]
 id = "tcl"
 version = "9.1.0"
+description = "Tcl scripting language interpreter and library"
 scope = "runtime"
 deps = ["zlib"]
 sources = [{ url = "https://downloads.sourceforge.net/project/tcl/Tcl/{version}/tcl{version}-src.tar.gz" }]

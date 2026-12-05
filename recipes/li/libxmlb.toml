@@ -2,6 +2,7 @@
 [[package]]
 id = "libxmlb"
 version = "0.3.30"
+description = "Library for compiling XML into a queryable binary store"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "glib", "xz", "zstd"]
 sources = [{ url = "https://github.com/hughsie/libxmlb/archive/{version}/libxmlb-{version}.tar.gz" }]

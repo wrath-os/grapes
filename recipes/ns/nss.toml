@@ -3,6 +3,7 @@
 [[package]]
 id = "nss"
 version = "3.133"
+description = "Mozilla's Network Security Services crypto and TLS libraries"
 scope = "runtime"
 deps = ["pkgconf", "perl", "nspr", "sqlite", "zlib"]
 sources = [{ url = "https://ftp.mozilla.org/pub/security/nss/releases/NSS_{underscored}_RTM/src/nss-{version}.tar.gz" }]

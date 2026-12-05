@@ -1,6 +1,7 @@
 [[package]]
 id = "linux-headers"
 version = "6.16.1"
+description = "Headers of the Linux kernel, for building the C library"
 scope = "boot"
 toolchain = "seed"
 deps = ["wrapper", "seed"]

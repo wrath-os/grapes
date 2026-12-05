@@ -1,6 +1,7 @@
 [[package]]
 id = "util-linux"
 version = "2.41.1"
+description = "Core system utilities such as mount, lsblk and fdisk"
 scope = "runtime"
 deps = ["pkgconf", "ncurses", "zlib"]
 sources = [{ url = "https://www.kernel.org/pub/linux/utils/util-linux/v2.41/util-linux-{version}.tar.xz" }]

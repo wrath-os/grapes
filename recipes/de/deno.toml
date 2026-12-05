@@ -2,6 +2,7 @@
 [[package]]
 id = "deno"
 version = "2.9.8"
+description = "JavaScript and TypeScript runtime"
 scope = "runtime"
 # Only its runtime library, libgcc_s: the compilers are the toolchain's already.
 deps = [{ id = "gcc", view = false }]

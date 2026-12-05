@@ -1,6 +1,7 @@
 [[package]]
 id = "hwdata"
 version = "0.413"
+description = "Database of hardware vendor and device names"
 scope = "runtime"
 sources = [{ url = "https://github.com/vcrhonek/hwdata/archive/v{version}/hwdata-{version}.tar.gz" }]
 script = '''

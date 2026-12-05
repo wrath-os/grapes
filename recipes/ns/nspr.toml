@@ -1,6 +1,7 @@
 [[package]]
 id = "nspr"
 version = "4.40"
+description = "Netscape Portable Runtime, a platform abstraction library"
 scope = "runtime"
 deps = ["pkgconf"]
 sources = [{ url = "https://ftp.mozilla.org/pub/nspr/releases/v{version}/src/nspr-{version}.tar.gz" }]

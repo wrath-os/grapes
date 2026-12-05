@@ -2,6 +2,7 @@
 [[package]]
 id = "prometheus-web-ui"
 version = "3.16.0"
+description = "Web interface of the Prometheus server, built to be embedded in it"
 scope = "tool"
 sources = [{ url = "https://github.com/prometheus/prometheus/archive/v{version}/prometheus-{version}.tar.gz" }]
 smoke = ["sh: test -f $OUT/share/prometheus-web-ui/mantine-ui/index.html"]

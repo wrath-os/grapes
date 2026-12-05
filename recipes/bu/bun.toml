@@ -1,6 +1,7 @@
 [[package]]
 id = "bun"
 version = "1.4.5"
+description = "JavaScript runtime, bundler and package manager"
 scope = "runtime"
 arch_names = { x86_64 = "x64", aarch64 = "aarch64" }
 deps = ["patchelf"]

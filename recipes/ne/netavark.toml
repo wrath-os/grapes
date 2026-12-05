@@ -1,6 +1,7 @@
 [[package]]
 id = "netavark"
 version = "2.1.0"
+description = "Container network stack, used by Podman"
 scope = "runtime"
 deps = ["protobuf"]
 sources = [{ url = "https://github.com/containers/netavark/archive/v{version}/netavark-{version}.tar.gz" }]

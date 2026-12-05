@@ -1,6 +1,7 @@
 [[package]]
 id = "libdrm"
 version = "2.4.134"
+description = "Userspace library for the Linux kernel's graphics (DRM) interface"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf"]
 sources = [{ url = "https://dri.freedesktop.org/libdrm/libdrm-{version}.tar.xz" }]

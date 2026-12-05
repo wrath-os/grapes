@@ -2,6 +2,7 @@
 [[package]]
 id = "gradle"
 version = "9.9.3"
+description = "Build automation tool for Java and other JVM projects"
 scope = "runtime"
 deps = ["openjdk"]
 runtime_deps = ["openjdk"]

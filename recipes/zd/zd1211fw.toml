@@ -1,6 +1,7 @@
 [[package]]
 id = "zd1211fw"
 version = "1.5"
+description = "Firmware for ZyDAS ZD1211 wireless adapters"
 scope = "runtime"
 whole = true
 sources = [{ url = "https://downloads.sourceforge.net/project/zd1211/zd1211-firmware/{version}/zd1211-firmware-{version}.tar.bz2" }]

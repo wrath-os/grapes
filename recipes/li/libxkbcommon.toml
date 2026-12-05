@@ -1,6 +1,7 @@
 [[package]]
 id = "libxkbcommon"
 version = "1.13.2"
+description = "Library for handling keyboard layouts and keymaps"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "bison-final", "m4-final", "xkeyboard-config", "libxml2"]
 sources = [{ url = "https://github.com/xkbcommon/libxkbcommon/archive/xkbcommon-{version}/libxkbcommon-xkbcommon-{version}.tar.gz" }]
@@ -19,6 +20,7 @@ args = [
 [[package]]
 id = "libxkbcommon-x11"
 version = "1.13.2"
+description = "Keymap library for X11 clients, using the X server's keyboard"
 scope = "runtime"
 deps = [
   "meson", "ninja", "pkgconf", "bison-final", "m4-final", "xkeyboard-config", "libxml2",

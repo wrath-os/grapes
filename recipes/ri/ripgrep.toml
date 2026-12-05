@@ -1,6 +1,7 @@
 [[package]]
 id = "ripgrep"
 version = "14.1.1"
+description = "Recursive text search tool that respects gitignore files"
 scope = "runtime"
 deps = ["rust-bin"]
 sources = [{ url = "https://github.com/BurntSushi/ripgrep/archive/{version}/ripgrep-{version}.tar.gz" }]

@@ -1,6 +1,7 @@
 [[package]]
 id = "podman"
 version = "6.2.1"
+description = "Container engine that runs without a daemon"
 scope = "runtime"
 deps = [
   "libseccomp", "sqlite", "systemd", "pkgconf", "conmon", "crun", "netavark", "aardvark-dns",

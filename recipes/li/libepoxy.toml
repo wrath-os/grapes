@@ -1,6 +1,7 @@
 [[package]]
 id = "libepoxy"
 version = "1.5.10"
+description = "Library that manages OpenGL function pointers"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "python3", "mesa", "libX11"]
 sources = [{ url = "https://github.com/anholt/libepoxy/archive/{version}/libepoxy-{version}.tar.gz" }]

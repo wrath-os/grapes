@@ -1,6 +1,7 @@
 [[package]]
 id = "libXi"
 version = "1.8.4"
+description = "X11 client library for the Input extension"
 scope = "runtime"
 deps = ["pkgconf", "xorgproto", "libX11", "libXext", "libXfixes"]
 sources = [{ url = "https://www.x.org/archive/individual/lib/libXi-{version}.tar.xz" }]

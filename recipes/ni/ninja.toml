@@ -1,6 +1,7 @@
 [[package]]
 id = "ninja"
 version = "1.13.1"
+description = "Build system focused on running builds quickly"
 scope = "runtime"
 deps = ["python3"]
 sources = [{ url = "https://github.com/ninja-build/ninja/archive/v{version}/ninja-{version}.tar.gz" }]

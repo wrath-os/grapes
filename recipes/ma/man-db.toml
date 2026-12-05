@@ -1,6 +1,7 @@
 [[package]]
 id = "man-db"
 version = "2.13.3"
+description = "Manual page reader and indexer, with the man command"
 scope = "runtime"
 deps = ["libpipeline", "gdbm", "groff", "zlib", "pkgconf"]
 sources = [{ url = "https://download.savannah.gnu.org/releases/man-db/man-db-{version}.tar.xz" }]

@@ -1,6 +1,7 @@
 [[package]]
 id = "findutils"
 version = "4.10.0"
+description = "GNU tools for finding files: find, locate and xargs"
 scope = "runtime"
 toolchain = "compilers"
 sources = [{ url = "https://ftp.gnu.org/gnu/findutils/findutils-{version}.tar.xz" }]

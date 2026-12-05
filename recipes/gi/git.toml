@@ -1,6 +1,7 @@
 [[package]]
 id = "git"
 version = "2.51.0"
+description = "Distributed version control system"
 scope = "runtime"
 deps = ["openssl", "zlib", "curl", "expat", "pcre2", "perl"]
 sources = [{ url = "https://www.kernel.org/pub/software/scm/git/git-{version}.tar.xz" }]

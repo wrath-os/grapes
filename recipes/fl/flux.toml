@@ -3,6 +3,7 @@
 [[package]]
 id = "flux"
 version = "2.10.1"
+description = "Command-line tool for GitOps on Kubernetes"
 scope = "runtime"
 arch_names = { x86_64 = "amd64", aarch64 = "arm64" }
 sources = [{ url = "https://github.com/fluxcd/flux2/releases/download/v{version}/flux_{version}_{os}_{arch_name}.tar.gz" }]

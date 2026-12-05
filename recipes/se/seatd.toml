@@ -1,6 +1,7 @@
 [[package]]
 id = "seatd"
 version = "0.9.1"
+description = "Seat management daemon and library for Wayland compositors"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "systemd"]
 sources = [{ url = "https://git.sr.ht/~kennylevinsen/seatd/archive/{version}.tar.gz" }]

@@ -1,6 +1,7 @@
 [[package]]
 id = "libnotify"
 version = "0.8.9"
+description = "Library for sending desktop notifications"
 scope = "runtime"
 deps = ["gdk-pixbuf"]
 sources = [{ url = "https://download.gnome.org/sources/libnotify/{series}/libnotify-{version}.tar.xz" }]

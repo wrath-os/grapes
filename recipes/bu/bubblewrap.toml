@@ -1,6 +1,7 @@
 [[package]]
 id = "bubblewrap"
 version = "0.11.0"
+description = "Unprivileged sandboxing tool using namespaces"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "libcap"]
 sources = [{ url = "https://github.com/containers/bubblewrap/releases/download/v{version}/bubblewrap-{version}.tar.xz" }]

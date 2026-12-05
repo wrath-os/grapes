@@ -1,6 +1,7 @@
 [[package]]
 id = "mpfr"
 version = "4.2.2"
+description = "Library for arbitrary-precision floating-point arithmetic"
 scope = "runtime"
 deps = ["gmp-lib"]
 propagates = ["gmp-lib"]

@@ -1,6 +1,7 @@
 [[package]]
 id = "kmod"
 version = "34.2"
+description = "Tools for loading and managing Linux kernel modules"
 scope = "runtime"
 deps = ["meson", "ninja", "python3", "pkgconf", "zlib", "xz", "zstd", "openssl"]
 sources = [{ url = "https://www.kernel.org/pub/linux/utils/kernel/kmod/kmod-{version}.tar.xz" }]

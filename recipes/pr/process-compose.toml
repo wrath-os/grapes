@@ -1,6 +1,7 @@
 [[package]]
 id = "process-compose"
 version = "1.75.1"
+description = "Runs and supervises a set of processes from a YAML file"
 scope = "runtime"
 deps = ["go"]
 sources = [{ url = "https://github.com/F1bonacc1/process-compose/archive/v{version}/process-compose-{version}.tar.gz" }]

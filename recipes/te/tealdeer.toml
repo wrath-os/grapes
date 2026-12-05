@@ -1,6 +1,7 @@
 [[package]]
 id = "tealdeer"
 version = "1.9.1"
+description = "Command-line client for tldr pages of short command examples"
 scope = "runtime"
 sources = [{ url = "https://github.com/tealdeer-rs/tealdeer/archive/v{version}/tealdeer-{version}.tar.gz" }]
 smoke = ["bin/tldr --version"]

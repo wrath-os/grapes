@@ -1,6 +1,7 @@
 [[package]]
 id = "libscfg"
 version = "0.1.1"
+description = "Parser library for the scfg configuration file format"
 scope = "runtime"
 sources = [{ url = "https://git.sr.ht/~emersion/libscfg/archive/v{version}.tar.gz" }]
 

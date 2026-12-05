@@ -1,6 +1,7 @@
 [[package]]
 id = "girara"
 version = "2026.07.18"
+description = "Library for minimal GTK user interfaces, used by zathura"
 scope = "runtime"
 deps = ["glib"]
 sources = [{ url = "https://github.com/pwmt/girara/archive/{version}/girara-{version}.tar.gz" }]

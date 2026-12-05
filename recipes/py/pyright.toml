@@ -2,6 +2,7 @@
 [[package]]
 id = "pyright"
 version = "1.1.414"
+description = "Type checker and language server for Python"
 scope = "runtime"
 sources = [{ url = "https://github.com/microsoft/pyright/archive/{version}/pyright-{version}.tar.gz" }]
 smoke = ["bin/pyright --version"]

@@ -1,6 +1,7 @@
 [[package]]
 id = "cairo"
 version = "1.18.6"
+description = "2D vector graphics library"
 scope = "runtime"
 deps = [
   "meson", "ninja", "pkgconf", "python3", "pixman", "fontconfig",

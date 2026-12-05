@@ -1,6 +1,7 @@
 [[package]]
 id = "tllist"
 version = "1.1.0"
+description = "C header library for typed linked lists"
 scope = "runtime"
 deps = ["meson", "ninja"]
 sources = [{ url = "https://codeberg.org/dnkl/tllist/archive/{version}.tar.gz" }]

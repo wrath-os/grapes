@@ -1,6 +1,7 @@
 [[package]]
 id = "libass"
 version = "0.17.5"
+description = "Library for rendering ASS and SSA subtitles"
 scope = "runtime"
 deps = ["nasm", "fribidi", "harfbuzz", "fontconfig"]
 sources = [{ url = "https://github.com/libass/libass/releases/download/{version}/libass-{version}.tar.xz" }]

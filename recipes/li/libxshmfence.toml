@@ -1,6 +1,7 @@
 [[package]]
 id = "libxshmfence"
 version = "1.3.3"
+description = "Shared memory fences for synchronising X11 and GPU drivers"
 scope = "runtime"
 deps = ["pkgconf", "xorgproto"]
 propagates = ["xorgproto"]

@@ -1,6 +1,7 @@
 [[package]]
 id = "ruby"
 version = "4.0.10"
+description = "Ruby scripting language interpreter"
 scope = "runtime"
 deps = ["openssl", "libyaml", "libffi", "zlib", "readline", "gdbm", "pkgconf"]
 sources = [{ url = "https://cache.ruby-lang.org/pub/ruby/4.0/ruby-{version}.tar.xz" }]

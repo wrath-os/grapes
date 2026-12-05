@@ -1,6 +1,7 @@
 [[package]]
 id = "libpipeline"
 version = "1.5.8"
+description = "Library for manipulating subprocess pipelines in C"
 scope = "runtime"
 sources = [{ url = "https://download.savannah.gnu.org/releases/libpipeline/libpipeline-{version}.tar.gz" }]
 

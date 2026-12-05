@@ -3,6 +3,7 @@
 [[package]]
 id = "temurin-bin"
 version = "25.0.5.1_2"
+description = "Prebuilt JDK from Adoptium, which builds OpenJDK"
 scope = "runtime"
 # The JDK finds its libraries and modules relative to its programs.
 whole = true

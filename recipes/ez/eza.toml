@@ -1,6 +1,7 @@
 [[package]]
 id = "eza"
 version = "0.23.5"
+description = "File lister with colors and Git status, an ls alternative"
 scope = "runtime"
 sources = [{ url = "https://github.com/eza-community/eza/archive/v{version}/eza-{version}.tar.gz" }]
 smoke = ["bin/eza --version", "bin/eza /"]

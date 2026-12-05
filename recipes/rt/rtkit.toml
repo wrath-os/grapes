@@ -1,6 +1,7 @@
 [[package]]
 id = "rtkit"
 version = "0.14"
+description = "Gives realtime scheduling to user processes on request"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "dbus", "libcap", "polkit"]
 sources = [{ url = "https://gitlab.freedesktop.org/pipewire/rtkit/-/archive/v{version}/rtkit-v{version}.tar.gz" }]

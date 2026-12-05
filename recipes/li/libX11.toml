@@ -1,6 +1,7 @@
 [[package]]
 id = "libX11"
 version = "1.8.14"
+description = "Core client library of the X11 window system"
 scope = "runtime"
 deps = ["pkgconf", "xtrans", "libxcb"]
 sources = [{ url = "https://www.x.org/archive/individual/lib/libX11-{version}.tar.xz" }]

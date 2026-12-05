@@ -2,6 +2,7 @@
 # the machine evaluates its configuration with while the lock pins this version.
 [[package]]
 id = "grapes"
+description = "The set of recipes and modules the system was built from"
 scope = "runtime"
 whole = true
 sources = [{ url = "tree:.", include = ["set.toml", "platform.toml", "seed.pin", "recipes", "styles", "modules"] }]

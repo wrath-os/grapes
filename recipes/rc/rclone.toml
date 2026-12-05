@@ -1,6 +1,7 @@
 [[package]]
 id = "rclone"
 version = "1.76.0"
+description = "Syncs files to and from cloud storage"
 scope = "runtime"
 sources = [{ url = "https://github.com/rclone/rclone/archive/v{version}/rclone-{version}.tar.gz" }]
 smoke = ["bin/rclone version"]

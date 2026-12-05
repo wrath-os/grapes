@@ -1,6 +1,7 @@
 [[package]]
 id = "mtr"
 version = "0.96"
+description = "Network diagnostic tool combining traceroute and ping"
 scope = "runtime"
 deps = ["ncurses", "autoconf", "automake", "pkgconf"]
 sources = [{ url = "https://github.com/traviscross/mtr/archive/v{version}/mtr-{version}.tar.gz" }]

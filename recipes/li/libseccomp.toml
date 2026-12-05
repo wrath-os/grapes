@@ -1,6 +1,7 @@
 [[package]]
 id = "libseccomp"
 version = "2.6.2"
+description = "Library for Linux seccomp system call filters"
 scope = "runtime"
 deps = ["gperf"]
 sources = [{ url = "https://github.com/seccomp/libseccomp/releases/download/v{version}/libseccomp-{version}.tar.gz" }]

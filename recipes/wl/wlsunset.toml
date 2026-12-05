@@ -1,6 +1,7 @@
 [[package]]
 id = "wlsunset"
 version = "0.4.0"
+description = "Day and night screen color temperature for Wayland"
 scope = "runtime"
 deps = ["wayland", "wayland-protocols"]
 sources = [{ url = "https://git.sr.ht/~kennylevinsen/wlsunset/archive/{version}.tar.gz" }]

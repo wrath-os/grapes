@@ -1,6 +1,7 @@
 [[package]]
 id = "gcc-stage1"
 version = "15.2.0"
+description = "GCC built by the seed, which builds the final toolchain"
 scope = "boot"
 toolchain = "seed"
 deps = ["wrapper", "seed", "m4"]
@@ -25,6 +26,7 @@ rm -f $DEST$PREFIX/lib/gcc/*/*/include-fixed/*.h
 [[package]]
 id = "gcc"
 version = "15.2.0"
+description = "Compiler for C and C++, the toolchain's final one"
 scope = "tool"
 toolchain = "seed"
 deps = [

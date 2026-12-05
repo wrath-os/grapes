@@ -1,6 +1,7 @@
 [[package]]
 id = "libplacebo"
 version = "7.387.0"
+description = "GPU library for video rendering, scaling and colour handling"
 scope = "runtime"
 deps = ["python3", "jinja2", "markupsafe", "lcms2", "mesa", "vulkan-headers"]
 propagates = ["vulkan-headers"]

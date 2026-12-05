@@ -1,6 +1,7 @@
 [[package]]
 id = "iwd"
 version = "3.12"
+description = "Wifi daemon with the iwctl command-line client"
 scope = "runtime"
 deps = ["readline", "dbus", "pkgconf", "python3"]
 sources = [{ url = "https://mirrors.edge.kernel.org/pub/linux/network/wireless/iwd-{version}.tar.xz" }]

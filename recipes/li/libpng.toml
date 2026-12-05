@@ -1,6 +1,7 @@
 [[package]]
 id = "libpng"
 version = "1.6.59"
+description = "Library for reading and writing PNG images"
 scope = "runtime"
 deps = ["cmake", "ninja", "zlib"]
 sources = [{ url = "https://github.com/pnggroup/libpng/archive/v{version}/libpng-{version}.tar.gz" }]

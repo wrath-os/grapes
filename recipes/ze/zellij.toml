@@ -1,6 +1,7 @@
 [[package]]
 id = "zellij"
 version = "0.46.0"
+description = "Terminal workspace and multiplexer"
 scope = "runtime"
 sources = [{ url = "https://github.com/zellij-org/zellij/archive/v{version}/zellij-{version}.tar.gz" }]
 smoke = ["bin/zellij --version"]

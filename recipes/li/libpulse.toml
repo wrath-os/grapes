@@ -3,6 +3,7 @@
 [[package]]
 id = "libpulse"
 version = "17.0"
+description = "Client library for PulseAudio sound servers"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "python3", "m4-final", "libsndfile"]
 sources = [{ url = "https://www.freedesktop.org/software/pulseaudio/releases/pulseaudio-{version}.tar.xz" }]

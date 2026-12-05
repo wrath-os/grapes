@@ -1,6 +1,7 @@
 [[package]]
 id = "procps"
 version = "4.0.5"
+description = "Tools for inspecting processes, such as ps and top"
 scope = "runtime"
 deps = ["pkgconf", "ncurses"]
 sources = [{ url = "https://sourceforge.net/projects/procps-ng/files/Production/procps-ng-{version}.tar.xz/download" }]

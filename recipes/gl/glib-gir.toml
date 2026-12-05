@@ -2,6 +2,7 @@
 [[package]]
 id = "glib-gir"
 version = "2.84.4"
+description = "Introspection data for GLib, GObject, Gio and GModule"
 scope = "runtime"
 deps = [
   "meson", "ninja", "python3", "pkgconf", "zlib", "pcre2", "libffi", "util-linux", "gettext",

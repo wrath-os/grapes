@@ -1,6 +1,7 @@
 [[package]]
 id = "autoconf"
 version = "2.72"
+description = "Generator of configure scripts"
 scope = "runtime"
 deps = ["m4-final", "perl"]
 propagates = ["m4-final"]

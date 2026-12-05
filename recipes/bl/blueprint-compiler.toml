@@ -2,6 +2,7 @@
 [[package]]
 id = "blueprint-compiler"
 version = "0.22.2"
+description = "Compiler for GTK interfaces written in Blueprint"
 scope = "runtime"
 runtime_deps = ["pygobject", "glib-gir"]
 deps = ["meson", "ninja", "python3"]

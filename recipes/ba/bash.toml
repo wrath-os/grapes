@@ -1,6 +1,7 @@
 [[package]]
 id = "bash"
 version = "5.3"
+description = "GNU shell and command language"
 scope = "runtime"
 toolchain = "compilers"
 deps = ["readline"]

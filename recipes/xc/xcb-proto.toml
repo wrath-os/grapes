@@ -1,6 +1,7 @@
 [[package]]
 id = "xcb-proto"
 version = "1.17.0"
+description = "XML protocol descriptions for the XCB library"
 scope = "runtime"
 deps = ["pkgconf", "python3"]
 sources = [{ url = "https://www.x.org/archive/individual/proto/xcb-proto-{version}.tar.xz" }]

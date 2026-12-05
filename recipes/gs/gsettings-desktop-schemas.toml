@@ -1,6 +1,7 @@
 [[package]]
 id = "gsettings-desktop-schemas"
 version = "51.0"
+description = "Shared GSettings schemas for desktop settings"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "glib"]
 sources = [{ url = "https://download.gnome.org/sources/gsettings-desktop-schemas/{series}/gsettings-desktop-schemas-{version}.tar.xz" }]

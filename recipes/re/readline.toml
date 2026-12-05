@@ -1,6 +1,7 @@
 [[package]]
 id = "readline"
 version = "8.3"
+description = "Library for editing command lines"
 scope = "runtime"
 toolchain = "compilers"
 deps = ["ncurses"]

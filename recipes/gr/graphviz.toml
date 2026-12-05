@@ -1,6 +1,7 @@
 [[package]]
 id = "graphviz"
 version = "16.1.2"
+description = "Graph drawing tools and libraries (dot and others)"
 scope = "runtime"
 # Its libraries find their plugins beside them, in lib/graphviz.
 whole = true

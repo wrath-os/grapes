@@ -1,6 +1,7 @@
 [[package]]
 id = "linux-firmware"
 version = "20250917"
+description = "Firmware blobs for Linux device drivers"
 scope = "runtime"
 whole = true
 deps = ["zstd"]

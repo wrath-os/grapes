@@ -2,6 +2,7 @@
 [[package]]
 id = "libqalculate"
 version = "5.13.2"
+description = "Calculator library with unit conversion and symbolic math"
 scope = "runtime"
 deps = ["gmp-lib", "mpfr", "libxml2", "curl", "pkgconf"]
 # Its headers include gmp.h and mpfr.h, which its .pc file doesn't name.

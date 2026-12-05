@@ -1,6 +1,7 @@
 [[package]]
 id = "glib"
 version = "2.84.4"
+description = "Core library of GTK and GNOME: data types, main loop and I/O"
 scope = "runtime"
 deps = ["meson", "ninja", "python3", "pkgconf", "zlib", "pcre2", "libffi", "util-linux", "gettext"]
 # GSettings reads one file compiled from every package's schemas, made with each generation.

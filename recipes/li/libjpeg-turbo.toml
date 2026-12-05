@@ -1,6 +1,7 @@
 [[package]]
 id = "libjpeg-turbo"
 version = "3.2.1"
+description = "JPEG image codec library with SIMD acceleration"
 scope = "runtime"
 sources = [{ url = "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/{version}/libjpeg-turbo-{version}.tar.gz" }]
 

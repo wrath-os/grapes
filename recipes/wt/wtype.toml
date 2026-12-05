@@ -2,6 +2,7 @@
 [[package]]
 id = "wtype"
 version = "0.5"
+description = "Types text into the focused Wayland window"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "wayland", "libxkbcommon"]
 sources = [{ url = "https://github.com/atx/wtype/archive/v{version}/wtype-{version}.tar.gz" }]

@@ -1,6 +1,7 @@
 [[package]]
 id = "fontconfig"
 version = "2.17.1"
+description = "Library for configuring and finding fonts"
 hold = { below = "2.18", reason = "2.18 needs Meson 1.11" }
 scope = "runtime"
 deps = [

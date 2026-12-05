@@ -1,6 +1,7 @@
 [[package]]
 id = "wireplumber"
 version = "0.5.19"
+description = "Session manager for PipeWire"
 scope = "runtime"
 # Its library finds its modules by adding their directory to its own at run time.
 whole = true

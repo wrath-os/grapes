@@ -1,6 +1,7 @@
 [[package]]
 id = "jsoncpp"
 version = "1.9.8"
+description = "C++ library for reading and writing JSON"
 scope = "runtime"
 sources = [{ url = "https://github.com/open-source-parsers/jsoncpp/archive/{version}/jsoncpp-{version}.tar.gz" }]
 

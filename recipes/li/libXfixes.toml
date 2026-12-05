@@ -1,6 +1,7 @@
 [[package]]
 id = "libXfixes"
 version = "6.0.2"
+description = "X11 client library for the Fixes extension"
 scope = "runtime"
 deps = ["pkgconf", "xorgproto", "libX11"]
 sources = [{ url = "https://www.x.org/archive/individual/lib/libXfixes-{version}.tar.xz" }]

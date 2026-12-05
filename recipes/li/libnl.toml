@@ -1,6 +1,7 @@
 [[package]]
 id = "libnl"
 version = "3.12.0"
+description = "Library for Linux netlink sockets: routing, links, addresses"
 scope = "runtime"
 deps = ["flex", "bison-final", "pkgconf"]
 sources = [{ url = "https://github.com/thom311/libnl/releases/download/libnl3_12_0/libnl-{version}.tar.gz" }]

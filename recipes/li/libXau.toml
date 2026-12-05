@@ -1,6 +1,7 @@
 [[package]]
 id = "libXau"
 version = "1.0.12"
+description = "X11 authorization library"
 scope = "runtime"
 deps = ["pkgconf", "xorgproto"]
 sources = [{ url = "https://www.x.org/archive/individual/lib/libXau-{version}.tar.xz" }]

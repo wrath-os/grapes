@@ -3,6 +3,7 @@
 [[package]]
 id = "pnpm"
 version = "12.25.1"
+description = "Package manager for JavaScript projects with a shared store"
 scope = "runtime"
 arch_names = { x86_64 = "x64", aarch64 = "arm64" }
 sources = [

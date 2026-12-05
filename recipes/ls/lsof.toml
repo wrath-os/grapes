@@ -1,6 +1,7 @@
 [[package]]
 id = "lsof"
 version = "4.99.7"
+description = "Tool that lists open files and the processes holding them"
 scope = "runtime"
 sources = [{ url = "https://github.com/lsof-org/lsof/releases/download/{version}/lsof-{version}.tar.gz" }]
 # Only the program: its manual needs groff's soelim.

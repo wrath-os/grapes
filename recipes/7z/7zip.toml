@@ -1,6 +1,7 @@
 [[package]]
 id = "7zip"
 version = "26.06"
+description = "File archiver for the 7z format and many others"
 scope = "runtime"
 sources = [{ url = "https://github.com/ip7z/7zip/releases/download/{version}/7z2606-src.tar.xz" }]
 script = '''

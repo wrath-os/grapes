@@ -1,6 +1,7 @@
 [[package]]
 id = "zathura"
 version = "2026.10.23"
+description = "Document viewer with vi-like keys"
 scope = "runtime"
 deps = ["girara", "gtk4", "json-glib", "file", "sqlite", "xxhash", "poppler", "gettext"]
 sources = [

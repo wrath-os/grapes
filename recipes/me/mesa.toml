@@ -1,6 +1,7 @@
 [[package]]
 id = "mesa"
 version = "26.3.0"
+description = "Open-source OpenGL, Vulkan and GPU driver stack"
 scope = "runtime"
 deps = [
   "meson", "ninja", "pkgconf", "python3", "mako", "markupsafe", "pyyaml", "packaging", "libdrm",

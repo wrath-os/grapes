@@ -1,6 +1,7 @@
 [[package]]
 id = "gnutls"
 version = "3.8.14"
+description = "Library for TLS and DTLS secure connections"
 scope = "runtime"
 deps = ["pkgconf", "nettle", "gmp-lib", "libtasn1", "libunistring", "p11-kit", "zlib", "zstd"]
 propagates = ["nettle", "libtasn1", "libunistring", "p11-kit"]

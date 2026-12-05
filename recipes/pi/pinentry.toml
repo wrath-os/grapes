@@ -1,6 +1,7 @@
 [[package]]
 id = "pinentry"
 version = "1.3.3"
+description = "Dialog that asks for passphrases on behalf of GnuPG"
 scope = "runtime"
 deps = ["pkgconf", "libassuan", "libgpg-error", "ncurses", "glib", "gcr3"]
 sources = [{ url = "https://gnupg.org/ftp/gcrypt/pinentry/pinentry-{version}.tar.bz2" }]

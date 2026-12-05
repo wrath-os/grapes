@@ -1,6 +1,7 @@
 [[package]]
 id = "curl"
 version = "8.15.0"
+description = "Command-line tool and library for transferring data with URLs"
 scope = "runtime"
 deps = ["openssl", "zlib", "perl"]
 sources = [{ url = "https://curl.se/download/curl-{version}.tar.xz" }]

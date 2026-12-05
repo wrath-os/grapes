@@ -1,6 +1,7 @@
 [[package]]
 id = "dav1d"
 version = "1.5.4"
+description = "AV1 video decoder"
 scope = "runtime"
 deps = ["nasm"]
 sources = [{ url = "https://github.com/videolan/dav1d/archive/{version}/dav1d-{version}.tar.gz" }]

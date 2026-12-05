@@ -1,6 +1,7 @@
 [[package]]
 id = "php"
 version = "8.6.0"
+description = "PHP scripting language interpreter"
 scope = "runtime"
 deps = [
   "pkgconf", "libxml2", "sqlite", "openssl", "zlib", "curl", "pcre2", "readline", "ncurses",

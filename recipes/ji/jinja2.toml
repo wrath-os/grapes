@@ -1,6 +1,7 @@
 [[package]]
 id = "jinja2"
 version = "3.1.6"
+description = "Template engine for Python"
 scope = "runtime"
 sources = [{ url = "https://files.pythonhosted.org/packages/source/j/jinja2/jinja2-{version}.tar.gz" }]
 script = '''

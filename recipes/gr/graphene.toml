@@ -1,6 +1,7 @@
 [[package]]
 id = "graphene"
 version = "1.10.8"
+description = "Library of vector and matrix types for graphics"
 scope = "runtime"
 deps = ["glib"]
 sources = [{ url = "https://download.gnome.org/sources/graphene/{series}/graphene-{version}.tar.xz" }]

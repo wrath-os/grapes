@@ -1,6 +1,7 @@
 [[package]]
 id = "etcd"
 version = "3.7.4"
+description = "Distributed key-value store"
 scope = "runtime"
 sources = [{ url = "https://github.com/etcd-io/etcd/archive/v{version}/etcd-{version}.tar.gz" }]
 smoke = ["bin/etcd --version"]
@@ -12,6 +13,7 @@ install = "mv $DEST$PREFIX/bin/server $DEST$PREFIX/bin/etcd\n"
 [[package]]
 id = "etcdctl"
 version = "3.7.4"
+description = "Command-line client for etcd"
 scope = "runtime"
 sources = [{ url = "https://github.com/etcd-io/etcd/archive/v{version}/etcd-{version}.tar.gz" }]
 smoke = ["bin/etcdctl version"]

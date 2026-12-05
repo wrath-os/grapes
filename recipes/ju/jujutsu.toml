@@ -1,6 +1,7 @@
 [[package]]
 id = "jujutsu"
 version = "0.34.0"
+description = "Version control system that works with git repositories"
 scope = "runtime"
 deps = ["rust-bin", "pkgconf", "openssl", "zlib"]
 sources = [{ url = "https://github.com/jj-vcs/jj/archive/v{version}/jj-{version}.tar.gz" }]

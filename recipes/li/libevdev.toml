@@ -1,6 +1,7 @@
 [[package]]
 id = "libevdev"
 version = "1.14.0"
+description = "Library for handling Linux evdev input devices"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "python3"]
 sources = [{ url = "https://www.freedesktop.org/software/libevdev/libevdev-{version}.tar.xz" }]

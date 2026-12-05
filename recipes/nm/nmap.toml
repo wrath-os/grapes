@@ -1,6 +1,7 @@
 [[package]]
 id = "nmap"
 version = "7.993"
+description = "Network scanner for discovering hosts and open ports"
 scope = "runtime"
 deps = ["openssl", "libpcap", "pcre2", "zlib"]
 sources = [{ url = "https://nmap.org/dist/nmap-{version}.tar.bz2" }]

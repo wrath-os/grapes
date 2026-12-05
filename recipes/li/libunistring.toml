@@ -1,6 +1,7 @@
 [[package]]
 id = "libunistring"
 version = "1.5"
+description = "GNU library for Unicode strings"
 scope = "runtime"
 sources = [{ url = "https://ftp.gnu.org/gnu/libunistring/libunistring-{version}.tar.xz" }]
 

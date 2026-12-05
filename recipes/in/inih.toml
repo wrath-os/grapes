@@ -1,6 +1,7 @@
 [[package]]
 id = "inih"
 version = "62"
+description = "Library for reading INI configuration files"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf"]
 sources = [{ url = "https://github.com/benhoyt/inih/archive/refs/tags/r{version}.tar.gz" }]

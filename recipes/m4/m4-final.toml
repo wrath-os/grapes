@@ -1,6 +1,7 @@
 [[package]]
 id = "m4-final"
 version = "1.4.20"
+description = "GNU macro processor, built with the final toolchain"
 scope = "runtime"
 sources = [{ url = "https://ftp.gnu.org/gnu/m4/m4-{version}.tar.xz" }]
 smoke = ["bin/m4 --version"]

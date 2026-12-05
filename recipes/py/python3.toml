@@ -1,6 +1,7 @@
 [[package]]
 id = "python3"
 version = "3.13.7"
+description = "Python interpreter and standard library"
 scope = "runtime"
 toolchain = "compilers"
 deps = [

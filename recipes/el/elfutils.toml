@@ -1,6 +1,7 @@
 [[package]]
 id = "elfutils"
 version = "0.193"
+description = "Tools and libraries for ELF files and DWARF debug data"
 scope = "runtime"
 deps = ["pkgconf", "zlib", "bzip2", "xz", "zstd", "flex", "bison-final", "m4-final"]
 sources = [{ url = "https://sourceware.org/ftp/elfutils/{version}/elfutils-{version}.tar.bz2" }]

@@ -1,6 +1,7 @@
 [[package]]
 id = "giflib"
 version = "5.2.2"
+description = "Library for reading and writing GIF images"
 scope = "runtime"
 sources = [{ url = "https://downloads.sourceforge.net/project/giflib/giflib-5.x/giflib-{version}.tar.gz" }]
 script = '''

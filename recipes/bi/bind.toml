@@ -2,6 +2,7 @@
 [[package]]
 id = "bind"
 version = "9.20.31"
+description = "DNS server with dig, host and nslookup"
 scope = "runtime"
 propagates = ["libuv", "userspace-rcu"]
 deps = ["libuv", "userspace-rcu", "openssl", "libcap", "json-c", "libxml2", "pkgconf", "perl"]

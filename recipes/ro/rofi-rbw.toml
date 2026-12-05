@@ -2,6 +2,7 @@
 [[package]]
 id = "rofi-rbw"
 version = "1.7.0"
+description = "Picks Bitwarden logins from a menu, then types or copies them"
 scope = "runtime"
 deps = ["python3"]
 runtime_deps = ["rbw", "wtype", "wl-clipboard"]

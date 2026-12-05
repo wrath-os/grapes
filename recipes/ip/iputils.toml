@@ -1,6 +1,7 @@
 [[package]]
 id = "iputils"
 version = "20250605"
+description = "Network tools such as ping and tracepath"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "libcap"]
 sources = [{ url = "https://github.com/iputils/iputils/archive/{version}/iputils-{version}.tar.gz" }]

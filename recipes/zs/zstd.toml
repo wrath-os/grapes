@@ -1,6 +1,7 @@
 [[package]]
 id = "zstd"
 version = "1.5.7"
+description = "Zstandard compression library and tool"
 scope = "runtime"
 deps = ["zlib", "xz", "lz4"]
 sources = [{ url = "https://github.com/facebook/zstd/releases/download/v{version}/zstd-{version}.tar.gz" }]
@@ -16,6 +17,7 @@ check = "mkdir -p /build/shim; printf '#!/bin/sh\nexit 0\n' > /build/shim/file; 
 [[package]]
 id = "zstd-cmake"
 version = "1.5.7"
+description = "Zstandard built with CMake, for users of its CMake files"
 scope = "runtime"
 deps = ["cmake"]
 sources = [{ url = "https://github.com/facebook/zstd/releases/download/v{version}/zstd-{version}.tar.gz" }]

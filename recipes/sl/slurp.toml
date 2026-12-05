@@ -1,6 +1,7 @@
 [[package]]
 id = "slurp"
 version = "1.5.0"
+description = "Selects a region of the screen on Wayland"
 scope = "runtime"
 deps = ["cairo", "libxkbcommon", "wayland", "wayland-protocols"]
 sources = [{ url = "https://github.com/emersion/slurp/releases/download/v{version}/slurp-{version}.tar.gz" }]

@@ -1,6 +1,7 @@
 [[package]]
 id = "polkit"
 version = "127"
+description = "Authorization service for privileged actions"
 scope = "runtime"
 deps = [
     "meson", "ninja", "pkgconf", "glib", "expat", "duktape", "linux-pam",

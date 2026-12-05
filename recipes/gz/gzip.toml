@@ -1,6 +1,7 @@
 [[package]]
 id = "gzip"
 version = "1.14"
+description = "File compressor and decompressor"
 scope = "runtime"
 toolchain = "compilers"
 sources = [{ url = "https://ftp.gnu.org/gnu/gzip/gzip-{version}.tar.xz" }]

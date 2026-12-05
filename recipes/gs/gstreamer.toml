@@ -1,6 +1,7 @@
 [[package]]
 id = "gstreamer"
 version = "1.28.9"
+description = "Multimedia pipeline framework"
 scope = "runtime"
 deps = [
   "meson", "ninja", "pkgconf", "python3", "bison-final", "m4-final", "flex", "glib",

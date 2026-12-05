@@ -1,6 +1,7 @@
 [[package]]
 id = "attr"
 version = "2.5.2"
+description = "Tools and library for extended file attributes"
 scope = "runtime"
 sources = [{ url = "https://download.savannah.gnu.org/releases/attr/attr-{version}.tar.gz" }]
 smoke = ["bin/getfattr --version"]

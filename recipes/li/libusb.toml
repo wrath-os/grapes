@@ -1,6 +1,7 @@
 [[package]]
 id = "libusb"
 version = "1.0.30"
+description = "Library for talking to USB devices from userspace"
 scope = "runtime"
 deps = ["pkgconf", "systemd"]
 sources = [{ url = "https://github.com/libusb/libusb/releases/download/v{version}/libusb-{version}.tar.bz2" }]

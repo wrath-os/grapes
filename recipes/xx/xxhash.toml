@@ -1,6 +1,7 @@
 [[package]]
 id = "xxhash"
 version = "0.8.4"
+description = "Non-cryptographic hash library and checksum tool"
 scope = "runtime"
 sources = [{ url = "https://github.com/Cyan4973/xxHash/archive/v{version}/xxHash-{version}.tar.gz" }]
 smoke = ["bin/xxhsum -V"]

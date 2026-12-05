@@ -1,6 +1,7 @@
 [[package]]
 id = "json-glib"
 version = "1.10.8"
+description = "JSON library for GLib programs"
 scope = "runtime"
 deps = [
   "meson", "ninja", "pkgconf", "python3", "glib",

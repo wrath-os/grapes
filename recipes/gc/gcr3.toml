@@ -1,6 +1,7 @@
 [[package]]
 id = "gcr3"
 version = "3.41.2"
+description = "Certificate and key library with a password prompter, for GTK 3"
 # GNOME Keyring needs gcr 3; gcr 4 is for GTK 4.
 track = "3.41."
 scope = "runtime"

@@ -1,6 +1,7 @@
 [[package]]
 id = "openssl"
 version = "3.5.2"
+description = "TLS toolkit and general-purpose cryptography library"
 scope = "runtime"
 toolchain = "compilers"
 deps = ["perl", "zlib"]

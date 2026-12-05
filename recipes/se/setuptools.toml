@@ -3,6 +3,7 @@
 [[package]]
 id = "setuptools"
 version = "84.2.1"
+description = "Python library for building and packaging projects"
 scope = "runtime"
 sources = [{ url = "https://files.pythonhosted.org/packages/source/s/setuptools/setuptools-{version}.tar.gz" }]
 script = '''

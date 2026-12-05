@@ -1,6 +1,7 @@
 [[package]]
 id = "binutils-stage1"
 version = "2.45"
+description = "Assembler and linker built by the seed, for the first toolchain stage"
 scope = "boot"
 toolchain = "seed"
 deps = ["wrapper", "seed"]
@@ -16,6 +17,7 @@ make install DESTDIR=$DEST MAKEINFO=true
 [[package]]
 id = "binutils"
 version = "2.45"
+description = "Assembler, linker and tools for object files"
 scope = "tool"
 toolchain = "seed"
 deps = [

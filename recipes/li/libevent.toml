@@ -1,6 +1,7 @@
 [[package]]
 id = "libevent"
 version = "2.1.13"
+description = "Event notification library for network servers"
 scope = "runtime"
 sources = [{ url = "https://github.com/libevent/libevent/releases/download/release-{version}-stable/libevent-{version}-stable.tar.gz" }]
 

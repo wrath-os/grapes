@@ -1,6 +1,7 @@
 [[package]]
 id = "protobuf"
 version = "36.2"
+description = "Protocol Buffers compiler and runtime library"
 scope = "runtime"
 deps = ["zlib", "abseil-cpp"]
 propagates = ["abseil-cpp"]

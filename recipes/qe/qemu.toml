@@ -1,6 +1,7 @@
 [[package]]
 id = "qemu"
 version = "11.1.4"
+description = "Machine emulator and virtualizer"
 scope = "runtime"
 deps = [
   "meson", "ninja", "pkgconf", "python3", "flex", "bison", "glib", "pixman", "zlib", "zstd",

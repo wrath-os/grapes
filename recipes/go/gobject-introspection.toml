@@ -2,6 +2,7 @@
 [[package]]
 id = "gobject-introspection"
 version = "1.84.0"
+description = "Scanner and compiler describing GObject libraries for other languages"
 scope = "runtime"
 # Whole: the scanner names its prefix's `lib` and finds its Python module under it, which a split
 # would point at the part with the libraries alone.
@@ -25,6 +26,7 @@ files = ["lib/girepository-1.0"]
 [[package]]
 id = "gobject-introspection-gir"
 version = "1.84.0"
+description = "Introspection data for gobject-introspection and the libraries it uses"
 scope = "runtime"
 deps = [
   "meson", "ninja", "pkgconf", "python3", "setuptools", "bison-final", "m4-final", "flex", "glib",

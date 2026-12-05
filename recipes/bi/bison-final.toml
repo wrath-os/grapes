@@ -1,6 +1,7 @@
 [[package]]
 id = "bison-final"
 version = "3.8.2"
+description = "Parser generator built with the final toolchain"
 scope = "runtime"
 deps = ["m4-final"]
 # It runs m4 as it works, so whatever uses it gets m4 too.

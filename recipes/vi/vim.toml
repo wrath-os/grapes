@@ -1,6 +1,7 @@
 [[package]]
 id = "vim"
 version = "9.2.1332"
+description = "Modal text editor"
 scope = "runtime"
 deps = ["ncurses"]
 sources = [{ url = "https://github.com/vim/vim/archive/v{version}/vim-{version}.tar.gz" }]

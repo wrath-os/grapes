@@ -1,6 +1,7 @@
 [[package]]
 id = "zoxide"
 version = "0.10.0"
+description = "Directory jumper that learns frequently used paths"
 scope = "runtime"
 sources = [{ url = "https://github.com/ajeetdsouza/zoxide/archive/v{version}/zoxide-{version}.tar.gz" }]
 smoke = ["bin/zoxide --version"]

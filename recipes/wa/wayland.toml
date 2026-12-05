@@ -1,6 +1,7 @@
 [[package]]
 id = "wayland"
 version = "1.26.0"
+description = "Wayland protocol library and scanner"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "libffi", "expat", "libxml2"]
 sources = [{ url = "https://gitlab.freedesktop.org/wayland/wayland/-/releases/{version}/downloads/wayland-{version}.tar.xz" }]
@@ -12,6 +13,7 @@ args = ["-D documentation=false", "-D tests=false", "-D dtd_validation=false"]
 [[package]]
 id = "wayland-protocols"
 version = "1.50"
+description = "Extension protocols for Wayland"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf", "wayland"]
 sources = [{ url = "https://gitlab.freedesktop.org/wayland/wayland-protocols/-/releases/{version}/downloads/wayland-protocols-{version}.tar.xz" }]

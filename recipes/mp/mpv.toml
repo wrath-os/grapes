@@ -1,6 +1,7 @@
 [[package]]
 id = "mpv"
 version = "0.42.0"
+description = "Command-line media player for video and audio"
 scope = "runtime"
 deps = [
   "python3", "ffmpeg", "libplacebo", "libass", "luajit", "pipewire", "wayland",

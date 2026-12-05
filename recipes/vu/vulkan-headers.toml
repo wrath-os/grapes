@@ -1,6 +1,7 @@
 [[package]]
 id = "vulkan-headers"
 version = "1.4.363.0"
+description = "Headers of the Vulkan graphics API"
 scope = "runtime"
 sources = [{ url = "https://github.com/KhronosGroup/Vulkan-Headers/archive/vulkan-sdk-{version}/Vulkan-Headers-{version}.tar.gz" }]
 

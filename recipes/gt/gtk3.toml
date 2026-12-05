@@ -1,6 +1,7 @@
 [[package]]
 id = "gtk3"
 version = "3.24.52"
+description = "Toolkit for graphical user interfaces, 3.x series"
 # GTK 3 programs need it, and its last series is 3.24; GTK 4 would be a recipe of its own.
 track = "3.24."
 scope = "runtime"

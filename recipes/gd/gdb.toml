@@ -1,6 +1,7 @@
 [[package]]
 id = "gdb"
 version = "18.1"
+description = "Source-level debugger for C, C++ and other languages"
 scope = "runtime"
 deps = ["gmp-lib", "mpfr", "ncurses", "readline", "expat", "zlib", "xz", "zstd", "python3", "texinfo"]
 sources = [{ url = "https://ftp.gnu.org/gnu/gdb/gdb-{version}.tar.xz" }]

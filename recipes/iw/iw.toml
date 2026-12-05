@@ -1,6 +1,7 @@
 [[package]]
 id = "iw"
 version = "6.17"
+description = "Command-line tool for configuring wireless devices"
 scope = "runtime"
 deps = ["libnl", "pkgconf"]
 sources = [{ url = "https://www.kernel.org/pub/software/network/iw/iw-{version}.tar.xz" }]

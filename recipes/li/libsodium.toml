@@ -1,6 +1,7 @@
 [[package]]
 id = "libsodium"
 version = "1.0.22"
+description = "Cryptography library for encryption, signatures and hashing"
 scope = "runtime"
 sources = [{ url = "https://download.libsodium.org/libsodium/releases/libsodium-{version}.tar.gz" }]
 

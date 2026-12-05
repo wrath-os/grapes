@@ -2,6 +2,7 @@
 id = "luajit"
 # A rolling release: each commit on its v2.1 branch is one, numbered by its time.
 version = "2.1"
+description = "Just-in-time compiler for the Lua language"
 scope = "runtime"
 sources = [{ url = "https://github.com/LuaJIT/LuaJIT/archive/63c8f1a9b479ba5518cf6a170ff7729178bc3cfd.tar.gz" }]
 smoke = ["bin/luajit -v"]

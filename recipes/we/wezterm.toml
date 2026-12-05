@@ -4,6 +4,7 @@
 [[package]]
 id = "wezterm"
 version = "2026.11.12"
+description = "Terminal emulator configured in Lua"
 scope = "runtime"
 deps = [
   "rust-bin", "pkgconf", "fontconfig", "libxkbcommon", "wayland", "mesa", "openssl", "zlib",

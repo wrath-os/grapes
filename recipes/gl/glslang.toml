@@ -1,6 +1,7 @@
 [[package]]
 id = "glslang"
 version = "16.6.0"
+description = "Compiler from GLSL shaders to SPIR-V"
 scope = "runtime"
 deps = ["cmake", "ninja", "python3"]
 sources = [{ url = "https://github.com/KhronosGroup/glslang/archive/{version}/glslang-{version}.tar.gz" }]

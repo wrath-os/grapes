@@ -1,6 +1,7 @@
 [[package]]
 id = "spdlog"
 version = "1.17.0"
+description = "C++ logging library"
 scope = "runtime"
 deps = ["fmt"]
 propagates = ["fmt"]

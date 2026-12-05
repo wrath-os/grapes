@@ -1,6 +1,7 @@
 [[package]]
 id = "xdg-desktop-portal"
 version = "1.22.1"
+description = "Service that gives sandboxed apps access to desktop features"
 scope = "runtime"
 deps = [
   "meson", "ninja", "pkgconf", "python3",
@@ -25,6 +26,7 @@ args = [
 [[package]]
 id = "xdg-desktop-portal-gtk"
 version = "1.15.3"
+description = "GTK backend for xdg-desktop-portal"
 scope = "runtime"
 # It reads the desktop's settings by name.
 runtime_deps = ["gsettings-desktop-schemas"]
@@ -49,6 +51,7 @@ args = [
 [[package]]
 id = "xdg-desktop-portal-wlr"
 version = "0.8.4"
+description = "Screen capture backend of xdg-desktop-portal for wlroots"
 scope = "runtime"
 deps = [
   "meson", "ninja", "pkgconf", "pipewire", "wayland", "wayland-protocols", "inih", "mesa",

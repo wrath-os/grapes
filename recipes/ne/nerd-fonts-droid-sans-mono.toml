@@ -1,6 +1,7 @@
 [[package]]
 id = "nerd-fonts-droid-sans-mono"
 version = "3.5.1"
+description = "Droid Sans Mono font patched with icon glyphs"
 scope = "runtime"
 sources = [{ url = "https://github.com/ryanoasis/nerd-fonts/releases/download/v{version}/DroidSansMono.tar.xz" }]
 script = '''

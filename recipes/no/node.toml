@@ -3,6 +3,7 @@
 [[package]]
 id = "node"
 version = "26.14.0"
+description = "JavaScript runtime built on V8, with npm"
 scope = "runtime"
 arch_names = { x86_64 = "x64", aarch64 = "arm64" }
 sources = [{ url = "https://nodejs.org/dist/v{version}/node-v{version}-linux-{arch_name}.tar.xz" }]

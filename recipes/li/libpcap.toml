@@ -1,6 +1,7 @@
 [[package]]
 id = "libpcap"
 version = "1.11.0"
+description = "Library for capturing network packets"
 scope = "runtime"
 deps = ["flex", "bison-final"]
 sources = [{ url = "https://www.tcpdump.org/release/libpcap-{version}.tar.xz" }]

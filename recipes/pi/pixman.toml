@@ -1,6 +1,7 @@
 [[package]]
 id = "pixman"
 version = "0.46.4"
+description = "Library for pixel manipulation and image compositing"
 scope = "runtime"
 deps = ["meson", "ninja", "pkgconf"]
 sources = [{ url = "https://cairographics.org/releases/pixman-{version}.tar.gz" }]

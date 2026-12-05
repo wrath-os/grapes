@@ -1,6 +1,7 @@
 [[package]]
 id = "zip"
 version = "3.0"
+description = "Creates ZIP archives"
 scope = "runtime"
 sources = [{ url = "https://downloads.sourceforge.net/project/infozip/Zip%203.x%20%28latest%29/{version}/zip30.tar.gz" }]
 smoke = ["bin/zip -v"]

@@ -1,6 +1,7 @@
 [[package]]
 id = "pcre2"
 version = "10.45"
+description = "Library for Perl-compatible regular expressions"
 scope = "runtime"
 deps = ["zlib", "bzip2"]
 sources = [{ url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-{version}/pcre2-{version}.tar.bz2" }]

@@ -2,6 +2,7 @@
 [[package]]
 id = "libadwaita"
 version = "1.9.4"
+description = "GTK 4 library of adaptive widgets for GNOME-style applications"
 scope = "runtime"
 deps = [
   "meson", "ninja", "pkgconf", "python3", "sassc", "glib", "gtk4", "fribidi", "appstream",

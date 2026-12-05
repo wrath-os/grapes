@@ -3,6 +3,7 @@
 [[package]]
 id = "librsvg"
 version = "2.62.4"
+description = "Library for rendering SVG images, with a GdkPixbuf loader"
 scope = "runtime"
 deps = [
   "rust-bin", "cargo-c", "meson", "ninja", "pkgconf", "cairo", "pango", "glib", "freetype",

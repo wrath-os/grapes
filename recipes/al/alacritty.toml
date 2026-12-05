@@ -1,6 +1,7 @@
 [[package]]
 id = "alacritty"
 version = "0.15.1"
+description = "Terminal emulator using the GPU"
 scope = "runtime"
 deps = [
   "rust-bin", "pkgconf", "fontconfig", "freetype", "libxkbcommon", "wayland", "mesa",

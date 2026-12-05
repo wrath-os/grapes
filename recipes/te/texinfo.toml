@@ -1,6 +1,7 @@
 [[package]]
 id = "texinfo"
 version = "7.2"
+description = "Tools for the GNU documentation format"
 scope = "runtime"
 deps = ["perl", "ncurses"]
 sources = [{ url = "https://ftp.gnu.org/gnu/texinfo/texinfo-{version}.tar.xz" }]

@@ -1,6 +1,7 @@
 [[package]]
 id = "age"
 version = "1.2.1"
+description = "File encryption tool with small keys"
 scope = "runtime"
 deps = ["go"]
 sources = [{ url = "https://github.com/FiloSottile/age/archive/v{version}/age-{version}.tar.gz" }]

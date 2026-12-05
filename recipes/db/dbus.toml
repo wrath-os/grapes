@@ -1,6 +1,7 @@
 [[package]]
 id = "dbus"
 version = "1.16.2"
+description = "Message bus for communication between programs"
 scope = "runtime"
 deps = ["meson", "ninja", "python3", "pkgconf", "expat", "systemd", "libcap"]
 sources = [{ url = "https://dbus.freedesktop.org/releases/dbus/dbus-{version}.tar.xz" }]

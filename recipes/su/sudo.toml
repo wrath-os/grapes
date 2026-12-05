@@ -1,6 +1,7 @@
 [[package]]
 id = "sudo"
 version = "1.9.17p2"
+description = "Runs commands as another user"
 scope = "runtime"
 deps = ["linux-pam", "zlib"]
 sources = [{ url = "https://www.sudo.ws/dist/sudo-{version}.tar.gz" }]

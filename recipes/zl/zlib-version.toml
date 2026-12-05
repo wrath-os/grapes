@@ -1,5 +1,6 @@
 [[package]]
 id = "zlib-version"
+description = "Test helper that prints the zlib version it runs with"
 scope = "runtime"
 deps = ["zlib"]
 script = '''

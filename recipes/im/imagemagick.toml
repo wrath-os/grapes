@@ -1,6 +1,7 @@
 [[package]]
 id = "imagemagick"
 version = "7.1.2-36"
+description = "Tools and libraries for converting and editing images"
 scope = "runtime"
 propagates = ["libwebp"]
 deps = ["libpng", "libjpeg-turbo", "libtiff", "libwebp", "libjxl", "lcms2", "freetype", "fontconfig", "zlib", "xz", "zstd", "pkgconf"]

@@ -1,6 +1,7 @@
 [[package]]
 id = "nerd-fonts-iosevka"
 version = "3.5.1"
+description = "Iosevka font patched with icon glyphs"
 scope = "runtime"
 sources = [{ url = "https://github.com/ryanoasis/nerd-fonts/releases/download/v{version}/Iosevka.tar.xz" }]
 script = '''
@@ -11,6 +12,7 @@ find . -name "*.ttf" -o -name "*.otf" | xargs cp -t $DEST$PREFIX/share/fonts/ner
 [[package]]
 id = "nerd-fonts-iosevka-term"
 version = "3.5.1"
+description = "Iosevka Term font for terminals, patched with icon glyphs"
 scope = "runtime"
 sources = [{ url = "https://github.com/ryanoasis/nerd-fonts/releases/download/v{version}/IosevkaTerm.tar.xz" }]
 script = '''

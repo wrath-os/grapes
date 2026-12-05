@@ -1,6 +1,7 @@
 [[package]]
 id = "libassuan"
 version = "3.0.2"
+description = "IPC library GnuPG components use to talk to each other"
 scope = "runtime"
 deps = ["libgpg-error"]
 sources = [{ url = "https://gnupg.org/ftp/gcrypt/libassuan/libassuan-{version}.tar.bz2" }]

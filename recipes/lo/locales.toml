@@ -1,5 +1,6 @@
 [[package]]
 id = "locales"
+description = "Compiled glibc locale data, for language and region settings"
 scope = "runtime"
 script = '''
 # Each locale compiled into a directory of its own for glibc to find through LOCPATH.

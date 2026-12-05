@@ -1,6 +1,7 @@
 [[package]]
 id = "graphene-gir"
 version = "1.10.8"
+description = "Introspection data for the graphene vector and matrix library"
 scope = "runtime"
 deps = ["python3", "glib", "gobject-introspection", "setuptools", "glib-gir"]
 sources = [{ url = "https://download.gnome.org/sources/graphene/{series}/graphene-{version}.tar.xz" }]

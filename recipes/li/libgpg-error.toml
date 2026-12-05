@@ -1,6 +1,7 @@
 [[package]]
 id = "libgpg-error"
 version = "1.61"
+description = "Error codes shared by GnuPG libraries"
 scope = "runtime"
 sources = [{ url = "https://gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-{version}.tar.bz2" }]
 

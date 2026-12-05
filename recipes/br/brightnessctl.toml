@@ -1,6 +1,7 @@
 [[package]]
 id = "brightnessctl"
 version = "0.5.1"
+description = "Command-line control of screen and keyboard backlight"
 scope = "runtime"
 deps = ["pkgconf", "systemd"]
 sources = [{ url = "https://github.com/Hummer12007/brightnessctl/archive/{version}/brightnessctl-{version}.tar.gz" }]

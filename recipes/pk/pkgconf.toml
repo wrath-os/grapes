@@ -1,6 +1,7 @@
 [[package]]
 id = "pkgconf"
 version = "2.5.1"
+description = "Tool that finds compile and link flags of installed libraries"
 scope = "runtime"
 sources = [{ url = "https://distfiles.ariadne.space/pkgconf/pkgconf-{version}.tar.xz" }]
 script = '''

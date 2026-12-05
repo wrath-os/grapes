@@ -1,6 +1,7 @@
 [[package]]
 id = "less"
 version = "679"
+description = "Pager for viewing text files"
 scope = "runtime"
 deps = ["ncurses"]
 sources = [{ url = "https://www.greenwoodsoftware.com/less/less-{version}.tar.gz" }]

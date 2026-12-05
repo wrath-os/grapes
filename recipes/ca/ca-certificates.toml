@@ -1,6 +1,7 @@
 [[package]]
 id = "ca-certificates"
 version = "2026-11-05"
+description = "Bundle of the certificate authorities Mozilla trusts"
 scope = "runtime"
 sources = [{ url = "https://curl.se/ca/cacert-{version}.pem", file = true, into = "cacert.pem" }]
 script = '''

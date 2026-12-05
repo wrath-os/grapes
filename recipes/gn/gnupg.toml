@@ -1,6 +1,7 @@
 [[package]]
 id = "gnupg"
 version = "2.5.24"
+description = "Encryption and signing tools implementing OpenPGP"
 scope = "runtime"
 deps = [
   "libgcrypt", "libgpg-error", "libassuan", "libksba", "npth", "zlib", "bzip2", "readline",

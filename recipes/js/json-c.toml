@@ -1,6 +1,7 @@
 [[package]]
 id = "json-c"
 version = "0.18"
+description = "C library for building and parsing JSON objects"
 scope = "runtime"
 deps = ["cmake", "ninja"]
 sources = [{ url = "https://s3.amazonaws.com/json-c_releases/releases/json-c-{version}.tar.gz" }]

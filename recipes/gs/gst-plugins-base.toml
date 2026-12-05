@@ -1,6 +1,7 @@
 [[package]]
 id = "gst-plugins-base"
 version = "1.28.9"
+description = "Base libraries of the GStreamer multimedia framework"
 scope = "runtime"
 deps = [
   "meson", "ninja", "pkgconf", "python3", "gstreamer",

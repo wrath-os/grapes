@@ -1,6 +1,7 @@
 [[package]]
 id = "yq"
 version = "4.54.3"
+description = "Command-line YAML processor with jq-like syntax"
 scope = "runtime"
 sources = [{ url = "https://github.com/mikefarah/yq/archive/v{version}/yq-{version}.tar.gz" }]
 smoke = ["bin/yq --version", "sh: echo 'a: 1' | $OUT/bin/yq .a"]
