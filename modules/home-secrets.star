@@ -29,9 +29,6 @@ def render(ctx: Context) -> None:
                 mode = s["mode"],
                 path = s.get("path"),
             )
-        # `wrath secret edit` encrypts with it.
-        if secrets:
-            ctx.package("age", user = user)
 
 module(
     name = "home-secrets",
