@@ -1131,3 +1131,13 @@ style (Starlark), the builder (Rust), or the recipe.
   fixed machine id for check steps only.
 - **Belongs in:** wrath's checks.
 - **Status:** open.
+
+### A program runs another by name that nothing put on its PATH
+- **Seen in:** yazi on the Framework: "Cannot find `file` to detect the file's MIME type". rofi-rbw
+  has the same shape with rbw, wtype and wl-copy, and worked only because they were installed.
+- **What we tried:** `runtime_deps`, which keeps a package in the closure but puts none of its
+  programs on anyone's PATH.
+- **What would prevent it:** `runs = ["file"]` in the recipe: each of its programs finds exactly
+  those first on its PATH, through a static wrapper, and nothing else of their packages.
+- **Belongs in:** wrath's recipe format.
+- **Status:** fixed for yazi and rofi-rbw; other recipes that shell out get `runs` as they're found.

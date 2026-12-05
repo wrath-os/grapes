@@ -1,0 +1,9 @@
+[desktop-file-utils]
+style = "meson"
+record = "6ddc630584e95d71a1d7b6046b98b687dc0cf142468f053f9e433e4732863bab"
+from = "ec64add9abfd1bdf9121c4e7455a60736f6edd57db6cf147ccbf0c7966bfe62f"
+deps = []
+
+[[desktop-file-utils.sources]]
+url = "https://www.freedesktop.org/software/desktop-file-utils/releases/desktop-file-utils-0.28.tar.xz"
+hash = "4401d4e231d842c2de8242395a74a395ca468cd96f5f610d822df33594898a70"

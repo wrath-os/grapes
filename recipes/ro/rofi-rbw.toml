@@ -6,6 +6,8 @@ description = "Picks Bitwarden logins from a menu, then types or copies them"
 scope = "runtime"
 deps = ["python3"]
 runtime_deps = ["rbw", "wtype", "wl-clipboard"]
+# What it types, copies and asks the vault with, whatever else is installed.
+runs = ["rbw", "wtype", "wl-copy"]
 sources = [
   { url = "https://github.com/fdw/rofi-rbw/archive/{version}/rofi-rbw-{version}.tar.gz" },
   # Its one dependency, a single module.

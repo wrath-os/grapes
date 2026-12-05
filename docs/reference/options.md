@@ -42,6 +42,7 @@
 - `system.keymap`: a string, optional. The keyboard layout on the console, such as `sv-latin1`.
 - `system.locale`: a string, default "C.UTF-8". The machine's language, and its formats unless `system.formats` says otherwise, such as `en_US.UTF-8`.
 - `system.name`: a string, default "wrath". What the system calls itself, in the boot menu and `/etc/os-release`.
+- `system.tools`: a boolean, default true. Tools people expect at a prompt, such as `file`, `curl`, `lsof`, `strace` and `man`. Turn it off for a machine kept to the least it runs.
 
 ### bluetooth
 
@@ -176,6 +177,10 @@
 - `kernel.modules`: a list of items that are each a string, default []. Loaded at every boot.
 - `kernel.package`: a string, default "linux". The kernel and its modules, such as `linux-latest`.
 - `kernel.sysctl`: a table whose values are each any value, default {}. Kernel settings by name, such as `vm.swappiness`.
+
+### mime
+
+- `mime.defaults`: a table whose values are each a string, default {}. The program that opens each type, by its desktop entry, such as `{ "text/html" = "firefox.desktop", "x-scheme-handler/https" = "firefox.desktop" }`.
 
 ### network
 

@@ -1,0 +1,7 @@
+[[package]]
+id = "which"
+version = "2.21"
+description = "Shows which program a command name runs"
+scope = "runtime"
+sources = [{ url = "https://ftp.gnu.org/gnu/which/which-{version}.tar.gz" }]
+smoke = ["bin/which sh"]

@@ -1,0 +1,9 @@
+[which]
+style = "autotools"
+record = "b13837309b2556a5bab0963f4666920e66586fd226febdc61059ec56df2a2aba"
+from = "060826f258b6e649cbb35558682a5c6f2c9bc5a9d1cb764495aa812664594dd1"
+deps = []
+
+[[which.sources]]
+url = "https://ftp.gnu.org/gnu/which/which-2.21.tar.gz"
+hash = "f4a245b94124b377d8b49646bf421f9155d36aa7614b6ebf83705d3ffc76eaad"

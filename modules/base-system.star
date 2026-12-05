@@ -37,6 +37,23 @@ PACKAGES = [
     "util-linux",
 ]
 
+# What people expect at a prompt beyond the base: on unless `system.tools` is off, as on a machine
+# kept to the least it runs.
+TOOLS = [
+    "curl",
+    "file",
+    "lsof",
+    "man-db",
+    "pciutils",
+    "psmisc",
+    "rsync",
+    "strace",
+    "unzip",
+    "usbutils",
+    "which",
+    "zip",
+]
+
 def getty(ctx: Context, unit: str, args: str) -> None:
     ctx.unit(unit + ".d/wrath.conf", {
         "Service": {
@@ -94,6 +111,9 @@ def os_release(ctx: Context) -> None:
 def render(ctx: Context) -> None:
     for package in PACKAGES:
         ctx.package(package)
+    if ctx.read("system.tools"):
+        for package in TOOLS:
+            ctx.package(package)
     os_release(ctx)
     # device-mapper's udev rules, which tools such as cryptsetup wait on.
     ctx.service_package("device-mapper")
@@ -244,6 +264,12 @@ module(
             optional = True,
             doc = "A user logged in without a password on the screen's consoles, such as `root` on " +
                   "an installer. Anyone at the machine gets that user, so leave it unset elsewhere.",
+        ),
+        "system.tools": option(
+            types.bool,
+            default = True,
+            doc = "Tools people expect at a prompt, such as `file`, `curl`, `lsof`, `strace` and " +
+                  "`man`. Turn it off for a machine kept to the least it runs.",
         ),
         "journal.persistent": option(
             types.bool,

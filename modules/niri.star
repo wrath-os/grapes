@@ -106,6 +106,8 @@ def render(ctx: Context) -> None:
     ctx.wrapper("fusermount3", source = "/run/system/bin/fusermount3")
     # xdg-open, which programs open links and files with, by the user's default for each.
     ctx.package("xdg-utils")
+    # The index of which programs open each type, for "open with" lists and types with no default.
+    ctx.package("desktop-file-utils")
     # niri runs X programs through it, and it runs Xwayland.
     ctx.package("xwayland-satellite")
     ctx.package("xwayland")

@@ -1,0 +1,8 @@
+# A machine whose web links and PDFs open in the programs it names.
+[system]
+hostname = "box"
+
+[mime.defaults]
+"text/html" = "firefox.desktop"
+"x-scheme-handler/https" = "firefox.desktop"
+"application/pdf" = "org.pwmt.zathura.desktop"
