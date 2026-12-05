@@ -105,7 +105,7 @@ def account_files(
         if not is_password_hash(u.get("initial_hashed_password", "!")):
             ctx.error(
                 ["users", name, "initial_hashed_password"],
-                "this isn't a password hash, which `mkpasswd -m sha-512` makes, or `!` for none",
+                "this isn't a password hash, which `mkpasswd -m yescrypt` makes, or `!` for none",
             )
         for field in ["description", "home", "shell"]:
             if any([c in str(u.get(field, "")) for c in [":", "\n"]]):
@@ -162,9 +162,15 @@ def render(ctx: Context) -> None:
     # unix_chkpwd lets PAM check a password for someone who isn't root.
     for name in ["sudo", "su", "passwd", "unix_chkpwd"]:
         ctx.wrapper(name, source = SW + name)
+    # What sudo runs is found among the system's programs only. A user's own come first on their
+    # PATH, and anything that got to write there would otherwise run as root at the next sudo.
     ctx.file(
         "/etc/sudoers",
-        "root ALL=(ALL:ALL) SETENV: ALL\n%wheel ALL=(ALL:ALL) SETENV: ALL\n",
+        lines([
+            "Defaults secure_path=/run/wrath/wrappers/bin:%s" % SW.removesuffix("/"),
+            "root ALL=(ALL:ALL) SETENV: ALL",
+            "%wheel ALL=(ALL:ALL) SETENV: ALL",
+        ]),
         0o440,
     )
 
