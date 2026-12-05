@@ -177,7 +177,9 @@ def render(ctx: Context) -> None:
     # Login shells, and the service managers of users' sessions, find the system's programs and
     # what they ship, such as D-Bus services and desktop files.
     environment = [
-        ("PATH", "/run/wrath/wrappers/bin:%s/users/${USER}/bin:%s/bin" % (SYSTEM, SYSTEM)),
+        # A home of the user's own comes before what the system gives them.
+        ("PATH", "/run/wrath/wrappers/bin:${HOME}/.local/state/wrath/home/current/bin:" +
+                 "%s/users/${USER}/bin:%s/bin" % (SYSTEM, SYSTEM)),
         ("XDG_DATA_DIRS", SYSTEM + "/share"),
         ("XDG_CONFIG_DIRS", "/etc/xdg"),
         ("SSL_CERT_FILE", CERTIFICATES),
@@ -194,7 +196,10 @@ def render(ctx: Context) -> None:
     ctx.file(
         "/etc/pam/environment",
         "".join([
-            "%s DEFAULT=%s\n" % (name, value.replace("${USER}", "@{PAM_USER}"))
+            "%s DEFAULT=%s\n" % (
+                name,
+                value.replace("${USER}", "@{PAM_USER}").replace("${HOME}", "@{HOME}"),
+            )
             for name, value in environment
         ]),
         next_login = True,
