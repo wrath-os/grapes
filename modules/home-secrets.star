@@ -1,6 +1,7 @@
-# Secrets for a home of its own, kept encrypted with age next to its configuration and decrypted
-# by the user when the home switches, to `~/.local/state/wrath/secrets/<name>`. A system's secrets
-# are under `secrets` in the system configuration instead.
+# Secrets for a home of its own, kept encrypted with age next to its configuration. Each home has
+# a key of its own on each machine, which `wrath secret recipients` prints; its owner's wrath
+# decrypts the secrets with it, into `$XDG_RUNTIME_DIR/wrath/secrets`, when the home switches and
+# at each login. A system's secrets are under `secrets` in the system configuration instead.
 
 secret = types.record(
     file = option(
@@ -28,24 +29,19 @@ def render(ctx: Context) -> None:
                 mode = s["mode"],
                 path = s.get("path"),
             )
+        # `wrath secret edit` encrypts with it.
         if secrets:
             ctx.package("age", user = user)
-        ctx.base("secrets", {"identities": u["secret_identities"]})
 
 module(
     name = "home-secrets",
     options = {},
     user_options = {
         "secrets": types.map(secret),
-        "secret_identities": option(
-            types.list(types.str),
-            default = ["~/.ssh/id_ed25519"],
-            doc = "Private keys in the home that decrypt its secrets.",
-        ),
         "secret_recipients": option(
             types.list(types.str),
-            doc = "Public keys `wrath secret` encrypts to: yours, and any other key that " +
-                  "should decrypt this home's secrets.",
+            doc = "Public keys `wrath secret` encrypts to: this home's key on each machine, " +
+                  "which `wrath secret recipients` prints there, and yours.",
         ),
     },
     render = render,
