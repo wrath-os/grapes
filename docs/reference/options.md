@@ -8,7 +8,7 @@
 
 - `agent.allow`: a list of items that are each a table, default []. Who may use the agent, and for what, besides what `provide.people` allows.
 - `agent.provide.build`: one of "yes", "fetched", "system", default "yes". What the agent may do for them: `yes` builds what no cache this machine trusts has, in the sandbox; `fetched` only fetches from those caches; `system` only fetches packages the running system's grapes has.
-- `agent.provide.people`: a boolean, default true. Everyone the configuration declares, but system accounts, may get packages without sudo.
+- `agent.provide.people`: a boolean, default true. Everyone the configuration declares, but system accounts, may get packages and keep a home of their own without sudo.
 
 ### base
 

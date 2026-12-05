@@ -44,7 +44,7 @@ def render(ctx: Context) -> None:
     if cfg["provide"]["people"]:
         for name, u in sorted(ctx.read("users").items()):
             if not u["system"]:
-                rules.append({"from": "local:" + name, "verbs": ["hello", "provide"]})
+                rules.append({"from": "local:" + name, "verbs": ["hello", "provide", "store"]})
     ctx.file("/etc/wrath/agent.json", formats.json({
         "allow": rules,
         "provide": {"build": cfg["provide"]["build"]},
@@ -78,7 +78,7 @@ module(
                     types.bool,
                     default = True,
                     doc = "Everyone the configuration declares, but system accounts, may get " +
-                          "packages without sudo.",
+                          "packages and keep a home of their own without sudo.",
                 ),
                 build = option(
                     types.one_of(["yes", "fetched", "system"]),

@@ -10,7 +10,8 @@
       "from": "local:john",
       "verbs": [
         "hello",
-        "provide"
+        "provide",
+        "store"
       ]
     }
   ],
