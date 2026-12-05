@@ -180,7 +180,7 @@
 
 ### mime
 
-- `mime.defaults`: a table whose values are each a string, default {}. The program that opens each type, by its desktop entry, such as `{ "text/html" = "firefox.desktop", "x-scheme-handler/https" = "firefox.desktop" }`.
+- `mime.defaults`: a table whose values are each a string, default {}. The program that opens each type, by its desktop entry, such as `{ "text/html" = "firefox.desktop", "x-scheme-handler/https" = "firefox.desktop" }`. A package the system has must ship each entry.
 
 ### network
 

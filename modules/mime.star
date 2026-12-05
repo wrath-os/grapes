@@ -9,7 +9,12 @@ def render(ctx: Context) -> None:
         return
     lines = ["[Default Applications]"]
     for kind in sorted(defaults):
-        lines.append("%s=%s" % (kind, defaults[kind]))
+        entry = defaults[kind]
+        lines.append("%s=%s" % (kind, entry))
+        ctx.needs(
+            "share/applications/" + entry,
+            why = "`mime.defaults` opens `%s` with `%s`" % (kind, entry),
+        )
     ctx.file(DEFAULTS, "\n".join(lines) + "\n")
 
 module(
@@ -19,7 +24,7 @@ module(
             types.map(types.str),
             doc = "The program that opens each type, by its desktop entry, such as " +
                   "`{ \"text/html\" = \"firefox.desktop\", \"x-scheme-handler/https\" = " +
-                  "\"firefox.desktop\" }`.",
+                  "\"firefox.desktop\" }`. A package the system has must ship each entry.",
         ),
     },
     render = render,
