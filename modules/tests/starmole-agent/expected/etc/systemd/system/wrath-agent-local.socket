@@ -5,7 +5,8 @@ Description=wrath agent (local)
 Accept=yes
 ListenStream=/run/wrath-agent-local.sock
 MaxConnections=16
-SocketMode=0666
+SocketGroup=users
+SocketMode=0660
 
 [Install]
 WantedBy=sockets.target

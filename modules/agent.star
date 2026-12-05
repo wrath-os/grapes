@@ -1,5 +1,6 @@
-# wrath's agent. People on the machine get packages through it without sudo, on a socket anyone
-# can reach, and with starmole, another machine's wrath reaches it as the `wrath` service.
+# wrath's agent. People on the machine get packages through it without sudo, on a socket the
+# `users` group reaches, and with starmole, another machine's wrath reaches it as the `wrath`
+# service.
 # systemd starts one agent for each connection, and `agent.allow` says which callers may use
 # which verbs.
 
@@ -38,11 +39,22 @@ def front(
         } | service_extra,
     })
 
+def in_users(caller: str, users: dict[str, typing.Any]) -> bool:
+    """Whether a rule's `from` names only callers in the `users` group, or callers from another
+    machine, whom the local socket never sees."""
+    if caller.startswith("local-group:"):
+        return caller == "local-group:users"
+    if caller.startswith("local:"):
+        name = caller.removeprefix("local:")
+        return name == "root" or (name in users and users[name]["group"] == "users")
+    return True
+
 def render(ctx: Context) -> None:
     cfg = ctx.read("agent")
+    users = ctx.read("users")
     rules = [{"from": rule["from"], "verbs": rule["verbs"]} for rule in cfg["allow"]]
     if cfg["provide"]["people"]:
-        for name, u in sorted(ctx.read("users").items()):
+        for name, u in sorted(users.items()):
             if not u["system"]:
                 rules.append({"from": "local:" + name, "verbs": ["hello", "provide", "store"]})
     ctx.file("/etc/wrath/agent.json", formats.json({
@@ -51,7 +63,15 @@ def render(ctx: Context) -> None:
     }))
     # What people ask for waits for what the machine itself is doing.
     nice = {"Nice": 10, "CPUWeight": 20, "IOWeight": 20}
-    front(ctx, "wrath-agent-local", LOCAL_SOCKET, "0666", "local", {"MaxConnections": 16}, nice)
+    # The socket is for those the rules let in, all in the `users` group as people are unless
+    # they say otherwise. Only when one isn't does anyone else on the machine reach it, and the
+    # agent turns away whoever no rule names. Root reaches it either way.
+    local = {"MaxConnections": 16}
+    mode = "0666"
+    if all([in_users(rule["from"], users) for rule in rules]):
+        local["SocketGroup"] = "users"
+        mode = "0660"
+    front(ctx, "wrath-agent-local", LOCAL_SOCKET, mode, "local", local, nice)
     if ctx.read("services.starmole.enable"):
         front(ctx, "wrath-agent", STARMOLE_SOCKET, "0600", "starmole", {}, {})
         ctx.set("services.starmole.services", {

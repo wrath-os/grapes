@@ -1,0 +1,10 @@
+[system]
+hostname = "box"
+
+[users.ada]
+
+[users.ci]
+group = "builders"
+
+[agent]
+allow = [{ from = "local:ci", verbs = ["provide"] }]
