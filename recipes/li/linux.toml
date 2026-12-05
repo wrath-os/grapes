@@ -96,6 +96,19 @@ want --module USB4 --module TYPEC --module TYPEC_UCSI --module UCSI_ACPI \
     --module TYPEC_DP_ALTMODE --module TYPEC_TBT_ALTMODE
 # The connectors switch between host and device through this, and UCSI gives up without it.
 want --enable USB_ROLE_SWITCH
+# Hardening that costs little: Landlock and Yama for programs that sandbox themselves and to keep
+# a user's programs from reading each other's memory, lockdown for Secure Boot to turn on, checks
+# on copies to and from programs and on the kernel's own lists, memory zeroed when handed out, and
+# randomized heap and stack layouts. SELinux comes with no policy and goes. No kexec, so only the
+# boot loader starts a kernel, no reading the kernel's memory through /proc, and no typing into
+# another program's terminal.
+scripts/config --set-str LSM "landlock,lockdown,yama,bpf"
+want --enable SECURITY_LANDLOCK --enable SECURITY_YAMA --enable SECURITY_LOCKDOWN_LSM \
+    --enable SECURITY_LOCKDOWN_LSM_EARLY --disable SECURITY_SELINUX --enable HARDENED_USERCOPY \
+    --enable FORTIFY_SOURCE --enable INIT_ON_ALLOC_DEFAULT_ON --enable SLAB_FREELIST_RANDOM \
+    --enable SLAB_FREELIST_HARDENED --enable SHUFFLE_PAGE_ALLOCATOR --enable LIST_HARDENED \
+    --enable RANDOMIZE_KSTACK_OFFSET_DEFAULT --enable SCHED_STACK_END_CHECK \
+    --enable ZERO_CALL_USED_REGS --disable KEXEC --disable PROC_KCORE --disable LEGACY_TIOCSTI
 make olddefconfig
 while read -r how name; do
     case $how in

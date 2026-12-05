@@ -176,7 +176,7 @@
 - `kernel.module_options`: a table whose values are each a string, default {}. Options by module, as `modprobe` takes them.
 - `kernel.modules`: a list of items that are each a string, default []. Loaded at every boot.
 - `kernel.package`: a string, default "linux". The kernel and its modules, such as `linux-latest`.
-- `kernel.sysctl`: a table whose values are each any value, default {}. Kernel settings by name, such as `vm.swappiness`.
+- `kernel.sysctl`: a table whose values are each any value, default {}. Kernel settings by name, such as `vm.swappiness`. `kernel.yama.ptrace_scope = 0` lets a debugger attach to any of your programs, not only those it started.
 
 ### mime
 

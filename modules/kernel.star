@@ -63,7 +63,9 @@ module(
             ),
             sysctl = option(
                 types.map(types.freeform),
-                doc = "Kernel settings by name, such as `vm.swappiness`.",
+                doc = "Kernel settings by name, such as `vm.swappiness`. " +
+                      "`kernel.yama.ptrace_scope = 0` lets a debugger attach to any of your " +
+                      "programs, not only those it started.",
             ),
         ),
         "hardware": types.record(

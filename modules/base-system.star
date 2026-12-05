@@ -135,8 +135,15 @@ def render(ctx: Context) -> None:
         ctx.restart("systemd-vconsole-setup.service", on = ["/etc/vconsole.conf"])
     # Nothing is enabled behind the configuration's back, on a first boot or any other.
     ctx.file("/etc/systemd/system-preset/00-wrath.preset", "ignore *\n")
-    # The kernel loads the modules it needs with this.
-    ctx.file("/etc/sysctl.d/50-wrath.conf", "kernel.modprobe = %s/bin/modprobe\n" % SYSTEM)
+    # The kernel loads the modules it needs with this. The kernel's addresses and its log stay
+    # with root, which keeps them from an attack's first steps, and its compiled BPF is hardened.
+    # `kernel.sysctl` sets any of these otherwise.
+    ctx.file("/etc/sysctl.d/50-wrath.conf", lines([
+        "kernel.modprobe = %s/bin/modprobe" % SYSTEM,
+        "kernel.kptr_restrict = 1",
+        "kernel.dmesg_restrict = 1",
+        "net.core.bpf_jit_harden = 2",
+    ]))
     ctx.unit("modprobe@.service.d/wrath.conf", {
         "Service": {"ExecSearchPath": SYSTEM + "/bin"},
     })
