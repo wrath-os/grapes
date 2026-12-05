@@ -31,14 +31,43 @@ def render(ctx: Context) -> None:
             # A backup reads everything but shouldn't slow down whoever's using the machine.
             "Nice": 19,
             "IOSchedulingClass": "idle",
+            # It reads what it backs up and writes only its cache and a repository on this
+            # machine's disks.
+            "NoNewPrivileges": True,
+            "PrivateTmp": True,
+            "ProtectSystem": "strict",
+            "ProtectHome": "read-only",
+            "PrivateDevices": True,
+            "ProtectKernelTunables": True,
+            "ProtectKernelModules": True,
+            "ProtectKernelLogs": True,
+            "ProtectControlGroups": True,
+            "ProtectClock": True,
+            "ProtectHostname": True,
+            "RestrictNamespaces": True,
+            "RestrictRealtime": True,
+            "RestrictSUIDSGID": True,
+            "LockPersonality": True,
+            "MemoryDenyWriteExecute": True,
+            "SystemCallArchitectures": "native",
         }
         if "environment" in backup:
             service["EnvironmentFile"] = backup["environment"]
+        before = []
+        local = backup["repository"].removeprefix("local:")
+        if local.startswith("/"):
+            # A repository that isn't there yet stays restic's to report, unless it's to be made,
+            # which happens outside the sandbox, as the rest of the system is read-only in it.
+            service["ReadWritePaths"] = ["-" + local]
+            if backup["initialize"]:
+                before.append("+mkdir -p -- " + systemd_arg(local))
         if backup["initialize"]:
             # restic says 10 when there's no repository there yet.
-            service["ExecStartPre"] = (
+            before.append(
                 "/bin/sh -c 'restic cat config >/dev/null 2>&1; [ $? -ne 10 ] || restic init'"
             )
+        if before:
+            service["ExecStartPre"] = before
         ctx.unit(unit + ".service", {
             "Unit": {
                 "Description": "Back up to " + backup["repository"],

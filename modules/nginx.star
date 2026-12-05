@@ -39,13 +39,18 @@ def render(ctx: Context) -> None:
         path = "/etc/nginx/%s.conf" % name
         ctx.package("nginx")
         logs = "/var/log/nginx/" + name
+        run = "/run/nginx-" + name
+        temporary = [
+            "  %s_temp_path %s/%s;" % (kind, run, kind)
+            for kind in ["client_body", "proxy", "fastcgi", "uwsgi", "scgi"]
+        ]
         ctx.file(path, lines([
-            "pid /run/nginx-%s/nginx.pid;" % name,
+            "pid %s/nginx.pid;" % run,
             "error_log %s-error.log;" % logs,
             "events {}",
             "http {",
             "  access_log %s-access.log;" % logs,
-        ] + servers + ["}"]))
+        ] + temporary + servers + ["}"]))
         ctx.unit("nginx-%s.service" % name, {
             "Unit": {"Description": "nginx (%s)" % name, "After": "network.target"},
             "Service": {
@@ -55,6 +60,34 @@ def render(ctx: Context) -> None:
                 "RuntimeDirectory": "nginx-%s" % name,
                 "LogsDirectory": "nginx",
                 "PrivateTmp": "yes",
+                # The master binds the port, hands its temporary directories to the workers, which
+                # run as nobody, and signals them. Nothing else needs root's powers or the rest of
+                # the system.
+                "CapabilityBoundingSet": [
+                    "CAP_NET_BIND_SERVICE",
+                    "CAP_SETUID",
+                    "CAP_SETGID",
+                    "CAP_CHOWN",
+                    "CAP_DAC_OVERRIDE",
+                    "CAP_KILL",
+                ],
+                "NoNewPrivileges": True,
+                "ProtectSystem": "strict",
+                "ProtectHome": "read-only",
+                "PrivateDevices": True,
+                "ProtectKernelTunables": True,
+                "ProtectKernelModules": True,
+                "ProtectKernelLogs": True,
+                "ProtectControlGroups": True,
+                "ProtectClock": True,
+                "ProtectHostname": True,
+                "RestrictNamespaces": True,
+                "RestrictRealtime": True,
+                "RestrictSUIDSGID": True,
+                "LockPersonality": True,
+                "MemoryDenyWriteExecute": True,
+                "RestrictAddressFamilies": ["AF_UNIX", "AF_INET", "AF_INET6"],
+                "SystemCallArchitectures": "native",
             },
             "Install": {"WantedBy": "multi-user.target"},
         }, restart_on = [path])

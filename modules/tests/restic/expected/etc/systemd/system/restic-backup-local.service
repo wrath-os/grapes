@@ -10,6 +10,24 @@ Environment=RESTIC_PASSWORD_FILE=/etc/restic/password
 Environment=RESTIC_CACHE_DIR=%C/restic-backup-local
 ExecStart=restic backup "/home/demo/Old Photos" /home/demo/Photos
 IOSchedulingClass=idle
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
 Nice=19
+NoNewPrivileges=yes
+PrivateDevices=yes
+PrivateTmp=yes
+ProtectClock=yes
+ProtectControlGroups=yes
+ProtectHome=read-only
+ProtectHostname=yes
+ProtectKernelLogs=yes
+ProtectKernelModules=yes
+ProtectKernelTunables=yes
+ProtectSystem=strict
+ReadWritePaths=-/mnt/backup
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+SystemCallArchitectures=native
 Type=oneshot
 User=root
