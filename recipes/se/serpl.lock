@@ -1,0 +1,9 @@
+[serpl]
+style = "cargo"
+record = "2c2f64cf4003a44ea8ecf8592fc128a70dc1b7fde90aefccb1696752e347075c"
+from = "be79002a9bb8a6646520c64745e4d3cb608e2f4434ad60b2b5cfa86c2ca3ea97"
+deps = ["rust-bin"]
+
+[[serpl.sources]]
+url = "https://github.com/yassinebridi/serpl/archive/0.3.11/serpl-0.3.11.tar.gz"
+hash = "e28cdbffd92640bf73486a13c0b36406514811694bf721d3ab7f459c107ae439"

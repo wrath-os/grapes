@@ -1,0 +1,10 @@
+[[package]]
+id = "headscale"
+version = "0.29.8"
+description = "Coordination server for Tailscale clients, to run your own"
+scope = "runtime"
+sources = [{ url = "https://github.com/juanfont/headscale/archive/v{version}/headscale-{version}.tar.gz" }]
+smoke = ["bin/headscale --help"]
+
+[package.go]
+packages = ["./cmd/headscale"]

@@ -14,3 +14,9 @@ args = [
   "-D man=false", "-D tests=false", "-D database=simple", "-D bashcompletiondir=no",
   "-D zshcompletiondir=no",
 ]
+# libpulse needs libpulsecommon, which PulseAudio keeps in lib/pulseaudio. Only files right in lib
+# go with the libraries that programs linking libpulse get, so it moves there.
+install = '''
+mv $DEST$PREFIX/lib/pulseaudio/libpulsecommon-*.so $DEST$PREFIX/lib/
+rmdir $DEST$PREFIX/lib/pulseaudio
+'''

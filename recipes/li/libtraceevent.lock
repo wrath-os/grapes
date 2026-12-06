@@ -1,0 +1,9 @@
+[libtraceevent]
+style = "meson"
+record = "fcc849c51acbde29880c74cdfe4e9c1600b026c82df4d2e6d5c63889b0248a6e"
+from = "2fa0358def99ed55fa10e4ee787819746ecb00f3210b6c794d51710a260099bd"
+deps = []
+
+[[libtraceevent.sources]]
+url = "https://git.kernel.org/pub/scm/libs/libtrace/libtraceevent.git/snapshot/libtraceevent-1.9.1.tar.gz"
+hash = "3bc19dd940914260ba591b5276723bf84bb43f82c7c3d4267622bee4d016ea55"

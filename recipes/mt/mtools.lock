@@ -1,0 +1,9 @@
+[mtools]
+style = "autotools"
+record = "6bdf6fd078677f334d6860f55bf3e5c6c258e0060e34aabd581f4445e30c9e5f"
+from = "6c68bc3fd8b0d4f5c4ef6db58dd9f9e29e3f2d5e0759bd2f33b97468eb23de06"
+deps = []
+
+[[mtools.sources]]
+url = "https://ftp.gnu.org/gnu/mtools/mtools-4.0.50.tar.gz"
+hash = "7f078accae7551c6b3a316ccd8296357329f7bbbc09583dcd1a2bbaeb081a7a4"

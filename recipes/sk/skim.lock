@@ -1,0 +1,9 @@
+[skim]
+style = "cargo"
+record = "8762cac07826d1511810b11641e4d81436d3840c37e2b0be22dff02a0b585db6"
+from = "3dd8225ac1d67c8ff3696f411b87c108926d7cf2061bdece97e9104dc20f6907"
+deps = ["rust-bin"]
+
+[[skim.sources]]
+url = "https://github.com/skim-rs/skim/archive/v5.9.0/skim-5.9.0.tar.gz"
+hash = "ef0a254a8bdf5ffc52dd5ebf909e7ed0498976b445dfadb8c412c29c1279baed"

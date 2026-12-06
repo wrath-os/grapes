@@ -1,0 +1,9 @@
+[cxxopts]
+style = "cmake"
+record = "8e1e48be98b472ed76ce8fee19790cdbd256c9faaa8105b7c0636ff6f9f00a7c"
+from = "24211e08258d08a5a8fb086b2e49a3fdfe79aa8e810976b65aa7f592e7dfa715"
+deps = ["cmake", "ninja", "pkgconf"]
+
+[[cxxopts.sources]]
+url = "https://github.com/jarro2783/cxxopts/archive/v3.3.1/cxxopts-3.3.1.tar.gz"
+hash = "3bfc70542c521d4b55a46429d808178916a579b28d048bd8c727ee76c39e2072"

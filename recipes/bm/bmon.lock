@@ -1,0 +1,9 @@
+[bmon]
+style = "autotools"
+record = "f4ed68af8783d2aceeef0d56424da238b359d4c0d201923c77e9d696691b14f0"
+from = "463e1a546ed415da316ad53e15bd854d8aee17803837d11ccd947bb621f97048"
+deps = []
+
+[[bmon.sources]]
+url = "https://github.com/tgraf/bmon/releases/download/v5.0/bmon-5.0.tar.gz"
+hash = "6016e41fdda9166b86b09a0ac601a0c453c3b35acdf904c97a8a555459ad73c0"

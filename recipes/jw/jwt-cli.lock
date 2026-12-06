@@ -1,0 +1,9 @@
+[jwt-cli]
+style = "cargo"
+record = "93050b89142ff099cb63e56ad496ff15b406f30dd6bb9759b757f28fe40ce7d3"
+from = "2f59def47700ce615802b07b99cfee8ae6bf159290699a3a188c01cd86146a66"
+deps = ["rust-bin"]
+
+[[jwt-cli.sources]]
+url = "https://github.com/mike-engel/jwt-cli/archive/6.2.0/jwt-cli-6.2.0.tar.gz"
+hash = "49d67d920391978684dc32b75e553a2abbd46c775365c0fb4b232d22c0ed653a"

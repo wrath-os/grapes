@@ -1,0 +1,9 @@
+[lsd]
+style = "cargo"
+record = "945d152017e6140b57f2012d31dc32cd7ff02e7d2a246d6c98aaf8fbb11b85e8"
+from = "e05ad53254a7744c9c13867c0992e1d4468c71d6efc9fcd2022d37393dfaf4fd"
+deps = ["rust-bin"]
+
+[[lsd.sources]]
+url = "https://github.com/lsd-rs/lsd/archive/v1.2.0/lsd-1.2.0.tar.gz"
+hash = "dae8d43087686a4a1de0584922608e9cbab00727d0f72e4aa487860a9cbfeefa"

@@ -1,0 +1,5 @@
+[git-crypt]
+
+[[git-crypt.sources]]
+url = "https://github.com/AGWA/git-crypt/archive/0.8.0/git-crypt-0.8.0.tar.gz"
+hash = "786199c24f8b79a54d62b98c24b1113606c4ebd83125e642b228704686305e69"

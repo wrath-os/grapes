@@ -1,0 +1,9 @@
+[libtracefs]
+style = "meson"
+record = "fcc849c51acbde29880c74cdfe4e9c1600b026c82df4d2e6d5c63889b0248a6e"
+from = "634665f1bd2ef07ec7129ad27f43367ee311599eb9c24c78e7655bab23d584e2"
+deps = []
+
+[[libtracefs.sources]]
+url = "https://git.kernel.org/pub/scm/libs/libtrace/libtracefs.git/snapshot/libtracefs-1.8.4.tar.gz"
+hash = "75187bad93e622c94c4a691173e45f08948d38b9a28e9b855b54a3e956d289a6"

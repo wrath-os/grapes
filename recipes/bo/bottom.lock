@@ -1,0 +1,9 @@
+[bottom]
+style = "cargo"
+record = "4f172704f28e8007a0f079e3f077262fdd220ef7d6a474e14c2ed146e901730e"
+from = "1ca85cd9ef4983bef35e6cdfeaa2b6f1450508d35eafbd101af75c7b3f438759"
+deps = ["rust-bin"]
+
+[[bottom.sources]]
+url = "https://github.com/ClementTsang/bottom/archive/0.15.0/bottom-0.15.0.tar.gz"
+hash = "9b38fd551ef9e67bb8dc09a658e7c9594913fc5c43154f264d5b776416ad1c4d"

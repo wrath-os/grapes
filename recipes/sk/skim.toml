@@ -1,0 +1,10 @@
+[[package]]
+id = "skim"
+version = "5.9.0"
+description = "Fuzzy finder for the terminal"
+scope = "runtime"
+sources = [{ url = "https://github.com/skim-rs/skim/archive/v{version}/skim-{version}.tar.gz" }]
+smoke = ["bin/sk --version"]
+
+[package.cargo]
+programs = ["sk"]

@@ -1,0 +1,12 @@
+[[package]]
+id = "bmon"
+version = "5.0"
+description = "Network bandwidth monitor for the terminal, per interface"
+scope = "runtime"
+deps = ["libconfuse", "libnl", "ncurses", "pkgconf", "autoconf", "automake"]
+sources = [{ url = "https://github.com/tgraf/bmon/releases/download/v{version}/bmon-{version}.tar.gz" }]
+smoke = ["bin/bmon --version"]
+
+# The release carries no configure script, so it is made first.
+[package.autotools]
+prepare = "autoreconf -fi"

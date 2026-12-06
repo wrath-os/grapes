@@ -1,0 +1,12 @@
+[[package]]
+id = "serpl"
+version = "0.3.11"
+description = "Searches and replaces across a project, in the terminal"
+scope = "runtime"
+# It searches with `rg`, which it finds by name.
+runtime_deps = ["ripgrep"]
+runs = ["rg"]
+sources = [{ url = "https://github.com/yassinebridi/serpl/archive/{version}/serpl-{version}.tar.gz" }]
+smoke = ["bin/serpl --version"]
+
+[package.cargo]

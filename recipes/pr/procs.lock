@@ -1,0 +1,9 @@
+[procs]
+style = "cargo"
+record = "5e7ee862e26e0a7c80118f1b18e61b846a0b1fba61ff1e3d89f6352dc829f10d"
+from = "756f2b5abc9ef10c091285b1c3842e1473210c72b8aa1f9cddf94891852e49b8"
+deps = ["rust-bin"]
+
+[[procs.sources]]
+url = "https://github.com/dalance/procs/archive/v0.14.12/procs-0.14.12.tar.gz"
+hash = "f2fab583fe98a9ae9505c5eecf4f3d9d4ad9bcb5d478a8222d52c87aa1ac602e"

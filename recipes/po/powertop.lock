@@ -1,0 +1,9 @@
+[powertop]
+style = "meson"
+record = "6f1f20bf74293897e81068f6e0e1e0cb1a55e75d5f4f2600f13d9e6faff5f677"
+from = "c1240f8c475af5dfa75c2ffc476f1ade0ee6fa0b948cbd7b489823aa86ce58dc"
+deps = []
+
+[[powertop.sources]]
+url = "https://github.com/fenrus75/powertop/archive/v2.16.1/powertop-2.16.1.tar.gz"
+hash = "73d5e96d992ed7f040e17c6c9130deebcf42c38990711840981c7afac6f7832f"

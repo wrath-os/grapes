@@ -1,0 +1,9 @@
+[cpio]
+style = "autotools"
+record = "e8130711848d353cc388ca62b11e669e3179ceed57160cf87829d9287d1c42b0"
+from = "d431c361119a11068b7b1d660f3675c84ef615f72c91caa6c07aa509a3c7a094"
+deps = []
+
+[[cpio.sources]]
+url = "https://ftp.gnu.org/gnu/cpio/cpio-2.15.tar.gz"
+hash = "efa50ef983137eefc0a02fdb51509d624b5e3295c980aa127ceee4183455499e"

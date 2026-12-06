@@ -1,0 +1,9 @@
+[msmtp]
+style = "autotools"
+record = "6f3aea7b76517341c6ebb7b67b406a0e448b2e47ae04d8834fba48ed0a9baa0b"
+from = "f55072a7ba582c365bfa2548510d49339813211cd1e5a20c9245015ab1e559f6"
+deps = []
+
+[[msmtp.sources]]
+url = "https://marlam.de/msmtp/releases/msmtp-1.8.34.tar.xz"
+hash = "84e8fe2a5a80a1ee7802013b3fbdb846a3f27a4163cf37a1c6d7c7f888873ead"

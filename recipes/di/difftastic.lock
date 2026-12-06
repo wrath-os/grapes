@@ -1,0 +1,9 @@
+[difftastic]
+style = "cargo"
+record = "f5afd06c9c2ac46b43ac02f55b8b0f8b12f59fba91cae6eb9a41e838e6a19a33"
+from = "e63bb997b075db49d08304ae5cfa04660c279f2b328648066a7d5734fd66ac95"
+deps = ["rust-bin"]
+
+[[difftastic.sources]]
+url = "https://github.com/Wilfred/difftastic/archive/0.72.0/difftastic-0.72.0.tar.gz"
+hash = "ed8e2d59d44d62289b17c9d241e469bd72565fadf13c260676fc7a23bc28a844"

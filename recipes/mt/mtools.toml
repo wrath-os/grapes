@@ -1,0 +1,10 @@
+[[package]]
+id = "mtools"
+version = "4.0.50"
+description = "Reads and writes FAT file systems without mounting them"
+scope = "runtime"
+sources = [{ url = "https://ftp.gnu.org/gnu/mtools/mtools-{version}.tar.gz" }]
+smoke = ["bin/mtools --version"]
+
+[package.autotools]
+args = ["--without-x"]

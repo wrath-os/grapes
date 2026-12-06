@@ -1,0 +1,10 @@
+[[package]]
+id = "jwt-cli"
+version = "6.2.0"
+description = "Encodes and decodes JSON Web Tokens"
+scope = "runtime"
+sources = [{ url = "https://github.com/mike-engel/jwt-cli/archive/{version}/jwt-cli-{version}.tar.gz" }]
+smoke = ["bin/jwt --version"]
+
+[package.cargo]
+programs = ["jwt"]

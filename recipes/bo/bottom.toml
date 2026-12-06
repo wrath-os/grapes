@@ -1,0 +1,10 @@
+[[package]]
+id = "bottom"
+version = "0.15.0"
+description = "System monitor for the terminal, with graphs of processes, memory and network"
+scope = "runtime"
+sources = [{ url = "https://github.com/ClementTsang/bottom/archive/{version}/bottom-{version}.tar.gz" }]
+smoke = ["bin/btm --version"]
+
+[package.cargo]
+programs = ["btm"]

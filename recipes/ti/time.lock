@@ -1,0 +1,9 @@
+[time]
+style = "autotools"
+record = "b13837309b2556a5bab0963f4666920e66586fd226febdc61059ec56df2a2aba"
+from = "9cc7febdba2cd2bf959352b9d43c46f6cb95fa23e9b30c54a21bca2142d6e112"
+deps = []
+
+[[time.sources]]
+url = "https://ftp.gnu.org/gnu/time/time-1.10.tar.xz"
+hash = "706bf7b8444ca9eb9037e9eda18e1d0eb7c2327ae7d8c2ce3a4823c5f80c7b11"

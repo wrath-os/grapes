@@ -1,0 +1,9 @@
+[pamixer]
+style = "meson"
+record = "6ddc630584e95d71a1d7b6046b98b687dc0cf142468f053f9e433e4732863bab"
+from = "edd612de10964d2813b1a125270e91c6de85017e3821e4ccec116695d15e3cbe"
+deps = []
+
+[[pamixer.sources]]
+url = "https://github.com/cdemoulins/pamixer/archive/1.6/pamixer-1.6.tar.gz"
+hash = "8b7199e495dc19b190f8f02ace8782f533266a4bd7c7d3cf6f4cf09b2de13e71"

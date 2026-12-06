@@ -1,0 +1,9 @@
+[[package]]
+id = "cxxopts"
+version = "3.3.1"
+description = "Command-line option parsing for C++, in a header"
+scope = "runtime"
+sources = [{ url = "https://github.com/jarro2783/cxxopts/archive/v{version}/cxxopts-{version}.tar.gz" }]
+
+[package.cmake]
+args = ["-D CXXOPTS_BUILD_EXAMPLES=OFF", "-D CXXOPTS_BUILD_TESTS=OFF", "-D CMAKE_INSTALL_LIBDIR=lib"]

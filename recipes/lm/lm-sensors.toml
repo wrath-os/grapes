@@ -1,0 +1,12 @@
+[[package]]
+id = "lm-sensors"
+version = "3.6.2"
+description = "Reads temperatures, fan speeds and voltages from the hardware's sensors"
+scope = "runtime"
+deps = ["flex", "bison", "perl", "which"]
+sources = [{ url = "https://github.com/lm-sensors/lm-sensors/archive/V3-6-2/lm-sensors-{version}.tar.gz" }]
+script = '''
+make -j$NPROC PREFIX=$PREFIX ETCDIR=/etc MANDIR=$PREFIX/share/man
+make install PREFIX=$PREFIX ETCDIR=$PREFIX/etc MANDIR=$PREFIX/share/man DESTDIR=$DEST
+'''
+smoke = ["bin/sensors --version"]

@@ -10,6 +10,22 @@ style (Starlark), the builder (Rust), or the recipe.
 
 ## Open
 
+### A library needs a private library from a subdirectory of lib
+
+- **Seen in:** libpulse, found building pamixer: linking failed with hundreds of undefined `pa_`
+  symbols. Browsers that load libpulse at run time had the same hole.
+- **What happened:** `libpulse.so` needs `libpulsecommon-17.0.so`, which PulseAudio installs in
+  `lib/pulseaudio`. The split puts only what's right in `lib` in the library output, so the
+  private library went to the main output. What links or loads libpulse gets the library output
+  alone and never finds it.
+- **What we did:** libpulse's install moves `libpulsecommon` into `lib`.
+- **What would prevent it:** `build --check` resolving each library in the library output from
+  that output alone, as what links it sees it; "every program finds its libraries" passed here.
+  Better still, the split keeping what a library's `NEEDED` entries name with it, but that
+  changes the split and so rebuilds everything.
+- **Belongs in:** the builder.
+- **Status:** worked around in libpulse.
+
 ### gettext's rules for XML files are split from the library that reads them
 
 - **Seen in:** zathura, whose metainfo file `msgfmt` translates.

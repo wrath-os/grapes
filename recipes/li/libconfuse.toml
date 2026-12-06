@@ -1,0 +1,9 @@
+[[package]]
+id = "libconfuse"
+version = "3.4"
+description = "Library for parsing configuration files"
+scope = "runtime"
+sources = [{ url = "https://github.com/libconfuse/libconfuse/releases/download/v{version}/confuse-{version}.tar.xz" }]
+
+[package.autotools]
+args = ["--disable-static", "--disable-examples"]

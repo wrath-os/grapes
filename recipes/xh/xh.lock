@@ -1,0 +1,9 @@
+[xh]
+style = "cargo"
+record = "726401c5120e7859c9767327702507656182f8f8ae27ed6ffe74bacb312e1c8f"
+from = "11202be3bcca3f8525667a3b03dae7dfa54be3e9bc64bfbd6f02fdeb7ebe3341"
+deps = ["rust-bin", "openssl", "pkgconf"]
+
+[[xh.sources]]
+url = "https://github.com/ducaale/xh/archive/v0.26.3/xh-0.26.3.tar.gz"
+hash = "8c54c7e8e878600d1a322151e0158c4fa6e6793283a45e355d0c1f87ca6d5640"

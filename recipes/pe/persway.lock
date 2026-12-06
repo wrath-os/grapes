@@ -1,0 +1,9 @@
+[persway]
+style = "cargo"
+record = "38c1dd075141c0581ddbe7325cc8532fb9f525c9821037b1712d85f3977386b5"
+from = "d229138a22b47e0b701385b5279ded5b81502a68bd31943af39bb05021b6f534"
+deps = ["rust-bin"]
+
+[[persway.sources]]
+url = "https://github.com/johnae/persway/archive/0.6.2/persway-0.6.2.tar.gz"
+hash = "9194f4e2725b814e163efedefd4254457ec51056d71020cc6572ed1b5f207c98"

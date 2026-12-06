@@ -1,0 +1,9 @@
+[[package]]
+id = "lsd"
+version = "1.2.0"
+description = "Lists files with colours and icons, an ls alternative"
+scope = "runtime"
+sources = [{ url = "https://github.com/lsd-rs/lsd/archive/v{version}/lsd-{version}.tar.gz" }]
+smoke = ["bin/lsd --version"]
+
+[package.cargo]

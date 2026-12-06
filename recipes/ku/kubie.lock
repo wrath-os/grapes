@@ -1,0 +1,9 @@
+[kubie]
+style = "cargo"
+record = "3fe93a6a95c4fb3d61b936681d055e77b215ef926821c7a4c73f7a93fc13afcf"
+from = "5c0b88b1b0c3cfb0f66a1c3e9d719921c7c05c5580b4088a89cc26e88458c117"
+deps = ["rust-bin"]
+
+[[kubie.sources]]
+url = "https://github.com/sbstp/kubie/archive/v0.28.1/kubie-0.28.1.tar.gz"
+hash = "f278c64826cd26fe2731e77afc15799c85c79347d32d62a472d49637c32ed792"

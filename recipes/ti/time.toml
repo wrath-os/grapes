@@ -1,0 +1,9 @@
+[[package]]
+id = "time"
+version = "1.10"
+description = "Runs a command and says how long it took and what it used"
+scope = "runtime"
+sources = [{ url = "https://ftp.gnu.org/gnu/time/time-{version}.tar.xz" }]
+smoke = ["bin/time --version", "bin/time -f %e true"]
+
+[package.autotools]

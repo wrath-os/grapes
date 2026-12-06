@@ -1,0 +1,9 @@
+[[package]]
+id = "git-lfs"
+version = "3.8.1"
+description = "Keeps large files outside a git repository, fetched as they're checked out"
+scope = "runtime"
+sources = [{ url = "https://github.com/git-lfs/git-lfs/archive/v{version}/git-lfs-{version}.tar.gz" }]
+smoke = ["bin/git-lfs version"]
+
+[package.go]

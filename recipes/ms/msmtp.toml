@@ -1,0 +1,11 @@
+[[package]]
+id = "msmtp"
+version = "1.8.34"
+description = "Sends mail to an SMTP server, for mail readers and scripts"
+scope = "runtime"
+deps = ["gnutls", "libsecret", "pkgconf"]
+sources = [{ url = "https://marlam.de/msmtp/releases/msmtp-{version}.tar.xz" }]
+smoke = ["bin/msmtp --version"]
+
+[package.autotools]
+args = ["--with-tls=gnutls", "--with-libsecret", "--without-libidn"]

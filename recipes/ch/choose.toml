@@ -1,0 +1,9 @@
+[[package]]
+id = "choose"
+version = "1.3.7"
+description = "Picks fields out of each line, a friendlier cut and awk"
+scope = "runtime"
+sources = [{ url = "https://github.com/theryangeary/choose/archive/v{version}/choose-{version}.tar.gz" }]
+smoke = ["bin/choose --version", "echo 'a b c' | bin/choose 1"]
+
+[package.cargo]

@@ -1,0 +1,10 @@
+[[package]]
+id = "pamixer"
+version = "1.6"
+description = "Sets and reads the volume of PulseAudio and PipeWire outputs from the command line"
+scope = "runtime"
+deps = ["meson", "ninja", "pkgconf", "libpulse", "cxxopts"]
+sources = [{ url = "https://github.com/cdemoulins/pamixer/archive/{version}/pamixer-{version}.tar.gz" }]
+smoke = ["bin/pamixer --help"]
+
+[package.meson]

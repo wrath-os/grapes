@@ -1,0 +1,9 @@
+[iftop]
+style = "autotools"
+record = "7fe59f66b1140b8ac48444fc679fdb0733e2140abad7d3afdc79d632a0035f54"
+from = "ddd29f8aecac09a0f9494cad6d200aefeec3d0e4082267df588e292e644cafe1"
+deps = []
+
+[[iftop.sources]]
+url = "https://www.ex-parrot.com/pdw/iftop/download/iftop-1.0pre4.tar.gz"
+hash = "f733eeea371a7577f8fe353d86dd88d16f5b2a2e702bd96f5ffb2c197d9b4f97"

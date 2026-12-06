@@ -1,0 +1,13 @@
+[[package]]
+id = "carapace"
+version = "1.8.6"
+description = "Completions for hundreds of commands, in every shell"
+scope = "runtime"
+sources = [{ url = "https://github.com/carapace-sh/carapace-bin/archive/v{version}/carapace-bin-{version}.tar.gz" }]
+smoke = ["bin/carapace --version"]
+
+# The list of completers is generated from the source tree before the build.
+[package.go]
+packages = ["./cmd/carapace"]
+before = "go generate ./cmd/carapace/..."
+ldflags = "-X main.version=1.8.6"
