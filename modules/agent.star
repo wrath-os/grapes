@@ -1,10 +1,11 @@
 # wrath's agent. People on the machine get packages through it without sudo, on a socket the
 # `users` group reaches, and with starmole, another machine's wrath reaches it as the `wrath`
-# service.
+# service, and the starmole console shows its page as `wrath-ui`.
 # systemd starts one agent for each connection, and `agent.allow` says which callers may use
 # which verbs.
 
 STARMOLE_SOCKET = "/run/wrath-agent.sock"
+BLOCK_SOCKET = "/run/wrath-agent-block.sock"
 LOCAL_SOCKET = "/run/wrath-agent-local.sock"
 
 def front(
@@ -74,8 +75,10 @@ def render(ctx: Context) -> None:
     front(ctx, "wrath-agent-local", LOCAL_SOCKET, mode, "local", local, nice)
     if ctx.read("services.starmole.enable"):
         front(ctx, "wrath-agent", STARMOLE_SOCKET, "0600", "starmole", {}, {})
+        front(ctx, "wrath-agent-block", BLOCK_SOCKET, "0600", "block", {"MaxConnections": 16}, nice)
         ctx.set("services.starmole.services", {
             "wrath": {"connect": STARMOLE_SOCKET, "identity": True},
+            "wrath-ui": {"connect": BLOCK_SOCKET, "identity": True},
         })
 
 module(

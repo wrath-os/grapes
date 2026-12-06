@@ -1,0 +1,11 @@
+[Unit]
+Description=wrath agent (block)
+
+[Socket]
+Accept=yes
+ListenStream=/run/wrath-agent-block.sock
+MaxConnections=16
+SocketMode=0600
+
+[Install]
+WantedBy=sockets.target

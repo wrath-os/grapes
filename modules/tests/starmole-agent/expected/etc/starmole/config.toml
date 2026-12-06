@@ -15,3 +15,7 @@ relays = ["default"]
 [services.wrath]
 connect = "/run/wrath-agent.sock"
 identity = true
+
+[services.wrath-ui]
+connect = "/run/wrath-agent-block.sock"
+identity = true

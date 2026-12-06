@@ -1,0 +1,12 @@
+[Unit]
+Description=wrath agent for a caller (block)
+X-RestartIfChanged=false
+
+[Service]
+CPUWeight=20
+ExecStart=/run/system/bin/wrath agent --front block
+IOWeight=20
+Nice=10
+StandardError=journal
+StandardInput=socket
+StandardOutput=socket
