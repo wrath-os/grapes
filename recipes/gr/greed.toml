@@ -3,7 +3,7 @@
 # when it starts, so their names in it keep them in its run path.
 [[package]]
 id = "greed"
-version = "0.4.3"
+version = "0.4.4"
 description = "Modal editor with Helix, Vim and VS Code keys and Luau plugins"
 scope = "runtime"
 # wasmtime builds its C API, and aws-lc its crypto, with cmake.
