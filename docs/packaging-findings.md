@@ -23,6 +23,20 @@ style (Starlark), the builder (Rust), or the recipe.
   that output alone, as what links it sees it; "every program finds its libraries" passed here.
   Better still, the split keeping what a library's `NEEDED` entries name with it, but that
   changes the split and so rebuilds everything.
+- **Status:** the check is built: "its libraries find theirs from the library output".
+
+### patchelf damages programs that carry their code inside them
+
+- **Seen in:** claude-code, a program Bun compiles with its JavaScript packed into an ELF section.
+  After `patchelf --set-interpreter` it said it was damaged and its embedded program couldn't be
+  read.
+- **What happened:** patchelf moves sections to make room for the longer interpreter path, and
+  the program finds its packed code by an offset that no longer holds. Bun itself has nothing
+  packed, so its recipe can patch it.
+- **What we did:** the program stays as downloaded, and `claude` starts it through our loader.
+- **What would prevent it:** `build --check` running every program in `bin`, so a damaged one
+  shows up even without a smoke test; the prebuilt style starting such programs through the
+  loader when asked.
 - **Belongs in:** the builder.
 - **Status:** worked around in libpulse.
 

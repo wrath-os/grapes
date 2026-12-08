@@ -1,0 +1,18 @@
+# Claude Code as Anthropic builds it, one program that needs only glibc. Its code is packed into
+# the program, which patchelf would damage, so `claude` starts it through our loader instead.
+[[package]]
+id = "claude-code"
+version = "2.1.339"
+description = "Anthropic's coding agent for the terminal"
+scope = "runtime"
+arch_names = { x86_64 = "x64", aarch64 = "arm64" }
+sources = [{ url = "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/{version}/linux-{arch_name}/claude", file = true, into = "claude" }]
+# It can't update itself in the store; a new version is a new recipe.
+script = '''
+install -Dm755 claude $DEST$PREFIX/lib/claude-code/claude
+mkdir -p $DEST$PREFIX/bin
+printf '#!/bin/sh\nexport DISABLE_AUTOUPDATER=1\nexec %s %s "$@"\n' \
+    "$WRATH_LOADER" "$PREFIX/lib/claude-code/claude" > $DEST$PREFIX/bin/claude
+chmod +x $DEST$PREFIX/bin/claude
+'''
+smoke = ["bin/claude --version"]

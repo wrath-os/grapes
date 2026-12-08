@@ -1,0 +1,5 @@
+[claude-code]
+
+[[claude-code.sources]]
+url = "https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.339/linux-x64/claude"
+hash = "d75a18d2410ad9e4975803acf90135def745fa25a676baf84387265e82254bfe"
