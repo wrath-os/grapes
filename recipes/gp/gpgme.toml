@@ -1,0 +1,13 @@
+[[package]]
+id = "gpgme"
+version = "2.3.1"
+description = "Library for programs that encrypt and sign with GnuPG"
+scope = "runtime"
+deps = ["libgpg-error", "libassuan", "gnupg", "glib"]
+sources = [{ url = "https://gnupg.org/ftp/gcrypt/gpgme/gpgme-{version}.tar.bz2" }]
+
+[package.autotools]
+args = [
+  "--disable-static", "--disable-gpg-test", "--disable-gpgsm-test", "--disable-gpgconf-test",
+  "--disable-g13-test",
+]

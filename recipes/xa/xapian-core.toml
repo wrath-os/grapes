@@ -1,0 +1,12 @@
+[[package]]
+id = "xapian-core"
+version = "1.4.33"
+description = "Search engine library, which notmuch indexes mail with"
+track = "1.4."
+scope = "runtime"
+deps = ["zlib", "util-linux"]
+sources = [{ url = "https://oligarchy.co.uk/xapian/{version}/xapian-core-{version}.tar.xz" }]
+smoke = ["bin/xapian-config --version"]
+
+[package.autotools]
+args = ["--disable-static", "--disable-documentation"]

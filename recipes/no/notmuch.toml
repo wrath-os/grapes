@@ -1,0 +1,16 @@
+[[package]]
+id = "notmuch"
+version = "0.40"
+description = "Fast mail indexer and search, by thread and tag"
+scope = "runtime"
+deps = ["xapian-core", "gmime3", "talloc", "glib", "zlib", "pkgconf", "python3", "gnupg"]
+sources = [{ url = "https://notmuchmail.org/releases/notmuch-{version}.tar.xz" }]
+smoke = ["bin/notmuch --version"]
+# configure runs gpg to check GMime can give encrypted mail's session keys.
+script = '''
+# notmuch's configure is its own and refuses options it doesn't know, so it runs here as is.
+./configure --prefix=$PREFIX --without-docs --without-api-docs --without-emacs --without-ruby \
+  --without-desktop --without-bash-completion --without-zsh-completion
+make -j$NPROC
+make install DESTDIR=$DEST
+'''

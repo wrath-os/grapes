@@ -1,0 +1,9 @@
+[gpgme]
+style = "autotools"
+record = "bb2d0a37762f20129804a94292772d34cbe78c5bf2523e9cc7292cac0e110ea2"
+from = "06057d732ffc15d04221d7b3db46f8377654c64ad935487bdedbf8678ac5d9d3"
+deps = []
+
+[[gpgme.sources]]
+url = "https://gnupg.org/ftp/gcrypt/gpgme/gpgme-2.3.1.tar.bz2"
+hash = "2bf94e0e677e5a8fc31f79dd323f91c5416b36fb851058bc1e8bce39f2642434"

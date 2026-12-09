@@ -1,0 +1,15 @@
+[[package]]
+id = "talloc"
+version = "2.5.0"
+description = "Hierarchical, reference-counted memory allocator from Samba"
+scope = "runtime"
+deps = ["python3", "pkgconf"]
+sources = [{ url = "https://www.samba.org/ftp/talloc/talloc-{version}.tar.gz" }]
+script = '''
+# Samba's build tool needs Python only to build. Its Makefile finds the tool with `which`, so
+# the tool runs here directly.
+./configure --prefix=$PREFIX --disable-python --disable-rpath
+export PYTHONHASHSEED=1 WAF_MAKE=1
+buildtools/bin/waf build -j$NPROC
+buildtools/bin/waf install --destdir=$DEST
+'''

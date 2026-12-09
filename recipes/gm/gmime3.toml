@@ -1,0 +1,13 @@
+[[package]]
+id = "gmime3"
+version = "3.2.16"
+description = "Library for parsing and creating MIME messages, 3.x series"
+track = "3."
+scope = "runtime"
+deps = ["glib", "zlib", "pkgconf", "gpgme"]
+sources = [{ url = "https://github.com/jstedfast/gmime/releases/download/{version}/gmime-{version}.tar.xz" }]
+
+[package.autotools]
+args = [
+  "--disable-static", "--disable-introspection", "--disable-vala", "--disable-gtk-doc",
+]

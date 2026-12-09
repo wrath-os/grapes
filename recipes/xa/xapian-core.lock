@@ -1,0 +1,9 @@
+[xapian-core]
+style = "autotools"
+record = "a26323c2556b4953c1a1d87a854b4f864822d87079ccd1c70c8fda62fd6facb8"
+from = "246b5bc9b439a557b5f596df7af4ed58db372288088e06484f087c092d96258e"
+deps = []
+
+[[xapian-core.sources]]
+url = "https://oligarchy.co.uk/xapian/1.4.33/xapian-core-1.4.33.tar.xz"
+hash = "615d97f14a598e415047b1337eae9cacaeed4a7601a8d20663b514e01a0ae119"

@@ -1,0 +1,9 @@
+[gmime3]
+style = "autotools"
+record = "556a25695a39b2cda395ebdf64f0dce6b1ca03fd7320c22d62eb30ac4b228d86"
+from = "9e7da305ea1725967ae7deccebcbcc49aa4e1d3405e603bc80edde73fca29356"
+deps = []
+
+[[gmime3.sources]]
+url = "https://github.com/jstedfast/gmime/releases/download/3.2.16/gmime-3.2.16.tar.xz"
+hash = "c633b79e4375f274ae4dfb19a7c7a1a8d687ebd502de39ee3521052068195342"
