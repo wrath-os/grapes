@@ -336,6 +336,12 @@
 - `services.ssh.port`: an integer from 1 to 65535, default 22.
 - `users.<name>.authorized_keys`: a list of items that are each a string, default []. Public keys that can log in as this user over SSH.
 
+### ssh-client
+
+- `users.<name>.programs.ssh.enable`: a boolean, default false.
+- `users.<name>.programs.ssh.hosts`: a table whose values are each any value, default {}. Settings for each `Host` pattern, such as `"*".ServerAliveInterval = 15`, or a `Match` line. `*` comes last, since ssh takes the first value it finds.
+- `users.<name>.programs.ssh.includes`: a list of items that are each a string, default []. Files ssh reads first, such as `~/.ssh/config.d/*.conf`.
+
 ### starmole
 
 - `services.starmole.allow`: a list of items that are each a table, default []. What members may do here.

@@ -1,0 +1,12 @@
+[system]
+hostname = "box"
+
+[users.bo.programs.ssh]
+enable = true
+includes = ["~/.ssh/config.d/*.conf"]
+hosts."*".ControlMaster = "auto"
+hosts."*".ForwardAgent = true
+hosts."*".ServerAliveInterval = 15
+hosts."github.com".ForwardAgent = false
+hosts."github.com".IdentityFile = ["~/.ssh/id_ed25519_alt", "~/.ssh/id_ed25519"]
+hosts."Match host *.internal exec \"true\"".User = "admin"
