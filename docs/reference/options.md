@@ -487,3 +487,7 @@
 - `services.<name>.ready`: a string, default "started". When it counts as started: `started`, `exit` for a task that runs once, or `tcp:PORT` once something listens there.
 - `services.<name>.restart`: one of "on-failure", "always", "never", default "on-failure".
 - `services.<name>.systemd`: any value, default {}. Unit settings only systemd has, by section, such as `Service.Nice`.
+
+### scripts
+
+- `scripts`: a table whose values are each a string, default {}. Commands of the project's own: each runs with `/bin/sh` in the project's environment, its arguments in `"$@"`.
