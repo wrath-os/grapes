@@ -1,0 +1,42 @@
+# The AWS command line, `aws`, for S3 and the other AWS services, and stores that speak S3.
+# The CLI isn't on the index: the uv.lock beside this recipe pins what it needs, and its own
+# build backend builds it from the release's sources.
+[[package]]
+id = "awscli2"
+version = "2.43.5"
+description = "Command line for AWS and S3-compatible storage"
+homepage = "https://aws.amazon.com/cli/"
+scope = "runtime"
+# Help pages are rendered by `groff`, which it finds by name, and it runs `troff` and
+# `grotty` the same way.
+runtime_deps = ["groff"]
+runs = ["groff", "troff", "grotty"]
+sources = [
+  { url = "tree:recipes/aw/awscli2", include = ["pyproject.toml", "uv.lock"] },
+  { url = "https://github.com/aws/aws-cli/archive/{version}.tar.gz", into = "aws-cli" },
+]
+smoke = [
+  "bin/aws --version",
+  "sh: HOME=$(mktemp -d) $OUT/bin/aws s3api put-object --generate-cli-skeleton | grep -q Bucket",
+  "sh: HOME=$(mktemp -d) $OUT/bin/aws configure list",
+  "sh: HOME=$(mktemp -d) PAGER=cat $OUT/bin/aws s3 cp help | grep -q 'Copies a local file'",
+]
+
+[package.python]
+install = '''
+# Its backend imports the CLI to index its commands for completion, so it builds with what
+# the lock installed, flit_core among it, on the path, writing no bytecode into it.
+site=lib/awscli2/site
+HOME=/build PYTHONPATH=$DEST$PREFIX/$site PYTHONDONTWRITEBYTECODE=1 uv pip install --offline \
+  --no-index --no-build-isolation --no-deps --python $(command -v python3) \
+  --target $DEST$PREFIX/$site ./aws-cli
+find $DEST$PREFIX/$site -name uv_cache.json -delete
+rm -r $DEST$PREFIX/$site/bin
+sed -i -e /uv_cache.json/d -e '/^bin\//d' $DEST$PREFIX/$site/awscli-*.dist-info/RECORD
+# Upstream's own scripts, run by the python3 on PATH, with the installed modules found first.
+for name in aws aws_completer; do
+  sed "1s|.*|#!/usr/bin/env python3\nimport sys; sys.path.insert(0, '$PREFIX/$site')|" \
+    aws-cli/bin/$name > $DEST$PREFIX/bin/$name
+  chmod +x $DEST$PREFIX/bin/$name
+done
+'''

@@ -35,6 +35,36 @@ style (Starlark), the builder (Rust), or the recipe.
 - **What would prevent it:** the autotools style passing `--disable-static` unless a recipe asks
   for archives, or the link view putting the library output first.
 
+### A Python program that isn't on the index
+
+- **Seen in:** awscli2. The AWS CLI v2 is released only as a source archive on GitHub, with no
+  `uv.lock`, and its build backend imports the CLI, and so all its dependencies, to index its
+  commands for completion.
+- **What happened:** the python style reads the lock from the first source and installs the
+  project from it, so the lock has to come from grapes; a lock whose project is the archive
+  can't be the first source. The style's cleanup of `uv_cache.json` and bytecode runs before
+  anything a recipe installs after it.
+- **What we did:** a virtual project beside the recipe with the CLI's dependencies and its
+  backend's `flit_core`, the archive as a second source, and `install` lines that build the
+  CLI with uv, the lock's packages on `PYTHONPATH` and `PYTHONDONTWRITEBYTECODE=1`, then repeat
+  the cleanup and write the launchers from upstream's scripts.
+- **What would prevent it:** a python style option naming a directory to build as the project
+  after the lock's packages are installed, with them on its path and the same cleanup after.
+- **Belongs in:** the python style.
+- **Status:** open.
+
+### `runs` given a program that runs others by name
+
+- **Seen in:** awscli2, whose help pages go through `groff`: `groff: error: couldn't exec troff`.
+- **What happened:** `runs = ["groff"]` puts only `groff` on the CLI's PATH. Started by name from
+  that PATH, groff looked for `troff` and `grotty` there too and found neither, though groff run
+  by its full path finds them beside it.
+- **What we did:** `runs = ["groff", "troff", "grotty"]`.
+- **What would prevent it:** `runs` taking a package's helpers along with the program it names,
+  or groff finding its helpers in its own directory however it's started.
+- **Belongs in:** wrath's recipe format, or the groff recipe.
+- **Status:** open.
+
 ### A library needs a private library from a subdirectory of lib
 
 - **Seen in:** libpulse, found building pamixer: linking failed with hundreds of undefined `pa_`

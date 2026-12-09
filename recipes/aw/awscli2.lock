@@ -1,0 +1,5 @@
+[awscli2]
+
+[[awscli2.sources]]
+url = "https://github.com/aws/aws-cli/archive/2.43.5.tar.gz"
+hash = "8142f97ec62b6ff9537a02eeb15901ce79542378b9bd9952bd0797eee7286f09"
