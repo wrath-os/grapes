@@ -54,6 +54,12 @@
 - `builds.<name>.package`: a string, optional. The package to start from. Without one, the package with the build's name.
 - `builds.<name>.patches`: a list of items that are each a string, default []. Patch files to apply, relative to the configuration.
 
+### claude-code
+
+- `programs.claude-code.enable`: a boolean, default false. Whether it's on.
+- `programs.claude-code.project_environments`: a boolean, default true. Run each command in the environment of the wrath project it runs in.
+- `programs.claude-code.settings`: any value, default {}. Managed settings for everyone, which their own settings can't override, such as `permissions.deny`.
+
 ### disks
 
 - `disks.<name>.devices.at_least`: a string, optional. The smallest size, such as `500G`.

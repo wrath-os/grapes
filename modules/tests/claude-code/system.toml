@@ -1,0 +1,6 @@
+[system]
+hostname = "box"
+
+[programs.claude-code]
+enable = true
+settings.permissions.deny = ["Bash(rm -rf /*)"]

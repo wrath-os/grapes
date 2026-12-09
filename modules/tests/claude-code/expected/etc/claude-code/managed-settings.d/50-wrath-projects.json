@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "command": "echo 'eval \"$(wrath shell --export posix)\"' >> \"$CLAUDE_ENV_FILE\"",
+            "type": "command"
+          }
+        ]
+      }
+    ]
+  }
+}
