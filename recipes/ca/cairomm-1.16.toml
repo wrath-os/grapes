@@ -1,0 +1,12 @@
+[[package]]
+id = "cairomm-1.16"
+version = "1.18.1"
+description = "C++ bindings for the Cairo graphics library, the 1.16 API that gtkmm 4 uses"
+track = "1.18."
+scope = "runtime"
+deps = ["cairo", "libsigc++3"]
+propagates = ["cairo", "libsigc++3"]
+sources = [{ url = "https://www.cairographics.org/releases/cairomm-{version}.tar.xz" }]
+
+[package.meson]
+args = ["-D build-examples=false", "-D build-documentation=false", "-D build-tests=false"]

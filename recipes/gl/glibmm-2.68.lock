@@ -1,0 +1,9 @@
+["glibmm-2.68"]
+style = "meson"
+record = "451cd7d996aacfb02cf316c9a5ca64c17a8c8cbba6d1d282b1f37b860caac6e4"
+from = "92429b12ead7818a017fc07ca22f4521ba5180bd0a8d1a0b37865da0eb3dd153"
+deps = ["meson", "ninja", "pkgconf"]
+
+[["glibmm-2.68".sources]]
+url = "https://download.gnome.org/sources/glibmm/2.84/glibmm-2.84.0.tar.xz"
+hash = "56ee5f51c8acfc0afdf46959316e4c8554cb50ed2b6bc5ce389d979cbb642509"

@@ -1,0 +1,13 @@
+[[package]]
+id = "glibmm-2.68"
+version = "2.84.0"
+description = "C++ bindings for GLib, the 2.68 API that gtkmm 4 uses"
+# Follows GLib's series, which it needs at least.
+track = "2.84."
+scope = "runtime"
+deps = ["glib", "libsigc++3"]
+propagates = ["glib", "libsigc++3"]
+sources = [{ url = "https://download.gnome.org/sources/glibmm/{series}/glibmm-{version}.tar.xz" }]
+
+[package.meson]
+args = ["-D build-examples=false", "-D build-documentation=false"]

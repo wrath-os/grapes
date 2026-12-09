@@ -97,12 +97,12 @@ style (Starlark), the builder (Rust), or the recipe.
 
 ### gettext's rules for XML files are split from the library that reads them
 
-- **Seen in:** zathura, whose metainfo file `msgfmt` translates.
+- **Seen in:** zathura and pavucontrol, whose metainfo files `msgfmt` translates.
 - **What happened:** `msgfmt` said "cannot locate ITS rules". The rules in
   `share/gettext-0.26/its` went to gettext's programs output, and `libgettextsrc`, in the library
   output, looks for them beside itself; its path to them is put together at run time, so the split
   didn't see the reference.
-- **What we did:** zathura sets `GETTEXTDATADIRS` to the programs output's copy.
+- **What we did:** each sets `GETTEXTDATADIRS` to the programs output's copy.
 - **What would prevent it:** keeping `share/gettext-*` with gettext's library. That rebuilds
   everything that uses gettext.
 

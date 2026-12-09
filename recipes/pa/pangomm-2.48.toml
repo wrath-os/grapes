@@ -1,0 +1,13 @@
+[[package]]
+id = "pangomm-2.48"
+version = "2.56.2"
+description = "C++ bindings for Pango text layout, the 2.48 API that gtkmm 4 uses"
+# Follows Pango's series.
+track = "2.56."
+scope = "runtime"
+deps = ["pango", "glibmm-2.68", "cairomm-1.16"]
+propagates = ["pango", "glibmm-2.68", "cairomm-1.16"]
+sources = [{ url = "https://download.gnome.org/sources/pangomm/{series}/pangomm-{version}.tar.xz" }]
+
+[package.meson]
+args = ["-D build-documentation=false"]

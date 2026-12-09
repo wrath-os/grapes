@@ -1,0 +1,9 @@
+["libsigc++3"]
+style = "meson"
+record = "451cd7d996aacfb02cf316c9a5ca64c17a8c8cbba6d1d282b1f37b860caac6e4"
+from = "72de9a1ea7c9fa85f6d146fe584e4a0ef004bc577e479d98ab16ca9b18db5e18"
+deps = ["meson", "ninja", "pkgconf"]
+
+[["libsigc++3".sources]]
+url = "https://download.gnome.org/sources/libsigc++/3.6/libsigc++-3.6.0.tar.xz"
+hash = "c3d23b37dfd6e39f2e09f091b77b1541fbfa17c4f0b6bf5c89baef7229080e17"

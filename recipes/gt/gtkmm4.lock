@@ -1,0 +1,9 @@
+[gtkmm4]
+style = "meson"
+record = "a20cc282b330cae17cb0838e62bfa4f4f43ba001707272f8fbb227ebb6912934"
+from = "027117a6c13aafd8e7d7d2cfd31572eeca39e22bfde52e9fa058509cba4a2bb7"
+deps = ["meson", "ninja", "pkgconf"]
+
+[[gtkmm4.sources]]
+url = "https://download.gnome.org/sources/gtkmm/4.22/gtkmm-4.22.0.tar.xz"
+hash = "2e8a21b4b0725f620e33aaee0cd343ed121b533275b632896619b1c89e96de67"

@@ -1,0 +1,9 @@
+["pangomm-2.48"]
+style = "meson"
+record = "ae147d3eaef2c477320ded4db807b8357fdc9c129084eb8fed56312cd93b0c34"
+from = "5099cbdc4cc445e369f6d5241a0633955cab463d60287149ab94835d19c3fb6b"
+deps = ["meson", "ninja", "pkgconf"]
+
+[["pangomm-2.48".sources]]
+url = "https://download.gnome.org/sources/pangomm/2.56/pangomm-2.56.2.tar.xz"
+hash = "f1e984c85a85b6a0e61616366521f51dd8282a072bb45d15b5084762b62f4c0e"

@@ -5,7 +5,7 @@ id = "libpulse"
 version = "17.0"
 description = "Client library for PulseAudio sound servers"
 scope = "runtime"
-deps = ["meson", "ninja", "pkgconf", "python3", "m4-final", "libsndfile"]
+deps = ["meson", "ninja", "pkgconf", "python3", "m4-final", "libsndfile", "glib"]
 sources = [{ url = "https://www.freedesktop.org/software/pulseaudio/releases/pulseaudio-{version}.tar.xz" }]
 
 [package.meson]
@@ -13,6 +13,8 @@ args = [
   "-D auto_features=disabled", "-D daemon=false", "-D client=true", "-D doxygen=false",
   "-D man=false", "-D tests=false", "-D database=simple", "-D bashcompletiondir=no",
   "-D zshcompletiondir=no",
+  # libpulse-mainloop-glib, which GTK programs such as pavucontrol run PulseAudio in.
+  "-D glib=enabled",
 ]
 # libpulse needs libpulsecommon, which PulseAudio keeps in lib/pulseaudio. Only files right in lib
 # go with the libraries that programs linking libpulse get, so it moves there.

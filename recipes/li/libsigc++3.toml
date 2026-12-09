@@ -1,0 +1,11 @@
+[[package]]
+id = "libsigc++3"
+version = "3.6.0"
+description = "Typesafe callback and signal library for C++, 3.x series"
+# gtkmm 4 and its libraries need the 3 series; gtkmm 3 keeps libsigc++'s 2.
+track = "3."
+scope = "runtime"
+sources = [{ url = "https://download.gnome.org/sources/libsigc++/{series}/libsigc++-{version}.tar.xz" }]
+
+[package.meson]
+args = ["-D build-examples=false", "-D build-documentation=false"]

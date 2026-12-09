@@ -1,0 +1,9 @@
+["cairomm-1.16"]
+style = "meson"
+record = "a0722ee785e94429381fc76dec7c2edd17de4f8c37f8808ba46b2df6c81ce48f"
+from = "03578d0f5c8a5307dd0446fe6b66ed1a15a8b37426e18f024b27e4fcafe37419"
+deps = ["meson", "ninja", "pkgconf"]
+
+[["cairomm-1.16".sources]]
+url = "https://www.cairographics.org/releases/cairomm-1.18.1.tar.xz"
+hash = "e0e996a979ee52c840dca3ee74f5d005e3259b94ddce58f255d3b6f47c8cb41d"

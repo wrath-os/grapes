@@ -1,0 +1,9 @@
+[pavucontrol]
+style = "meson"
+record = "99dd45c1c3fe692e684c8ea7f75454bf031540df6b2b9575f2a4f6907e37c1e8"
+from = "9596304851683aee69fe15fb882e64df6823fa6dcd3f1b5abe42978416599330"
+deps = ["meson", "ninja", "pkgconf"]
+
+[[pavucontrol.sources]]
+url = "https://www.freedesktop.org/software/pulseaudio/pavucontrol/pavucontrol-6.2.tar.xz"
+hash = "e93a7836c7307dcbc989e95fc7ec0878322514c475fabd90e89ed52fd4f15d32"

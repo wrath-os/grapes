@@ -1,0 +1,14 @@
+[[package]]
+id = "pavucontrol"
+version = "6.2"
+description = "Volume control for PulseAudio and PipeWire's PulseAudio server"
+scope = "runtime"
+deps = ["gtkmm4", "libsigc++3", "libpulse", "json-glib", "gettext"]
+sources = [{ url = "https://www.freedesktop.org/software/pulseaudio/pavucontrol/pavucontrol-{version}.tar.xz" }]
+
+[package.meson]
+# gettext's split leaves the rules for translating metainfo files away from the library that
+# reads them.
+env = { GETTEXTDATADIRS = "$WRATH_DEP_gettext/share/gettext-0.26" }
+# Without a sound on each volume change, which needs libcanberra, and without the README lynx makes.
+args = ["-D audio-feedback=disabled", "-D lynx=disabled"]
