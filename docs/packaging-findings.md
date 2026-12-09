@@ -10,6 +10,31 @@ style (Starlark), the builder (Rust), or the recipe.
 
 ## Open
 
+### gcc alone can't build programs outside a build
+
+- **Seen in:** building wrath with grapes' Rust in `wrath shell`, for working on wrath on a wrath
+  machine. `gcc` found no `stdio.h`, linked for `/lib64/ld-linux-x86-64.so.2`, and there was no
+  `cc`, which cargo links with.
+- **What happened:** builds get glibc's headers and start files from their view and the loader
+  and run paths from the compiler wrapper. A person's shell has neither, and gcc's `libgcc_s.so`
+  link script is in its development output.
+- **What we did:** a `cc` package: `cc`, `gcc`, `c++`, `g++` and `cpp` as scripts that add
+  glibc's headers, start files and loader, binutils, and run paths for libc and gcc's
+  libraries, with a `libgcc_s.so` script of its own.
+- **What would prevent it:** nothing more; the package is the fix. Libraries from other
+  packages, through pkg-config, still need `PKG_CONFIG_PATH` and run paths in a shell.
+
+### A static archive linked in place of the shared library
+
+- **Seen in:** swtpm against libtpms: `relocation R_X86_64_PC32 against symbol ... can not be used
+  when making a shared object; recompile with -fPIC`.
+- **What happened:** libtpms installed `libtpms.a` and `libtpms.so`. The split puts the archive
+  in the development output and the shared library in the library output, and the linker took
+  the archive.
+- **What we did:** libtpms is configured with `--disable-static`.
+- **What would prevent it:** the autotools style passing `--disable-static` unless a recipe asks
+  for archives, or the link view putting the library output first.
+
 ### A library needs a private library from a subdirectory of lib
 
 - **Seen in:** libpulse, found building pamixer: linking failed with hundreds of undefined `pa_`

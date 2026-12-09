@@ -1,0 +1,15 @@
+# iasl, the ACPI compiler firmware such as OVMF is built with.
+[[package]]
+id = "acpica"
+version = "20260930"
+description = "ACPI tables compiler and tools"
+scope = "runtime"
+deps = ["flex", "bison-final", "m4-final"]
+sources = [{ url = "https://github.com/acpica/acpica/releases/download/{version}/acpica-unix-{version}.tar.gz" }]
+script = '''
+make -j$NPROC iasl acpidump acpixtract
+make install PREFIX=$PREFIX DESTDIR=$DEST INSTALLFLAGS=-m755
+'''
+smoke = ['''sh: cd $(mktemp -d)
+printf 'DefinitionBlock ("", "SSDT", 2, "WRATH", "PROBE", 1) {}\n' > probe.asl
+$OUT/bin/iasl probe.asl && test -s probe.aml''']

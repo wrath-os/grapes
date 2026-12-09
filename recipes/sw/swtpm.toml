@@ -1,0 +1,17 @@
+# The software TPM that virtual machines are given, as a socket QEMU talks to.
+[[package]]
+id = "swtpm"
+version = "0.10.2"
+description = "TPM emulator for virtual machines"
+scope = "runtime"
+deps = [
+  "libtpms", "openssl", "json-glib", "glib", "libseccomp", "gnutls", "libtasn1", "pkgconf",
+  "gmp-lib", "autoconf", "automake", "libtool", "python3", "perl",
+]
+sources = [{ url = "https://github.com/stefanberger/swtpm/archive/v{version}/swtpm-{version}.tar.gz" }]
+smoke = ["bin/swtpm --version", "sh: $OUT/bin/swtpm socket --tpm2 --print-capabilities | grep -q tpm-2.0"]
+
+# The release carries no configure script, so it is made first.
+[package.autotools]
+prepare = "autoreconf -fi"
+args = ["--with-openssl", "--without-selinux", "--disable-tests"]

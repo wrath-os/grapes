@@ -1,0 +1,9 @@
+[swtpm]
+style = "autotools"
+record = "a9f23bb5fa53f79f385e72f3874205600ea6f3f377282030044085a909528bad"
+from = "5bb6f5713758bb362434df2cb5238adf0ac470a41f1bb56bb6c8fefc834d5a57"
+deps = []
+
+[[swtpm.sources]]
+url = "https://github.com/stefanberger/swtpm/archive/v0.10.2/swtpm-0.10.2.tar.gz"
+hash = "f61cf6f1e9bbcb4cefb30b70cafaf1c4df54c6961e65cfa63830e8ad0e220134"

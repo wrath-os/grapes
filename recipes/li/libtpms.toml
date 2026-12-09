@@ -1,0 +1,12 @@
+[[package]]
+id = "libtpms"
+version = "0.10.3"
+description = "Library emulating a TPM 1.2 and 2.0"
+scope = "runtime"
+deps = ["openssl", "pkgconf", "autoconf", "automake", "libtool", "perl"]
+sources = [{ url = "https://github.com/stefanberger/libtpms/archive/v{version}/libtpms-{version}.tar.gz" }]
+
+# The release carries no configure script, so it is made first.
+[package.autotools]
+prepare = "autoreconf -fi"
+args = ["--with-openssl", "--with-tpm2", "--disable-static"]

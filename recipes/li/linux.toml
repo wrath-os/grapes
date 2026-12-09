@@ -57,6 +57,9 @@ want --module DUMMY --module BLK_DEV_NBD --enable WLAN --enable WLAN_VENDOR_MEDI
 # Tunnels, such as the one Tailscale runs, and user namespaces, which sandboxes such as
 # bubblewrap and browsers make without root.
 want --enable TUN --enable USER_NS
+# Running virtual machines, as QEMU does with KVM, and talking to their agents over vsock.
+want --enable VIRTUALIZATION --module KVM --module KVM_AMD --module KVM_INTEL \
+    --module VHOST_VSOCK --module VHOST_NET
 # Servers' networks: bonds, VLANs, bridges for virtual machines, and VRFs with their own routing
 # tables.
 want --module BONDING --module VLAN_8021Q --module BRIDGE --module NET_VRF \

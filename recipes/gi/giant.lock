@@ -1,0 +1,9 @@
+[giant]
+style = "cargo"
+record = "fcc13a198971620939761d9e95b29539d92bfe45d91dfe2b58bc81380748478c"
+from = "499ca09f072917953c7264d0e07189f4895e1275cb3c64455ba3f75bee01803f"
+deps = ["rust-bin"]
+
+[[giant.sources]]
+url = "https://github.com/giantdotbuild/giant/archive/refs/tags/v0.2.6.tar.gz"
+hash = "14f29b6d7182c35d8e7f3ef0540a8411f6929d5950044f2fb62a5c8c5a188dc7"

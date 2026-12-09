@@ -1,0 +1,40 @@
+# UEFI firmware for virtual machines, as OVMF_CODE.fd and OVMF_VARS.fd in share/OVMF, and the same
+# with Secure Boot (which needs SMM) in share/OVMF/secure, its variables empty: setup mode. Both
+# carry a TPM 2.0 driver. edk2's release archive leaves out its submodules, so each comes at the
+# commit the release pins.
+[[package]]
+id = "edk2-ovmf"
+version = "202611"
+description = "UEFI firmware for virtual machines"
+scope = "runtime"
+deps = ["python3", "nasm", "acpica", "util-linux"]
+sources = [
+  { url = "https://github.com/tianocore/edk2/archive/refs/tags/edk2-stable{version}.tar.gz" },
+  { url = "https://github.com/openssl/openssl/archive/8cf17aaeb4599f8af87fefd810b5b5fee90fe69e.tar.gz", into = "CryptoPkg/Library/OpensslLib/openssl" },
+  { url = "https://github.com/ARMmbed/mbedtls/archive/0bebf8b8c7f07abe3571ded48a11aa907a1ffb20.tar.gz", into = "CryptoPkg/Library/MbedTlsLib/mbedtls" },
+  { url = "https://github.com/google/brotli/archive/db24a98aed38a16de78cc05ca15cdd8dc2a0d92d.tar.gz", into = "MdeModulePkg/Library/BrotliCustomDecompressLib/brotli" },
+  { url = "https://github.com/google/brotli/archive/db24a98aed38a16de78cc05ca15cdd8dc2a0d92d.tar.gz", into = "BaseTools/Source/C/BrotliCompress/brotli" },
+  { url = "https://github.com/MIPI-Alliance/public-mipi-sys-t/archive/370b5944c046bab043dd8b133727b2135af7747a.tar.gz", into = "MdePkg/Library/MipiSysTLib/mipisyst" },
+  { url = "https://github.com/devicetree-org/pylibfdt/archive/f48b96548e2d8baef79ae2d5a2a2f8de3382260f.tar.gz", into = "MdePkg/Library/BaseFdtLib/libfdt" },
+  { url = "https://github.com/DMTF/libspdm/archive/f55cf6d48ec69b4ac60a63903e9c6a2cb0fd155d.tar.gz", into = "SecurityPkg/DeviceSecurity/SpdmLib/libspdm" },
+]
+script = '''
+export PYTHON_COMMAND=python3 WORKSPACE=$PWD
+make -C BaseTools -j$NPROC
+set +u
+. ./edksetup.sh
+set -u
+ovmf() {
+    build -a X64 -t GCC -b RELEASE -n $NPROC -p OvmfPkg/OvmfPkgX64.dsc \
+        -D FD_SIZE_4MB -D TPM2_ENABLE "$@"
+}
+ovmf
+mkdir -p $DEST$PREFIX/share/OVMF/secure
+cp Build/OvmfX64/RELEASE_GCC/FV/OVMF_CODE.fd Build/OvmfX64/RELEASE_GCC/FV/OVMF_VARS.fd \
+    Build/OvmfX64/RELEASE_GCC/FV/OVMF.fd $DEST$PREFIX/share/OVMF/
+rm -rf Build
+ovmf -D SECURE_BOOT_ENABLE -D SMM_REQUIRE
+cp Build/OvmfX64/RELEASE_GCC/FV/OVMF_CODE.fd Build/OvmfX64/RELEASE_GCC/FV/OVMF_VARS.fd \
+    $DEST$PREFIX/share/OVMF/secure/
+'''
+smoke = ["sh: test $(stat -c %s $OUT/share/OVMF/OVMF_CODE.fd) -gt 1000000 && test -s $OUT/share/OVMF/secure/OVMF_VARS.fd"]

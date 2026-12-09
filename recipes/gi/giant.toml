@@ -1,0 +1,9 @@
+[[package]]
+id = "giant"
+version = "0.2.6"
+description = "Task runner that grows into a build tool, with caching"
+scope = "runtime"
+sources = [{ url = "https://github.com/giantdotbuild/giant/archive/refs/tags/v{version}.tar.gz" }]
+smoke = ["bin/giant --version"]
+
+[package.cargo]

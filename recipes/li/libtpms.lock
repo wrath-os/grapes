@@ -1,0 +1,9 @@
+[libtpms]
+style = "autotools"
+record = "d59bc88da213e10256065d80fe26802539d376c7927875aa4c9e542fa9aea917"
+from = "0068777220dbd3df01c336c8286f94998f3bbd4a104ff6fc69678a3734d543a7"
+deps = []
+
+[[libtpms.sources]]
+url = "https://github.com/stefanberger/libtpms/archive/v0.10.3/libtpms-0.10.3.tar.gz"
+hash = "624b1bb12f0c491c1bcad7ea5255997a3b2620a05daae3d6ad0f803891cb4723"

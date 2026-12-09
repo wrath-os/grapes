@@ -1,0 +1,49 @@
+# C and C++ compilers for people: the store's gcc and binutils, told where glibc's headers, start
+# files and loader are, so what they build runs here. Builds don't use it; recipes get the same
+# from their build's view. Cargo links through `cc`, so Rust needs it too.
+[[package]]
+id = "cc"
+version = "15.2.0"
+description = "C and C++ compilers with glibc and binutils, for building programs here"
+scope = "runtime"
+deps = []
+script = '''
+bin=$DEST$PREFIX/bin
+mkdir -p $bin
+headers="-idirafter $WRATH_DEP_glibc/include -idirafter $WRATH_DEP_linux_headers/include"
+# Programs start with the store's loader and find libc and gcc's libraries, such as libgcc_s and
+# libstdc++, where they are.
+linking="-B$WRATH_DEP_glibc/lib/ -L$WRATH_DEP_glibc/lib -Wl,--dynamic-linker=$WRATH_LOADER"
+linking="$linking -L$PREFIX/lib/cc -L$WRATH_LIB_gcc/lib"
+linking="$linking -Wl,-rpath,$WRATH_DEP_glibc/lib -Wl,-rpath,$WRATH_LIB_gcc/lib"
+compiler() {
+    printf '#!/bin/sh\nexec %s -B%s/bin/ %s %s "$@"\n' \
+        "$WRATH_DEP_gcc/bin/$2" "$WRATH_DEP_binutils" "$headers" "$linking" > $bin/$1
+}
+compiler cc gcc
+compiler gcc gcc
+compiler c++ g++
+compiler g++ g++
+printf '#!/bin/sh\nexec %s %s "$@"\n' "$WRATH_DEP_gcc/bin/cpp" "$headers" > $bin/cpp
+chmod +x $bin/*
+# gcc links libgcc_s through this script, which its library output leaves out. In a directory of
+# its own, it stays with these programs.
+mkdir -p $DEST$PREFIX/lib/cc
+printf 'GROUP ( %s/lib/libgcc_s.so.1 -lgcc )\n' "$WRATH_LIB_gcc" > $DEST$PREFIX/lib/cc/libgcc_s.so
+# What build systems call beside the compiler, such as ar for static libraries.
+for tool in ar as ld nm objcopy objdump ranlib readelf size strings strip; do
+    ln -s $WRATH_DEP_binutils/bin/$tool $bin/$tool
+done
+'''
+smoke = [
+  '''sh: cd $(mktemp -d)
+cat > probe.c <<EOF
+#include <stdio.h>
+#include <math.h>
+int main(void) { printf("%.0f\\n", sqrt(16.0)); return 0; }
+EOF
+$OUT/bin/cc -O2 -o probe probe.c -lm && test "$(./probe)" = 4''',
+  '''sh: cd $(mktemp -d)
+printf '#include <iostream>\nint main() { std::cout << "ok" << std::endl; }\n' > probe.cc
+$OUT/bin/c++ -o probe probe.cc && test "$(./probe)" = ok''',
+]
