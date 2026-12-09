@@ -1,8 +1,12 @@
 [gnupg]
 style = "autotools"
 record = "e729c1a7930e8f0e3835c561d1feda99e9e98a83fff2517ca5232f97cb166a73"
-from = "cae10ef8f4318fb0e159e78c13e84f0118b2efbfc598e38d7e8d7006a090a41e"
+from = "66ba9f6e6a83e3cf3c008101520cfbd82ddb0f43c3cccd0adca5bd9c79ce0454"
 deps = []
+
+[[gnupg.sources]]
+url = "https://gnupg.org/ftp/gcrypt/gnupg/gnupg-2.4.9.tar.bz2"
+hash = "dd17ab2e9a04fd79d39d853f599cbc852062ddb9ab52a4ddeb4176fd8b302964"
 
 [[gnupg.sources]]
 url = "https://gnupg.org/ftp/gcrypt/gnupg/gnupg-2.5.24.tar.bz2"
