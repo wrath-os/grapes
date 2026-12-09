@@ -204,10 +204,9 @@ def render(ctx: Context) -> None:
     # Login shells, and the service managers of users' sessions, find the system's programs and
     # what they ship, such as D-Bus services and desktop files.
     environment = [
-        # A home of the user's own comes before what the system gives them. Last, the shims that
-        # run a wrath project's programs for what no shell hook reaches, like an editor.
+        # A home of the user's own comes before what the system gives them.
         ("PATH", "/run/wrath/wrappers/bin:${HOME}/.local/state/wrath/home/current/bin:" +
-                 "%s/users/${USER}/bin:%s/bin:${HOME}/.local/share/wrath/shims" % (SYSTEM, SYSTEM)),
+                 "%s/users/${USER}/bin:%s/bin" % (SYSTEM, SYSTEM)),
         ("XDG_DATA_DIRS", SYSTEM + "/share"),
         ("XDG_CONFIG_DIRS", "/etc/xdg"),
         ("SSL_CERT_FILE", CERTIFICATES),
