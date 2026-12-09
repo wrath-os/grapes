@@ -18,6 +18,8 @@ def zshrc(zsh: dict[str, typing.Any]) -> str:
     lines += ["setopt " + option for option in zsh["options"]]
     aliases = sorted(zsh["aliases"].items())
     lines += ["alias %s=%s" % (name, quoted(value)) for name, value in aliases]
+    # A wrath project's environment at each prompt.
+    lines.append("eval \"$(wrath shell --hook zsh)\"")
     text = "".join([line + "\n" for line in lines])
     return text + zsh["init"] if zsh["init"] else text
 

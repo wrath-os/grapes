@@ -4,7 +4,12 @@ description = "Declarative system configuration tool, with the agent VM tests dr
 scope = "runtime"
 deps = ["rust-bin"]
 sources = [{ url = "tree:@wrath", include = ["Cargo.toml", "Cargo.lock", "crates"] }]
-smoke = ["bin/wrath --version", "bin/wrath-agent --help"]
+smoke = [
+  "bin/wrath --version",
+  "bin/wrath-agent --help",
+  "test -s share/fish/vendor_conf.d/wrath.fish",
+  "test -s share/nushell/vendor/autoload/wrath.nu",
+]
 # Its own source comes along in share/wrath, beside the program, so wrath on a machine has the
 # tree it was built from, and finds its key and its work directory from it.
 whole = true
@@ -15,6 +20,11 @@ programs = ["wrath", "wrath-agent"]
 install = '''
 mkdir -p $DEST$PREFIX/share/wrath $DEST$PREFIX/lib/systemd/system
 cp -r Cargo.toml Cargo.lock crates $DEST$PREFIX/share/wrath/
+# The hooks that load a project's environment at each prompt, where fish and Nushell read them
+# by themselves.
+mkdir -p $DEST$PREFIX/share/fish/vendor_conf.d $DEST$PREFIX/share/nushell/vendor/autoload
+$DEST$PREFIX/bin/wrath shell --hook fish > $DEST$PREFIX/share/fish/vendor_conf.d/wrath.fish
+$DEST$PREFIX/bin/wrath shell --hook nu > $DEST$PREFIX/share/nushell/vendor/autoload/wrath.nu
 cat > $DEST$PREFIX/lib/systemd/system/wrath-agent.service <<UNIT
 [Unit]
 Description=wrath test harness agent

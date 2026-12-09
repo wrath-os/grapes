@@ -6,4 +6,5 @@ autoload -Uz compinit && compinit
 setopt share_history
 alias ll='ls -l'
 alias say='echo '\''hi'\'''
+eval "$(wrath shell --hook zsh)"
 bindkey -e
