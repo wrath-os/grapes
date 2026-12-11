@@ -8,3 +8,7 @@
 	email = ann@work.example
 	name = Ann Example
 	signingKey = /home/ann/.ssh/id_ed25519
+[includeIf "gitdir:~/oss/"]
+	path = ~/.config/git/identity-1
+[includeIf "gitdir:~/work/"]
+	path = ~/.config/git/identity-2

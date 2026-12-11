@@ -1,3 +1,24 @@
+[[--scope]]
+
+[--scope.--when]
+repositories = ["~/oss"]
+
+[--scope.signing]
+behavior = "drop"
+
+[[--scope]]
+
+[--scope.--when]
+repositories = ["~/work"]
+
+[--scope.signing]
+backend = "ssh"
+behavior = "own"
+key = "/home/ann/.ssh/work_ed25519"
+
+[--scope.user]
+email = "ann@corp.example"
+
 [signing]
 backend = "ssh"
 behavior = "own"

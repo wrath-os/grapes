@@ -2,7 +2,7 @@
 # such as a secret, settings that apply only in some directories, LFS and delta.
 
 load("lib/merge.star", "merge")
-load("lib/identity.star", "own_or_identity")
+load("lib/identity.star", "identity_in_repositories", "own_or_identity")
 
 def value(v: typing.Any) -> str:
     """A value as git reads it: quoted when it has what git would otherwise cut it at or strip, a
@@ -43,24 +43,28 @@ include = types.record(
     settings = option(types.freeform, default = {}),
 )
 
+def who(values: dict[str, typing.Any]) -> dict[str, typing.Any]:
+    """git's settings for an identity's `name`, `email` and `signing_key`."""
+    user = {k: values[k] for k in ["name", "email"] if k in values}
+    settings = {"user": user} if user else {}
+    if "signing_key" in values:
+        settings = merge(settings, {
+            "user": {"signingKey": values["signing_key"]},
+            "gpg": {"format": "ssh"},
+            "commit": {"gpgSign": True},
+            "tag": {"gpgSign": True},
+        })
+    if values.get("sign") == False:
+        settings = merge(settings, {"commit": {"gpgSign": False}, "tag": {"gpgSign": False}})
+    return settings
+
 def render(ctx: Context) -> None:
     for user, u in ctx.read("users").items():
         git = u["programs"]["git"]
         if not git["enable"]:
             continue
-        settings = {}
-        for key in ["name", "email"]:
-            chosen = own_or_identity(git, u, key)
-            if chosen != None:
-                settings = merge(settings, {"user": {key: chosen}})
-        signing_key = own_or_identity(git, u, "signing_key")
-        if signing_key != None:
-            settings = merge(settings, {
-                "user": {"signingKey": signing_key},
-                "gpg": {"format": "ssh"},
-                "commit": {"gpgSign": True},
-                "tag": {"gpgSign": True},
-            })
+        chosen ={k: own_or_identity(git, u, k) for k in ["name", "email", "signing_key"]}
+        settings = who({k: v for k, v in chosen.items() if v != None})
         if git["lfs"]:
             settings = merge(settings, {"filter": {"lfs": {
                 "clean": "git-lfs clean -- %f",
@@ -79,6 +83,11 @@ def render(ctx: Context) -> None:
         for name, entries in [("ignore", git["ignores"]), ("attributes", git["attributes"])]:
             if entries:
                 ctx.file("~/.config/git/" + name, lines(entries), user = user)
+        for i, (directory, values) in enumerate(identity_in_repositories(u)):
+            path = "~/.config/git/identity-%d" % (i + 1)
+            ctx.file(path, gitconfig(who(values)), user = user)
+            condition = "gitdir:" + directory.removesuffix("/") + "/"
+            settings = merge(settings, {"includeIf": {condition: {"path": path}}})
         for i, inc in enumerate(git["includes"]):
             path = "~/.config/git/include-%d" % (i + 1)
             ctx.file(path, gitconfig(inc["settings"]), user = user)

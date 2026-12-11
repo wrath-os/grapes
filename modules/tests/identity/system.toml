@@ -13,3 +13,11 @@ enable = true
 [users.ann.programs.git]
 enable = true
 email = "ann@work.example"
+
+[users.ann.identity.repositories."~/work"]
+email = "ann@corp.example"
+signing_key = "/home/ann/.ssh/work_ed25519"
+
+# Open source work: the usual email, unsigned.
+[users.ann.identity.repositories."~/oss"]
+sign = false

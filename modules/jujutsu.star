@@ -2,24 +2,34 @@
 # SSH key such as a secret.
 
 load("lib/merge.star", "merge")
-load("lib/identity.star", "own_or_identity")
+load("lib/identity.star", "identity_in_repositories", "own_or_identity")
+
+def who(values: dict[str, typing.Any]) -> dict[str, typing.Any]:
+    """jj's settings for an identity's `name`, `email` and `signing_key`."""
+    user = {k: values[k] for k in ["name", "email"] if k in values}
+    settings = {"user": user} if user else {}
+    if "signing_key" in values:
+        settings["signing"] = {"behavior": "own", "backend": "ssh", "key": values["signing_key"]}
+    if values.get("sign") == False:
+        settings["signing"] = {"behavior": "drop"}
+    return settings
 
 def render(ctx: Context) -> None:
     for user, u in ctx.read("users").items():
         jj = u["programs"]["jujutsu"]
         if not jj["enable"]:
             continue
-        settings = {}
-        for key in ["name", "email"]:
-            chosen = own_or_identity(jj, u, key)
-            if chosen != None:
-                settings = merge(settings, {"user": {key: chosen}})
-        signing_key = own_or_identity(jj, u, "signing_key")
-        if signing_key != None:
-            settings = merge(settings, {
-                "signing": {"behavior": "own", "backend": "ssh", "key": signing_key},
-            })
+        chosen ={k: own_or_identity(jj, u, k) for k in ["name", "email", "signing_key"]}
+        settings = who({k: v for k, v in chosen.items() if v != None})
+        # Under a directory with an identity of its own, jj takes it from a scope for there.
+        scopes = [
+            {"--when": {"repositories": [directory]}} | who(values)
+            for directory, values in identity_in_repositories(u)
+        ]
         settings = merge(settings, jj["settings"])
+        scopes += settings.get("--scope", [])
+        if scopes:
+            settings["--scope"] = scopes
         ctx.file("~/.config/jj/config.toml", formats.toml(settings), user = user)
         ctx.package("jujutsu", user = user)
 

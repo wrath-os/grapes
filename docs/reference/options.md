@@ -170,6 +170,10 @@
 
 - `users.<name>.identity.email`: a string, optional.
 - `users.<name>.identity.name`: a string, optional. The name commits are made under.
+- `users.<name>.identity.repositories.<name>.email`: a string, optional.
+- `users.<name>.identity.repositories.<name>.name`: a string, optional.
+- `users.<name>.identity.repositories.<name>.sign`: a boolean, optional. `false` to sign nothing there.
+- `users.<name>.identity.repositories.<name>.signing_key`: an absolute path or one starting with `~/`, optional.
 - `users.<name>.identity.signing_key`: an absolute path or one starting with `~/`, optional. An SSH private key, or a secret, that signs commits and tags.
 
 ### jujutsu
