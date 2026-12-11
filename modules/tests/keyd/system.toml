@@ -1,0 +1,6 @@
+# Caps Lock is Escape when tapped and Control when held, on every keyboard.
+[system]
+hostname = "box"
+
+[services.keyd.keyboards.default.settings.main]
+capslock = "overload(control, esc)"

@@ -1,0 +1,5 @@
+[keyd]
+
+[[keyd.sources]]
+url = "https://github.com/rvaiya/keyd/archive/v2.6.0/keyd-2.6.0.tar.gz"
+hash = "697089681915b89d9e98caf93d870dbd4abce768af8a647d54650a6a90744e26"

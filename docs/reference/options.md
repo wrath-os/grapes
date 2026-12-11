@@ -195,6 +195,11 @@
 - `kernel.package`: a string, default "linux". The kernel and its modules, such as `linux-latest`.
 - `kernel.sysctl`: a table whose values are each any value, default {}. Kernel settings by name, such as `vm.swappiness`. `kernel.yama.ptrace_scope = 0` lets a debugger attach to any of your programs, not only those it started.
 
+### keyd
+
+- `services.keyd.keyboards.<name>.ids`: a list of items that are each a string, default ["*"]. Which keyboards, as keyd names them: `*` for every one, or IDs such as `0001:0001` from `keyd monitor`.
+- `services.keyd.keyboards.<name>.settings`: any value, default {}. keyd's sections, such as `main.capslock = "overload(control, esc)"` for Escape when tapped and Control when held.
+
 ### mime
 
 - `mime.defaults`: a table whose values are each a string, default {}. The program that opens each type, by its desktop entry, such as `{ "text/html" = "firefox.desktop", "x-scheme-handler/https" = "firefox.desktop" }`. A package the system has must ship each entry.
