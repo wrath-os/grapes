@@ -1,0 +1,9 @@
+[mergiraf]
+style = "cargo"
+record = "f7a48935b098f25b15b2c3647ea0127dfb4ca33bc2f455c720232cd59075c310"
+from = "4280796a4a72670dd66dcb32f457c3ccc5b4d6789215494cba382af2e8d26b1f"
+deps = ["rust-bin"]
+
+[[mergiraf.sources]]
+url = "https://codeberg.org/mergiraf/mergiraf/archive/v0.20.0.tar.gz"
+hash = "85a1dc9e60e8ebc22ffe161cc08cb998f18f5e27b7e23319f35328a69a95fd10"

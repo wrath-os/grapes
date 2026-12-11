@@ -26,6 +26,12 @@ def render(ctx: Context) -> None:
             {"--when": {"repositories": [directory]}} | who(values)
             for directory, values in identity_in_repositories(u)
         ]
+        if jj["delta"]:
+            settings = merge(settings, {"ui": {"pager": "delta", "diff-formatter": ":git"}})
+            ctx.package("delta", user = user)
+        if jj["mergiraf"]:
+            settings = merge(settings, {"ui": {"merge-editor": "mergiraf"}})
+            ctx.package("mergiraf", user = user)
         settings = merge(settings, jj["settings"])
         scopes += settings.get("--scope", [])
         if scopes:
@@ -46,6 +52,16 @@ module(
                 optional = True,
                 runtime = True,
                 doc = "Instead of `identity.signing_key`.",
+            ),
+            delta = option(
+                types.bool,
+                default = False,
+                doc = "Show diffs with delta. Its own options go in git's `settings.delta`.",
+            ),
+            mergiraf = option(
+                types.bool,
+                default = False,
+                doc = "`jj resolve` resolves conflicts by syntax with mergiraf.",
             ),
             settings = option(
                 types.freeform,

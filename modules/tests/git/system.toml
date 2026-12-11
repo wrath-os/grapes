@@ -7,3 +7,9 @@ name = "Bo"
 settings.alias.st = "status; echo done"
 settings.alias.lg = "log --format=%h # short"
 settings.core.pager = "  less "
+mergiraf = true
+
+[users.bo.programs.jujutsu]
+enable = true
+delta = true
+mergiraf = true

@@ -1,0 +1,10 @@
+[[package]]
+id = "mergiraf"
+version = "0.20.0"
+description = "Merges by syntax, resolving conflicts git and Jujutsu leave"
+scope = "runtime"
+sources = [{ url = "https://codeberg.org/mergiraf/mergiraf/archive/v{version}.tar.gz" }]
+smoke = ["bin/mergiraf --version"]
+
+[package.cargo]
+packages = ["mergiraf"]

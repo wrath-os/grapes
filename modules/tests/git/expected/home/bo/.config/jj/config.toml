@@ -1,0 +1,4 @@
+[ui]
+diff-formatter = ":git"
+merge-editor = "mergiraf"
+pager = "delta"

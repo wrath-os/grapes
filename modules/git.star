@@ -1,5 +1,5 @@
 # Git for each user who enables it: `~/.config/git/config`, with commits signed by an SSH key
-# such as a secret, settings that apply only in some directories, LFS and delta.
+# such as a secret, settings that apply only in some directories, LFS, delta and mergiraf.
 
 load("lib/merge.star", "merge")
 load("lib/identity.star", "identity_in_repositories", "own_or_identity")
@@ -79,8 +79,16 @@ def render(ctx: Context) -> None:
                 "interactive": {"diffFilter": "delta --color-only"},
             })
             ctx.package("delta", user = user)
+        attributes = git["attributes"]
+        if git["mergiraf"]:
+            settings = merge(settings, {"merge": {"mergiraf": {
+                "name": "mergiraf",
+                "driver": "mergiraf merge --git %O %A %B -s %S -x %X -y %Y -p %P -l %L",
+            }}})
+            attributes = attributes + ["* merge=mergiraf"]
+            ctx.package("mergiraf", user = user)
         settings = merge(settings, git["settings"])
-        for name, entries in [("ignore", git["ignores"]), ("attributes", git["attributes"])]:
+        for name, entries in [("ignore", git["ignores"]), ("attributes", attributes)]:
             if entries:
                 ctx.file("~/.config/git/" + name, lines(entries), user = user)
         for i, (directory, values) in enumerate(identity_in_repositories(u)):
@@ -126,6 +134,11 @@ module(
             ignores = option(
                 types.list(types.str),
                 doc = "Patterns every repository ignores.",
+            ),
+            mergiraf = option(
+                types.bool,
+                default = False,
+                doc = "Resolve merge conflicts by syntax with mergiraf, where it knows the language.",
             ),
             attributes = option(
                 types.list(types.str),
