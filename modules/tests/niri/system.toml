@@ -18,3 +18,7 @@ open-floating = true
 focus-ring.off = true
 
 [users.ann]
+
+# A fingerprint, when there is one, comes before the password, which the keyring then misses.
+[services.fprintd]
+enable = true

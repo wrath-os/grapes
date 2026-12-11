@@ -75,6 +75,33 @@ def config(base: str, settings: dict[str, typing.Any]) -> str:
     replaces the one for the same keys."""
     return 'include "%s"\n' % base + formats.kdl(shaped(settings))
 
+KEYRING = "/run/system/lib/security/pam_gnome_keyring.so"
+
+def unlock_keyring_at_login(ctx: Context) -> None:
+    """GNOME Keyring's login keyring opens with the password given at login.
+    The password is asked for before the rule that would accept it, so the keyring sees it too."""
+    ctx.set("security.pam.services.login", {
+        "auth": [
+            {
+                "name": "password-early",
+                "control": "optional",
+                "module": "pam_unix.so",
+                "args": ["likeauth"],
+                "after": "env",
+                "before": "unix",
+            },
+            {
+                "name": "keyring",
+                "control": "optional",
+                "module": KEYRING,
+                "after": "password-early",
+                "before": "unix",
+            },
+        ],
+        "session": [{"name": "keyring", "control": "optional", "module": KEYRING,
+                     "args": ["auto_start"], "after": "systemd"}],
+    })
+
 def render(ctx: Context) -> None:
     desktop = ctx.read("desktop")
     system = ctx.read("programs.niri")["settings"]
@@ -114,6 +141,10 @@ def render(ctx: Context) -> None:
     # The Compose tables dead keys and compose sequences come from, which xkbcommon reads from
     # libX11's share/X11/locale.
     ctx.package("libX11")
+    unlock_keyring_at_login(ctx)
+    # Started with each user's manager rather than by D-Bus, so it keeps keys as well as
+    # secrets and listens where PAM hands it the password.
+    ctx.enable("gnome-keyring-daemon.socket", user = True)
     ctx.file("/etc/xdg/xdg-desktop-portal/niri-portals.conf", PORTALS)
     ctx.file(SYSTEM_CONFIG, config(DEFAULTS, system), setting = True)
     for user, own in users.items():
