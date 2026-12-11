@@ -2,6 +2,7 @@
 # such as a secret, settings that apply only in some directories, LFS and delta.
 
 load("lib/merge.star", "merge")
+load("lib/identity.star", "own_or_identity")
 
 def value(v: typing.Any) -> str:
     """A value as git reads it: quoted when it has what git would otherwise cut it at or strip, a
@@ -48,13 +49,14 @@ def render(ctx: Context) -> None:
         if not git["enable"]:
             continue
         settings = {}
-        if "name" in git:
-            settings = merge(settings, {"user": {"name": git["name"]}})
-        if "email" in git:
-            settings = merge(settings, {"user": {"email": git["email"]}})
-        if "signing_key" in git:
+        for key in ["name", "email"]:
+            chosen = own_or_identity(git, u, key)
+            if chosen != None:
+                settings = merge(settings, {"user": {key: chosen}})
+        signing_key = own_or_identity(git, u, "signing_key")
+        if signing_key != None:
             settings = merge(settings, {
-                "user": {"signingKey": git["signing_key"]},
+                "user": {"signingKey": signing_key},
                 "gpg": {"format": "ssh"},
                 "commit": {"gpgSign": True},
                 "tag": {"gpgSign": True},
@@ -92,13 +94,13 @@ module(
     user_options = {
         "programs.git": types.record(
             enable = option(types.bool, default = False),
-            name = option(types.str, optional = True),
-            email = option(types.str, optional = True),
+            name = option(types.str, optional = True, doc = "Instead of `identity.name`."),
+            email = option(types.str, optional = True, doc = "Instead of `identity.email`."),
             signing_key = option(
                 types.path,
                 optional = True,
                 runtime = True,
-                doc = "An SSH private key, or a secret, that signs commits and tags.",
+                doc = "Instead of `identity.signing_key`.",
             ),
             settings = option(
                 types.freeform,

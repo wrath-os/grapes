@@ -2,6 +2,7 @@
 # SSH key such as a secret.
 
 load("lib/merge.star", "merge")
+load("lib/identity.star", "own_or_identity")
 
 def render(ctx: Context) -> None:
     for user, u in ctx.read("users").items():
@@ -10,11 +11,13 @@ def render(ctx: Context) -> None:
             continue
         settings = {}
         for key in ["name", "email"]:
-            if key in jj:
-                settings = merge(settings, {"user": {key: jj[key]}})
-        if "signing_key" in jj:
+            chosen = own_or_identity(jj, u, key)
+            if chosen != None:
+                settings = merge(settings, {"user": {key: chosen}})
+        signing_key = own_or_identity(jj, u, "signing_key")
+        if signing_key != None:
             settings = merge(settings, {
-                "signing": {"behavior": "own", "backend": "ssh", "key": jj["signing_key"]},
+                "signing": {"behavior": "own", "backend": "ssh", "key": signing_key},
             })
         settings = merge(settings, jj["settings"])
         ctx.file("~/.config/jj/config.toml", formats.toml(settings), user = user)
@@ -26,13 +29,13 @@ module(
     user_options = {
         "programs.jujutsu": types.record(
             enable = option(types.bool, default = False),
-            name = option(types.str, optional = True),
-            email = option(types.str, optional = True),
+            name = option(types.str, optional = True, doc = "Instead of `identity.name`."),
+            email = option(types.str, optional = True, doc = "Instead of `identity.email`."),
             signing_key = option(
                 types.path,
                 optional = True,
                 runtime = True,
-                doc = "An SSH private key, or a secret, that signs commits.",
+                doc = "Instead of `identity.signing_key`.",
             ),
             settings = option(
                 types.freeform,

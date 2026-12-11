@@ -1,0 +1,15 @@
+# Git and Jujutsu take who the user is from their identity; git's own email wins over it.
+[system]
+hostname = "box"
+
+[users.ann.identity]
+name = "Ann Example"
+email = "ann@example.org"
+signing_key = "/home/ann/.ssh/id_ed25519"
+
+[users.ann.programs.jujutsu]
+enable = true
+
+[users.ann.programs.git]
+enable = true
+email = "ann@work.example"

@@ -1,0 +1,10 @@
+[commit]
+	gpgSign = true
+[gpg]
+	format = ssh
+[tag]
+	gpgSign = true
+[user]
+	email = ann@work.example
+	name = Ann Example
+	signingKey = /home/ann/.ssh/id_ed25519

@@ -1,0 +1,8 @@
+[signing]
+backend = "ssh"
+behavior = "own"
+key = "/home/ann/.ssh/id_ed25519"
+
+[user]
+email = "ann@example.org"
+name = "Ann Example"

@@ -157,22 +157,28 @@
 
 - `users.<name>.programs.git.attributes`: a list of items that are each a string, default []. Attributes for every repository, such as `* merge=mergiraf`.
 - `users.<name>.programs.git.delta`: a boolean, default false. Show diffs with delta. Its own options go in `settings.delta`.
-- `users.<name>.programs.git.email`: a string, optional.
+- `users.<name>.programs.git.email`: a string, optional. Instead of `identity.email`.
 - `users.<name>.programs.git.enable`: a boolean, default false.
 - `users.<name>.programs.git.ignores`: a list of items that are each a string, default []. Patterns every repository ignores.
 - `users.<name>.programs.git.includes`: a list of items that are each a table, default [].
 - `users.<name>.programs.git.lfs`: a boolean, default false. Large files with Git LFS.
-- `users.<name>.programs.git.name`: a string, optional.
+- `users.<name>.programs.git.name`: a string, optional. Instead of `identity.name`.
 - `users.<name>.programs.git.settings`: any value, default {}. Anything else, as `section.key` or `section.subsection.key`.
-- `users.<name>.programs.git.signing_key`: an absolute path or one starting with `~/`, optional. An SSH private key, or a secret, that signs commits and tags.
+- `users.<name>.programs.git.signing_key`: an absolute path or one starting with `~/`, optional. Instead of `identity.signing_key`.
+
+### identity
+
+- `users.<name>.identity.email`: a string, optional.
+- `users.<name>.identity.name`: a string, optional. The name commits are made under.
+- `users.<name>.identity.signing_key`: an absolute path or one starting with `~/`, optional. An SSH private key, or a secret, that signs commits and tags.
 
 ### jujutsu
 
-- `users.<name>.programs.jujutsu.email`: a string, optional.
+- `users.<name>.programs.jujutsu.email`: a string, optional. Instead of `identity.email`.
 - `users.<name>.programs.jujutsu.enable`: a boolean, default false.
-- `users.<name>.programs.jujutsu.name`: a string, optional.
+- `users.<name>.programs.jujutsu.name`: a string, optional. Instead of `identity.name`.
 - `users.<name>.programs.jujutsu.settings`: any value, default {}. Anything else in jj's config, such as `ui.editor`.
-- `users.<name>.programs.jujutsu.signing_key`: an absolute path or one starting with `~/`, optional. An SSH private key, or a secret, that signs commits.
+- `users.<name>.programs.jujutsu.signing_key`: an absolute path or one starting with `~/`, optional. Instead of `identity.signing_key`.
 
 ### kernel
 
