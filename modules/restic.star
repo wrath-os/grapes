@@ -86,6 +86,15 @@ def render(ctx: Context) -> None:
             },
             "Install": {"WantedBy": ["timers.target"]},
         })
+    ctx.command(
+        "backup now",
+        run = "restic/now.sh",
+        uses = ["jq", "systemd"],
+        input = {"backups": sorted(backups.keys())},
+        root = True,
+        operation = True,
+        doc = "Run the backups now, or only those named, and wait for them to end.",
+    )
 
 backup = types.record(
     repository = option(

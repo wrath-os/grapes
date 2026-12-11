@@ -21,8 +21,9 @@ def check_grants(ctx: Context, rules: list[typing.Any]) -> None:
             if verb in PUSHING:
                 ctx.error("agent.allow", ("`%s` comes with `push`, which allows every verb " +
                                           "that runs a system the caller chooses") % verb)
-            elif verb not in GRANTS:
-                ctx.error("agent.allow", "there's no `%s` to allow; a rule allows %s" % (
+            elif verb not in GRANTS and not (verb.startswith("command:") and len(verb) > 8):
+                ctx.error("agent.allow", ("there's no `%s` to allow; a rule allows %s, or " +
+                                          "`command:NAME` for a command a module adds") % (
                     verb,
                     ", ".join(["`%s`" % grant for grant in GRANTS]),
                 ))
@@ -121,7 +122,8 @@ module(
                         doc = "What they may do: read `facts`, `status`, `plan`, `logs`, " +
                               "`dmesg`, `units` or a `bundle` of them; `follow` to catch up " +
                               "as upgrading would; `reboot`; `provide` and `store`; `push` " +
-                              "to run any system they send; or `*`.",
+                              "to run any system they send; `command:NAME` to run a command " +
+                              "a module adds; or `*`.",
                     ),
                 })),
                 doc = "Who may use the agent, and for what, besides what `provide.people` allows.",
