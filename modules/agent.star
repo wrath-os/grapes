@@ -9,8 +9,11 @@ BLOCK_SOCKET = "/run/wrath-agent-block.sock"
 LOCAL_SOCKET = "/run/wrath-agent-local.sock"
 
 # What a rule may allow. `push` is every verb that runs a system the caller chooses.
-GRANTS = ["facts", "status", "logs", "reboot", "push", "provide", "store", "*"]
-PUSHING = ["have", "send", "apply", "keep", "rollback"]
+GRANTS = [
+    "facts", "status", "plan", "logs", "dmesg", "units", "bundle", "reboot", "push", "provide",
+    "store", "*",
+]
+PUSHING = ["have", "send", "apply", "keep", "rollback", "operation"]
 
 def check_grants(ctx: Context, rules: list[typing.Any]) -> None:
     for rule in rules:
@@ -115,8 +118,9 @@ module(
                     ),
                     "verbs": option(
                         types.list(types.str),
-                        doc = "What they may do: `facts`, `status`, `logs`, `reboot`, `provide`, " +
-                              "`store`, `push` to run any system they send, or `*`.",
+                        doc = "What they may do: read `facts`, `status`, `plan`, `logs`, `dmesg`, " +
+                              "`units` or a `bundle` of them; `reboot`; `provide` and `store`; " +
+                              "`push` to run any system they send; or `*`.",
                     ),
                 })),
                 doc = "Who may use the agent, and for what, besides what `provide.people` allows.",
