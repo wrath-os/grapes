@@ -1,0 +1,10 @@
+# Starmole runs for other services, and the agent answers only on this machine.
+[system]
+hostname = "box"
+
+[services.starmole]
+enable = true
+network = { id = "9a41c7f2b0e6d3a8c5f1b7e4d2a9c6f3b8e5d1a7c4f2b9e6d3a8c5f1b7e4d2a9", port = 7777 }
+
+[agent]
+expose = "local"

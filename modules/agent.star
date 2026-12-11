@@ -15,7 +15,7 @@ GRANTS = [
 ]
 PUSHING = ["have", "send", "apply", "keep", "rollback", "operation"]
 
-def check_grants(ctx: Context, rules: list[typing.Any]) -> None:
+def check_grants(ctx: Context, rules: list[typing.Any], remote: bool) -> None:
     for rule in rules:
         for verb in rule["verbs"]:
             if verb in PUSHING:
@@ -27,7 +27,7 @@ def check_grants(ctx: Context, rules: list[typing.Any]) -> None:
                     verb,
                     ", ".join(["`%s`" % grant for grant in GRANTS]),
                 ))
-            elif verb in ["push", "*"] and rule["from"].startswith("tag:"):
+            elif remote and verb in ["push", "*"] and rule["from"].startswith("tag:"):
                 ctx.warn("agent.allow", ("`%s` gets `%s`, so whoever hands out that tag can " +
                                          "run any system here; name nodes, or a group from a " +
                                          "sign-in you trust") % (rule["from"], verb))
@@ -77,7 +77,19 @@ def in_users(caller: str, users: dict[str, typing.Any]) -> bool:
 def render(ctx: Context) -> None:
     cfg = ctx.read("agent")
     users = ctx.read("users")
-    check_grants(ctx, cfg["allow"])
+    expose = cfg["expose"]
+    remote = ctx.read("services.starmole.enable") and expose == "remote"
+    check_grants(ctx, cfg["allow"], remote)
+    if expose == "off":
+        if cfg["allow"]:
+            ctx.warn("agent.allow", "`agent.expose` is \"off\", so no rule lets anyone in")
+        return
+    if not remote:
+        for rule in cfg["allow"]:
+            if not rule["from"].startswith("local"):
+                ctx.warn("agent.allow", ("`%s` is on another machine, which reaches the agent " +
+                                         "only with `expose = \"remote\"` and starmole " +
+                                         "running") % rule["from"])
     rules = [{"from": rule["from"], "verbs": rule["verbs"]} for rule in cfg["allow"]]
     if cfg["provide"]["people"]:
         for name, u in sorted(users.items()):
@@ -98,7 +110,7 @@ def render(ctx: Context) -> None:
         local["SocketGroup"] = "users"
         mode = "0660"
     front(ctx, "wrath-agent-local", LOCAL_SOCKET, mode, "local", local, nice)
-    if ctx.read("services.starmole.enable"):
+    if remote:
         front(ctx, "wrath-agent", STARMOLE_SOCKET, "0600", "starmole", {}, {})
         front(ctx, "wrath-agent-block", BLOCK_SOCKET, "0600", "block", {"MaxConnections": 16}, nice)
         ctx.set("services.starmole.services", {
@@ -127,6 +139,13 @@ module(
                     ),
                 })),
                 doc = "Who may use the agent, and for what, besides what `provide.people` allows.",
+            ),
+            expose = option(
+                types.one_of(["remote", "local", "off"]),
+                default = "remote",
+                doc = "Where the agent answers: `remote` on this machine and, with starmole " +
+                      "running, from other machines; `local` only on this machine; `off` " +
+                      "nowhere, so nobody gets packages or a home through it either.",
             ),
             provide = types.record(
                 people = option(
