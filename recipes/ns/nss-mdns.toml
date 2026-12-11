@@ -1,0 +1,18 @@
+# Looks up `.local` names through avahi, for programs that resolve names the usual way.
+[[package]]
+id = "nss-mdns"
+version = "0.15.1"
+description = "Name service module resolving .local names over mDNS through avahi"
+scope = "runtime"
+deps = ["pkgconf"]
+sources = [{ url = "https://github.com/avahi/nss-mdns/releases/download/v{version}/nss-mdns-{version}.tar.gz" }]
+
+[package.autotools]
+args = ["--sysconfdir=/etc", "--localstatedir=/var", "--runstatedir=/run", "--disable-tests"]
+install = '''
+# glibc finds NSS modules from other packages in the system's lib/nss.
+mkdir -p $DEST$PREFIX/lib/nss
+for module in $DEST$PREFIX/lib/libnss_*.so.2; do
+    ln -s ../${module##*/} $DEST$PREFIX/lib/nss/
+done
+'''

@@ -195,11 +195,13 @@ def render(ctx: Context) -> None:
         "%s %s\n" % (address, " ".join(names))
         for address, names in hosts
     ]))
+    # With avahi, `.local` names are asked over mDNS, and one it doesn't find isn't asked of DNS.
+    mdns = ["mdns_minimal", "[NOTFOUND=return]"] if ctx.read("services.avahi.enable") else []
     ctx.file("/etc/nsswitch.conf", lines([
         "passwd: files systemd",
         "group: files systemd",
         "shadow: files",
-        "hosts: files myhostname dns",
+        " ".join(["hosts: files myhostname"] + mdns + ["dns"]),
     ]))
     # Login shells, and the service managers of users' sessions, find the system's programs and
     # what they ship, such as D-Bus services and desktop files.

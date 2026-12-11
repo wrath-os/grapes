@@ -18,6 +18,12 @@
 - `users.<name>.appearance.dark`: a boolean, optional. Dark rather than light, for programs that follow the desktop's choice.
 - `users.<name>.appearance.icons`: a string, default "Adwaita". The icon theme.
 
+### avahi
+
+- `services.avahi.enable`: a boolean, default false. Whether it's on.
+- `services.avahi.open_firewall`: a boolean, default true. Open UDP port 5353, which mDNS answers arrive on. Without it only trusted interfaces find anything.
+- `services.avahi.publish`: a boolean, default true. Answer for this machine's own name, so others reach it as `<name>.local`.
+
 ### base
 
 - `audio.enable`: a boolean, default false. Run PipeWire for users.

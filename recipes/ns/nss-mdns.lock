@@ -1,0 +1,9 @@
+[nss-mdns]
+style = "autotools"
+record = "eff8562d475660c6f8ae9069a5ca874f1f2e96b99ba04e5d9e3f4082b8632d62"
+from = "72ff74f16b392e5d366821a01849f56735ebbee89f9d75093bedb1e59c92fb7d"
+deps = []
+
+[[nss-mdns.sources]]
+url = "https://github.com/avahi/nss-mdns/releases/download/v0.15.1/nss-mdns-0.15.1.tar.gz"
+hash = "ddf71453d7a7cdc5921fe53ef387b24fd0c3c49f4dcf94a2a437498596761a21"

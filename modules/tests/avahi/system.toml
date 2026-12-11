@@ -1,0 +1,6 @@
+# Names such as `printer.local` resolve, and the machine answers for its own.
+[system]
+hostname = "box"
+
+[services.avahi]
+enable = true

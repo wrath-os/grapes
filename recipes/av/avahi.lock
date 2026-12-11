@@ -1,0 +1,9 @@
+[avahi]
+style = "autotools"
+record = "ab3413470905185df875bd049a9820717cb7ad22a7e0c3479d8c2d0018b0a1e8"
+from = "e44ce16550ce82579a4d415c1623e88aa43fafa503aec8de7e8959b9f70aeb68"
+deps = []
+
+[[avahi.sources]]
+url = "https://github.com/avahi/avahi/releases/download/v0.8/avahi-0.8.tar.gz"
+hash = "060309d7a333d38d951bc27598c677af1796934dbd98e1024e7ad8de798fedda"

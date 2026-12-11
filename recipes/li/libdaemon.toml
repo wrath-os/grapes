@@ -1,0 +1,11 @@
+# Daemon helpers: pid files, signals and logging, which avahi-daemon is built on.
+[[package]]
+id = "libdaemon"
+version = "0.14"
+description = "Library for writing Unix daemons"
+scope = "runtime"
+deps = ["pkgconf"]
+sources = [{ url = "https://0pointer.de/lennart/projects/libdaemon/libdaemon-{version}.tar.gz" }]
+
+[package.autotools]
+args = ["--disable-static", "--disable-lynx", "--disable-examples", "--localstatedir=/var"]

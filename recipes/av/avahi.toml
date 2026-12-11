@@ -1,0 +1,25 @@
+# mDNS and DNS-SD: names such as `printer.local`, and finding printers and machines nearby.
+[[package]]
+id = "avahi"
+version = "0.8"
+description = "Service discovery on the local network, with mDNS and DNS-SD"
+scope = "runtime"
+deps = ["pkgconf", "glib", "dbus", "expat", "libdaemon", "gettext", "perl"]
+sources = [{ url = "https://github.com/avahi/avahi/releases/download/v{version}/avahi-{version}.tar.gz" }]
+smoke = ["bin/avahi-daemon --version", "bin/avahi-browse --version"]
+
+# The daemon, its client libraries and command-line tools. Without the GUI tools, bindings for
+# other languages, or the link-local address daemon.
+[package.autotools]
+args = [
+  "--sysconfdir=/etc", "--localstatedir=/var", "--sbindir=$PREFIX/bin", "--disable-static",
+  "--with-distro=none", "--disable-qt3", "--disable-qt4", "--disable-qt5", "--disable-gtk",
+  "--disable-gtk3", "--disable-mono", "--disable-monodoc", "--disable-python",
+  "--disable-pygobject", "--disable-python-dbus", "--disable-gdbm", "--disable-doxygen-doc",
+  "--disable-manpages", "--disable-xmltoman", "--disable-autoipd", "--disable-gobject",
+  "--disable-introspection", "--disable-chroot", "--disable-tests", "--disable-libevent",
+  "--with-avahi-user=avahi", "--with-avahi-group=avahi",
+  "--with-systemdsystemunitdir=$PREFIX/lib/systemd/system",
+  "--with-dbus-sys=$PREFIX/share/dbus-1/system.d",
+  "--with-dbus-system-socket=unix:path=/run/dbus/system_bus_socket",
+]

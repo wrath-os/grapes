@@ -1,0 +1,9 @@
+[libdaemon]
+style = "autotools"
+record = "8c7953e354c23c6cd4ead41bf2211ded78d5dfc20f24e106ed7274b92fc8cb61"
+from = "a4e3568127370ef8dd907574e82728145594d663bead2dad06cb9f8c0614dd25"
+deps = []
+
+[[libdaemon.sources]]
+url = "https://0pointer.de/lennart/projects/libdaemon/libdaemon-0.14.tar.gz"
+hash = "fd23eb5f6f986dcc7e708307355ba3289abe03cc381fc47a80bca4a50aa6b834"
