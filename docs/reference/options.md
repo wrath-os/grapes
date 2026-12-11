@@ -302,7 +302,15 @@
 - `programs.alacritty.settings`: any value, optional. Written as toml to `/etc/xdg/alacritty/alacritty.toml`, where alacritty reads it.
 - `programs.chromium.policies`: any value, optional. Written as json to `/etc/chromium/policies/managed/wrath.json`, where chromium reads it.
 - `programs.chromium.recommended`: any value, optional. Written as json to `/etc/chromium/policies/recommended/wrath.json`, where chromium reads it.
+- `programs.fuzzel.settings`: any value, optional. Written as ini to `/etc/xdg/fuzzel/fuzzel.ini`, where fuzzel reads it.
 - `users.<name>.programs.alacritty.settings`: any value, optional. Written as toml to `alacritty/alacritty.toml`, where alacritty reads it.
+- `users.<name>.programs.bat.settings`: any value, optional. Written as flags to `bat/config`, where bat reads it.
+- `users.<name>.programs.direnv.settings`: any value, optional. Written as toml to `direnv/direnv.toml`, where direnv reads it.
+- `users.<name>.programs.fuzzel.settings`: any value, optional. Written as ini to `fuzzel/fuzzel.ini`, where fuzzel reads it.
+- `users.<name>.programs.gh.settings`: any value, optional. Written as json to `gh/config.yml`, where gh reads it.
+- `users.<name>.programs.helix.languages`: any value, optional. Written as toml to `helix/languages.toml`, where helix reads it.
+- `users.<name>.programs.helix.settings`: any value, optional. Written as toml to `helix/config.toml`, where helix reads it.
+- `users.<name>.programs.zellij.settings`: any value, optional. Written as kdl to `zellij/config.kdl`, where zellij reads it.
 
 ### rbw
 

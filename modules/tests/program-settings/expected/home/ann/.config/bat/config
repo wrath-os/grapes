@@ -1,0 +1,5 @@
+--italic-text=always
+--map-syntax=*.star:Python
+--map-syntax=*.kdl:Rust
+--paging=never
+--theme=ansi

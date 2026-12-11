@@ -1,0 +1,3 @@
+default_shell "nu"
+pane_frames false
+theme "dracula"

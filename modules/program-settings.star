@@ -18,11 +18,43 @@ PER_USER = {
     if any(["file" in f for f in files.values()])
 }
 
+def plain(v: typing.Any) -> str:
+    if type(v) == "bool":
+        return "true" if v else "false"
+    return str(v)
+
+def ini(settings: dict[str, typing.Any]) -> str:
+    """Keys outside a section first, then a `[section]` for each table."""
+    out = ["%s=%s" % (k, plain(v)) for k, v in sorted(settings.items()) if type(v) != "dict"]
+    for section, keys in sorted(settings.items()):
+        if type(keys) == "dict":
+            out += ([""] if out else []) + ["[%s]" % section]
+            out += ["%s=%s" % (k, plain(v)) for k, v in sorted(keys.items())]
+    return lines(out)
+
+def flags(settings: dict[str, typing.Any]) -> str:
+    """`--key=value` on a line each: `true` is the flag alone, `false` leaves it out, and a list
+    repeats it."""
+    out = []
+    for key, v in sorted(settings.items()):
+        for item in (v if type(v) == "list" else [v]):
+            if item == True:
+                out.append("--" + key)
+            elif item != False:
+                out.append("--%s=%s" % (key, plain(item)))
+    return lines(out)
+
 def render_file(format: str, settings: dict[str, typing.Any]) -> str:
     if format == "toml":
         return formats.toml(settings)
     if format == "json":
         return formats.json(settings)
+    if format == "kdl":
+        return formats.kdl(settings)
+    if format == "ini":
+        return ini(settings)
+    if format == "flags":
+        return flags(settings)
     fail("there's no writer for the format `%s` yet" % format)
 
 def options_of(program: str, files: dict[str, typing.Any], where: str) -> typing.Any:

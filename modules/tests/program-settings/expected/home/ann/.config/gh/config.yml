@@ -1,0 +1,7 @@
+{
+  "aliases": {
+    "co": "pr checkout"
+  },
+  "editor": "hx",
+  "git_protocol": "ssh"
+}

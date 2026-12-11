@@ -3,3 +3,41 @@ size = 12
 
 [programs.alacritty.settings.window]
 opacity = 0.95
+
+[programs.bat.settings]
+theme = "ansi"
+italic-text = "always"
+map-syntax = ["*.star:Python", "*.kdl:Rust"]
+paging = "never"
+wrap = false
+
+[programs.direnv.settings.global]
+hide_env_diff = true
+
+[programs.fuzzel.settings.main]
+font = "monospace:size=11"
+terminal = "ghostty -e"
+
+[programs.fuzzel.settings.colors]
+background = "1e1e2eff"
+
+[programs.gh.settings]
+git_protocol = "ssh"
+editor = "hx"
+aliases = { co = "pr checkout" }
+
+[programs.helix.settings]
+theme = "base16_default"
+
+[programs.helix.settings.editor]
+line-number = "relative"
+bufferline = "multiple"
+
+[[programs.helix.languages.language]]
+name = "rust"
+auto-format = true
+
+[programs.zellij.settings]
+theme = "dracula"
+default_shell = "nu"
+pane_frames = [false]

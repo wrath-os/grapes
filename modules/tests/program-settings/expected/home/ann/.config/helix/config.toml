@@ -1,0 +1,5 @@
+theme = "base16_default"
+
+[editor]
+bufferline = "multiple"
+line-number = "relative"
