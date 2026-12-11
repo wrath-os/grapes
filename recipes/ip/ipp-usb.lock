@@ -1,0 +1,17 @@
+[ipp-usb]
+style = "go"
+record = "9209d1b2789cb8a84c3fafc507e93678338ec09c5a39d673ae0cee722e0d0bb3"
+from = "e66a23533ae0ea444c12732a06214ca98ff247645f749e6193c18c6ef274f1ff"
+deps = ["go"]
+
+[[ipp-usb.sources]]
+url = "https://github.com/OpenPrinting/ipp-usb/archive/0.9.34/ipp-usb-0.9.34.tar.gz"
+hash = "4f0ada8593fda3f4239a50fcf24a625842143039de97708281e7b8c0cdff201a"
+
+[[ipp-usb.sources]]
+url = "https://proxy.golang.org/github.com/!open!printing/goipp/@v/v1.2.0.mod"
+hash = "7f258ecb033bb88e58e0e631f2c993b900534c570a608442b0b65adf553a1189"
+
+[[ipp-usb.sources]]
+url = "https://proxy.golang.org/github.com/!open!printing/goipp/@v/v1.2.0.zip"
+hash = "a0b4bad0ebdaee48944b98bcd60134485ae403d5865d6251f18727fc20cbf3d9"

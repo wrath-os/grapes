@@ -1,0 +1,28 @@
+# USB printers and scanners that speak IPP over USB, most made since 2015: ipp-usb makes each one
+# a network printer on the machine itself, which avahi announces and CUPS prints to driverless.
+[[package]]
+id = "ipp-usb"
+version = "0.9.34"
+description = "Driverless printing and scanning to USB printers, over IPP"
+scope = "runtime"
+deps = ["pkgconf", "avahi", "libusb"]
+sources = [{ url = "https://github.com/OpenPrinting/ipp-usb/archive/{version}/ipp-usb-{version}.tar.gz" }]
+smoke = ["bin/ipp-usb -h"]
+
+[package.go]
+env = { CGO_ENABLED = "1" }
+tags = ["nethttpomithttp2"]
+# Its printer quirks go with its own files.
+before = '''
+sed -i "s#\"/usr/share/ipp-usb/quirks\"#\"$PREFIX/share/ipp-usb/quirks\"#" paths.go
+grep -q "$PREFIX/share/ipp-usb/quirks" paths.go
+'''
+# udev starts the service when such a printer is plugged in.
+install = '''
+install -m 644 -D -t $DEST$PREFIX/share/ipp-usb/quirks ipp-usb-quirks/*
+install -m 644 -D -t $DEST$PREFIX/lib/udev/rules.d systemd-udev/*.rules
+install -m 644 -D -t $DEST$PREFIX/lib/systemd/system systemd-udev/*.service
+sed -i "s#^ExecStart=/sbin/ipp-usb#ExecStart=$PREFIX/bin/ipp-usb#" \
+    $DEST$PREFIX/lib/systemd/system/ipp-usb.service
+grep -q "^ExecStart=$PREFIX/bin/ipp-usb udev" $DEST$PREFIX/lib/systemd/system/ipp-usb.service
+'''

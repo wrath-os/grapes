@@ -1,7 +1,8 @@
 # Printing with CUPS: cupsd, started by its socket when a program prints, and avahi to find
 # printers on the network. Driverless printers, which speak IPP Everywhere, need no driver:
 # `lpadmin -p office -E -v ipp://office.local/ipp/print -m everywhere` adds one, and print
-# dialogs list the ones nearby without it. Members of `wheel` administer it.
+# dialogs list the ones nearby without it. USB printers that speak IPP join them through ipp-usb.
+# Members of `wheel` administer it.
 
 load("lib/pam.star", "unix_stacks")
 
@@ -59,6 +60,9 @@ def render(ctx: Context) -> None:
     ctx.service_package("cups")
     ctx.set("services.avahi.enable", True)
     ctx.enable("cups.socket")
+    if ctx.read("services.printing.usb"):
+        # udev starts it when a USB printer that speaks IPP is plugged in.
+        ctx.service_package("ipp-usb")
     ctx.file("/etc/sysusers.d/cups.conf", "u lp - \"printing\" /var/spool/cups\n")
     ctx.file("/etc/tmpfiles.d/cups.conf", lines([
         "d %s 0755 root lp - -" % STATE,
@@ -101,7 +105,16 @@ def render(ctx: Context) -> None:
 
 module(
     name = "printing",
-    options = {"services.printing": types.record()},
+    options = {
+        "services.printing": types.record(
+            usb = option(
+                types.bool,
+                default = True,
+                doc = "Print to USB printers that speak IPP over USB, as most made since 2015 " +
+                      "do, through ipp-usb.",
+            ),
+        ),
+    },
     enable = False,
     render = render,
 )

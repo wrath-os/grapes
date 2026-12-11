@@ -342,6 +342,7 @@
 ### printing
 
 - `services.printing.enable`: a boolean, default false. Whether it's on.
+- `services.printing.usb`: a boolean, default true. Print to USB printers that speak IPP over USB, as most made since 2015 do, through ipp-usb.
 
 ### program-settings
 
