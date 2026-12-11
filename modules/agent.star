@@ -8,6 +8,26 @@ STARMOLE_SOCKET = "/run/wrath-agent.sock"
 BLOCK_SOCKET = "/run/wrath-agent-block.sock"
 LOCAL_SOCKET = "/run/wrath-agent-local.sock"
 
+# What a rule may allow. `push` is every verb that runs a system the caller chooses.
+GRANTS = ["facts", "status", "logs", "reboot", "push", "provide", "store", "*"]
+PUSHING = ["have", "send", "apply", "keep", "rollback"]
+
+def check_grants(ctx: Context, rules: list[typing.Any]) -> None:
+    for rule in rules:
+        for verb in rule["verbs"]:
+            if verb in PUSHING:
+                ctx.error("agent.allow", ("`%s` comes with `push`, which allows every verb " +
+                                          "that runs a system the caller chooses") % verb)
+            elif verb not in GRANTS:
+                ctx.error("agent.allow", "there's no `%s` to allow; a rule allows %s" % (
+                    verb,
+                    ", ".join(["`%s`" % grant for grant in GRANTS]),
+                ))
+            elif verb in ["push", "*"] and rule["from"].startswith("tag:"):
+                ctx.warn("agent.allow", ("`%s` gets `%s`, so whoever hands out that tag can " +
+                                         "run any system here; name nodes, or a group from a " +
+                                         "sign-in you trust") % (rule["from"], verb))
+
 def front(
         ctx: Context,
         name: str,
@@ -53,6 +73,7 @@ def in_users(caller: str, users: dict[str, typing.Any]) -> bool:
 def render(ctx: Context) -> None:
     cfg = ctx.read("agent")
     users = ctx.read("users")
+    check_grants(ctx, cfg["allow"])
     rules = [{"from": rule["from"], "verbs": rule["verbs"]} for rule in cfg["allow"]]
     if cfg["provide"]["people"]:
         for name, u in sorted(users.items()):
@@ -92,7 +113,11 @@ module(
                         doc = "Who: another machine by `tag:`, `group:`, `user:`, `name:` or " +
                               "`node:`, someone on this one by `local:` or `local-group:`.",
                     ),
-                    "verbs": option(types.list(types.str), doc = "What they may do, or `*`."),
+                    "verbs": option(
+                        types.list(types.str),
+                        doc = "What they may do: `facts`, `status`, `logs`, `reboot`, `provide`, " +
+                              "`store`, `push` to run any system they send, or `*`.",
+                    ),
                 })),
                 doc = "Who may use the agent, and for what, besides what `provide.people` allows.",
             ),
