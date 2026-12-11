@@ -10,8 +10,8 @@ LOCAL_SOCKET = "/run/wrath-agent-local.sock"
 
 # What a rule may allow. `push` is every verb that runs a system the caller chooses.
 GRANTS = [
-    "facts", "status", "plan", "logs", "dmesg", "units", "bundle", "reboot", "push", "provide",
-    "store", "*",
+    "facts", "status", "plan", "logs", "dmesg", "units", "bundle", "follow", "reboot", "push",
+    "provide", "store", "*",
 ]
 PUSHING = ["have", "send", "apply", "keep", "rollback", "operation"]
 
@@ -118,9 +118,10 @@ module(
                     ),
                     "verbs": option(
                         types.list(types.str),
-                        doc = "What they may do: read `facts`, `status`, `plan`, `logs`, `dmesg`, " +
-                              "`units` or a `bundle` of them; `reboot`; `provide` and `store`; " +
-                              "`push` to run any system they send; or `*`.",
+                        doc = "What they may do: read `facts`, `status`, `plan`, `logs`, " +
+                              "`dmesg`, `units` or a `bundle` of them; `follow` to catch up " +
+                              "as upgrading would; `reboot`; `provide` and `store`; `push` " +
+                              "to run any system they send; or `*`.",
                     ),
                 })),
                 doc = "Who may use the agent, and for what, besides what `provide.people` allows.",
