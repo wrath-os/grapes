@@ -1,0 +1,26 @@
+# What CUPS' filters are made of: turning PDFs and images into what a printer takes, such as PWG
+# or Apple raster for driverless printers that don't take PDF.
+[[package]]
+id = "libcupsfilters"
+version = "2.1.2"
+description = "Library of print filters for CUPS, from PDF and images to printer formats"
+scope = "runtime"
+deps = [
+  "pkgconf", "cups", "qpdf", "poppler", "libpng", "libjpeg-turbo", "libtiff", "lcms2",
+  "fontconfig", "gettext",
+]
+propagates = ["cups"]
+sources = [{ url = "https://github.com/OpenPrinting/libcupsfilters/releases/download/{version}/libcupsfilters-{version}.tar.xz" }]
+
+# With poppler drawing PDFs, and without ghostscript, mutool, D-Bus colour management, EXIF or
+# JPEG XL. CUPS' data, which packages add to, is read from the system's share directory, and its
+# settings from /etc; its own part of that data goes with its own files.
+script = '''
+sed -i 's|CUPS_DATADIR="$($PKGCONFIG --variable=cups_datadir cups)"|CUPS_DATADIR=/run/system/share/cups|;
+    s|CUPS_SERVERROOT="$cups_prefix/etc/cups"|CUPS_SERVERROOT=/etc/cups|' configure
+grep -q 'CUPS_DATADIR=/run/system/share/cups' configure
+./configure --prefix=$PREFIX --disable-static --enable-poppler --disable-dbus --disable-exif \
+    --with-gs-path=no --with-mutool-path=no --with-cups-rundir=/run/cups --without-jpegxl
+make -j$NPROC
+make install DESTDIR=$DEST CUPS_DATADIR=$PREFIX/share/cups
+'''

@@ -1249,3 +1249,17 @@ style (Starlark), the builder (Rust), or the recipe.
   directory, and saying to patch the Makefile when there's none.
 - **Belongs in:** wrath's hints.
 - **Status:** worked around in zfs.
+
+### Plugins that go in another package's directory
+- **Seen in:** libcupsfilters and cups-filters, which install into CUPS' `share/cups` and
+  `lib/cups`, as pcsc-lite's drivers go in its `lib/pcsc/drivers`.
+- **What happened:** the install failed writing into CUPS' store path.
+- **What we did:** libcupsfilters reads CUPS' data from `/run/system/share/cups`, which every
+  package's `share` is gathered into, and installs its part under its own prefix; ccid's driver
+  goes in `share/pcsc/drivers` for the same reason. The system now gathers `lib/cups` from every
+  package as well, file by file, and CUPS' `ServerBin` is `/run/system/lib/cups`, so
+  cups-filters installs its filters under its own prefix too.
+- **What would prevent it:** a recipe check that names the other package's directory a build
+  tried to write into, and the system directory that gathers it, when there is one.
+- **Belongs in:** wrath's hints.
+- **Status:** fixed for CUPS; `lib/pcsc` isn't gathered yet, since ccid goes in `share`.

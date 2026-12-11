@@ -1,0 +1,5 @@
+[cups-filters]
+
+[[cups-filters.sources]]
+url = "https://github.com/OpenPrinting/cups-filters/releases/download/2.0.1/cups-filters-2.0.1.tar.xz"
+hash = "39e71de3ce06762b342749f1dc7cba6817738f7bf4d322c1bb9ab10b8569ab80"

@@ -1,0 +1,20 @@
+# CUPS' filters, which turn a job into what the printer takes: PWG or Apple raster for driverless
+# printers that don't take PDF, one filter for each step, which CUPS chains.
+[[package]]
+id = "cups-filters"
+version = "2.0.1"
+description = "Print filters for CUPS, for printers that don't take PDF"
+scope = "runtime"
+deps = ["pkgconf", "cups", "libcupsfilters", "libppd", "poppler", "qpdf", "fontconfig", "gettext"]
+sources = [{ url = "https://github.com/OpenPrinting/cups-filters/releases/download/{version}/cups-filters-{version}.tar.xz" }]
+
+# Its filters and backends go under its own lib/cups, which the system gathers with CUPS' own, and
+# its data under its own share/cups. Without ghostscript, mutool or foomatic.
+script = '''
+./configure --prefix=$PREFIX --disable-static --disable-ghostscript --disable-mutool \
+    --disable-foomatic --disable-braille --enable-individual-cups-filters \
+    --with-cups-rundir=/run/cups
+make -j$NPROC
+make install DESTDIR=$DEST CUPS_SERVERBIN=$PREFIX/lib/cups CUPS_DATADIR=$PREFIX/share/cups \
+    CUPS_SERVERROOT=$PREFIX/etc/cups
+'''

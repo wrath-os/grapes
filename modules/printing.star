@@ -2,7 +2,7 @@
 # printers on the network. Driverless printers, which speak IPP Everywhere, need no driver:
 # `lpadmin -p office -E -v ipp://office.local/ipp/print -m everywhere` adds one, and print
 # dialogs list the ones nearby without it. USB printers that speak IPP join them through ipp-usb.
-# Members of `wheel` administer it.
+# Printers that only take raster get it from cups-filters. Members of `wheel` administer it.
 
 load("lib/pam.star", "unix_stacks")
 
@@ -63,6 +63,8 @@ def render(ctx: Context) -> None:
     if ctx.read("services.printing.usb"):
         # udev starts it when a USB printer that speaks IPP is plugged in.
         ctx.service_package("ipp-usb")
+    # Filters for printers that don't take PDF, which turn a job into the raster they take.
+    ctx.package("cups-filters")
     ctx.file("/etc/sysusers.d/cups.conf", "u lp - \"printing\" /var/spool/cups\n")
     ctx.file("/etc/tmpfiles.d/cups.conf", lines([
         "d %s 0755 root lp - -" % STATE,
@@ -78,6 +80,9 @@ def render(ctx: Context) -> None:
     files = "/etc/cups/cups-files.conf"
     ctx.file(files, lines([
         "ServerRoot " + STATE,
+        # Filters, backends and their data from every package, CUPS' own and cups-filters'.
+        "ServerBin /run/system/lib/cups",
+        "DataDir /run/system/share/cups",
         "SystemGroup root wheel",
         "User lp",
         "Group lp",

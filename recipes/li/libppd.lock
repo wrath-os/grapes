@@ -1,0 +1,5 @@
+[libppd]
+
+[[libppd.sources]]
+url = "https://github.com/OpenPrinting/libppd/releases/download/2.1.1/libppd-2.1.1.tar.xz"
+hash = "3fa341cc03964046d2bf6b161d80c1b4b2e20609f38d860bcaa11cb70c1285e4"

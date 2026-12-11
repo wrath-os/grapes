@@ -1,0 +1,15 @@
+# Reads and rewrites PDFs, which CUPS' filters arrange pages with before a job prints.
+[[package]]
+id = "qpdf"
+version = "12.4.3"
+description = "Library and tool for transforming PDF files"
+scope = "runtime"
+deps = ["cmake", "ninja", "pkgconf", "zlib", "libjpeg-turbo", "openssl"]
+sources = [{ url = "https://github.com/qpdf/qpdf/releases/download/v{version}/qpdf-{version}.tar.gz" }]
+smoke = ["bin/qpdf --version"]
+
+[package.cmake]
+args = [
+  "-D CMAKE_INSTALL_LIBDIR=lib", "-D BUILD_STATIC_LIBS=OFF", "-D BUILD_DOC=OFF",
+  "-D REQUIRE_CRYPTO_OPENSSL=ON", "-D USE_IMPLICIT_CRYPTO=OFF", "-D BUILD_TESTING=OFF",
+]

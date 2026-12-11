@@ -1,0 +1,9 @@
+[qpdf]
+style = "cmake"
+record = "872f5b134975ffdb2334dd00cde84ae38a43f705fce735d20148e9d48fc11c21"
+from = "258b2cb6366972c0afb3a08871c5c423726cb17a475c90d2e60717ac4c452d5e"
+deps = []
+
+[[qpdf.sources]]
+url = "https://github.com/qpdf/qpdf/releases/download/v12.4.3/qpdf-12.4.3.tar.gz"
+hash = "c65364f01a47bdbbe3347288fcb47974138192b780827ef815fc677429733563"

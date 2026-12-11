@@ -1,0 +1,9 @@
+[libcupsfilters]
+style = "autotools"
+record = "7fbe7d09186c3cbd11be29cf3c6b8ccfe27934a1649c5bbd0282ab6a0e25974a"
+from = "e3261093818cb019babc95a08eab508b4fd6db52f09ac0174e534bea9fe700ea"
+deps = []
+
+[[libcupsfilters.sources]]
+url = "https://github.com/OpenPrinting/libcupsfilters/releases/download/2.1.2/libcupsfilters-2.1.2.tar.xz"
+hash = "cd1f0003af7cc35beeb4e7b13cb4392b53b9885684bd8b60099036ef0587e54f"
