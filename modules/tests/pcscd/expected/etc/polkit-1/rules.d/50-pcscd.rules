@@ -1,0 +1,6 @@
+polkit.addRule(function (action, subject) {
+  if (action.id.indexOf("org.debian.pcsc-lite.") == 0 &&
+      ["ann"].indexOf(subject.user) >= 0) {
+    return polkit.Result.YES;
+  }
+});

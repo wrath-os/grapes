@@ -1,0 +1,7 @@
+# A smart card daemon, started when a program first asks, which ann may use over SSH too.
+[system]
+hostname = "box"
+
+[services.pcscd]
+enable = true
+users = ["ann"]

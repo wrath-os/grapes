@@ -1,0 +1,26 @@
+# Smart cards and security keys through PC/SC, such as a YubiKey's PIV or OpenPGP applet, which
+# GnuPG, OpenSC and browsers use. Readers' drivers come in packages of their own, such as ccid.
+[[package]]
+id = "pcsc-lite"
+version = "2.5.5"
+description = "Smart card daemon and library, for card readers and security keys"
+scope = "runtime"
+deps = ["meson", "ninja", "pkgconf", "flex", "perl", "systemd", "polkit", "glib"]
+sources = [{ url = "https://pcsclite.apdu.fr/files/pcsc-lite-{version}.tar.xz" }]
+smoke = ["bin/pcscd --version"]
+
+[package.meson]
+args = [
+  "--sbindir=bin", "--sysconfdir=/etc", "-D libudev=true", "-D libsystemd=true", "-D polkit=true",
+  "-D usb=true", "-D serial=false", "-D systemdunit=system",
+  # Drivers from every package the system has, which the system's share directory gathers.
+  "-D usbdropdir=/run/system/share/pcsc/drivers",
+]
+prepare = '''
+# Its unit, users and polkit files go with its own files, instead of systemd's and polkit's.
+sed -i "s#systemd.get_variable(pkgconfig : 'systemd' + systemdunit + 'unitdir')#\
+'$PREFIX/lib/systemd/' + systemdunit#; \
+    s#systemd.get_variable(pkgconfig : 'sysusersdir')#'$PREFIX/lib/sysusers.d'#; \
+    s#polkit_dep.get_variable('policydir')#'$PREFIX/share/polkit-1/actions'#" meson.build
+! grep -q "get_variable(pkgconfig : 's\|get_variable('policydir')" meson.build
+'''

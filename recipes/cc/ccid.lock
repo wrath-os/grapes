@@ -1,0 +1,9 @@
+[ccid]
+style = "meson"
+record = "eb194fb035444be833c06f2f0e239274d86d24f1a4b497d50dedbcf70f54a54d"
+from = "b86a912f33ef88dccfd1b91db1bb92452ace15243c21ebbdd19288f6b7c204c4"
+deps = []
+
+[[ccid.sources]]
+url = "https://ccid.apdu.fr/files/ccid-1.8.4.tar.xz"
+hash = "4ff98151a7feb828a711e2f9d68c6b6065a97c597a81c2cbbd11d7f7edcfe743"

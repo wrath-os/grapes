@@ -1,0 +1,20 @@
+# The driver for USB smart card readers and security keys that follow the CCID standard, which
+# most do, YubiKeys and Nitrokeys among them.
+[[package]]
+id = "ccid"
+version = "1.8.4"
+description = "Driver for USB smart card readers and security keys, for pcsc-lite"
+scope = "runtime"
+deps = ["meson", "ninja", "pkgconf", "flex", "perl", "pcsc-lite", "libusb", "zlib", "systemd"]
+sources = [{ url = "https://ccid.apdu.fr/files/ccid-{version}.tar.xz" }]
+
+[package.meson]
+args = ["-D serial=false"]
+prepare = '''
+# The driver goes with its own files, in the share directory pcsc-lite looks in on the system,
+# and its udev rules, which hand readers to pcscd's group, with its own files too.
+sed -i "s#install_dir : join_paths(pcsc_dep.get_variable('usbdropdir')#\
+install_dir : join_paths('$PREFIX/share/pcsc/drivers'#; \
+    s#udev.get_variable(pkgconfig: 'udevdir')#'$PREFIX/lib/udev'#" meson.build
+! grep -q "install_dir : join_paths(pcsc_dep\|get_variable(pkgconfig: 'udevdir')" meson.build
+'''

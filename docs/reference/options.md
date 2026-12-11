@@ -323,6 +323,11 @@
 - `security.pam.services.<name>.password`: a list of items that are each a table, default [].
 - `security.pam.services.<name>.session`: a list of items that are each a table, default [].
 
+### pcscd
+
+- `services.pcscd.enable`: a boolean, default false. Whether it's on.
+- `services.pcscd.users`: a list of items that are each a string, default []. Users who may use cards from outside a session at the machine too, such as over SSH or from a service of theirs like a GnuPG agent systemd starts.
+
 ### podman
 
 - `programs.podman.enable`: a boolean, default false. Whether it's on.
