@@ -1,4 +1,8 @@
 include "/run/system/share/niri/default-config.kdl"
+cursor {
+    xcursor-size 24
+    xcursor-theme "Adwaita"
+}
 input {
     focus-follows-mouse max-scroll-amount="0%"
 }

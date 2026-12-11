@@ -1,0 +1,10 @@
+# Dark, with a bigger cursor than usual, which niri shows too.
+[system]
+hostname = "box"
+
+[desktop]
+session = "niri"
+
+[users.ann.appearance]
+dark = true
+cursor_size = 32

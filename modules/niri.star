@@ -2,6 +2,8 @@
 # and file pickers go through, wlroots' for the screen and GTK's for the rest; and GNOME Keyring
 # for secrets.
 
+load("lib/merge.star", "merge")
+
 PORTALS = """[preferred]
 default=gtk
 org.freedesktop.impl.portal.Access=gtk
@@ -75,6 +77,18 @@ def config(base: str, settings: dict[str, typing.Any]) -> str:
     replaces the one for the same keys."""
     return 'include "%s"\n' % base + formats.kdl(shaped(settings))
 
+# The cursor niri shows, and gives the programs it starts, unless a user's appearance says
+# otherwise.
+CURSOR = {"xcursor-theme": "Adwaita", "xcursor-size": 24}
+
+def with_cursor(
+        settings: dict[str, typing.Any],
+        look: dict[str, typing.Any]) -> dict[str, typing.Any]:
+    cursor = {"xcursor-theme": look["cursor"], "xcursor-size": look["cursor_size"]}
+    if cursor == CURSOR:
+        return settings
+    return merge({"cursor": cursor}, settings)
+
 KEYRING = "/run/system/lib/security/pam_gnome_keyring.so"
 
 def unlock_keyring_at_login(ctx: Context) -> None:
@@ -106,7 +120,7 @@ def render(ctx: Context) -> None:
     desktop = ctx.read("desktop")
     system = ctx.read("programs.niri")["settings"]
     users = {
-        user: u["programs"]["niri"]["settings"]
+        user: with_cursor(u["programs"]["niri"]["settings"], u["appearance"])
         for user, u in ctx.read("users").items()
     }
     if desktop.get("session") != "niri":
@@ -146,7 +160,7 @@ def render(ctx: Context) -> None:
     # secrets and listens where PAM hands it the password.
     ctx.enable("gnome-keyring-daemon.socket", user = True)
     ctx.file("/etc/xdg/xdg-desktop-portal/niri-portals.conf", PORTALS)
-    ctx.file(SYSTEM_CONFIG, config(DEFAULTS, system), setting = True)
+    ctx.file(SYSTEM_CONFIG, config(DEFAULTS, merge({"cursor": CURSOR}, system)), setting = True)
     for user, own in users.items():
         if own:
             ctx.file(USER_CONFIG, config(SYSTEM_CONFIG, own), user = user, setting = True)

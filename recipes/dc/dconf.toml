@@ -1,0 +1,11 @@
+[[package]]
+id = "dconf"
+version = "51.0"
+description = "Where GTK programs keep their settings, such as dark or light"
+scope = "runtime"
+deps = ["meson", "ninja", "pkgconf", "glib", "dbus", "systemd"]
+sources = [{ url = "https://download.gnome.org/sources/dconf/{series}/dconf-{version}.tar.xz" }]
+smoke = ["bin/dconf help"]
+
+[package.meson]
+args = ["-D bash_completion=false", "-D man=false", "-D vapi=false", "-D gtk_doc=false"]

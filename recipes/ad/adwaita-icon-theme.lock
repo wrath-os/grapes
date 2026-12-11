@@ -1,0 +1,9 @@
+[adwaita-icon-theme]
+style = "meson"
+record = "6ddc630584e95d71a1d7b6046b98b687dc0cf142468f053f9e433e4732863bab"
+from = "537ffe872d63865e1e2596f6203da770120ffac314fabad48a711d7750c4f4dd"
+deps = []
+
+[[adwaita-icon-theme.sources]]
+url = "https://download.gnome.org/sources/adwaita-icon-theme/51/adwaita-icon-theme-51.0.tar.xz"
+hash = "ba561cf3c96305a47179fa5605856ad695c9238ea07f7093aebd9ba80c4e323b"

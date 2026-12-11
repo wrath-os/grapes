@@ -11,6 +11,13 @@
 - `agent.provide.build`: one of "yes", "fetched", "system", default "yes". What the agent may do for them: `yes` builds what no cache this machine trusts has, in the sandbox; `fetched` only fetches from those caches; `system` only fetches packages the running system's grapes has.
 - `agent.provide.people`: a boolean, default true. Everyone the configuration declares, but system accounts, may get packages and keep a home of their own without sudo.
 
+### appearance
+
+- `users.<name>.appearance.cursor`: a string, default "Adwaita". The cursor theme.
+- `users.<name>.appearance.cursor_size`: an integer from 8 to 256, default 24.
+- `users.<name>.appearance.dark`: a boolean, optional. Dark rather than light, for programs that follow the desktop's choice.
+- `users.<name>.appearance.icons`: a string, default "Adwaita". The icon theme.
+
 ### base
 
 - `audio.enable`: a boolean, default false. Run PipeWire for users.

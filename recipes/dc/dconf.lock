@@ -1,0 +1,9 @@
+[dconf]
+style = "meson"
+record = "1f2ce50b40cad154acbab917dc6314659f713c782d287256ab33be02a606d72b"
+from = "fdef2369264e6089c310bfa72dad31bcf28aefdba53eef41b6d8ca71f7f9e6f5"
+deps = []
+
+[[dconf.sources]]
+url = "https://download.gnome.org/sources/dconf/51/dconf-51.0.tar.xz"
+hash = "e65c1b7867f836faad9f9ee04acf5c5a6cae2bbc784833fe093207e0cb590248"

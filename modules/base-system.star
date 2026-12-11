@@ -209,6 +209,8 @@ def render(ctx: Context) -> None:
                  "%s/users/${USER}/bin:%s/bin" % (SYSTEM, SYSTEM)),
         ("XDG_DATA_DIRS", SYSTEM + "/share"),
         ("XDG_CONFIG_DIRS", "/etc/xdg"),
+        # GLib programs find modules such as dconf's, which keeps their settings.
+        ("GIO_EXTRA_MODULES", SYSTEM + "/lib/gio/modules"),
         ("SSL_CERT_FILE", CERTIFICATES),
     ] + locales
     ctx.file(

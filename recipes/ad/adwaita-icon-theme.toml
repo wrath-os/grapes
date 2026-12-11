@@ -1,0 +1,9 @@
+[[package]]
+id = "adwaita-icon-theme"
+version = "51.0"
+description = "GNOME's icons and cursors, which GTK programs fall back to"
+scope = "runtime"
+deps = ["meson", "ninja", "pkgconf", "gtk4"]
+sources = [{ url = "https://download.gnome.org/sources/adwaita-icon-theme/{series}/adwaita-icon-theme-{version}.tar.xz" }]
+
+[package.meson]
