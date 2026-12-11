@@ -1226,3 +1226,14 @@ style (Starlark), the builder (Rust), or the recipe.
   those first on its PATH, through a static wrapper, and nothing else of their packages.
 - **Belongs in:** wrath's recipe format.
 - **Status:** fixed for yazi and rofi-rbw; other recipes that shell out get `runs` as they're found.
+
+### Private libraries in a subdirectory, found through meson's install run path
+- **Seen in:** fwupd, whose `fwupdmgr` couldn't load `libfwupdplugin.so` from `lib/fwupd-2.1.10`.
+- **What happened:** meson's `install_rpath` puts that directory in the run path when it installs,
+  and our meson skips its install-time run path rewrite so it keeps what the compiler wrapper put
+  there. "every program finds its libraries" passed all the same; only the smoke test caught it.
+- **What we did:** fwupd's install moves its private libraries into `lib`.
+- **What would prevent it:** the check resolving each `NEEDED` through the file's own run path,
+  as the loader does, and meson keeping both: the wrapper's run path and `install_rpath`.
+- **Belongs in:** wrath's checks and the meson recipe.
+- **Status:** worked around in fwupd.

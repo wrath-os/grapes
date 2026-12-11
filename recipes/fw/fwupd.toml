@@ -1,0 +1,45 @@
+# Firmware updates from the LVFS: the UEFI firmware by capsule, NVMe drives, and USB and HID
+# devices such as docks, keyboards and security keys. fwupdmgr asks the daemon over D-Bus.
+[[package]]
+id = "fwupd"
+version = "2.1.10"
+description = "Firmware update daemon and fwupdmgr, with updates from the LVFS"
+scope = "runtime"
+deps = [
+  "meson", "ninja", "pkgconf", "python3", "jinja2", "markupsafe", "gettext", "glib", "libxmlb",
+  "libusb", "sqlite", "curl", "polkit", "zlib", "xz", "gnutls", "systemd", "util-linux", "hwdata",
+]
+sources = [{ url = "https://github.com/fwupd/fwupd/releases/download/{version}/fwupd-{version}.tar.xz" }]
+smoke = ["bin/fwupdtool --version"]
+
+# Without modems, Bluetooth devices, DisplayPort hubs, peer-to-peer sharing of downloads, docs or
+# tests. Its config and remotes stay in its own files, and the system's state goes in /var.
+[package.meson]
+# msgfmt finds the rules for translating polkit actions with polkit.
+env = { GETTEXTDATADIRS = "$WRATH_DEP_gettext/share/gettext-0.26:$WRATH_DEP_polkit/share/gettext" }
+args = [
+  "--localstatedir=/var", "-D build=all", "-D docs=disabled", "-D man=false", "-D tests=false",
+  "-D introspection=disabled", "-D bash_completion=false", "-D fish_completion=false",
+  "-D plugin_modem_manager=disabled", "-D bluez=disabled", "-D libdrm=disabled",
+  "-D libmnl=disabled", "-D passim=disabled", "-D readline=disabled", "-D valgrind=disabled",
+  "-D umockdev_tests=disabled", "-D plugin_uefi_capsule_splash=false", "-D efi_binary=false",
+  "-D openssl=disabled", "-D gnutls=enabled", "-D polkit=enabled", "-D systemd=enabled",
+  "-D logind=enabled", "-D blkid=enabled", "-D hsi=enabled", "-D lvfs=true",
+  "-D supported_build=enabled", "-D metainfo=false",
+  "-D vendor_ids_dir=$WRATH_DEP_hwdata/share/hwdata",
+]
+prepare = '''
+# systemd's directories, which it asks systemd's pkg-config file for, go with its own files.
+sed -i "/^supported_build = /i\\
+systemdunitdir = '$PREFIX/lib/systemd/system'\\
+systemd_shutdown_dir = '$PREFIX/lib/systemd/system-shutdown'\\
+systemd_modules_load_dir = '$PREFIX/lib/modules-load.d'\\
+systemd_sysusers_dir = '$PREFIX/lib/sysusers.d'" meson.build
+grep -q "^systemd_sysusers_dir = '/" meson.build
+'''
+install = '''
+# Its private libraries would be found through an install-time run path, which meson doesn't
+# write here, so they go in lib with the rest.
+mv $DEST$PREFIX/lib/fwupd-{version}/*.so $DEST$PREFIX/lib/
+rmdir $DEST$PREFIX/lib/fwupd-{version}
+'''

@@ -161,6 +161,12 @@
 
 - `services.fprintd.enable`: a boolean, default false.
 
+### fwupd
+
+- `services.fwupd.enable`: a boolean, default false. Whether it's on.
+- `services.fwupd.esp`: an absolute path or one starting with `~/`, default "/boot". Where the EFI system partition is mounted, which UEFI capsules go on.
+- `services.fwupd.refresh`: a boolean, default false. Fetch the list of firmware updates from the LVFS every day.
+
 ### ghostty
 
 - `programs.ghostty.settings`: any value, default {}. Ghostty's settings, such as `font-size = 12` or `keybind = ["ctrl+t=new_tab"]`. The system's are every user's, and a user's own go over them.

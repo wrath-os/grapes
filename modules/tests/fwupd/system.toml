@@ -1,0 +1,6 @@
+# Firmware updates from the LVFS, with UEFI capsules on the EFI system partition at /boot.
+[system]
+hostname = "box"
+
+[services.fwupd]
+enable = true

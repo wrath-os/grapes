@@ -1,0 +1,9 @@
+[fwupd]
+style = "meson"
+record = "a75c7c5f1cc4622d5a28367866ac08a320fa5ce7b7ed8c04352445f5dd9d44e3"
+from = "0e56823252327aba7f130a9d8d6a4f3bc3388f84cdeb75aea0f7758d44ebc5ac"
+deps = []
+
+[[fwupd.sources]]
+url = "https://github.com/fwupd/fwupd/releases/download/2.1.10/fwupd-2.1.10.tar.xz"
+hash = "cb23ab505cabaf616dacfc199f710f883329e8782ca3aa67548bdb7181d62fab"
