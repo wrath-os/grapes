@@ -1,0 +1,6 @@
+# Printing, with avahi to find printers on the network.
+[system]
+hostname = "box"
+
+[services.printing]
+enable = true

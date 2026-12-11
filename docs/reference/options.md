@@ -339,6 +339,10 @@
 - `programs.podman.enable`: a boolean, default false. Whether it's on.
 - `programs.podman.search_registries`: a list of items that are each a string, default ["docker.io"]. Registries a short image name such as `alpine` is looked for in, in order.
 
+### printing
+
+- `services.printing.enable`: a boolean, default false. Whether it's on.
+
 ### program-settings
 
 - `programs.alacritty.settings`: any value, optional. Written as toml to `/etc/xdg/alacritty/alacritty.toml`, where alacritty reads it.

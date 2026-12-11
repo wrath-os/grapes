@@ -1,0 +1,26 @@
+# The print service: the scheduler, its backends and filters, and lp, lpstat and lpadmin. It finds
+# network printers through avahi and prints to driverless ones, which speak IPP Everywhere.
+[[package]]
+id = "cups"
+version = "2.4.21"
+description = "Print service, with driverless printing to network and USB printers"
+scope = "runtime"
+deps = [
+  "pkgconf", "openssl", "zlib", "perl", "avahi", "dbus", "libusb", "systemd", "linux-pam",
+]
+sources = [{ url = "https://github.com/OpenPrinting/cups/releases/download/v{version}/cups-{version}-source.tar.gz" }]
+smoke = ["bin/cupsd -h", "bin/cups-config --version"]
+# Without Kerberos, libpaper or the old init scripts. Its users and groups come from the module,
+# so the install doesn't set them.
+script = '''
+./configure --prefix=$PREFIX --sbindir=$PREFIX/bin --sysconfdir=/etc --localstatedir=/var \
+    --with-rundir=/run/cups --with-tls=openssl --with-dnssd=avahi --enable-libusb \
+    --enable-dbus --with-dbusdir=$PREFIX/share/dbus-1 --with-systemd=$PREFIX/lib/systemd/system \
+    --enable-pam --disable-gssapi --disable-libpaper --disable-static --with-rcdir=no \
+    --with-cups-user=lp --with-cups-group=lp --with-system-groups=wheel \
+    --with-docdir=$PREFIX/share/cups/doc --with-menudir=$PREFIX/share/applications \
+    --with-icondir=$PREFIX/share/icons
+make -j$NPROC
+make install DESTDIR=$DEST CUPS_USER=$(id -u) CUPS_GROUP=$(id -g) \
+    CUPS_PRIMARY_SYSTEM_GROUP=$(id -g)
+'''
