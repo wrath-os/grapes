@@ -28,6 +28,9 @@ def render(ctx: Context) -> None:
             "ExecStartPre": "/run/system/bin/starmole init",
             "Restart": "on-failure",
             "RestartSec": 2,
+            # As for sshd: stopping the daemon stops only the daemon. Sessions end when their
+            # connection does; what they left running (tmux, a server) stays.
+            "KillMode": "process",
         },
         "Install": {"WantedBy": "multi-user.target"},
     })

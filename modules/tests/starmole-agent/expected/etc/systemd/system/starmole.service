@@ -6,6 +6,7 @@ Wants=network-online.target
 [Service]
 ExecStart=/run/system/bin/starmole daemon
 ExecStartPre=/run/system/bin/starmole init
+KillMode=process
 Restart=on-failure
 RestartSec=2
 
