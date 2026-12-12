@@ -1384,3 +1384,42 @@ style (Starlark), the builder (Rust), or the recipe.
   commit, saying to pin that commit as a source.
 - **Belongs in:** wrath's hints.
 - **Status:** worked around in both recipes.
+
+### Kernel options systemd asks for and does without
+- **Seen in:** linux, which had neither `CONFIG_MEMCG` nor `CONFIG_CFS_BANDWIDTH`.
+- **What happened:** units with `MemoryMax=` and `CPUQuota=` started and had no limits. It showed
+  when Kubernetes wouldn't start without them.
+- **What we did:** turned them on, with what container networks need.
+- **What would prevent it:** `wrath check` reading the settings units use and the kernel's config,
+  and saying when a unit asks for a limit its kernel can't keep.
+- **Belongs in:** wrath's checks.
+- **Status:** fixed in linux.
+
+### A program that takes a date from its sources' age
+- **Seen in:** systemd, which takes the newest file in its source tree, or `SOURCE_DATE_EPOCH`, as
+  the earliest time the clock can be, and sets the clock to it when it's outside a range around it.
+- **What happened:** with a source date of 1, every boot began in 1970 until the time came from
+  the network, so certificates weren't valid yet.
+- **What we did:** `-D time-epoch=` names a day near the release.
+- **What would prevent it:** a hint for a build log that prints an epoch of 1.
+- **Belongs in:** wrath's hints.
+- **Status:** fixed in systemd. The day wants moving when systemd is updated.
+
+### An option `./configure` doesn't have
+- **Seen in:** iptables, given `--disable-legacy`, which it has never had.
+- **What happened:** configure warned about an unrecognized option and went on, so `iptables` was
+  the old backend. Its smoke command caught it, once someone ran `--check`.
+- **What we did:** `install` points the plain names at the nftables program and drops the old one.
+- **What would prevent it:** done in the autotools style: a build stops when configure has no such
+  option. Eight more recipes passed one.
+- **Belongs in:** the autotools style.
+- **Status:** fixed.
+
+### A service that runs another program, and reports well without it
+- **Seen in:** flannel, which runs `iptables` even when it's told to use nftables, and stopped
+  when there was none, while the node it was on went on saying it was ready.
+- **What happened:** pods had no network between nodes, and nothing said so but flannel's log.
+- **What we did:** packaged iptables with only its nftables backend and put it on flannel's `PATH`.
+- **What would prevent it:** a scenario that uses the service instead of asking whether it's up.
+- **Belongs in:** the docs on testing modules.
+- **Status:** fixed; `native-cluster` sends a request between pods on two nodes.
