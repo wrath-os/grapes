@@ -1,0 +1,63 @@
+# NVIDIA's own drivers for OpenGL, EGL, Vulkan, CUDA and video, with nvidia-smi and the GPU's
+# firmware, from the installer NVIDIA publishes for every distribution. The
+# libraries glvnd already gives, nvidia-settings, the X server's driver, OpenCL, VDPAU and the
+# PKCS#11 module are left out.
+[[package]]
+id = "nvidia-driver"
+version = "620.85.02"
+description = "NVIDIA's OpenGL, EGL, Vulkan, CUDA and video drivers, nvidia-smi and GPU firmware"
+# NVIDIA lets it be used but not passed on, so no cache carries it.
+redistribute = false
+scope = "runtime"
+deps = [
+  "zstd", "patchelf", "libglvnd", "libX11", "libXext", "libxcb", "libdrm", "wayland", "mesa",
+]
+sources = [{ url = "https://download.nvidia.com/XFree86/Linux-{arch}/{version}/NVIDIA-Linux-{arch}-{version}.run", file = true, into = "nvidia.run" }]
+# Its archive follows a shell script, at the line the script's header names. Unpacked as data,
+# without running the installer.
+script = '''
+skip=$(sed -n '1,20s/^skip=//p' nvidia.run)
+tail -n +$skip nvidia.run | zstd -d | tar xf -
+rm nvidia.run
+lib=$DEST$PREFIX/lib
+mkdir -p $lib $DEST$PREFIX/bin
+for f in lib*.so.* ; do
+    case $f in
+    libEGL.so.*|libGL.so.*|libGLX.so.*|libGLdispatch.so.*|libOpenGL.so.*|libGLES*.so.[12]*) ;;
+    libOpenCL.so.*|libnvidia-gtk*|libnvidia-pkcs11*|libnvidia-opencl*|libvdpau_*) ;;
+    *) cp $f $lib/ ;;
+    esac
+done
+cp nvidia-smi nvidia-debugdump nvidia-persistenced $DEST$PREFIX/bin/
+rpath=$lib:$(printf '%s\n' $WRATH_LINK_FLAGS | sed -n 's/^-Wl,-rpath,//p' | paste -sd: -)
+for f in $lib/*.so.* $DEST$PREFIX/bin/*; do
+    chmod u+w $f
+    patchelf --set-rpath "$rpath" $f
+done
+for f in $DEST$PREFIX/bin/*; do
+    patchelf --set-interpreter $WRATH_LOADER $f
+done
+for f in $lib/*.so.*; do
+    soname=$(patchelf --print-soname $f)
+    [ -n "$soname" ] && [ ! -e $lib/$soname ] && ln -s $(basename $f) $lib/$soname
+done
+
+firmware=$lib/firmware/nvidia/620.85.02
+mkdir -p $firmware
+cp firmware/*.bin $firmware/
+
+# glvnd and the Vulkan loader find the driver by these files, and Mesa's GBM its backend by
+# this name, in the system's share, which gathers them from every package.
+share=$DEST$PREFIX/share
+mkdir -p $share/glvnd/egl_vendor.d $share/glvnd/glx $share/vulkan/icd.d \
+    $share/vulkan/implicit_layer.d $share/gbm
+sed "s#\"libEGL_nvidia.so.0\"#\"$PREFIX/lib/libEGL_nvidia.so.0\"#" 10_nvidia.json \
+    > $share/glvnd/egl_vendor.d/10_nvidia.json
+ln -s $PREFIX/lib/libGLX_nvidia.so.0 $share/glvnd/glx/libGLX_nvidia.so.0
+sed "s#\"libGLX_nvidia.so.0\"#\"$PREFIX/lib/libGLX_nvidia.so.0\"#" nvidia_icd.json \
+    > $share/vulkan/icd.d/nvidia_icd.json
+sed "s#\"libGLX_nvidia.so.0\"#\"$PREFIX/lib/libGLX_nvidia.so.0\"#" nvidia_layers.json \
+    > $share/vulkan/implicit_layer.d/nvidia_layers.json
+ln -s $PREFIX/lib/libnvidia-allocator.so.1 $share/gbm/nvidia-drm_gbm.so
+grep -q "$PREFIX/lib/" $share/glvnd/egl_vendor.d/10_nvidia.json $share/vulkan/icd.d/nvidia_icd.json
+'''

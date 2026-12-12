@@ -1,0 +1,5 @@
+[system]
+hostname = "gpu"
+
+[hardware.nvidia]
+enable = true

@@ -1,0 +1,5 @@
+[nvidia-kmod]
+
+[[nvidia-kmod.sources]]
+url = "https://github.com/NVIDIA/open-gpu-kernel-modules/archive/620.85.02/open-gpu-kernel-modules-620.85.02.tar.gz"
+hash = "afdbd06c129d83834caee49d9764ac8fe0afb2dd07e6030db776ef18befaad58"

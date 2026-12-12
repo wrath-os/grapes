@@ -320,6 +320,10 @@
 - `users.<name>.programs.nushell.init`: a string, default "". Lines of Nushell run after the rest, in every Nushell.
 - `users.<name>.programs.nushell.settings`: any value, default {}. Nushell's own settings, as in `$env.config`, such as `show_banner = false`.
 
+### nvidia
+
+- `hardware.nvidia.enable`: a boolean, default false. Whether it's on.
+
 ### ollama
 
 - `services.ollama.acceleration`: one of "auto", "cpu", "rocm", "vulkan", "cuda", default "auto". Which GPUs to use; `auto` picks what the system's packages support.

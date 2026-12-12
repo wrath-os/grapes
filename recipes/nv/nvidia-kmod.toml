@@ -1,0 +1,14 @@
+[[package]]
+id = "nvidia-kmod"
+version = "620.85.02"
+description = "NVIDIA's open kernel modules, for the kernel linux-dev was prepared from"
+scope = "runtime"
+deps = ["linux-dev", "elfutils", "perl"]
+sources = [{ url = "https://github.com/NVIDIA/open-gpu-kernel-modules/archive/{version}/open-gpu-kernel-modules-{version}.tar.gz" }]
+script = '''
+release=$(cat $WRATH_DEP_linux_dev/build/include/config/kernel.release)
+make -j$NPROC modules SYSSRC=$WRATH_DEP_linux_dev/build SYSOUT=$WRATH_DEP_linux_dev/build
+mkdir -p $DEST$PREFIX/lib/modules/$release/extra
+cp kernel-open/*.ko $DEST$PREFIX/lib/modules/$release/extra/
+test -e $DEST$PREFIX/lib/modules/$release/extra/nvidia-drm.ko
+'''
