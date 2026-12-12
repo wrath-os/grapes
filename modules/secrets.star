@@ -20,6 +20,12 @@ secret = types.record(
         default = 0o400,
         doc = "Its permissions, such as `0o440` to let the group read it too.",
     ),
+    recipients = option(
+        types.list(types.str),
+        optional = True,
+        doc = "Public keys it's encrypted to, instead of everyone in `system.secret_recipients`, " +
+              "to keep it from machines that have other secrets here.",
+    ),
     path = option(
         types.path,
         optional = True,
@@ -37,6 +43,7 @@ def render(ctx: Context) -> None:
             group = s.get("group"),
             mode = s["mode"],
             path = s.get("path"),
+            recipients = s.get("recipients"),
         )
     if secrets:
         ctx.package("age")
