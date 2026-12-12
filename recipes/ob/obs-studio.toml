@@ -1,0 +1,36 @@
+# OBS Studio, for recording and streaming. Captures screens and windows through PipeWire on
+# Wayland and XComposite on X11. The browser source, scripting, the WebSocket server, WebRTC
+# output, VLC playback, AJA and DeckLink cards and NVIDIA's encoders are left out.
+[[package]]
+id = "obs-studio"
+version = "33.0.3"
+description = "Records and streams video, from screens, cameras and more"
+scope = "runtime"
+deps = [
+  "cmake", "ninja", "pkgconf", "python3", "extra-cmake-modules", "qt6-base", "qt6-svg", "ffmpeg",
+  "x264", "mbedtls", "libva",
+  "jansson", "curl", "zlib", "simde", "uthash", "nlohmann-json", "pciutils", "util-linux",
+  "libX11", "libxcb", "libXcomposite", "libXfixes", "libXrandr", "libXinerama", "libxkbcommon",
+  "wayland", "mesa", "libdrm", "pipewire", "libpulse", "alsa-lib", "glib", "dbus", "freetype",
+  "fontconfig", "systemd",
+]
+sources = [{ url = "https://github.com/obsproject/obs-studio/archive/refs/tags/{version}.tar.gz" }]
+smoke = ["bin/obs --version"]
+
+[package.cmake]
+args = [
+  "-DOBS_VERSION_OVERRIDE={version}", "-DENABLE_BROWSER=OFF", "-DENABLE_SCRIPTING=OFF",
+  "-DENABLE_WEBSOCKET=OFF", "-DENABLE_WEBRTC=OFF", "-DENABLE_VLC=OFF", "-DENABLE_AJA=OFF",
+  "-DENABLE_DECKLINK=OFF", "-DENABLE_NVENC=OFF", "-DENABLE_NVAFX=OFF", "-DENABLE_NVVFX=OFF",
+  "-DENABLE_QSV11=OFF", "-DENABLE_LIBFDK=OFF", "-DENABLE_JACK=OFF", "-DENABLE_SNDIO=OFF",
+  "-DENABLE_OSS=OFF", "-DENABLE_V4L2=OFF", "-DENABLE_VST=OFF", "-DENABLE_NEW_MPEGTS_OUTPUT=OFF",
+  "-DENABLE_RNNOISE=OFF", "-DENABLE_SPEEXDSP=OFF", "-DENABLE_WHATSNEW=OFF", "-DENABLE_UDEV=OFF",
+  "-DENABLE_VIRTUALCAM=OFF", "-DENABLE_PIPEWIRE=ON", "-DENABLE_WAYLAND=ON",
+  "-DENABLE_PULSEAUDIO=ON", "-DENABLE_ALSA=ON", "-DENABLE_UNIT_TESTS=OFF",
+]
+# The browser and WebSocket plugins are git submodules the release archive leaves empty, and the
+# build asks for them whatever ENABLE_BROWSER and ENABLE_WEBSOCKET say.
+prepare = '''
+sed -i '/^check_obs_browser()$/d; /^check_obs_websocket()$/d' plugins/CMakeLists.txt
+! grep -q '^check_obs_' plugins/CMakeLists.txt
+'''

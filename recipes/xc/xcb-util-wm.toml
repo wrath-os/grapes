@@ -1,0 +1,10 @@
+[[package]]
+id = "xcb-util-wm"
+version = "0.4.2"
+description = "XCB utility libraries for window managers' protocols: ICCCM and EWMH"
+scope = "runtime"
+deps = ["pkgconf", "m4-final", "libxcb"]
+sources = [{ url = "https://www.x.org/archive/individual/xcb/xcb-util-wm-{version}.tar.xz" }]
+
+[package.autotools]
+args = ["--disable-static"]

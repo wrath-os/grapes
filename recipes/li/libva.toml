@@ -1,0 +1,16 @@
+[[package]]
+id = "libva"
+version = "2.24.1"
+description = "VA-API, through which programs encode and decode video on the GPU"
+scope = "runtime"
+deps = [
+  "meson", "ninja", "pkgconf", "libdrm", "wayland", "wayland-protocols", "libX11", "libXext",
+  "libXfixes", "libxcb", "xorgproto",
+]
+# Its X11 and DRM headers include these.
+propagates = ["libdrm", "libX11", "libXfixes", "xorgproto"]
+sources = [{ url = "https://github.com/intel/libva/archive/{version}/libva-{version}.tar.gz" }]
+
+# Drivers are looked for in the system's lib/dri rather than libva's own.
+[package.meson]
+args = ["-D driverdir=/run/system/lib/dri", "-D with_glx=no"]

@@ -1,0 +1,9 @@
+[xcb-util-wm]
+style = "autotools"
+record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
+from = "a2ad1c86a45a2f5ceb1581e5bd05e56c58a3950c0f707ca6cc8b2844e50a3417"
+deps = []
+
+[[xcb-util-wm.sources]]
+url = "https://www.x.org/archive/individual/xcb/xcb-util-wm-0.4.2.tar.xz"
+hash = "62c34e21d06264687faea7edbf63632c9f04d55e72114aa4a57bb95e4f888a0b"

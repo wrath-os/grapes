@@ -1,0 +1,9 @@
+[mbedtls]
+style = "cmake"
+record = "11f2c5d1de3ee01124306e7d891842630e41f190cddd170908d820219b4fda87"
+from = "6498b3569d60ca789cc9cd5a31f6d637a962f960d4178d5ccc073316042c94d2"
+deps = ["pkgconf"]
+
+[[mbedtls.sources]]
+url = "https://github.com/Mbed-TLS/mbedtls/releases/download/mbedtls-3.6.8/mbedtls-3.6.8.tar.bz2"
+hash = "bc54b818e87f49c0b3281dd85d24adaede0e63b4e822e3fbd49c005a38b9595b"

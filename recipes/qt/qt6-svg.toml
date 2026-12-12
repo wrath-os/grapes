@@ -1,0 +1,13 @@
+# Qt's SVG rendering, and its plugins for SVG icons and images.
+[[package]]
+id = "qt6-svg"
+version = "6.12.1"
+description = "Qt 6's SVG rendering"
+scope = "runtime"
+deps = ["cmake", "ninja", "perl", "pkgconf", "qt6-base", "zlib"]
+propagates = ["qt6-base"]
+sources = [{ url = "https://download.qt.io/official_releases/qt/{series}/{version}/submodules/qtsvg-everywhere-src-{version}.tar.xz" }]
+whole = true
+
+[package.cmake]
+args = ["-DQT_BUILD_EXAMPLES=OFF", "-DQT_BUILD_TESTS=OFF"]

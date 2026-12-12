@@ -1,0 +1,34 @@
+# Qt 6's base: Core, Gui, Widgets, Network, DBus, Xml and the rest, with the Wayland and X11
+# platform plugins. Printing through CUPS, SQL drivers, input straight from devices and the
+# framebuffer platforms are left out.
+[[package]]
+id = "qt6-base"
+version = "6.12.1"
+description = "Qt 6's base libraries, for graphical programs"
+scope = "runtime"
+deps = [
+  "cmake", "ninja", "perl", "python3", "pkgconf", "zlib", "zstd", "openssl", "pcre2", "glib",
+  "dbus", "libpng", "libjpeg-turbo", "freetype", "fontconfig", "harfbuzz", "brotli",
+  "libxkbcommon", "libxkbcommon-x11", "wayland", "mesa", "libdrm", "libX11", "libxcb", "libXext",
+  "libXrender", "libICE", "libSM", "xcb-util", "xcb-util-wm", "xcb-util-image",
+  "xcb-util-keysyms", "xcb-util-renderutil", "xcb-util-cursor", "systemd",
+]
+# Its private headers, which Qt's other modules build with, include these.
+propagates = [
+  "dbus", "fontconfig", "freetype", "libdrm", "libxcb", "libxkbcommon", "mesa", "openssl",
+  "systemd",
+]
+sources = [{ url = "https://download.qt.io/official_releases/qt/{series}/{version}/submodules/qtbase-everywhere-src-{version}.tar.xz" }]
+whole = true
+
+[package.cmake]
+args = [
+  "-DQT_BUILD_EXAMPLES=OFF", "-DQT_BUILD_TESTS=OFF", "-DFEATURE_xcb=ON", "-DFEATURE_wayland=ON",
+  "-DFEATURE_opengl=ON", "-DFEATURE_opengl_desktop=ON", "-DFEATURE_egl=ON", "-DFEATURE_vulkan=OFF",
+  "-DFEATURE_dbus=ON", "-DFEATURE_glib=ON", "-DFEATURE_openssl_linked=ON", "-DFEATURE_icu=OFF",
+  "-DFEATURE_cups=OFF", "-DFEATURE_sql=OFF", "-DFEATURE_libinput=OFF", "-DFEATURE_mtdev=OFF",
+  "-DFEATURE_tslib=OFF", "-DFEATURE_evdev=OFF", "-DFEATURE_eglfs=OFF", "-DFEATURE_linuxfb=OFF",
+  "-DFEATURE_vnc=OFF", "-DFEATURE_libproxy=OFF", "-DFEATURE_gtk3=OFF",
+  "-DFEATURE_system_pcre2=ON", "-DFEATURE_system_zlib=ON", "-DFEATURE_system_png=ON",
+  "-DFEATURE_system_jpeg=ON", "-DFEATURE_system_freetype=ON", "-DFEATURE_system_harfbuzz=ON",
+]

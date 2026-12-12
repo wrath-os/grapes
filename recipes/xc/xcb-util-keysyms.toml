@@ -1,0 +1,10 @@
+[[package]]
+id = "xcb-util-keysyms"
+version = "0.4.1"
+description = "XCB utility library for key symbols"
+scope = "runtime"
+deps = ["pkgconf", "libxcb"]
+sources = [{ url = "https://www.x.org/archive/individual/xcb/xcb-util-keysyms-{version}.tar.xz" }]
+
+[package.autotools]
+args = ["--disable-static"]

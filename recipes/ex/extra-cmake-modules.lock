@@ -1,0 +1,9 @@
+[extra-cmake-modules]
+style = "cmake"
+record = "35e85bd98536c922adedc7ab8bedab0d8433003050eaca015b3d763820ded5cd"
+from = "dd94ca24b125d87feb96f8fb69e3637dd74bab5d6b640c9634fadc22f611d48d"
+deps = ["pkgconf"]
+
+[[extra-cmake-modules.sources]]
+url = "https://download.kde.org/stable/frameworks/6.33/extra-cmake-modules-6.33.0.tar.xz"
+hash = "fac715dbed88a9faa8ca0c43d7c2fc83d748707a5038178c472ed469cef6fd12"

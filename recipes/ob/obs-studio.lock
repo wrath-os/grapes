@@ -1,0 +1,9 @@
+[obs-studio]
+style = "cmake"
+record = "b1b6f4203f213c6f70790fd31a490d7484d7efd08bd26003fbc2a9c98620c3bf"
+from = "836574eaeaf78a424facdcc2577ef91be95db7b44b94a522519913d574b89810"
+deps = []
+
+[[obs-studio.sources]]
+url = "https://github.com/obsproject/obs-studio/archive/refs/tags/33.0.3.tar.gz"
+hash = "b0eff217a972e1dd9951ce24d66595c723dde847461b16de07eb33d75ec34659"

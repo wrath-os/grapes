@@ -1,0 +1,9 @@
+[libva]
+style = "meson"
+record = "786da85816f7f7360da52539accf77c9e7228822f58c30fa2bb519f83a33f4f8"
+from = "2c4ecf538ccfde63e343e8f5c54931a3992b76b9d2d2dc05eb40206e3dd1e0b5"
+deps = []
+
+[[libva.sources]]
+url = "https://github.com/intel/libva/archive/2.24.1/libva-2.24.1.tar.gz"
+hash = "0b4a3649ee8d683b9cce2ef094df4fb039d276c0cef7e49337c43d3b297b9f42"

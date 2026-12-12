@@ -1,0 +1,11 @@
+# Hash tables, lists and strings for C, as headers.
+[[package]]
+id = "uthash"
+version = "2.4.0"
+description = "Hash tables and lists for C, in headers"
+scope = "runtime"
+sources = [{ url = "https://github.com/troydhanson/uthash/archive/refs/tags/v{version}.tar.gz" }]
+script = '''
+mkdir -p $DEST$PREFIX/include
+cp src/*.h $DEST$PREFIX/include/
+'''

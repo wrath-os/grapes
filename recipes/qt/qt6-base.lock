@@ -1,0 +1,9 @@
+[qt6-base]
+style = "cmake"
+record = "6d2e27cdbe7957c31f7224cbe341e6d03b6d79cb06b68b8a028affef2360b818"
+from = "a01f04b54a6124b1e42c20b917109466e7c28774d6ac27f56c2cfa2d28f68e21"
+deps = []
+
+[[qt6-base.sources]]
+url = "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtbase-everywhere-src-6.12.1.tar.xz"
+hash = "cd837bb9fd631e20439a04eaa0c2f252f19ad92fdf5adf10229d0fbc2fab2d53"

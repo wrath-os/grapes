@@ -1,0 +1,9 @@
+[qt6-svg]
+style = "cmake"
+record = "2db5f8a6ed0100b99a0e5cc1807207eef4b904eaeb3eef9e6666733588a1229f"
+from = "d0217b70a5521181903019323a43d24a2533bfee9fc499c387155eccc96235aa"
+deps = []
+
+[[qt6-svg.sources]]
+url = "https://download.qt.io/official_releases/qt/6.12/6.12.1/submodules/qtsvg-everywhere-src-6.12.1.tar.xz"
+hash = "6a7157a9a0556a129ae6582c7fbe57a0d6c0b83083cfcbd38d5d4a93b30c46e1"

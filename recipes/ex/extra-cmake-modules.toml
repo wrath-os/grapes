@@ -1,0 +1,11 @@
+# KDE's extra CMake modules, which projects beyond KDE's find things with.
+[[package]]
+id = "extra-cmake-modules"
+version = "6.33.0"
+description = "Extra modules and scripts for CMake, from KDE"
+scope = "runtime"
+deps = ["cmake", "ninja"]
+sources = [{ url = "https://download.kde.org/stable/frameworks/{series}/extra-cmake-modules-{version}.tar.xz" }]
+
+[package.cmake]
+args = ["-DBUILD_TESTING=OFF", "-DBUILD_HTML_DOCS=OFF", "-DBUILD_MAN_DOCS=OFF", "-DBUILD_QTHELP_DOCS=OFF"]
