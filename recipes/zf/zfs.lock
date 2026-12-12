@@ -1,0 +1,15 @@
+[zfs]
+style = "autotools"
+record = "9611663f00070a1a5fa55bdbd8a26b382630a609bd0e65f4710cc208b53d1eac"
+from = "91bb373290f0ee3d635566939730952b1ffe0c7ab8fff15959a46f02d3bb8926"
+deps = []
+
+[[zfs.sources]]
+url = "https://github.com/openzfs/zfs/releases/download/zfs-2.4.5/zfs-2.4.5.tar.gz"
+hash = "d67b9492c4457e0825fe9265e5a5fd4d7563b0d0a75ca91e5bcf9674f1d3dfec"
+
+[zfs-kmod]
+
+[[zfs-kmod.sources]]
+url = "https://github.com/openzfs/zfs/releases/download/zfs-2.4.5/zfs-2.4.5.tar.gz"
+hash = "d67b9492c4457e0825fe9265e5a5fd4d7563b0d0a75ca91e5bcf9674f1d3dfec"

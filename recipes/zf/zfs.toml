@@ -1,0 +1,46 @@
+[[package]]
+id = "zfs"
+version = "2.4.5"
+description = "ZFS's tools: pools, datasets and snapshots"
+scope = "runtime"
+deps = ["pkgconf", "util-linux", "zlib", "openssl", "libtirpc", "systemd", "attr", "kmod"]
+sources = [{ url = "https://github.com/openzfs/zfs/releases/download/zfs-{version}/zfs-{version}.tar.gz" }]
+smoke = ["bin/zpool --help >/dev/null"]
+
+[package.autotools]
+args = [
+  "--with-config=user", "--sysconfdir=/etc", "--localstatedir=/var", "--sbindir=$PREFIX/bin",
+  "--with-mounthelperdir=$PREFIX/bin", "--with-udevdir=$PREFIX/lib/udev",
+  "--with-systemdunitdir=$PREFIX/lib/systemd/system",
+  "--with-systemdpresetdir=$PREFIX/lib/systemd/system-preset",
+  "--with-systemdgeneratordir=$PREFIX/lib/systemd/system-generators",
+  "--with-systemdmodulesloaddir=$PREFIX/lib/modules-load.d",
+  "--with-dracutdir=$PREFIX/share/dracut", "--disable-pyzfs", "--disable-sysvinit",
+]
+# Hooks for another distribution's initrd, which wrath's doesn't use.
+prepare = '''
+sed -i "s|i_tdir = /usr/share/initramfs-tools|i_tdir = \$(datadir)/initramfs-tools|" Makefile.in
+'''
+install = '''
+rm -rf $DEST$PREFIX/share/initramfs-tools $DEST$PREFIX/share/dracut
+# kmod is one program that behaves by the name it's called, and there's no /sbin.
+sed -i "s#/sbin/modprobe#$WRATH_DEP_kmod/bin/kmod modprobe#" \
+    $DEST$PREFIX/lib/udev/rules.d/90-zfs.rules
+'''
+
+[[package]]
+id = "zfs-kmod"
+version = "2.4.5"
+description = "ZFS's kernel modules, for the kernel linux-dev was prepared from"
+scope = "runtime"
+deps = ["linux-dev", "elfutils", "perl"]
+sources = [{ url = "https://github.com/openzfs/zfs/releases/download/zfs-{version}/zfs-{version}.tar.gz" }]
+script = '''
+release=$(cat $WRATH_DEP_linux_dev/build/include/config/kernel.release)
+./configure --with-config=kernel --with-linux=$WRATH_DEP_linux_dev/build \
+    --with-linux-obj=$WRATH_DEP_linux_dev/build --prefix=$PREFIX
+make -j$NPROC -C module
+make -C module modules_install INSTALL_MOD_PATH=$DEST$PREFIX INSTALL_MOD_DIR=extra \
+    KERNELRELEASE=$release DEPMOD=true
+rm -f $DEST$PREFIX/lib/modules/*/modules.*
+'''

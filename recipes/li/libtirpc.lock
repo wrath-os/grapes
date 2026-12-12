@@ -1,0 +1,9 @@
+[libtirpc]
+style = "autotools"
+record = "84a92b37931d6db719bddac569eb43d1ee608cc4c1eafada27c0e91d18c411f4"
+from = "6b066574f588ae0cf92835d44084f1391f989f766edef6da65b5258c02f51c06"
+deps = []
+
+[[libtirpc.sources]]
+url = "https://downloads.sourceforge.net/libtirpc/libtirpc-1.3.7.tar.bz2"
+hash = "b47d3ac19d3549e54a05d0019a6c400674da716123858cfdb6d3bdd70a66c702"

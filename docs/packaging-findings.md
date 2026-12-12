@@ -1237,3 +1237,15 @@ style (Starlark), the builder (Rust), or the recipe.
   as the loader does, and meson keeping both: the wrapper's run path and `install_rpath`.
 - **Belongs in:** wrath's checks and the meson recipe.
 - **Status:** worked around in fwupd.
+
+### A directory outside the prefix that configure has no option for
+- **Seen in:** zfs, which installs initramfs-tools hooks into `/usr/share/initramfs-tools` from
+  its Makefile, whatever configure is told.
+- **What happened:** the build failed at install with the hint to set the option for that
+  directory, and there isn't one. The next path out, `/usr/lib/modules-load.d`, did have one.
+- **What we did:** `prepare` points the Makefile's variable at `$(datadir)`, and `install`
+  removes what another distribution's initrd would use.
+- **What would prevent it:** the hint checking `./configure --help` for an option naming the
+  directory, and saying to patch the Makefile when there's none.
+- **Belongs in:** wrath's hints.
+- **Status:** worked around in zfs.

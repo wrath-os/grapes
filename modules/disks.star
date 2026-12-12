@@ -45,8 +45,16 @@ subvolume = types.record(
 )
 
 filesystem = types.record(
-    format = option(types.one_of(["btrfs"]), default = "btrfs"),
-    raid = option(types.one_of(["single", "raid1"]), default = "single"),
+    format = option(
+        types.one_of(["btrfs", "zfs"]),
+        default = "btrfs",
+        doc = "With `zfs`, the filesystem is a pool by its name, and its subvolumes are datasets.",
+    ),
+    raid = option(
+        types.one_of(["single", "raid1"]),
+        default = "single",
+        doc = "`raid1` keeps a copy on each partition: a mirror, for ZFS.",
+    ),
     on = option(
         types.list(types.str),
         required = True,
@@ -243,14 +251,22 @@ def render(ctx: Context) -> None:
             ctx.error(at + ["raid"], "raid1 needs at least two partitions")
         if "mount" in fs and fs["subvolumes"]:
             ctx.error(at + ["mount"], "a filesystem with subvolumes mounts them, not itself")
-        # Booting with a member missing mounts degraded, after waiting for every member; otherwise
-        # the mount names each member, so it waits for all of them.
         degraded = fs["raid"] != "single" and fs["degraded"] == "boot"
-        extra = ["degraded"] if degraded else ["device=" + member for member in members[1:]]
+        zfs = fs["format"] == "zfs"
+        if zfs:
+            # A pool is imported with whichever members are there, and its datasets are mounted
+            # by name.
+            extra = []
+            if fs["degraded"] == "stop":
+                ctx.error(at + ["degraded"], "a ZFS pool always imports with a member missing")
+        else:
+            # Booting with a member missing mounts degraded, after waiting for every member;
+            # otherwise the mount names each member, so it waits for all of them.
+            extra = ["degraded"] if degraded else ["device=" + member for member in members[1:]]
         if "mount" in fs:
             mounts.append({
                 "path": fs["mount"],
-                "device": members[0],
+                "device": name if zfs else members[0],
                 "format": fs["format"],
                 "options": fs["options"] + extra,
             })
@@ -258,9 +274,9 @@ def render(ctx: Context) -> None:
             if "mount" in s:
                 mounts.append({
                     "path": s["mount"],
-                    "device": members[0],
+                    "device": name + "/" + sub if zfs else members[0],
                     "format": fs["format"],
-                    "options": ["subvol=" + sub] + s["options"] + extra,
+                    "options": ([] if zfs else ["subvol=" + sub]) + s["options"] + extra,
                 })
         spanning.append({
             "name": name,
@@ -303,6 +319,8 @@ def render(ctx: Context) -> None:
             ctx.package("age")
     if "btrfs" in formats_used:
         ctx.package("btrfs-progs")
+    if "zfs" in formats_used:
+        ctx.set("zfs.enable", True)
     if "vfat" in formats_used:
         ctx.package("dosfstools")
     # The system an image boots has only the image's root. It still has the tools above, which

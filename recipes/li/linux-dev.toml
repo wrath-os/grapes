@@ -1,0 +1,15 @@
+[[package]]
+id = "linux-dev"
+version = "7.3.4"
+description = "The kernel's build tree, which modules from outside the kernel build against"
+scope = "tool"
+deps = ["flex", "bison-final", "m4-final", "bc", "elfutils", "perl", "pkgconf", "openssl", "linux"]
+sources = [{ url = "https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-{version}.tar.xz" }]
+# Prepared with the kernel's own configuration and symbols, so what builds here loads into it.
+script = '''
+export KBUILD_BUILD_TIMESTAMP=@1 KBUILD_BUILD_USER=wrath KBUILD_BUILD_HOST=wrath
+cp $WRATH_DEP_linux/.config $WRATH_DEP_linux/Module.symvers .
+make olddefconfig
+make -j$NPROC modules_prepare
+make run-command KBUILD_RUN_COMMAND="scripts/package/install-extmod-build $DEST$PREFIX/build"
+'''

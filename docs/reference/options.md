@@ -87,11 +87,11 @@
 - `disks.<name>.partitions.<name>.options`: a list of items that are each a string, default [].
 - `disks.<name>.partitions.<name>.size`: a string, required. Such as `1G`, or `rest` for what's left on the disk.
 - `filesystems.<name>.degraded`: one of "boot", "stop", default "boot". With a disk of a RAID missing, boot from the others and say so, or stop until someone boots it by hand.
-- `filesystems.<name>.format`: one of "btrfs", default "btrfs".
+- `filesystems.<name>.format`: one of "btrfs", "zfs", default "btrfs". With `zfs`, the filesystem is a pool by its name, and its subvolumes are datasets.
 - `filesystems.<name>.mount`: an absolute path or one starting with `~/`, optional.
 - `filesystems.<name>.on`: a list of items that are each a string, required. Partitions as `<disk>.<partition>`, on every disk that has them.
 - `filesystems.<name>.options`: a list of items that are each a string, default [].
-- `filesystems.<name>.raid`: one of "single", "raid1", default "single".
+- `filesystems.<name>.raid`: one of "single", "raid1", default "single". `raid1` keeps a copy on each partition: a mirror, for ZFS.
 - `filesystems.<name>.subvolumes.<name>.mount`: an absolute path or one starting with `~/`, optional.
 - `filesystems.<name>.subvolumes.<name>.options`: a list of items that are each a string, default [].
 - `image.live`: a boolean, default false. Whether this is the system an image boots: from the image's own root, without the disks, filesystems and kept state the configuration describes, which `wrath install` puts the configured system on. `wrath build --image` sets it.
@@ -213,6 +213,7 @@
 - `kernel.blacklist`: a list of items that are each a string, default []. Modules never loaded on their own.
 - `kernel.initrd_modules`: a list of items that are each a string, default []. Loaded early, for what's needed to reach the disks.
 - `kernel.module_options`: a table whose values are each a string, default {}. Options by module, as `modprobe` takes them.
+- `kernel.module_packages`: a list of items that are each a string, default []. Packages of modules built for this kernel outside it, such as `zfs-kmod`. A kernel they don't build for is never applied.
 - `kernel.modules`: a list of items that are each a string, default []. Loaded at every boot.
 - `kernel.package`: a string, default "linux". The kernel and its modules, such as `linux-latest`.
 - `kernel.sysctl`: a table whose values are each any value, default {}. Kernel settings by name, such as `vm.swappiness`. `kernel.yama.ptrace_scope = 0` lets a debugger attach to any of your programs, not only those it started.
@@ -513,6 +514,13 @@
 - `programs.zen.policies`: any value, default {}. Zen's enterprise policies, such as `DisableTelemetry = true` or `ExtensionSettings`, for every user. Updating itself stays off.
 - `programs.zen.settings`: any value, default {}. Zen's preferences, as `about:config` names them, such as `"browser.startup.homepage" = "https://example.org"`, applied each time it starts. The system's are every user's, and a user's own go over them.
 - `users.<name>.programs.zen.settings`: any value, default {}. Zen's preferences, as `about:config` names them, such as `"browser.startup.homepage" = "https://example.org"`, applied each time it starts. The system's are every user's, and a user's own go over them.
+
+### zfs
+
+- `zfs.enable`: a boolean, default false. Whether it's on.
+- `zfs.pools`: a list of items that are each a string, default []. Pools to scrub and trim, by name. Every pool found is imported either way.
+- `zfs.scrub`: one of "weekly", "monthly", "off", default "monthly". How often each pool is read through and checked against its checksums.
+- `zfs.trim`: one of "weekly", "monthly", "off", default "weekly". How often each pool tells its SSDs which blocks are free.
 
 ### zram
 

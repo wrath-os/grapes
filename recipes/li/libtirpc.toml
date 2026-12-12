@@ -1,0 +1,10 @@
+[[package]]
+id = "libtirpc"
+version = "1.3.7"
+description = "Sun RPC and XDR for programs that still use them, such as ZFS"
+scope = "runtime"
+deps = ["pkgconf"]
+sources = [{ url = "https://downloads.sourceforge.net/libtirpc/libtirpc-{version}.tar.bz2" }]
+
+[package.autotools]
+args = ["--sysconfdir=/etc", "--disable-gssapi"]

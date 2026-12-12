@@ -29,6 +29,7 @@ def render(ctx: Context) -> None:
     settings = {
         "package": kernel["package"],
         "initrd_modules": sorted(kernel["initrd_modules"]),
+        "module_packages": sorted(kernel["module_packages"]),
         "modprobe": modprobe,
         "firmware": sorted(hardware["firmware"]),
     }
@@ -49,6 +50,11 @@ module(
                 doc = "The kernel and its modules, such as `linux-latest`.",
             ),
             modules = option(types.set(types.str), doc = "Loaded at every boot."),
+            module_packages = option(
+                types.set(types.str),
+                doc = "Packages of modules built for this kernel outside it, such as " +
+                      "`zfs-kmod`. A kernel they don't build for is never applied.",
+            ),
             initrd_modules = option(
                 types.set(types.str),
                 doc = "Loaded early, for what's needed to reach the disks.",

@@ -132,6 +132,8 @@ cp arch/x86/boot/bzImage .config $DEST$PREFIX/
 # kmod is one program that behaves by the name it's called.
 ln -s $WRATH_DEP_kmod/bin/kmod /build/tools/depmod
 make modules_install INSTALL_MOD_PATH=$DEST$PREFIX INSTALL_MOD_STRIP=1 DEPMOD=/build/tools/depmod
+# The symbols modules built outside the kernel are checked against, for `linux-dev`.
+cp Module.symvers $DEST$PREFIX/
 rm -f $DEST$PREFIX/lib/modules/*/build
 '''
 

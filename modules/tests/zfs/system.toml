@@ -1,0 +1,9 @@
+# ZFS, with one pool scrubbed every week and trimmed every month.
+[system]
+hostname = "box"
+
+[zfs]
+enable = true
+pools = ["tank"]
+scrub = "weekly"
+trim = "monthly"
