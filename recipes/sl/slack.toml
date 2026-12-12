@@ -1,0 +1,31 @@
+# Slack's desktop app, Electron, from the Debian package Slack publishes for every distribution.
+# It brings its own FFmpeg and Vulkan loader; GTK, NSS, the keyring it keeps its sign-in in, and
+# what Chromium loads as it runs are the system's. Its setuid sandbox helper and the daily job that
+# adds Slack's own package repository are left out.
+[[package]]
+id = "slack"
+version = "4.53.292"
+description = "Desktop app for Slack, the team chat"
+scope = "runtime"
+deps = [
+  "glib", "nss", "nspr", "at-spi2-core", "libcups", "dbus", "expat", "mesa", "libdrm", "systemd",
+  "libX11", "libxcb", "libXcomposite", "libXdamage", "libXext", "libXfixes", "libXrandr",
+  "libxkbcommon", "pango", "cairo", "gtk3", "alsa-lib", "libpulse", "pipewire", "wayland",
+  "libsecret", "libnotify", "libxkbfile",
+]
+# Slack builds it for x86_64 only.
+arch_names = { x86_64 = "amd64" }
+sources = [{ url = "https://downloads.slack-edge.com/desktop-releases/linux/x64/{version}/slack-desktop-{version}-{arch_name}.deb", file = true, into = "slack.deb" }]
+smoke = ["bin/slack --version"]
+
+[package.prebuilt]
+deb = "slack.deb"
+from = "usr/lib/slack"
+programs = { slack = "slack" }
+remove = ["chrome-sandbox"]
+install = '''
+mkdir -p $DEST$PREFIX/share/icons/hicolor/512x512/apps $DEST$PREFIX/share/applications
+cp usr/share/pixmaps/slack.png $DEST$PREFIX/share/icons/hicolor/512x512/apps/slack.png
+sed -e 's#^Exec=.*#Exec=slack %U#' -e 's#^Icon=.*#Icon=slack#' \
+    usr/share/applications/slack.desktop > $DEST$PREFIX/share/applications/slack.desktop
+'''

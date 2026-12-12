@@ -21,13 +21,15 @@ done
 # Programs built elsewhere bind every function as they start, so a library or function missing
 # here is a program that won't start on the machine. The loader resolves each program and
 # library, as `ldd -r` does, with the build's directory and the run path the programs give the
-# libraries they load.
+# libraries they load. A Node addon, `*.node`, takes Node's own functions from the program that
+# loads it, so those are left out.
 CHECK = """missing=$(find "$app" -type f \\( -name '*.so' -o -name '*.so.*' -o -perm -u+x \\) |
   sort | while read -r file; do
     [ "$(head -c 4 "$file" | od -An -c | tr -d ' ')" = '177ELF' ] || continue
     LD_LIBRARY_PATH="$app:$(dirname "$file"):$rpath" LD_TRACE_LOADED_OBJECTS=1 LD_WARN=yes \\
       LD_BIND_NOW=yes "$loader" "$file" 2>&1 | grep -E 'not found|undefined symbol' |
-      sed "s#^#${file#$app/}: #" || true
+      sed "s#^#${file#$app/}: #" |
+      grep -vE '\\.node: undefined symbol: (napi_|node_api_|uv_)' || true
   done)
 if [ -n "$missing" ]; then
   echo "programs here would fail to start, missing:" >&2
@@ -36,9 +38,24 @@ if [ -n "$missing" ]; then
 fi
 """
 
+# A Debian package is an ar archive around a tarball of its files, which are unpacked in its place.
+DEB = """deb=%s
+member=$(ar t "$deb" | grep "^data.tar")
+ar p "$deb" "$member" > "$member"
+tar -xf "$member"
+rm "$deb" "$member"
+"""
+
 def build(recipe: Recipe, options: dict[str, typing.Any]) -> dict[str, typing.Any]:
     lib = options["dir"] or recipe.id
-    lines = ["app=$DEST$PREFIX/lib/" + lib, "mkdir -p $app $DEST$PREFIX/bin", "cp -r . $app/"]
+    lines = []
+    if options["deb"]:
+        lines.append((DEB % shell.quoted(options["deb"])).rstrip("\n"))
+    lines += [
+        "app=$DEST$PREFIX/lib/" + lib,
+        "mkdir -p $app $DEST$PREFIX/bin",
+        "cp -r %s/. $app/" % shell.quoted(options["from"] or "."),
+    ]
     lines += ["rm -rf $app/" + path for path in options["remove"]]
     script = "".join([line + "\n" for line in lines]) + PATCH + CHECK
     exports = "".join([
@@ -57,7 +74,8 @@ def build(recipe: Recipe, options: dict[str, typing.Any]) -> dict[str, typing.An
             script += "chmod +x %s\n" % bin
         else:
             script += "ln -s ../lib/%s/%s %s\n" % (lib, path, bin)
-    return {"script": script + options["install"], "deps": ["patchelf"]}
+    deps = ["patchelf"] + (["xz", "zstd"] if options["deb"] else [])
+    return {"script": script + options["install"], "deps": deps}
 
 style(
     name = "prebuilt",
@@ -78,6 +96,18 @@ style(
             default = {},
             doc = "Variables each command starts its program with, which makes the commands " +
                   "small scripts instead of links.",
+        ),
+        "deb": option(
+            types.str,
+            default = "",
+            doc = "A Debian package among the sources, by the name it's put under, whose " +
+                  "files are unpacked in its place first.",
+        ),
+        "from": option(
+            types.str,
+            default = "",
+            doc = "The directory of the source the build is in, such as `usr/lib/slack` in a " +
+                  "Debian package; the whole source when empty.",
         ),
         "remove": option(
             types.list(types.str),
