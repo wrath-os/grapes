@@ -97,6 +97,7 @@
 - `image.live`: a boolean, default false. Whether this is the system an image boots: from the image's own root, without the disks, filesystems and kept state the configuration describes, which `wrath install` puts the configured system on. `wrath build --image` sets it.
 - `state.path`: an absolute path or one starting with `~/`, optional. A mount to keep things in. With this, `/` is erased at every boot.
 - `state.root_size`: a string, default "25%". How much memory `/` can use, as a size or a share of memory.
+- `unlock.fido2`: a boolean, default false. Enroll a FIDO2 security key, such as a YubiKey, at install, so its disks unlock when it's plugged in and touched at boot, with its PIN if it has one. Without the key, the passphrase still does. Not along with `tpm2`.
 - `unlock.pcrs`: a list of items that are each an integer, default [7]. The TPM measurements unlocking depends on; 7 is the Secure Boot state.
 - `unlock.pin`: a boolean, default false. Ask for a PIN along with the TPM at boot, so the disks' key can't be had from the TPM alone. `wrath install` and `wrath unlock enroll` ask for it, or take `$NEWPIN`.
 - `unlock.recovery.command`: a list of items that are each a string, default []. A program that takes the recovery keys instead, on its standard input as `NAME KEY` lines, with the machine's name as its argument: a password manager's, a vault's.

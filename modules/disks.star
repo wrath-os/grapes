@@ -137,6 +137,13 @@ unlock = types.record(
         default = [7],
         doc = "The TPM measurements unlocking depends on; 7 is the Secure Boot state.",
     ),
+    fido2 = option(
+        types.bool,
+        default = False,
+        doc = "Enroll a FIDO2 security key, such as a YubiKey, at install, so its disks unlock " +
+              "when it's plugged in and touched at boot, with its PIN if it has one. Without " +
+              "the key, the passphrase still does. Not along with `tpm2`.",
+    ),
     pin = option(
         types.bool,
         default = False,
@@ -338,12 +345,19 @@ def render(ctx: Context) -> None:
         ctx.error(["disks"], "nothing is mounted at `/`")
     # The tools for what's laid out, to look after it once installed.
     formats_used = [p["format"] for p in partitions] + [fs["format"] for fs in spanning]
+    unlock = ctx.read("unlock")
     if any([p["encrypt"] for p in partitions]):
         ctx.package("cryptsetup")
         # What the recovery keys are encrypted with, for the admins.
-        recovery = ctx.read("unlock")["recovery"]
+        recovery = unlock["recovery"]
         if recovery["keep"] == "esp" and not recovery["command"]:
             ctx.package("age")
+        if unlock["fido2"]:
+            # `fido2-token -L` lists the keys plugged in.
+            ctx.package("libfido2")
+    if unlock["fido2"] and unlock["tpm2"]:
+        ctx.error(["unlock", "fido2"], "a disk unlocks with the TPM or a security key, not " +
+                                       "both; the passphrase works with either")
     if "btrfs" in formats_used:
         ctx.package("btrfs-progs")
     if "zfs" in formats_used:
@@ -356,7 +370,7 @@ def render(ctx: Context) -> None:
         grow_root(ctx)
         return
     ctx.base("storage", {
-        "unlock": ctx.read("unlock"),
+        "unlock": unlock,
         "disks": {
             name: {
                 "count": count_of(d["devices"]),
