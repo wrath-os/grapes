@@ -1,0 +1,13 @@
+# CBOR, the binary encoding security keys speak, for libfido2.
+[[package]]
+id = "libcbor"
+version = "0.15.1"
+description = "CBOR encoding and decoding library"
+scope = "runtime"
+sources = [{ url = "https://github.com/PJK/libcbor/archive/v{version}/libcbor-{version}.tar.gz" }]
+
+[package.cmake]
+args = [
+  "-D BUILD_SHARED_LIBS=ON", "-D WITH_TESTS=OFF", "-D WITH_EXAMPLES=OFF",
+  "-D CMAKE_INSTALL_LIBDIR=lib",
+]

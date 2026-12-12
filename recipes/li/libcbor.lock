@@ -1,0 +1,9 @@
+[libcbor]
+style = "cmake"
+record = "07965a7a57755cf25cd1353b15b06890fd36b26f4457d37ba77f0d3a27a5d58d"
+from = "b1a75745edf53335bc4495c5f66a1c1d5d8b0be6e993334dea0bf6848915c7ac"
+deps = ["cmake", "ninja", "pkgconf"]
+
+[[libcbor.sources]]
+url = "https://github.com/PJK/libcbor/archive/v0.15.1/libcbor-0.15.1.tar.gz"
+hash = "c91d9ecbb5c85a019a0529350e5fc6c9b93375f39ae16b337059ca4fa520bc53"

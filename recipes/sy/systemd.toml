@@ -6,7 +6,7 @@ scope = "runtime"
 deps = [
     "meson", "ninja", "python3", "markupsafe", "jinja2", "pyelftools", "pkgconf", "gperf", "libcap",
     "libxcrypt", "acl", "kmod", "lz4", "kbd", "gettext", "m4-final",
-    "linux-pam", "cryptsetup", "tpm2-tss",
+    "linux-pam", "cryptsetup", "tpm2-tss", "libfido2",
 ]
 sources = [{ url = "https://github.com/systemd/systemd/archive/v{version}/systemd-{version}.tar.gz" }]
 smoke = ["bin/systemctl --version", "lib/systemd/systemd --version", "bin/udevadm --version",
@@ -21,7 +21,8 @@ args = [
     "-D kmod=enabled", "-D blkid=enabled", "-D libmount=enabled", "-D xz=enabled", "-D lz4=enabled",
     "-D zstd=enabled", "-D nspawn=enabled",
     "-D openssl=enabled", "-D libcryptsetup=enabled", "-D fdisk=enabled", "-D repart=enabled",
-    "-D pam=enabled", "-D sysusers=true", "-D tpm2=enabled", "-D firstboot=false",
+    "-D pam=enabled", "-D sysusers=true", "-D tpm2=enabled", "-D libfido2=enabled",
+    "-D firstboot=false",
     "-D homed=disabled", "-D userdb=false", "-D sysupdate=disabled", "-D ukify=disabled",
     "-D ldconfig=false", "-D rpmmacrosdir=no", "-D pamconfdir=no", "-D bashcompletiondir=no",
     "-D zshcompletiondir=no", "-D default-dnssec=no", "-D dev-kvm-mode=0660",

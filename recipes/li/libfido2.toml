@@ -1,0 +1,18 @@
+# FIDO2 security keys, such as a YubiKey, for unlocking disks and for SSH. It finds keys with the
+# udev library alone, since systemd itself uses libfido2.
+[[package]]
+id = "libfido2"
+version = "1.17.0"
+description = "Library and tools for FIDO2 security keys"
+scope = "runtime"
+deps = ["pkgconf", "libcbor", "openssl", "zlib", "libudev"]
+propagates = ["libcbor"]
+sources = [{ url = "https://developers.yubico.com/libfido2/Releases/libfido2-{version}.tar.gz" }]
+smoke = ["bin/fido2-token -V"]
+
+[package.cmake]
+args = [
+  "-D BUILD_SHARED_LIBS=ON", "-D BUILD_STATIC_LIBS=OFF", "-D BUILD_EXAMPLES=OFF",
+  "-D BUILD_MANPAGES=OFF", "-D BUILD_TESTS=OFF", "-D CMAKE_INSTALL_LIBDIR=lib",
+  "-D USE_HIDAPI=OFF", "-D NFC_LINUX=ON",
+]
