@@ -1,6 +1,6 @@
 [[package]]
 id = "linux-firmware"
-version = "20250917"
+version = "20261124"
 description = "Firmware blobs for Linux device drivers"
 scope = "runtime"
 whole = true

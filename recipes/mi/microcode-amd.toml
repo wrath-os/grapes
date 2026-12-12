@@ -1,6 +1,6 @@
 [[package]]
 id = "microcode-amd"
-version = "20250917"
+version = "20261124"
 description = "AMD CPU microcode updates, loaded early from the initrd"
 scope = "runtime"
 whole = true

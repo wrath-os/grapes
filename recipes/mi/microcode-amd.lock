@@ -3,3 +3,7 @@
 [[microcode-amd.sources]]
 url = "https://cdn.kernel.org/pub/linux/kernel/firmware/linux-firmware-20250917.tar.xz"
 hash = "120575b756915a11e736f599316a756b6a29a76d6135ad86208868b21c58fb75"
+
+[[microcode-amd.sources]]
+url = "https://cdn.kernel.org/pub/linux/kernel/firmware/linux-firmware-20261124.tar.xz"
+hash = "2cabe10253005f55bf4bbc0ebb25c0964d66f7c4121ffa47853ff1e70ea1aa54"
