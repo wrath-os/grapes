@@ -1,0 +1,24 @@
+[[package]]
+id = "libglvnd"
+version = "1.7.0"
+description = "OpenGL and EGL's front libraries, which pass calls on to each driver's own"
+scope = "runtime"
+deps = ["meson", "ninja", "pkgconf", "python3", "libX11", "libXext", "xorgproto"]
+propagates = ["libX11", "xorgproto"]
+sources = [{ url = "https://gitlab.freedesktop.org/glvnd/libglvnd/-/archive/v{version}/libglvnd-v{version}.tar.gz" }]
+
+# Drivers say where they are in share/glvnd: EGL's in egl_vendor.d, as JSON files, and GLX's as
+# links named libGLX_NAME.so.0 in glx, since GLX finds a driver by name only. Both are looked for
+# in the system's share, which gathers them from every package.
+[package.meson]
+args = ["-D gles1=false"]
+prepare = '''
+sed -i "s#join_paths(get_option('prefix'),get_option('sysconfdir')),#'/etc',#; \
+    s#join_paths(get_option('prefix'),get_option('datadir')))#'/run/system/share')#" \
+    src/EGL/meson.build
+grep -q "'/run/system/share')" src/EGL/meson.build
+glx=/run/system/share/glvnd/glx
+sed -i "s#\"libGLX_%s.so.0\", vendorName#\"$glx/libGLX_%s.so.0\", vendorName#" \
+    src/GLX/libglxmapping.c
+grep -q "$glx/libGLX_" src/GLX/libglxmapping.c
+'''

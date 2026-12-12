@@ -1,7 +1,7 @@
 [mesa]
 style = "meson"
-record = "9a6b756b9c3175aa775aa02c3dbf029f651cb366e52c59c86ff654739e1fc276"
-from = "913ff0dea59af58c61c5878a0e62a09a32cf1a846dae1b288d57ad7bb902dd7e"
+record = "59730562ed0f3d24ccfd9310edf8514395b104a837ed9355947de9e532118b93"
+from = "f1a3bda2462f02aac1c8bd29fa5a27184da141eb99bb2b9a8c205758249747d9"
 deps = []
 
 [[mesa.sources]]

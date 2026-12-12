@@ -1,0 +1,10 @@
+[[package]]
+id = "libXxf86vm"
+version = "1.1.6"
+description = "X11 library for the video mode extension, which GLX asks about gamma"
+scope = "runtime"
+deps = ["pkgconf", "xorgproto", "libX11", "libXext"]
+sources = [{ url = "https://www.x.org/archive/individual/lib/libXxf86vm-{version}.tar.xz" }]
+
+[package.autotools]
+args = ["--disable-static"]

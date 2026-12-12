@@ -1,0 +1,9 @@
+[libXxf86vm]
+style = "autotools"
+record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
+from = "4f9fd188e14c070da1e2be20592debe9c0ced9ff2f1adcd7cfdfa34895790ae2"
+deps = []
+
+[[libXxf86vm.sources]]
+url = "https://www.x.org/archive/individual/lib/libXxf86vm-1.1.6.tar.xz"
+hash = "96af414c73ce1d5449ad04be7f9f27fa8330f844b6dda843ef22e3e1befb3ee3"

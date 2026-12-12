@@ -1,0 +1,9 @@
+[libglvnd]
+style = "meson"
+record = "a4e1383df90597ad80cef777088a2df89e155e9ff24d046af306b7b66f191264"
+from = "75ccff6ff1e3b9e4a2d5d1f9150b31f875e9884a2b5d29813caaa9723f1dad29"
+deps = []
+
+[[libglvnd.sources]]
+url = "https://gitlab.freedesktop.org/glvnd/libglvnd/-/archive/v1.7.0/libglvnd-v1.7.0.tar.gz"
+hash = "2b6e15b06aafb4c0b6e2348124808cbd9b291c647299eaaba2e3202f51ff2f3d"

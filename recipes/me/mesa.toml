@@ -5,23 +5,34 @@ description = "Open-source OpenGL, Vulkan and GPU driver stack"
 scope = "runtime"
 deps = [
   "meson", "ninja", "pkgconf", "python3", "mako", "markupsafe", "pyyaml", "packaging", "libdrm",
-  "wayland",
-  "wayland-protocols", "expat", "elfutils", "systemd", "bison-final",
-  "flex", "m4-final",
-  "glslang",
+  "wayland", "wayland-protocols", "expat", "elfutils", "systemd", "bison-final", "flex",
+  "m4-final", "glslang", "libglvnd", "libX11", "libxcb", "libXext", "libXfixes",
+  "libxshmfence", "libXrandr", "libXxf86vm", "xorgproto",
 ]
+# Programs link OpenGL and EGL from libglvnd, which hands each call to the driver.
+propagates = ["libglvnd"]
 sources = [{ url = "https://archive.mesa3d.org/mesa-{version}.tar.xz" }]
 
 # OpenGL and Vulkan for AMD GPUs: radeonsi and RADV, which compile shaders with ACO, so without
 # LLVM. softpipe draws without a GPU, slowly, so a shell still starts on a machine without one
-# here, such as a VM. EGL and GBM for Wayland compositors.
+# here, such as a VM. EGL and GBM for Wayland compositors, and GLX for programs that draw with
+# desktop OpenGL through X, as XWayland gives them. Each goes through libglvnd.
 [package.meson]
 args = [
-  "-D platforms=wayland", "-D gallium-drivers=radeonsi,softpipe", "-D vulkan-drivers=amd",
-  "-D llvm=disabled", "-D egl=enabled", "-D gbm=enabled", "-D gles2=enabled", "-D glx=disabled",
-  "-D xlib-lease=disabled", "-D valgrind=disabled", "-D libunwind=disabled",
-  "-D lmsensors=disabled", "-D video-codecs=all", "-D microsoft-clc=disabled",
-  "-D amd-use-llvm=false", "-D build-tests=false",
+  "-D platforms=wayland,x11", "-D gallium-drivers=radeonsi,softpipe", "-D vulkan-drivers=amd",
+  "-D llvm=disabled", "-D egl=enabled", "-D gbm=enabled", "-D gles2=enabled", "-D glx=dri",
+  "-D glvnd=enabled", "-D xlib-lease=disabled", "-D valgrind=disabled",
+  "-D libunwind=disabled", "-D lmsensors=disabled", "-D video-codecs=all",
+  "-D microsoft-clc=disabled", "-D amd-use-llvm=false", "-D build-tests=false",
 ]
+# libglvnd finds the EGL driver by the file this names, and the GLX one by a link in
+# share/glvnd/glx; neither looks in the driver's own directory.
+install = '''
+sed -i "s#\"libEGL_mesa.so.0\"#\"$PREFIX/lib/libEGL_mesa.so.0\"#" \
+    $DEST$PREFIX/share/glvnd/egl_vendor.d/50_mesa.json
+grep -q "$PREFIX/lib/libEGL_mesa.so.0" $DEST$PREFIX/share/glvnd/egl_vendor.d/50_mesa.json
+mkdir -p $DEST$PREFIX/share/glvnd/glx
+ln -s $PREFIX/lib/libGLX_mesa.so.0 $DEST$PREFIX/share/glvnd/glx/libGLX_mesa.so.0
+'''
 
 # Drawing text and shapes: images, fonts and their shaping, and the 2D libraries on top.

@@ -6,7 +6,7 @@ scope = "runtime"
 deps = [
   "rust-bin", "pkgconf", "libinput", "libxkbcommon", "mesa", "seatd", "libdisplay-info",
   "pango",
-  "libevdev", "mtdev", "wayland",
+  "libevdev", "mtdev", "wayland", "libglvnd",
 ]
 sources = [{ url = "https://github.com/niri-wm/niri/archive/v{version}/niri-{version}.tar.gz" }]
 smoke = ["bin/niri --version"]
@@ -16,6 +16,9 @@ smoke = ["bin/niri --version"]
 [package.cargo]
 default_features = false
 features = ["systemd"]
+# Smithay loads EGL by a name the compiler splits up, so the run path keeps libglvnd only when
+# niri links it.
+env = { RUSTFLAGS = "--remap-path-prefix=/build/src=/src -C link-arg=-Wl,--push-state,--no-as-needed,-lEGL,--pop-state" }
 install = '''
 mkdir -p $DEST$PREFIX/lib/systemd/user $DEST$PREFIX/share/wayland-sessions \
     $DEST$PREFIX/share/xdg-desktop-portal $DEST$PREFIX/share/niri

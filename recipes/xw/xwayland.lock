@@ -1,7 +1,7 @@
 [xwayland]
 style = "meson"
 record = "9f096d5a5c4dc9338ede25146ffe0260f8fc6cc7746fe195b0b3b7ee4db5b397"
-from = "91e6a4c5173d8c18df3c91bb0388e1bfdf5ae749223f1d720066b7fa2505429d"
+from = "c667b968414f2d0fea31708e81c2d18053021d262d7d61157da28480f72a442f"
 deps = []
 
 [[xwayland.sources]]

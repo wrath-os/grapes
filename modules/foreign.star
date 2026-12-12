@@ -7,6 +7,7 @@ DESKTOP = [
     "wayland",
     "libxkbcommon",
     "mesa",
+    "libglvnd",
     "fontconfig",
     "freetype",
     "libX11",
