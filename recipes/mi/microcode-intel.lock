@@ -1,0 +1,5 @@
+[microcode-intel]
+
+[[microcode-intel.sources]]
+url = "https://github.com/intel/Intel-Linux-Processor-Microcode-Data-Files/archive/microcode-20261110/microcode-20261110.tar.gz"
+hash = "989a5cd345808babee491da69ed80ae5741697bc87743a71d0ba611f3fd6afa5"
