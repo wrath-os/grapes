@@ -297,9 +297,9 @@
 ### notify
 
 - `notify.by`: one of "machine", "coordinator", "none", default "machine". Who sends them: the machine itself, a fleet's coordinator, or nobody. Without a place to send to, `status` and the login notice still say.
-- `notify.events`: a list of items that are each one of "boot_failed", "upgrade_failed", default []. The events that are sent: `boot_failed`, `upgrade_failed`. Without any, all of them.
+- `notify.events`: a list of items that are each one of "boot_failed", "disk_failed", "upgrade_failed", default []. The events that are sent: `boot_failed`, `upgrade_failed`, `disk_failed`. Without any, all of them.
 - `notify.to.<name>.command`: a list of items that are each a string, default []. For `command`: a program and its arguments, given the event as JSON on stdin.
-- `notify.to.<name>.events`: a list of items that are each one of "boot_failed", "upgrade_failed", default []. The events this place hears. Without any, those in `notify.events`.
+- `notify.to.<name>.events`: a list of items that are each one of "boot_failed", "disk_failed", "upgrade_failed", default []. The events this place hears. Without any, those in `notify.events`.
 - `notify.to.<name>.kind`: one of "webhook", "command", required. How events get there: posted to `url`, or given to `command`.
 - `notify.to.<name>.url`: a string, optional. For `webhook`: where the event is posted as JSON. It can be a secret.
 

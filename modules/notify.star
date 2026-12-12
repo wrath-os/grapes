@@ -1,10 +1,12 @@
-# Telling someone when something happens to the machine: a generation didn't boot, or an automatic
-# upgrade failed. Each event is a target wrath or a module starts; every place in `notify.to` gets
-# a unit wanted by the targets of the events it hears, which sends the event as JSON.
+# Telling someone when something happens to the machine: a generation didn't boot, an automatic
+# upgrade failed, or a disk of a pool failed. Each event is a target wrath or a module starts;
+# every place in `notify.to` gets a unit wanted by the targets of the events it hears, which sends
+# the event as JSON.
 
 EVENTS = {
     "boot_failed": "wrath-boot-failed.target",
     "upgrade_failed": "wrath-upgrade-failed.target",
+    "disk_failed": "wrath-disk-failed.target",
 }
 
 SEND = "/etc/wrath/notify.sh"
@@ -96,8 +98,8 @@ module(
         "notify": types.record(
             events = option(
                 types.set(types.one_of(sorted(EVENTS.keys()))),
-                doc = "The events that are sent: `boot_failed`, `upgrade_failed`. Without any, " +
-                      "all of them.",
+                doc = "The events that are sent: `boot_failed`, `upgrade_failed`, `disk_failed`. " +
+                      "Without any, all of them.",
             ),
             by = option(
                 types.one_of(["machine", "coordinator", "none"]),

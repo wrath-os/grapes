@@ -26,6 +26,30 @@ rm -rf $DEST$PREFIX/share/initramfs-tools $DEST$PREFIX/share/dracut
 # kmod is one program that behaves by the name it's called, and there's no /sbin.
 sed -i "s#/sbin/modprobe#$WRATH_DEP_kmod/bin/kmod modprobe#" \
     $DEST$PREFIX/lib/udev/rules.d/90-zfs.rules
+# ZED's settings and the event scripts it runs go in /etc, which the install can't reach. They go
+# with ZED instead, the scripts upstream turns on by default, and ZED reads them from there.
+zed=$DEST$PREFIX/etc/zfs/zed.d
+mkdir -p $zed
+cp cmd/zed/zed.d/zed-functions.sh cmd/zed/zed.d/zed.rc $zed/
+for script in all-syslog.sh data-notify.sh deadman-sync-slot_off.sh \
+    history_event-zfs-list-cacher.sh pool_import-sync-led.sh resilver_finish-notify.sh \
+    resilver_finish-start-scrub.sh scrub_finish-notify.sh statechange-sync-led.sh \
+    statechange-notify.sh statechange-sync-slot_off.sh vdev_attach-sync-led.sh \
+    vdev_clear-sync-led.sh; do
+    ln -s $PREFIX/libexec/zfs/zed.d/$script $zed/$script
+done
+# A disk of a pool failing or going missing starts wrath's event for it, which `notify` sends on.
+cat > $zed/statechange-wrath.sh <<'EOF'
+#!/bin/sh
+case "$ZEVENT_VDEV_STATE_STR" in
+    FAULTED|DEGRADED|REMOVED|UNAVAIL)
+        /run/system/bin/systemctl restart --no-block wrath-disk-failed.target ;;
+esac
+EOF
+chmod 755 $zed/statechange-wrath.sh
+sed -i "s#bin/zed -F#bin/zed -F -d $PREFIX/etc/zfs/zed.d#" \
+    $DEST$PREFIX/lib/systemd/system/zfs-zed.service
+grep -q -- "-d $PREFIX/etc/zfs/zed.d" $DEST$PREFIX/lib/systemd/system/zfs-zed.service
 '''
 
 [[package]]
