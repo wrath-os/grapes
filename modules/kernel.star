@@ -74,16 +74,15 @@ module(
                       "programs, not only those it started.",
             ),
         ),
-        "hardware": types.record(
-            firmware = option(
-                types.set(types.str),
-                doc = "Packages with firmware for the kernel, such as `linux-firmware`.",
-            ),
-            microcode = option(
-                types.one_of(["amd", "intel"]),
-                optional = True,
-                doc = "Update the CPU's microcode early in boot, for this make of CPU.",
-            ),
+        # Each its own option, so other modules can add their own under `hardware`.
+        "hardware.firmware": option(
+            types.set(types.str),
+            doc = "Packages with firmware for the kernel, such as `linux-firmware`.",
+        ),
+        "hardware.microcode": option(
+            types.one_of(["amd", "intel"]),
+            optional = True,
+            doc = "Update the CPU's microcode early in boot, for this make of CPU.",
         ),
     },
     render = render,
