@@ -23,6 +23,9 @@ args = [
     "-D openssl=enabled", "-D libcryptsetup=enabled", "-D fdisk=enabled", "-D repart=enabled",
     "-D pam=enabled", "-D sysusers=true", "-D tpm2=enabled", "-D libfido2=enabled",
     "-D firstboot=false",
+    # The earliest the clock may be, 2026-11-01. At 1970, where builds have it, systemd takes any
+    # clock of today for a broken one and sets it back.
+    "-D time-epoch=1793491200",
     "-D homed=disabled", "-D userdb=false", "-D sysupdate=disabled", "-D ukify=disabled",
     "-D ldconfig=false", "-D rpmmacrosdir=no", "-D pamconfdir=no", "-D bashcompletiondir=no",
     "-D zshcompletiondir=no", "-D default-dnssec=no", "-D dev-kvm-mode=0660",
