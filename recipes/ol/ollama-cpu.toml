@@ -1,0 +1,27 @@
+# Ollama on the processor alone: its server, and llama.cpp's built for each generation of x86
+# instructions, of which it loads the newest the machine has.
+[[package]]
+id = "ollama-cpu"
+version = "0.40.22"
+description = "Server for local language models, on the processor alone"
+scope = "runtime"
+deps = ["cmake", "ninja"]
+sources = [
+  { url = "https://github.com/ollama/ollama/archive/refs/tags/v{version}.tar.gz" },
+  # The llama.cpp its LLAMA_CPP_VERSION pins.
+  { url = "https://github.com/ggml-org/llama.cpp/archive/refs/tags/b13085.tar.gz", into = "llama.cpp" },
+]
+smoke = ["bin/ollama --version", "lib/ollama/llama-server --version"]
+
+[package.go]
+env = { CGO_ENABLED = "1" }
+ldflags = "-X=github.com/ollama/ollama/version.Version={version} -X=github.com/ollama/ollama/server.mode=release"
+# llama.cpp's server, with the hooks Ollama patches in, goes in lib/ollama, where the server looks.
+before = '''
+patch -p1 -d llama.cpp < llama/compat/001-llama-cpp-hooks.patch
+cmake -B build -G Ninja -DFETCHCONTENT_SOURCE_DIR_LLAMA_CPP=$PWD/llama.cpp \
+    -DOLLAMA_VERSION={version} -DGO_EXECUTABLE=
+cmake --build build --target ollama-llama-server-local -j $NPROC
+mkdir -p $DEST$PREFIX/lib
+cp -r build/lib/ollama $DEST$PREFIX/lib/
+'''

@@ -1,0 +1,10 @@
+[[package]]
+id = "spirv-headers"
+version = "1.4.363.0"
+description = "Headers of SPIR-V, the shader language Vulkan runs"
+scope = "runtime"
+deps = ["cmake", "ninja"]
+sources = [{ url = "https://github.com/KhronosGroup/SPIRV-Headers/archive/vulkan-sdk-{version}/SPIRV-Headers-{version}.tar.gz" }]
+
+[package.cmake]
+args = ["-DSPIRV_HEADERS_ENABLE_TESTS=OFF"]

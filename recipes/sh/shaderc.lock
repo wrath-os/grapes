@@ -1,0 +1,21 @@
+[shaderc]
+style = "cmake"
+record = "ea51e0b39f258bd3ecdbed4260419c3ad68b7cdce05ab9375ba8f66032716902"
+from = "15f845d9f8b3bd7a3b116ac8b8dea90b604dbb98cbb601aa33453c0e768c0f38"
+deps = ["pkgconf"]
+
+[[shaderc.sources]]
+url = "https://github.com/KhronosGroup/SPIRV-Headers/archive/fb1379425b16e58dcbdda7be0f8604a7f5cdce78.tar.gz"
+hash = "392a1bdee677e72186fa1bebca50231bc66a3c266ea3288a8aec5f2ff61e0074"
+
+[[shaderc.sources]]
+url = "https://github.com/KhronosGroup/SPIRV-Tools/archive/bae21b0eccf2959ae63addd37723403a30eb1070.tar.gz"
+hash = "a8dc95612d2d8f75b3b5a71030043f3bfb72e5038c446d6ca49a997b50482521"
+
+[[shaderc.sources]]
+url = "https://github.com/KhronosGroup/glslang/archive/d1af4663be4afac702c852479b233a93272165b9.tar.gz"
+hash = "74806a9792383a064bff66be49fa205aaef241a13b4fb517ccb3a41b0a089413"
+
+[[shaderc.sources]]
+url = "https://github.com/google/shaderc/archive/v2026.5/shaderc-2026.5.tar.gz"
+hash = "3fc77a44b18ab866009575675fb0cfd0c2953677d78d78e99b787f898c8b0d4b"

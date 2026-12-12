@@ -1,0 +1,9 @@
+[vulkan-loader]
+style = "cmake"
+record = "0b2ed1b68929b36adfd5c121153dabf135ce2ed7029b51cec3a4b794d6b8324d"
+from = "4df1a93cc01683b41559a728035f66c40082801443ada3541b4cc4f55f3429ba"
+deps = []
+
+[[vulkan-loader.sources]]
+url = "https://github.com/KhronosGroup/Vulkan-Loader/archive/vulkan-sdk-1.4.363.0/Vulkan-Loader-1.4.363.0.tar.gz"
+hash = "941eff558fc74f248745fb7df367640cf89a8457f216dae498a74ae14b6ba6f7"

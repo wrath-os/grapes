@@ -1,0 +1,19 @@
+# Vulkan's loader, libvulkan, which finds the drivers each package says it has (Mesa's among them)
+# and hands a program the one for its GPU.
+[[package]]
+id = "vulkan-loader"
+version = "1.4.363.0"
+description = "Vulkan's loader, which programs find their GPU's driver through"
+scope = "runtime"
+deps = [
+  "cmake", "ninja", "pkgconf", "python3", "vulkan-headers", "libX11", "libxcb", "libXrandr",
+  "wayland",
+]
+propagates = ["vulkan-headers"]
+sources = [{ url = "https://github.com/KhronosGroup/Vulkan-Loader/archive/vulkan-sdk-{version}/Vulkan-Loader-{version}.tar.gz" }]
+
+[package.cmake]
+args = [
+  "-DBUILD_TESTS=OFF", "-DBUILD_WSI_XCB_SUPPORT=ON", "-DBUILD_WSI_XLIB_SUPPORT=ON",
+  "-DBUILD_WSI_WAYLAND_SUPPORT=ON", "-DSYSCONFDIR=/etc",
+]

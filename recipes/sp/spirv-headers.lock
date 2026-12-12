@@ -1,0 +1,9 @@
+[spirv-headers]
+style = "cmake"
+record = "e9aff337627b2cd268bf26df10ec46048388f553aaad379483ffef63c7095ced"
+from = "987e1a9a517c34363188be2a033fe2cb09ec7f2fb1ca2a9e38a37d0d73274f4e"
+deps = ["pkgconf"]
+
+[[spirv-headers.sources]]
+url = "https://github.com/KhronosGroup/SPIRV-Headers/archive/vulkan-sdk-1.4.363.0/SPIRV-Headers-1.4.363.0.tar.gz"
+hash = "5b3a0d099f5c7649e29c0938476c462e71d66ad89a0bde42fa1ba3eb476956c9"

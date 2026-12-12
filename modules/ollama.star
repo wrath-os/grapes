@@ -1,11 +1,13 @@
 # Ollama, a server for local language models, sandboxed. Models
 # are state, kept under /var/lib/ollama and pulled with `ollama pull`.
 
+# `ollama` has llama.cpp for Vulkan as well as the processor, and uses what the machine has. There
+# are no recipes for ROCm and CUDA builds yet.
 PACKAGES = {
     "auto": "ollama",
     "cpu": "ollama-cpu",
     "rocm": "ollama-rocm",
-    "vulkan": "ollama-vulkan",
+    "vulkan": "ollama",
     "cuda": "ollama-cuda",
 }
 
