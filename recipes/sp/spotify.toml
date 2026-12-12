@@ -1,11 +1,13 @@
 # Spotify's desktop app, built on Chromium Embedded, from the Debian package in Spotify's own
 # repository. It brings its own Chromium and Vulkan loader; GTK, NSS, and FFmpeg for playing local
-# files are the system's. Spotify's repository keeps only its latest release, so an older version
-# can only come from a cache.
+# files are the system's. Spotify's repository keeps only its latest release, so the recipe moves
+# with it: `wrath dev outdated` says when the download it names is gone.
 [[package]]
 id = "spotify"
 version = "1.3.12.2781.g1dd5c2566d12"
 description = "Spotify's desktop app, for music and podcasts"
+# Spotify only lets people download it from them, so no cache carries it.
+redistribute = false
 scope = "runtime"
 deps = [
   "glib", "nss", "nspr", "at-spi2-core", "libcups", "dbus", "expat", "mesa", "libdrm", "systemd",

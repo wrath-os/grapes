@@ -6,6 +6,8 @@
 id = "slack"
 version = "4.53.292"
 description = "Desktop app for Slack, the team chat"
+# Slack only lets people download it from them, so no cache carries it.
+redistribute = false
 scope = "runtime"
 deps = [
   "glib", "nss", "nspr", "at-spi2-core", "libcups", "dbus", "expat", "mesa", "libdrm", "systemd",
