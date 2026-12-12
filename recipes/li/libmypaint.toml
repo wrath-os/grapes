@@ -1,0 +1,16 @@
+# MyPaint's brush engine, which GIMP paints with.
+[[package]]
+id = "libmypaint"
+version = "1.6.1"
+description = "MyPaint's brush engine"
+scope = "runtime"
+deps = ["pkgconf", "json-c", "glib", "perl"]
+propagates = ["json-c", "glib"]
+sources = [{ url = "https://github.com/mypaint/libmypaint/releases/download/v{version}/libmypaint-{version}.tar.xz" }]
+
+[package.autotools]
+# Its translations need intltool, and only its brush settings' names are translated.
+args = [
+  "--disable-static", "--disable-introspection", "--disable-gegl", "--disable-docs",
+  "--disable-i18n",
+]

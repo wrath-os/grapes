@@ -1,0 +1,9 @@
+[libmypaint]
+style = "autotools"
+record = "1279465f2fdc2e5eb3bc89a9435bdf4ca90fccd192739925d11f88298902371e"
+from = "fdc0e28b718fd4eb77d897ddfd8250b2902887c71c9c6ca458a8ba5199ed7805"
+deps = []
+
+[[libmypaint.sources]]
+url = "https://github.com/mypaint/libmypaint/releases/download/v1.6.1/libmypaint-1.6.1.tar.xz"
+hash = "741754f293f6b7668f941506da07cd7725629a793108bb31633fb6c3eae5315f"

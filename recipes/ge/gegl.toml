@@ -1,0 +1,30 @@
+# GEGL, the image processing graph GIMP edits through, with its introspection data. Its
+# operations for reading and writing images are built for the formats the system has libraries
+# for; camera raw, lens correction, video and its own Lua scripting are left out.
+[[package]]
+id = "gegl"
+version = "0.4.72"
+description = "Image processing graph, GIMP's engine"
+scope = "runtime"
+deps = [
+  "meson", "ninja", "pkgconf", "python3", "glib", "babl", "json-glib", "libpng",
+  "libjpeg-turbo", "gexiv2", "gdk-pixbuf", "lcms2", "librsvg", "libtiff", "libwebp", "cairo",
+  "pango", "poppler", "gobject-introspection", "setuptools", "glib-gir",
+  "gobject-introspection-gir",
+]
+propagates = ["glib", "babl"]
+sources = [{ url = "https://download.gimp.org/gegl/{series}/gegl-{version}.tar.xz" }]
+smoke = ["bin/gegl --help >/dev/null"]
+
+[package.meson]
+args = [
+  "-D docs=false", "-D gtk-doc=false", "-D gi-docgen=disabled", "-D introspection=true",
+  "-D vapigen=disabled", "-D workshop=false", "-D gdk-pixbuf=enabled", "-D gexiv2=enabled",
+  "-D graphviz=disabled", "-D jasper=disabled", "-D lcms=enabled", "-D lensfun=disabled",
+  "-D libav=disabled", "-D libraw=disabled", "-D librsvg=enabled", "-D libspiro=disabled",
+  "-D libtiff=enabled", "-D libv4l=disabled", "-D libv4l2=disabled", "-D lua=disabled",
+  "-D mrg=disabled", "-D maxflow=disabled", "-D openexr=disabled", "-D openmp=disabled",
+  "-D cairo=enabled", "-D pango=enabled", "-D pangocairo=enabled", "-D poppler=enabled",
+  "-D pygobject=disabled", "-D sdl1=disabled", "-D sdl2=disabled", "-D sdl3=disabled",
+  "-D umfpack=disabled", "-D webp=enabled",
+]

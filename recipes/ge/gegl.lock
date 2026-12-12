@@ -1,0 +1,9 @@
+[gegl]
+style = "meson"
+record = "850a0769dd837a19eb3bbc01092f4bf3a1471a090c34535a535dea080d1ad53c"
+from = "6b4588ef6c71fbc26e8dadd477c4a7fa2ecdf0b89f6cfda7cf1b887a3551a963"
+deps = []
+
+[[gegl.sources]]
+url = "https://download.gimp.org/gegl/0.4/gegl-0.4.72.tar.xz"
+hash = "ccbb8cdd1db56ecd4ece5dbabae0118ab2c46b5b3439c94f3cec467798ce956d"

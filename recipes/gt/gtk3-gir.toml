@@ -1,0 +1,25 @@
+# Gtk and Gdk, 3.x series.
+[[package]]
+id = "gtk3-gir"
+version = "3.24.52"
+description = "Introspection data for GTK 3 (Gtk and Gdk)"
+track = "3.24."
+scope = "runtime"
+deps = [
+  "meson", "ninja", "pkgconf", "python3", "pango", "gdk-pixbuf", "libepoxy", "at-spi2-core",
+  "wayland", "wayland-protocols", "libxkbcommon", "gettext", "libX11", "libXext", "libXrender",
+  "libXi", "libXrandr", "libXcursor", "libXdamage", "libXfixes", "libXcomposite",
+  "gobject-introspection", "setuptools", "glib-gir", "gobject-introspection-gir", "harfbuzz-gir",
+  "pango-gir", "gdk-pixbuf-gir", "at-spi2-core-gir",
+]
+sources = [{ url = "https://download.gnome.org/sources/gtk/{series}/gtk-{version}.tar.xz" }]
+
+# As gtk3 is built, so the data describes the same library.
+[package.meson]
+args = [
+  "-D x11_backend=true", "-D xinerama=no", "-D wayland_backend=true", "-D broadway_backend=false",
+  "-D print_backends=file", "-D introspection=true", "-D gtk_doc=false", "-D man=false",
+  "-D demos=false", "-D examples=false", "-D tests=false", "-D installed_tests=false",
+  "-D colord=no", "-D cloudproviders=false", "-D tracker3=false",
+]
+keep = ["share/gir-1.0", "lib/girepository-1.0"]

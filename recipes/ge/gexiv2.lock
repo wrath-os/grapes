@@ -1,0 +1,9 @@
+[gexiv2]
+style = "meson"
+record = "37cb5b990d2a49a74504b1358d9f816fb457c3f863bb25f3931c2ed960d1a272"
+from = "1ba7d2aca8a4eacdb28813834139bd62bea873719f0a249a63076336c5277180"
+deps = []
+
+[[gexiv2.sources]]
+url = "https://download.gnome.org/sources/gexiv2/0.14/gexiv2-0.14.7.tar.xz"
+hash = "373b67b24f1a7b5c0606aaf0ea00b352f9511751e21deba0bac650bd5159c93d"

@@ -1,0 +1,17 @@
+# Pixel format conversions, GEGL's and GIMP's, with its introspection data.
+[[package]]
+id = "babl"
+version = "0.1.128"
+description = "Pixel format conversions, for GEGL and GIMP"
+scope = "runtime"
+deps = [
+  "meson", "ninja", "pkgconf", "python3", "lcms2", "gobject-introspection", "setuptools",
+  "glib", "glib-gir", "gobject-introspection-gir",
+]
+sources = [{ url = "https://download.gimp.org/babl/{series}/babl-{version}.tar.xz" }]
+
+[package.meson]
+args = [
+  "-D with-docs=false", "-D enable-gir=true", "-D enable-vapi=false", "-D gi-docgen=disabled",
+  "-D with-lcms=enabled",
+]

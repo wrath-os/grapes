@@ -1,0 +1,9 @@
+[libarchive]
+style = "autotools"
+record = "df6fda3eb9dcb40fc1bff6ef0bacc6cba16c939082c1bbc9000bbe8dcd823af2"
+from = "d83b5b8680f667f837720caa1dffcfc3f177ecdfaf12c79c9583feec6066e095"
+deps = []
+
+[[libarchive.sources]]
+url = "https://github.com/libarchive/libarchive/releases/download/v3.8.11/libarchive-3.8.11.tar.xz"
+hash = "a3dc0872b1b39da34dc18ef1b944f0f11ffd37425d70ae04be679279f1cf43d2"

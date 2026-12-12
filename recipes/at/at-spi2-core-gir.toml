@@ -1,0 +1,18 @@
+# Atk and Atspi.
+[[package]]
+id = "at-spi2-core-gir"
+version = "2.60.7"
+description = "Introspection data for ATK and AT-SPI, the accessibility libraries"
+scope = "runtime"
+deps = [
+  "meson", "ninja", "pkgconf", "python3", "glib", "dbus", "libxml2", "gobject-introspection",
+  "setuptools", "glib-gir", "gobject-introspection-gir",
+]
+sources = [{ url = "https://download.gnome.org/sources/at-spi2-core/{series}/at-spi2-core-{version}.tar.xz" }]
+
+[package.meson]
+args = [
+  "-D x11=disabled", "-D introspection=enabled", "-D docs=false", "-D use_systemd=false",
+  "-D dbus_daemon=$WRATH_DEP_dbus/bin/dbus-daemon",
+]
+keep = ["share/gir-1.0", "lib/girepository-1.0"]

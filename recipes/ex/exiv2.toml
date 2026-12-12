@@ -1,0 +1,15 @@
+[[package]]
+id = "exiv2"
+version = "0.28.9"
+description = "Reads and writes image metadata: Exif, IPTC and XMP"
+scope = "runtime"
+deps = ["cmake", "ninja", "pkgconf", "zlib", "expat"]
+sources = [{ url = "https://github.com/Exiv2/exiv2/archive/refs/tags/v{version}.tar.gz" }]
+smoke = ["bin/exiv2 --version"]
+
+[package.cmake]
+args = [
+  "-DEXIV2_ENABLE_XMP=ON", "-DEXIV2_ENABLE_BMFF=ON", "-DEXIV2_ENABLE_INIH=OFF",
+  "-DEXIV2_ENABLE_BROTLI=OFF", "-DEXIV2_ENABLE_NLS=OFF", "-DEXIV2_BUILD_SAMPLES=OFF",
+  "-DEXIV2_BUILD_UNIT_TESTS=OFF", "-DEXIV2_BUILD_DOC=OFF",
+]

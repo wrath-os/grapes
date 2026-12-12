@@ -1,0 +1,9 @@
+[gtk3-gir]
+style = "meson"
+record = "6a38ad86a65563584e09f897dc343f589f59b2cfaa2dc448c8041ed9e9f60a77"
+from = "d11da18e99062550227e2d96ff14ab0617040a64661dc07dfcdc1486799e4e64"
+deps = []
+
+[[gtk3-gir.sources]]
+url = "https://download.gnome.org/sources/gtk/3.24/gtk-3.24.52.tar.xz"
+hash = "80931fa472a77b9a164f6740e3c0b444fac6770054632d35a7ff9d679e5e7b9f"

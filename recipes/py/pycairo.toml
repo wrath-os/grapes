@@ -1,0 +1,12 @@
+# Cairo's drawing from Python, as the `cairo` module.
+[[package]]
+id = "pycairo"
+version = "1.29.2"
+description = "Python module for the cairo 2D graphics library"
+scope = "runtime"
+deps = ["meson", "ninja", "pkgconf", "python3", "cairo"]
+propagates = ["cairo", "python3"]
+sources = [{ url = "https://github.com/pygobject/pycairo/releases/download/v{version}/pycairo-{version}.tar.gz" }]
+
+[package.meson]
+args = ["-D tests=false", "-D python.platlibdir=site", "-D python.purelibdir=site"]

@@ -1,0 +1,9 @@
+[gimp]
+style = "meson"
+record = "d4c254de0c5fe052a213b743fc325a4b014d8c11a86240b9346313af34d85aad"
+from = "4e5831765d93bc35009921dc44bfafae0aa24db851a2b2ae4bb81d9e0475455c"
+deps = []
+
+[[gimp.sources]]
+url = "https://download.gimp.org/gimp/v3.2/gimp-3.2.8.tar.xz"
+hash = "16a2696cadc9e03a2ef97ccb895e062f654cb2b8211fb57074db85f26646c847"

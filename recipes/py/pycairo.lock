@@ -1,0 +1,9 @@
+[pycairo]
+style = "meson"
+record = "10c886761e3089efa19d92039c0da3ced5afb2c63c497cab4690932728b1e4c2"
+from = "8b03823d577c1fb0504f985486b9c17332931b67463ad1f34c34591c6b49f5d2"
+deps = []
+
+[[pycairo.sources]]
+url = "https://github.com/pygobject/pycairo/releases/download/v1.29.2/pycairo-1.29.2.tar.gz"
+hash = "3e69fff74fe64f5ba2dfa31f67c6bdf26413342574047437d2ac520d35e9a489"

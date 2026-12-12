@@ -1,16 +1,19 @@
-# GObject libraries from Python, through their typelibs: what blueprint-compiler reads them with.
+# GObject libraries from Python, through their typelibs: what blueprint-compiler reads them with,
+# and GIMP's Python plug-ins, which draw with cairo through it.
 [[package]]
 id = "pygobject"
 version = "3.54.5"
 description = "Python bindings for GObject libraries"
 scope = "runtime"
-deps = ["meson", "ninja", "pkgconf", "python3", "glib", "libffi", "glib-gir"]
-propagates = ["python3"]
+deps = [
+  "meson", "ninja", "pkgconf", "python3", "glib", "libffi", "glib-gir", "pycairo", "cairo",
+]
+propagates = ["python3", "pycairo"]
 sources = [{ url = "https://download.gnome.org/sources/pygobject/{series}/pygobject-{version}.tar.gz" }]
 
 [package.meson]
 args = [
-  "-D pycairo=disabled", "-D tests=false", "-D python.purelibdir=site",
+  "-D pycairo=enabled", "-D tests=false", "-D python.purelibdir=site",
   "-D python.platlibdir=site",
 ]
 

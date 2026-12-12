@@ -1,0 +1,10 @@
+# Encodings and fonts' character maps Poppler needs for PDFs in Chinese, Japanese and Korean.
+[[package]]
+id = "poppler-data"
+version = "0.4.12"
+description = "Encoding data for Poppler, for PDFs in Chinese, Japanese and Korean"
+scope = "runtime"
+sources = [{ url = "https://poppler.freedesktop.org/poppler-data-{version}.tar.gz" }]
+script = '''
+make install prefix=$PREFIX DESTDIR=$DEST
+'''

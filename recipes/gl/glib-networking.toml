@@ -1,0 +1,20 @@
+# TLS for GIO, through OpenSSL, as a module GIO loads: programs on GLib make secure connections
+# with it. The system gathers it into /run/system/lib/gio/modules.
+[[package]]
+id = "glib-networking"
+version = "2.90.1"
+description = "TLS for GLib's networking, as a GIO module"
+scope = "runtime"
+deps = ["meson", "ninja", "pkgconf", "glib", "openssl", "gettext"]
+sources = [{ url = "https://download.gnome.org/sources/glib-networking/{series}/glib-networking-{version}.tar.xz" }]
+
+[package.meson]
+args = [
+  "-D gnutls=disabled", "-D openssl=enabled", "-D libproxy=disabled", "-D gnome_proxy=disabled",
+  "-D installed_tests=false",
+]
+
+# Builds that check GIO can make TLS connections find it here.
+[[package.search_paths]]
+variable = "GIO_EXTRA_MODULES"
+files = ["lib/gio/modules"]

@@ -1,0 +1,9 @@
+[babl]
+style = "meson"
+record = "351e2c3fd5e2a39a53d2e748f04acf6ef616514e2476230faa589b433aac6238"
+from = "8dee09fd3eda5572ebdd04ec9f19391e7b3b17b688bee75200f1893846b5cd7a"
+deps = []
+
+[[babl.sources]]
+url = "https://download.gimp.org/babl/0.1/babl-0.1.128.tar.xz"
+hash = "e676507b421d414d49db8627415dc1eadbd787536baa7d6fe94a1f1971cbe73e"

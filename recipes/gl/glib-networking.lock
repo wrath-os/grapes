@@ -1,0 +1,9 @@
+[glib-networking]
+style = "meson"
+record = "b5a2d4ce5aa948c318a3ab2d9d8be819da15b8a7f1a8f64d3d2ad8264c5066de"
+from = "584d9c5d71de62cb21b7e52df7011d86260bd96f89d1b49c71ac305b6393d689"
+deps = []
+
+[[glib-networking.sources]]
+url = "https://download.gnome.org/sources/glib-networking/2.90/glib-networking-2.90.1.tar.xz"
+hash = "ea95636590098355a05e3027579dba1a9a950b05e456b2488ea03d82e4b6c18a"

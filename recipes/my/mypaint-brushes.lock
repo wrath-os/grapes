@@ -1,0 +1,9 @@
+[mypaint-brushes]
+style = "autotools"
+record = "b13837309b2556a5bab0963f4666920e66586fd226febdc61059ec56df2a2aba"
+from = "63f1c1cc5542c9b283b1c689a496fd03e2d27fd06e4f10da4b58fd216c95e689"
+deps = []
+
+[[mypaint-brushes.sources]]
+url = "https://github.com/mypaint/mypaint-brushes/releases/download/v2.0.2/mypaint-brushes-2.0.2.tar.xz"
+hash = "7984a74edef94571d872d0629b224abaa956a36f632f5c5516b33d22e49eb566"

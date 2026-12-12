@@ -1,0 +1,9 @@
+[at-spi2-core-gir]
+style = "meson"
+record = "5838ff0cb035213d8e2320fd0c3688e713d235a12a409780a392e58b8b18da8f"
+from = "860027acfb1244c75a4969dc6afd171a225cb032f07c10a9d86dc8f2879ff5d8"
+deps = []
+
+[[at-spi2-core-gir.sources]]
+url = "https://download.gnome.org/sources/at-spi2-core/2.60/at-spi2-core-2.60.7.tar.xz"
+hash = "92893c8188355264ba639ca3d27943437b26ef069971ea9faa4b20de40595b9a"

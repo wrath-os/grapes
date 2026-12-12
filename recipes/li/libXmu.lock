@@ -1,0 +1,9 @@
+[libXmu]
+style = "autotools"
+record = "2536d4f5d26dd003ff329e6e0ceac9ed946b556a2122b65474fae28d6666ddb7"
+from = "d0cb2baf81c20446eece7bfc976844c77be88390502e05d0ecce4530bf0ba794"
+deps = []
+
+[[libXmu.sources]]
+url = "https://www.x.org/archive/individual/lib/libXmu-1.3.1.tar.xz"
+hash = "81a99e94c4501e81c427cbaa4a11748b584933e94b7a156830c3621256857bc4"

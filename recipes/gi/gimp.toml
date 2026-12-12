@@ -1,0 +1,53 @@
+# GIMP, the image editor. Its Python plug-ins come with it; scripting in JavaScript, Lua and Vala,
+# and formats that need libraries the system doesn't have (HEIF, JPEG 2000, OpenEXR, FITS, MNG,
+# WMF, XPM and PostScript), are left out.
+[[package]]
+id = "gimp"
+version = "3.2.8"
+description = "Image editor for photos, painting and graphics"
+scope = "runtime"
+deps = [
+  "meson", "ninja", "pkgconf", "python3", "perl", "gettext", "glib", "gtk3", "at-spi2-core",
+  "cairo", "pango", "harfbuzz", "fribidi", "freetype", "fontconfig", "gdk-pixbuf", "babl", "gegl",
+  "exiv2", "gexiv2", "json-glib", "lcms2", "libmypaint", "mypaint-brushes", "librsvg",
+  "appstream", "libarchive", "libX11", "libXmu", "libXext", "libXfixes", "libXcursor", "libtiff",
+  "zlib", "bzip2", "xz", "libpng", "libjpeg-turbo", "libwebp", "libjxl", "poppler",
+  "poppler-data", "alsa-lib", "shared-mime-info", "glib-networking", "libxslt",
+  "gobject-introspection", "setuptools", "glib-gir", "gobject-introspection-gir", "harfbuzz-gir",
+  "pango-gir", "gdk-pixbuf-gir", "at-spi2-core-gir", "gtk3-gir", "pycairo", "pygobject",
+]
+sources = [{ url = "https://download.gimp.org/gimp/v{series}/gimp-{version}.tar.xz" }]
+smoke = ["bin/gimp-console --version"]
+
+[package.meson]
+args = [
+  "-D check-update=no", "-D libunwind=false", "-D libbacktrace=false",
+  "-D bash-completion=disabled", "-D aa=disabled", "-D alsa=enabled", "-D appdata-test=disabled",
+  "-D cairo-pdf=enabled", "-D fits=disabled", "-D ghostscript=disabled", "-D gudev=disabled",
+  "-D heif=disabled", "-D jpeg2000=disabled", "-D jpeg-xl=enabled", "-D mng=disabled",
+  "-D openexr=disabled", "-D openmp=disabled", "-D webp=enabled", "-D wmf=disabled",
+  "-D xcursor=enabled", "-D xpm=disabled", "-D headless-tests=disabled", "-D gi-docgen=disabled",
+  "-D linux-input=disabled", "-D vala=disabled", "-D javascript=disabled", "-D lua=false",
+]
+# Typelibs name their libraries without a path, so GIMP's Python plug-ins, which GIMP runs in the
+# build to make its splash and on the machine, find them through LD_LIBRARY_PATH; msgfmt finds
+# the rules for translating metainfo in AppStream's.
+prepare = '''
+libs=$(printf '%s\n' $WRATH_LINK_FLAGS | sed -n 's/^-Wl,-rpath,//p' | paste -sd: -)
+export LD_LIBRARY_PATH=$libs GETTEXTDATADIRS=$WRATH_DEP_appstream/share/gettext
+'''
+# The plug-ins' environment on the machine: the libraries and typelibs they load through
+# introspection, and PyGObject.
+install = '''
+typelibs=$PREFIX/lib/girepository-1.0
+for dir in $(echo "$LD_LIBRARY_PATH" | tr : ' '); do
+    [ -d $dir/girepository-1.0 ] && typelibs=$typelibs:$dir/girepository-1.0
+done
+environ=$(echo $DEST$PREFIX/lib/gimp/*/environ)
+mkdir -p $environ
+cat > $environ/wrath.env <<EOF
+LD_LIBRARY_PATH=$PREFIX/lib:$LD_LIBRARY_PATH
+GI_TYPELIB_PATH=$typelibs
+PYTHONPATH=$WRATH_DEP_pygobject/site:$WRATH_DEP_pycairo/site
+EOF
+'''

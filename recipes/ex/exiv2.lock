@@ -1,0 +1,9 @@
+[exiv2]
+style = "cmake"
+record = "58a463308138dd726c2f6b72268988949c8f2d2b08cae46a7a81910b016b3ffb"
+from = "dd8b8ca5a45a15f08f56c5dbd75648c0a9ac37d8ba718618465e0dcb55e9f1e4"
+deps = []
+
+[[exiv2.sources]]
+url = "https://github.com/Exiv2/exiv2/archive/refs/tags/v0.28.9.tar.gz"
+hash = "700b76b97695b2fab4ef8c79619c68ae57d09e0c130724791cafbd39e0eb4aef"

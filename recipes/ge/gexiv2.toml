@@ -1,0 +1,19 @@
+# GObject's wrapper of exiv2, with its introspection data. GIMP holds to the 0.14 series.
+[[package]]
+id = "gexiv2"
+version = "0.14.7"
+track = "0.14."
+description = "GObject wrapper of exiv2, for image metadata"
+scope = "runtime"
+deps = [
+  "meson", "ninja", "pkgconf", "python3", "glib", "exiv2", "gobject-introspection", "setuptools",
+  "glib-gir", "gobject-introspection-gir",
+]
+propagates = ["glib", "exiv2"]
+sources = [{ url = "https://download.gnome.org/sources/gexiv2/{series}/gexiv2-{version}.tar.xz" }]
+
+[package.meson]
+args = [
+  "-D introspection=true", "-D vapi=false", "-D gtk_doc=false", "-D tests=false",
+  "-D tools=false", "-D python3=false",
+]

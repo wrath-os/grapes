@@ -1,0 +1,11 @@
+[[package]]
+id = "libarchive"
+version = "3.8.11"
+description = "Reads and writes archives: tar, zip, cpio, 7-Zip and more"
+scope = "runtime"
+deps = ["pkgconf", "zlib", "bzip2", "xz", "zstd", "lz4", "libxml2", "openssl", "acl", "attr"]
+sources = [{ url = "https://github.com/libarchive/libarchive/releases/download/v{version}/libarchive-{version}.tar.xz" }]
+smoke = ["bin/bsdtar --version"]
+
+[package.autotools]
+args = ["--disable-static", "--without-nettle", "--without-expat", "--with-xml2"]
