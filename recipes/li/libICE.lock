@@ -1,7 +1,7 @@
 [libICE]
 style = "autotools"
-record = "b62f632777a6fa491e6cdc48072c967f3f44e772be9fc34173ca01386071d5f6"
-from = "5bf6bddc7a2aaafba448e60346567bcfd50bc07e72dd95b346b9a46d4687a436"
+record = "4537f32e0c87f6f1eaa41c7349b9f44cb0627f733b07eb04d34fd5149fdc0266"
+from = "4991034d3bc4312499f8c4da37447ceb485a203b382652a79dd6bda496291201"
 deps = []
 
 [[libICE.sources]]

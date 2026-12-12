@@ -19,9 +19,14 @@ def ended(text: str) -> str:
     """`text`, ending its last line, so what follows starts on a line of its own."""
     return text if text == "" or text.endswith("\n") else text + "\n"
 
+# `configure` only warns of an option it doesn't have, so a package could be built another way than
+# its recipe says. This shows the warning and stops there.
+IGNORED = "if grep -s 'WARNING: unrecognized options' config.log; then exit 1; fi"
+
 def build(recipe: Recipe, options: dict[str, typing.Any]) -> dict[str, typing.Any]:
     lines = exports(options) + [
         " ".join(["%s/configure --prefix=$PREFIX" % options["source"]] + options["args"]),
+        IGNORED,
         "make -j$NPROC",
         "make install DESTDIR=$DEST",
     ]

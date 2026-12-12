@@ -1,7 +1,7 @@
 [libsndfile]
 style = "autotools"
-record = "1b03419d7a6f3e971335e6a5363702a93ba76aae950b14263803e7a03fe1ebc4"
-from = "ac6026b9345e1e2a29ae64633e0e9fe729badef361756d2d00e94ccef4297260"
+record = "a06708c0688f07611e3bd8b4ac90f3040a747470386db0a0f4beb0839f3bbc75"
+from = "ed8ddb1637e9f461cc158db887a26cbd319c468cb07dd25c9d009798da62794c"
 deps = []
 
 [[libsndfile.sources]]

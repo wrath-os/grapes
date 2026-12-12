@@ -1,7 +1,7 @@
 [gperf]
 style = "autotools"
-record = "b13837309b2556a5bab0963f4666920e66586fd226febdc61059ec56df2a2aba"
-from = "7d5fca52a6c6aa737ee12af721a86ed02578b5a38c195a19ca5fd366573f49d3"
+record = "67c4dd0647b302526b0bfd779f33535485bc34cf9a36285b7ef17aeb17251b6b"
+from = "dd011e7bb47af2de1072ce7c95e7c31365d962629f9fc68a2544326fb549d91c"
 deps = []
 
 [[gperf.sources]]

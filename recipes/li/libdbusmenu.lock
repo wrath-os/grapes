@@ -1,7 +1,7 @@
 [libdbusmenu]
 style = "autotools"
-record = "17a58be385d2c048d1f577a464c9085fd9c668d453fa52c642c07ad1b6b7d0db"
-from = "fe56cef133a1ae152eba069208642b7f5d3e352729022793982c236796c10e18"
+record = "4512e37923fe0129cbfef3b2202aa9548749b62abc97e9e85726eaab0648520a"
+from = "ae5d8bb96db377eb8bbd7a1c9c26a07e65b5e3989f239244ce77dd8a35c5678f"
 deps = []
 
 [[libdbusmenu.sources]]

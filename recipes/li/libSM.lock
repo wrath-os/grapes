@@ -1,7 +1,7 @@
 [libSM]
 style = "autotools"
-record = "b62f632777a6fa491e6cdc48072c967f3f44e772be9fc34173ca01386071d5f6"
-from = "9afd121f3c5648760fd9ba131ed55c6cd62dd0eb73c69d6400a6b6437567a40c"
+record = "e3033f4ddcaa4e2d73aea31157ecfa5990a11be7d71a5216d3e37644f405ddf8"
+from = "1e1cd2504353362f52fd5bf534e58e1d6e93eee4ee3167e2d359f02d9977c857"
 deps = []
 
 [[libSM.sources]]

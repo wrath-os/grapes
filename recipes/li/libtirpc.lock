@@ -1,7 +1,7 @@
 [libtirpc]
 style = "autotools"
-record = "84a92b37931d6db719bddac569eb43d1ee608cc4c1eafada27c0e91d18c411f4"
-from = "6b066574f588ae0cf92835d44084f1391f989f766edef6da65b5258c02f51c06"
+record = "8fd85a7ef65e845921a2286bb503b8c478f783936c85ba3a04c7c8e6b7824819"
+from = "cee18dfb1f6e1e727364d5c2efbee2a1b32a62e1c54d67daf4a4c9af4870c1ee"
 deps = []
 
 [[libtirpc.sources]]

@@ -1,7 +1,7 @@
 [pcre2]
 style = "autotools"
-record = "3d98b36c97b7c7fc672508df5bce143f17fab1ab399b97713cae5d9ff108db54"
-from = "ba105bfbcf87a50996668748c31e5cc51ee6f828e38c3f3346c7da702a4fdee7"
+record = "96453229eb17bbdbfcbf05f9486082adf206187c54adbdbb570f8ea65f6d8491"
+from = "0e49b9b744fb0e47f3cb3e44308d151c8fbe2c40a7bfa09e54642f4e959e4898"
 deps = []
 
 [[pcre2.sources]]

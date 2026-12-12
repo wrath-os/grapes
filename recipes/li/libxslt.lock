@@ -1,7 +1,7 @@
 [libxslt]
 style = "autotools"
-record = "608578b42a904acc57b69bfd63d32bb08b5bc232d554fbca09294158e99a4f10"
-from = "e1bc17b030bb3f1a7ca326072a3dfd991fb96e10bb58e52efdfec5b3e295e3c0"
+record = "ab096c9e4820daba646df578e5dbb3718acf85b34bfaacbc85fba3acb395cace"
+from = "105b189eb9f0a2c4c72d2cdfe7695805d6faad2439de3e6e447718cb8addf44b"
 deps = []
 
 [[libxslt.sources]]

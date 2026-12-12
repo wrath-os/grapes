@@ -1,7 +1,7 @@
 [nss-mdns]
 style = "autotools"
-record = "eff8562d475660c6f8ae9069a5ca874f1f2e96b99ba04e5d9e3f4082b8632d62"
-from = "72ff74f16b392e5d366821a01849f56735ebbee89f9d75093bedb1e59c92fb7d"
+record = "8b684da192dea844474d42179093dba22a7ac9c0d9a12713c1a80d22b1b816de"
+from = "84b7fa7a1a699dfa28c5e1eb63e86362ae9b6623c6bac063f2618564b62b841f"
 deps = []
 
 [[nss-mdns.sources]]

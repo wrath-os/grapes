@@ -1,7 +1,7 @@
 [smartmontools]
 style = "autotools"
-record = "22d1b52bba6ca87d262d0b8756e61b87b6caa7d79352c49cc954bb368b68b6e0"
-from = "9061a13e32b0bc7094383e83f051fb08a8616a903d7f856d07b64edebe6d7d79"
+record = "df87c3631e4dad0d41e463ffa0b8ae46539f2a8c404228747efafe1309958522"
+from = "b29c37e85b1e4648b3ec88864346843494165d058d9fc335ef9304a547bb31a5"
 deps = []
 
 [[smartmontools.sources]]

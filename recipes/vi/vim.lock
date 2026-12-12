@@ -1,7 +1,7 @@
 [vim]
 style = "autotools"
-record = "618e0b73eb3ec20ba5d0acdda7cb5fadf99e0b97e576800b3ca34fa0ab74062e"
-from = "46c0eb70340b2b738f83040a927d4c88cbc279444ff8c92fa7a3e9aabad55eeb"
+record = "77522a6519653bc6574f158e29ef68f5931dce17ae28b31f83dd9bacacec1bf6"
+from = "8ebf5e69e3161dad80d19a09364f55bef8674c149661239be675446b91272ef9"
 deps = []
 
 [[vim.sources]]

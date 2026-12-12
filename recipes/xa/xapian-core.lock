@@ -1,7 +1,7 @@
 [xapian-core]
 style = "autotools"
-record = "a26323c2556b4953c1a1d87a854b4f864822d87079ccd1c70c8fda62fd6facb8"
-from = "246b5bc9b439a557b5f596df7af4ed58db372288088e06484f087c092d96258e"
+record = "ec2467dd936445dd159a0fb3c98a7f6de09ddd0e9aab1f263e17923819ee6435"
+from = "a6b2c62f0d792bd038d70b8bc3904569ac1b38b058b2a1e5c9a6c2b029595b93"
 deps = []
 
 [[xapian-core.sources]]

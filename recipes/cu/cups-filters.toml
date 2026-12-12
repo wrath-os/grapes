@@ -12,8 +12,7 @@ sources = [{ url = "https://github.com/OpenPrinting/cups-filters/releases/downlo
 # its data under its own share/cups. Without ghostscript, mutool or foomatic.
 script = '''
 ./configure --prefix=$PREFIX --disable-static --disable-ghostscript --disable-mutool \
-    --disable-foomatic --disable-braille --enable-individual-cups-filters \
-    --with-cups-rundir=/run/cups
+    --disable-foomatic --enable-individual-cups-filters
 make -j$NPROC
 make install DESTDIR=$DEST CUPS_SERVERBIN=$PREFIX/lib/cups CUPS_DATADIR=$PREFIX/share/cups \
     CUPS_SERVERROOT=$PREFIX/etc/cups

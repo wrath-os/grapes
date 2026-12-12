@@ -1,7 +1,7 @@
 [nettle]
 style = "autotools"
-record = "a056a216318b835d2d3a73b680e4d9a1c17253b0cbbfd29e9c1caaa85f947cfd"
-from = "3bf2f0bdfbc7ec6b41d8e35e9049a85c9a7657de4736af723261069d182eaf5e"
+record = "5b89fec08315d3f45d1dbe41d863c2402a67c964dcfdb51a031b3007254ac417"
+from = "341d2ec4e8c7d017ff4d58b3ec44eb2ca0335185760d648405a47be3f9e0982b"
 deps = []
 
 [[nettle.sources]]

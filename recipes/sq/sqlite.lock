@@ -1,7 +1,7 @@
 [sqlite]
 style = "autotools"
-record = "7ba01ce909eec2a834b97cb619465c6d612c93b708512bc13d82cfdafde45355"
-from = "1d0b846bc3f4090d2878f6c2cf8b896429fdf2fc0aa6d218dffe850c6d85870a"
+record = "52fe1199f0588caf934a19d62bedc6246c95f16fe895bb381c4124e61f7d15ff"
+from = "5d2029b5e51b76fc6a008fc7c9869baa121b8619d0405a7f8bdcd95982de3c20"
 deps = []
 
 [[sqlite.sources]]

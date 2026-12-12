@@ -1,7 +1,7 @@
 [cryptsetup]
 style = "autotools"
-record = "0ff27546139d5bdf098ffea3a02ed5be050ace594e8d7a129c06f3232df04924"
-from = "9c7c9502c00e0029bb3974391d95d69253eb7cbc4350ccef1724503bf4a9d162"
+record = "58fd46532be1b942a7d932a8091b798622397e3548c171530742788c929d9def"
+from = "dee4e0c503efe5971aa68b34f2c15944011bba30b8c2fd93bfd89841b6005bd3"
 deps = []
 
 [[cryptsetup.sources]]

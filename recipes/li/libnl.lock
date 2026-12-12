@@ -1,7 +1,7 @@
 [libnl]
 style = "autotools"
-record = "0ecb3254d79d55d65b1ffd63d93efe5189bd6ba71a86422a5a1fdc15a71bf5ca"
-from = "e9f0b1c0c2bf2379003afab1f449fb74e349120500830aa30fd42ace19b01c17"
+record = "fa1a0366615ef5a74cb3361e83b4424fd49de0a57e6270be1a06280984719156"
+from = "f86cd711547e774c5636af82940a87881882903a321dbe4e2bc51a7d3a8789d3"
 deps = []
 
 [[libnl.sources]]

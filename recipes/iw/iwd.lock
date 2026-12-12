@@ -1,7 +1,7 @@
 [iwd]
 style = "autotools"
-record = "d7d837726b0f846c7ff28ef1ee30e99e4471422bc1c3588e294faad6d23327d6"
-from = "5fddee2db184ec8b8c54735e1b5692b29a23d3e31988783c9367200357d5d5f2"
+record = "b744ac46a23e1e2155d41be1d0529e2516b696f816466ede22bb01878289c069"
+from = "9b5b39ffe12fb344d3ad3ba6862f896e8fe8eda5a13baee5a2cba3811dc47b2b"
 deps = []
 
 [[iwd.sources]]

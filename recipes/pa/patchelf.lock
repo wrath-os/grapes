@@ -1,7 +1,7 @@
 [patchelf]
 style = "autotools"
-record = "b13837309b2556a5bab0963f4666920e66586fd226febdc61059ec56df2a2aba"
-from = "a065fe607926fd8fcaa1bee2f5db348aaccbccde8737e9afa4b1dbd5b8180fd7"
+record = "67c4dd0647b302526b0bfd779f33535485bc34cf9a36285b7ef17aeb17251b6b"
+from = "b846090e6d2ebde3c4ed48c826c0a0130dfda309765739b46726d8c44a6a39aa"
 deps = []
 
 [[patchelf.sources]]

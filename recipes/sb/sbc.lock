@@ -1,7 +1,7 @@
 [sbc]
 style = "autotools"
-record = "27dc173c53435b45dfcc85a3aba276cf6e2b53b14e0c2d98243d97d113019cf6"
-from = "a40cde99fccf4eddf624c829a8c0a8f7c0365e390537e2e9132f636bf768ff5c"
+record = "e655a04b2c047c0222bdee718bce9735cc9182992dad262707d1152206736f13"
+from = "a6875ff95954c1925e76a14fb40cbb538969e716427e430ea16c7ac28b0d6545"
 deps = []
 
 [[sbc.sources]]

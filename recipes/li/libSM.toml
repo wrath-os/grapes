@@ -7,4 +7,4 @@ deps = ["pkgconf", "xorgproto", "xtrans", "libICE", "util-linux"]
 sources = [{ url = "https://www.x.org/archive/individual/lib/libSM-{version}.tar.xz" }]
 
 [package.autotools]
-args = ["--disable-static", "--disable-specs", "--without-xmlto", "--without-fop"]
+args = ["--disable-static", "--without-xmlto", "--without-fop"]

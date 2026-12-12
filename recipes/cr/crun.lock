@@ -1,7 +1,7 @@
 [crun]
 style = "autotools"
-record = "ff90a06c934a7ebe090ec28b934b0312aa85f5b81b53a264bc40a5642a418653"
-from = "62a22b432b4478282413651d7930ee8f74bdf869cd39c1710935f7ff4dd61c05"
+record = "487ad5ee75894a0f9d4874b75bf80ad37ec9eec5b3e8f70a0b2d925c9c056db4"
+from = "7d764dee80936ffd905923e2e699eed0e5b199b2f02c9257665c81a0eac15a3e"
 deps = []
 
 [[crun.sources]]

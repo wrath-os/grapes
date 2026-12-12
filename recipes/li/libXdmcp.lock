@@ -1,7 +1,7 @@
 [libXdmcp]
 style = "autotools"
-record = "71c5fef61af044481177505f6fc4ce37944dea14aab047b5779c66067ed9d025"
-from = "e0ec15f07ba6a533dcdf26f4df2997d032ca5a4d33eba3f9153c8e17aad2e141"
+record = "82fdb7eec18aff2874d55dc017e34474cde45b6454a008797894fbb6bdd29b61"
+from = "25084830f66d6d0e9ec43935094deef38a7fe4401bba5040c1117e1e1642f8ce"
 deps = []
 
 [[libXdmcp.sources]]

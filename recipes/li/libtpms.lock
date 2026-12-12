@@ -1,7 +1,7 @@
 [libtpms]
 style = "autotools"
-record = "d59bc88da213e10256065d80fe26802539d376c7927875aa4c9e542fa9aea917"
-from = "0068777220dbd3df01c336c8286f94998f3bbd4a104ff6fc69678a3734d543a7"
+record = "a5831fe26ae3d0cc984a6396a4d634e70c142f056e00a0d239f7a28f7d02a1b6"
+from = "bd987b1f46b66e2c871aa7fbc730893a2a92fe28fa1fa8489faf4fd634c4d961"
 deps = []
 
 [[libtpms.sources]]

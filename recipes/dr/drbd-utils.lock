@@ -1,7 +1,7 @@
 [drbd-utils]
 style = "autotools"
-record = "8dff75026aa6a5b5e3f8883b28838ba00cec88678c5c66affc7a3f886325eeda"
-from = "40242d6aad9d349cb8f01b5fb5b77483a096e9a4beeb383a74b1788fd0a92480"
+record = "6c766f030efc210f90e2f2a887d96abf789652171efecadd13e44a5d910e86ed"
+from = "44e0310490febd208fd674475ed39c2e888414ffd31c60be07079e5810dc9f10"
 deps = []
 
 [[drbd-utils.sources]]

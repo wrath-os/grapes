@@ -1,7 +1,7 @@
 [gmime3]
 style = "autotools"
-record = "556a25695a39b2cda395ebdf64f0dce6b1ca03fd7320c22d62eb30ac4b228d86"
-from = "9e7da305ea1725967ae7deccebcbcc49aa4e1d3405e603bc80edde73fca29356"
+record = "b0da3d6a9c6ccc97e97218215815cb43c64ebf29c50f5709049837f5ab68da64"
+from = "ce493cc92f6f833489cd31495adb3e71e78074fe9daa5c81a16e9b0f5ec00a7e"
 deps = []
 
 [[gmime3.sources]]

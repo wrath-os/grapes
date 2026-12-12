@@ -1,7 +1,7 @@
 [libusb]
 style = "autotools"
-record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "2f47ec5279812121f28572efebf0cd32f9903972d9f1092f8799de3eb2573e4a"
+record = "0c055e4b845bb3ffa1cdce701e5b459839a7fda5774b2d7e02beedb29134ab06"
+from = "eda5859dac15cdfc69ea6e355b2df87acaff6311bea7382c8538745051a3fe61"
 deps = []
 
 [[libusb.sources]]

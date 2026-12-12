@@ -1,7 +1,7 @@
 [libXinerama]
 style = "autotools"
-record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "ec745ca947950ab6219791da40865105896fbe8eaf83ca374b72f129e4ab6a9b"
+record = "0c055e4b845bb3ffa1cdce701e5b459839a7fda5774b2d7e02beedb29134ab06"
+from = "0c2550e30d1f40d125b495c65f55a09a2c2ad0e236a9eb63ebc58a7b84810219"
 deps = []
 
 [[libXinerama.sources]]

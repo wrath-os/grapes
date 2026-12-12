@@ -1,7 +1,7 @@
 [xcb-util-wm]
 style = "autotools"
-record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "a2ad1c86a45a2f5ceb1581e5bd05e56c58a3950c0f707ca6cc8b2844e50a3417"
+record = "0c055e4b845bb3ffa1cdce701e5b459839a7fda5774b2d7e02beedb29134ab06"
+from = "aa3e2c21523237ecf4b4638894042cd495b7f456e37fb02084759063481e29f2"
 deps = []
 
 [[xcb-util-wm.sources]]

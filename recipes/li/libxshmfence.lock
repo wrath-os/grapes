@@ -1,7 +1,7 @@
 [libxshmfence]
 style = "autotools"
-record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "03ca1428e4653b7bf13d241b4eaf232e3fa96b0465f80d3675675526cb7709c5"
+record = "0c055e4b845bb3ffa1cdce701e5b459839a7fda5774b2d7e02beedb29134ab06"
+from = "7b4d79a34497eb34eeab8b9b1adeffce1ee8c3b8bd29191bef7417d17710d613"
 deps = []
 
 [[libxshmfence.sources]]

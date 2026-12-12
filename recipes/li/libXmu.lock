@@ -1,7 +1,7 @@
 [libXmu]
 style = "autotools"
-record = "2536d4f5d26dd003ff329e6e0ceac9ed946b556a2122b65474fae28d6666ddb7"
-from = "d0cb2baf81c20446eece7bfc976844c77be88390502e05d0ecce4530bf0ba794"
+record = "212b6345288a256f35f86171774bda5cc9f4771c74be7e0d6c535b9f60625fed"
+from = "3db344bd6070a62c87265662d4f76e4327f0ca43b550874c41b3fad2ee5ac89d"
 deps = []
 
 [[libXmu.sources]]

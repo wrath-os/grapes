@@ -1,7 +1,7 @@
 [gnutls]
 style = "autotools"
-record = "cf8254388a2b9a91a30561ae2ae755c1a7fff73a809d0a838029c1624ada7b22"
-from = "be4ed1dbe8d55f3311d965ee9d642d66f45f452d29915a6ef69e5883db2e5d28"
+record = "4daa75824ad25ff2273fd99478f00c3c245f43f83a8de9ab4e31c2cda17c4b72"
+from = "21714f77620e11b91e33a729082108f11a10d14002143c01419cb9c1977130b8"
 deps = []
 
 [[gnutls.sources]]

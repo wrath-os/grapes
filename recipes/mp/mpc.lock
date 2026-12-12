@@ -1,7 +1,7 @@
 [mpc]
 style = "autotools"
-record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "d432742392e198b359ec7597e460d906f13a9a47a20004d6b959b10f82606662"
+record = "0c055e4b845bb3ffa1cdce701e5b459839a7fda5774b2d7e02beedb29134ab06"
+from = "f4a68645bbad8f8d03447a0229cbbd18feb24792ba294f5b48c71a1d5bfae3b6"
 deps = []
 
 [[mpc.sources]]

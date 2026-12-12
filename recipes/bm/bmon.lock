@@ -1,7 +1,7 @@
 [bmon]
 style = "autotools"
-record = "f4ed68af8783d2aceeef0d56424da238b359d4c0d201923c77e9d696691b14f0"
-from = "463e1a546ed415da316ad53e15bd854d8aee17803837d11ccd947bb621f97048"
+record = "771b4a391ef076930adc77ae69b4d6342155f4dc72e23da21800819fd49f5744"
+from = "3928be87eab53afd8a92f70d3bd0bd5e25060c2f6fcc681f310f6f89836b0828"
 deps = []
 
 [[bmon.sources]]

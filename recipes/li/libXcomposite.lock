@@ -1,7 +1,7 @@
 [libXcomposite]
 style = "autotools"
-record = "d5f62c18bd43ce817d809668fe0a07d8691f11b83b3d7322483fc249812eae1f"
-from = "0e85e4ac4c29f6dd71b74cdbf4117609221367ff3fa0412a898afe3a42c8144f"
+record = "4902c96e0584d75542f18dd696d0d4ae32a06a30425f92ffe1660de226fd5de5"
+from = "78036e58858093248397ad4f555185677dd33c4b52ea463e21fc8088c408ee45"
 deps = []
 
 [[libXcomposite.sources]]

@@ -1,7 +1,7 @@
 [xcb-util]
 style = "autotools"
-record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "45015b97c8f327567f702b287fcaab76f67dd3194eae9bcea53dc92c32b4a4dc"
+record = "0c055e4b845bb3ffa1cdce701e5b459839a7fda5774b2d7e02beedb29134ab06"
+from = "49fbed4aa9b57b60181cfc0f96e66ec0b74edc7eef0072d38eba16946154c970"
 deps = []
 
 [[xcb-util.sources]]
@@ -10,8 +10,8 @@ hash = "5abe3bbbd8e54f0fa3ec945291b7e8fa8cfd3cccc43718f8758430f94126e512"
 
 [xcb-util-cursor]
 style = "autotools"
-record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "d06277e5291d07fb0223b69b3603a78961b3751609c25d9e2d9f83c9d970fc5c"
+record = "0c055e4b845bb3ffa1cdce701e5b459839a7fda5774b2d7e02beedb29134ab06"
+from = "fc87158eb65e2448ab1582838c9f267c868d655903a9626c94859621848a1b7e"
 deps = []
 
 [[xcb-util-cursor.sources]]
@@ -20,8 +20,8 @@ hash = "fdeb8bd127873519be5cc70dcd0d3b5d33b667877200f9925a59fdcad8f7a933"
 
 [xcb-util-image]
 style = "autotools"
-record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "66b9c57bf3bdcd9b4e935e2d97cdfaf6869ba5cbd27d76675ace1e36faeaf283"
+record = "0c055e4b845bb3ffa1cdce701e5b459839a7fda5774b2d7e02beedb29134ab06"
+from = "a15164cb80a7d6a924470c5993d8535c036a51e0b8a2bc9c6e04e4ec7dea750a"
 deps = []
 
 [[xcb-util-image.sources]]
@@ -30,8 +30,8 @@ hash = "ccad8ee5dadb1271fd4727ad14d9bd77a64e505608766c4e98267d9aede40d3d"
 
 [xcb-util-renderutil]
 style = "autotools"
-record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "188dc62bcf8b82b1302b8d94fa86993879f27619fb311d69bbb1cecd4c6d858e"
+record = "0c055e4b845bb3ffa1cdce701e5b459839a7fda5774b2d7e02beedb29134ab06"
+from = "83e011d1443c3fc5733c30565b889fa9092f402f7c6e1d5e2f88495299fffd75"
 deps = []
 
 [[xcb-util-renderutil.sources]]

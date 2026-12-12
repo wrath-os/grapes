@@ -1,7 +1,7 @@
 [erlang]
 style = "autotools"
-record = "59d470e5db2684a011473e2f19bdf7ec9dae30a6087ba73d04cc048eb1b653a8"
-from = "737f94de147bc371707e0ebdc786cc3601f0dc8c57605c40718f9ec588e0a82d"
+record = "6aadc84e85e5fb7587207e71554a8f1b2b8417077032b485ff4522418093517a"
+from = "9dcddd5f487338609b60a6a8d05cb6d30b0b76776a41e357c2d5350b1e054be3"
 deps = []
 
 [[erlang.sources]]

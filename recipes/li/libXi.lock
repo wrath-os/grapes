@@ -1,7 +1,7 @@
 [libXi]
 style = "autotools"
-record = "88df656313eddac701257d9ae406c133283931bd6533eee36916c97f09a2becc"
-from = "c4c1767ea74e36d4f094ee89b336881ef8ea3a9ed32c461462e596f89ccd396a"
+record = "fccd22bc73d52f36c1388c9f28a106b6c31126ec9ee38b3dbf20950e729da1fe"
+from = "06655a5cdd5c2d795405cab941a200b667aac0cc1fb60d4f9aa52acaac80f050"
 deps = []
 
 [[libXi.sources]]

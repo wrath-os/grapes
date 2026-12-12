@@ -1,7 +1,7 @@
 [htop]
 style = "autotools"
-record = "9de8195622102710e5d9af4c949977b64e0d93172f0433dda71208811e44d467"
-from = "b1cd9e7e1658877d24a6f72b535a1ecc7e3a894b397ec934eb2725aad6161354"
+record = "6f1d2e8d0b63bf0272799f110d9f5e46b4324479489e75bfa291d89d3b60c7b6"
+from = "7aeb9ab58ceb1fefd4850c97337580eed7aee654c4b88b7e0ac01a55ed71079b"
 deps = []
 
 [[htop.sources]]

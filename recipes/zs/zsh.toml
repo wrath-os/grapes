@@ -9,6 +9,6 @@ smoke = ["bin/zsh --version", "bin/zsh -c 'echo ok'"]
 
 [package.autotools]
 args = [
-  "--enable-multibyte", "--enable-pcre", "--with-tcsetpgrp", "--enable-etcdir=/etc",
+  "--enable-multibyte", "--enable-pcre", "--enable-etcdir=/etc",
   "--disable-gdbm",
 ]

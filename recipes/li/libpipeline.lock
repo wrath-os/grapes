@@ -1,7 +1,7 @@
 [libpipeline]
 style = "autotools"
-record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "02c8cbe36040f2af9a8881abd70bc89a11f01e8138707cb1fbd7cda315d28331"
+record = "0c055e4b845bb3ffa1cdce701e5b459839a7fda5774b2d7e02beedb29134ab06"
+from = "1c46b4996c75eb00b8aec928139313c4e1b9aee925505ef972f2977626ea9937"
 deps = []
 
 [[libpipeline.sources]]

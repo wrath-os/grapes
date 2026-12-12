@@ -1,7 +1,7 @@
 [libXtst]
 style = "autotools"
-record = "b62f632777a6fa491e6cdc48072c967f3f44e772be9fc34173ca01386071d5f6"
-from = "33f9bc77354db28642492b162f50de3fb7936531edb325c986e8cb95be1a1d1a"
+record = "4537f32e0c87f6f1eaa41c7349b9f44cb0627f733b07eb04d34fd5149fdc0266"
+from = "ece903e9344d626c5c367691ee94be4ce718aa8af2e79173ce91845b8a8d1405"
 deps = []
 
 [[libXtst.sources]]

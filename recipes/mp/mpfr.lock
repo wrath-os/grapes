@@ -1,7 +1,7 @@
 [mpfr]
 style = "autotools"
-record = "fca8e313d64ce6788dca7db35e643d0616cfa20ebd7d6558dc1d8ea3ff6b44d2"
-from = "35860f27a5f2469159f5cf0786820ad43a7370407b8ccadb8d1064fea4da57f5"
+record = "00ab9337362dd4847acbf58c9e973a078ccc2b7d13ad6952e0085d7dc02e61a6"
+from = "9cbef3ce62ff02af273d9f077a8f9a6a83cbc36242151f572e534ecb59f5b719"
 deps = []
 
 [[mpfr.sources]]

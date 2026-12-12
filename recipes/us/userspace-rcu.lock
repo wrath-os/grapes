@@ -1,7 +1,7 @@
 [userspace-rcu]
 style = "autotools"
-record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "36285085f28091cc4210d94d6171f3c152b5f487c93505a62b0b16059f342950"
+record = "0c055e4b845bb3ffa1cdce701e5b459839a7fda5774b2d7e02beedb29134ab06"
+from = "900fd196ef56ddafe5634b3335938f9ac0daed7356008e89d20fd02217d7a87d"
 deps = []
 
 [[userspace-rcu.sources]]

@@ -1,7 +1,7 @@
 [libXxf86vm]
 style = "autotools"
-record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "4f9fd188e14c070da1e2be20592debe9c0ced9ff2f1adcd7cfdfa34895790ae2"
+record = "0c055e4b845bb3ffa1cdce701e5b459839a7fda5774b2d7e02beedb29134ab06"
+from = "920b2754e2babda80b8ad9f3f92d5a7b4d2bf7a10b051ae7d6ca450f92db51c7"
 deps = []
 
 [[libXxf86vm.sources]]

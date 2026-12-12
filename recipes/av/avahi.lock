@@ -1,7 +1,7 @@
 [avahi]
 style = "autotools"
-record = "ab3413470905185df875bd049a9820717cb7ad22a7e0c3479d8c2d0018b0a1e8"
-from = "e44ce16550ce82579a4d415c1623e88aa43fafa503aec8de7e8959b9f70aeb68"
+record = "07bd2c76ef1b127c44493091da3368d95de1a5f27d3c071b5fee20c98dcd3095"
+from = "5589bad2ad916fa45aa5a9339f80d0e319d49569e02518bda210152a6f58a658"
 deps = []
 
 [[avahi.sources]]

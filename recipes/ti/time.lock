@@ -1,7 +1,7 @@
 [time]
 style = "autotools"
-record = "b13837309b2556a5bab0963f4666920e66586fd226febdc61059ec56df2a2aba"
-from = "9cc7febdba2cd2bf959352b9d43c46f6cb95fa23e9b30c54a21bca2142d6e112"
+record = "67c4dd0647b302526b0bfd779f33535485bc34cf9a36285b7ef17aeb17251b6b"
+from = "10f56c400419fa4ac78ae1312c292a36581b6306c513a7708f2d36e27463abe5"
 deps = []
 
 [[time.sources]]

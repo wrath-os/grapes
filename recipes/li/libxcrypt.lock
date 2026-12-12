@@ -1,7 +1,7 @@
 [libxcrypt]
 style = "autotools"
-record = "1e24092484ce0d1c5a487daa2c37b97fce92c17093d5621dbe6b267c76e94d06"
-from = "c5971b9ad482100eee3de5b62e9d669a6945639eac8b770f487ef2625b1a7a4a"
+record = "2df7a1db44dd4064b8af47dbde3f13197dc05b38039b41120a2c1193255adee3"
+from = "3885935a102ab081aba8b52dc99b63cc5eeab5bee0e33839bf0e33f228f8a7d2"
 deps = []
 
 [[libxcrypt.sources]]

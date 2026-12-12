@@ -1,7 +1,7 @@
 [libconfuse]
 style = "autotools"
-record = "c727002d18d19fb4490752580009f2160330e9ebb24cddac8ad5d1e006c87bc8"
-from = "7a18c143f7a6a159e74ea4d4f35601619002ddec07157593bc6e1b18c5cf7bf9"
+record = "59f801ed46c224dddb322bcb88cfeedff9fd4db52873b572ced91a3a66be6c41"
+from = "4341fbdea775db385ce5342245911889c260e72b7f2a0bb367e1abe44cda7972"
 deps = []
 
 [[libconfuse.sources]]

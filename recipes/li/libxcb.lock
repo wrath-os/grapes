@@ -1,7 +1,7 @@
 [libxcb]
 style = "autotools"
-record = "6a65eee9c40caf569d6d1d120b85ecf82c2c31110e91f98b83e2a93422538b9a"
-from = "914259fb004df233ebb913a245fa17f363266d9abb9a5cae1b4f5db2d19350f0"
+record = "a6f7c3efb919c8536d3f7499f2d01ebb42deda8bec4b779252b4e276b191c75e"
+from = "c2bd0cce935d1dd50512dc2664443f6f196996055d7f0e34e401dcd865d1f4e1"
 deps = []
 
 [[libxcb.sources]]

@@ -1,7 +1,7 @@
 [attr]
 style = "autotools"
-record = "5e744a1b0594669eb8a662b194ba1d8135943d8bceb72b141cc3bf240d460d0a"
-from = "25978fa6d90ec3d9832d5f1b4e22302bcf9a0c75ad14ede7e34cf82887bd5aa3"
+record = "cfcddbf4f7b6480ccacd74e9eecaeef1e891a5c034a3da1e7d1e2aad5879be60"
+from = "074cc3839503ef801705028adc29e9e6962063d3cd1fefb6861101f0b3d7f032"
 deps = []
 
 [[attr.sources]]

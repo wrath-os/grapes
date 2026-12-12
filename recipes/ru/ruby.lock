@@ -1,7 +1,7 @@
 [ruby]
 style = "autotools"
-record = "7fe513ec57a6651f4cee5fd2fa78973eaf824ff15772f2504803b8dd98a47c5e"
-from = "1bb2c89cf6db4a6cdcbd6296028d9fd8a19e956494e2ff847de05be4b2117538"
+record = "40bb49827632c4f78004040b1e476486e76946c24f88d12864959f0d1b168cd3"
+from = "597d79aafd2c8730391a1b9f4710a516b8d1b083137cc08fdbd608b41e6ec280"
 deps = []
 
 [[ruby.sources]]

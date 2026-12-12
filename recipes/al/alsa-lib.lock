@@ -1,7 +1,7 @@
 [alsa-lib]
 style = "autotools"
-record = "26cfa796a54ad021ea3016d3b69ddbabcaf63e360f44496a191c1daa3408b90a"
-from = "d7d86d0b6a0f7598eebb2d06a193015e680051955d4d2fef724428b82211b887"
+record = "bfd50e21b544edd1d2d2ebb80ab52e40d50abdd16c43478da91dc81577be74ab"
+from = "1618178de93631c58d13508c0e01905135e0bcb2e42eac4de5df3808c006d261"
 deps = []
 
 [[alsa-lib.sources]]

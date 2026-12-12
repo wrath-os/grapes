@@ -1,7 +1,7 @@
 [libgcrypt]
 style = "autotools"
-record = "bb5f2bb5b1d5c317337bfa2bb2e3a885ef73d5e446f9da286c3a6f0a61c0e9f6"
-from = "d33a273fc4fd953953d05fe74565aad26a760bcd3f48b4c270ca05669e24179a"
+record = "ea5b1af5197e3665eab0e05b896facb0f78acff90644b0b7bcd3362a8712ab71"
+from = "10bcbea4e159ff0fa2e2def719326435a5c8b5e166d1bf9fdf620b8c6f42632d"
 deps = []
 
 [[libgcrypt.sources]]

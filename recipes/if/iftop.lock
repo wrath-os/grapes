@@ -1,7 +1,7 @@
 [iftop]
 style = "autotools"
-record = "7fe59f66b1140b8ac48444fc679fdb0733e2140abad7d3afdc79d632a0035f54"
-from = "ddd29f8aecac09a0f9494cad6d200aefeec3d0e4082267df588e292e644cafe1"
+record = "1822394a0d268061fd73df7eb4cd712582c96a3fb71444e4d3ced2a3d5b3e6f2"
+from = "3b35be4229057515f08de8acff85ce348c046f91c77189a0d34d1bdd8478ddfe"
 deps = []
 
 [[iftop.sources]]

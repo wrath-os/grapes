@@ -1,7 +1,7 @@
 [groff]
 style = "autotools"
-record = "9aa313f08cda9d8296348bf14a2bbc7bcf4a600abb4ec6562f057921997b60fc"
-from = "21c4d8971e399f0edd7ce7db5f177725dba7c858c08ed0d113cecf5d95e15409"
+record = "3bc67c4cd3640508fd0b68407e249dba872765bf3d41c598c88aadf0b87ff796"
+from = "30c718972062822dbc95fd4701583ad45a025f59e11f51c7977bc579d9bf98e5"
 deps = []
 
 [[groff.sources]]

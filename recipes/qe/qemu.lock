@@ -1,7 +1,7 @@
 [qemu]
 style = "autotools"
-record = "1b5c1c870b3e35748f0699963a4981cc416c7e50e99143f61f3620f4401cfc64"
-from = "6664754d240e16d3c776cb2c3328ab05300aadf068a6439c538bd8832d264f10"
+record = "a29c9714cde554f41dc8dfcf493a1e6b42bd6181ec02dccebb6e7c333c5b78a2"
+from = "f4f20e135d3fb36d5892d13a6e2f41a434cf8dd6b6119ce794137d8ad395c8b7"
 deps = []
 
 [[qemu.sources]]

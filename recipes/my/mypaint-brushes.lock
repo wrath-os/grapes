@@ -1,7 +1,7 @@
 [mypaint-brushes]
 style = "autotools"
-record = "b13837309b2556a5bab0963f4666920e66586fd226febdc61059ec56df2a2aba"
-from = "63f1c1cc5542c9b283b1c689a496fd03e2d27fd06e4f10da4b58fd216c95e689"
+record = "67c4dd0647b302526b0bfd779f33535485bc34cf9a36285b7ef17aeb17251b6b"
+from = "1b63d2bdef7c9b2f9958e1971859625f5ba8a35bdf11e1d19ac3b427b524c51f"
 deps = []
 
 [[mypaint-brushes.sources]]

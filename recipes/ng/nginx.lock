@@ -1,7 +1,7 @@
 [nginx]
 style = "autotools"
-record = "5eaecf1c9e0a487db2953967380fc53d64b8661dc20790d3bbbc854c5ad717d2"
-from = "0f2d1c47d4980ff7e087795663f1a7ebbea3929f8d88b5d0f3be29f0d601f82b"
+record = "309844d98b844cfe6e4472257547af53e36d99325ca81f3ca5d49794af4963d9"
+from = "829823f65be75d3bdbd19ee0863ace8efcc1c3c53240ade768edae720dca1a3b"
 deps = []
 
 [[nginx.sources]]

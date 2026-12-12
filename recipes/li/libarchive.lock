@@ -1,7 +1,7 @@
 [libarchive]
 style = "autotools"
-record = "df6fda3eb9dcb40fc1bff6ef0bacc6cba16c939082c1bbc9000bbe8dcd823af2"
-from = "d83b5b8680f667f837720caa1dffcfc3f177ecdfaf12c79c9583feec6066e095"
+record = "35ae59098bc8a7ddd4a782555941b1d2ff78e1f1578699cd0fa1e1758c6db886"
+from = "3eb6bd543fbedb2433077551cabb31ccc8a128d55eb6e30c12b6b697f29a9e41"
 deps = []
 
 [[libarchive.sources]]

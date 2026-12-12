@@ -1,7 +1,7 @@
 [man-db]
 style = "autotools"
-record = "4d85074002300bca6840106adfe2cf3472cc558a69e0457c0135abb44a61326b"
-from = "c53e25b289fbf56ffc54ccb7afc4d7db4bf9a0908ed9323799bdd29da46acfd5"
+record = "6b998e373f0a4b22269eb865e3d32bd39ccd36defc07a991470c1e3ecfe1dc8d"
+from = "5b7fc86ad88b6191cc7f43f91c6386267ebc6a7d51e8e2440ff3e51fc09af51c"
 deps = []
 
 [[man-db.sources]]

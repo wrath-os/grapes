@@ -1,7 +1,7 @@
 [libyaml]
 style = "autotools"
-record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "71651f204027779fd96174e9eef3afad383fb198bd2909eaf33572f46b19c3a5"
+record = "0c055e4b845bb3ffa1cdce701e5b459839a7fda5774b2d7e02beedb29134ab06"
+from = "87d58ac8c6096237a1fedaadcf8ca3a0045b4a0bd6f123dcd73c9ede0910299a"
 deps = []
 
 [[libyaml.sources]]

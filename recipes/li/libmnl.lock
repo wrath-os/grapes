@@ -1,7 +1,7 @@
 [libmnl]
 style = "autotools"
-record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "41da3d75203370642bf2f0244b3a4766daf57d5a4debcc6faa437b1fced5fc77"
+record = "0c055e4b845bb3ffa1cdce701e5b459839a7fda5774b2d7e02beedb29134ab06"
+from = "b285b1a9243b21b230cade94210b5d1b916554e2e8e230b8d730ec4d9ca129f6"
 deps = []
 
 [[libmnl.sources]]

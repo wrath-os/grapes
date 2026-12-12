@@ -7,4 +7,4 @@ sources = [{ url = "https://github.com/dosfstools/dosfstools/releases/download/v
 smoke = ["bin/mkfs.vfat --help"]
 
 [package.autotools]
-args = ["--sbindir=$PREFIX/bin", "--enable-compat-symlinks", "--without-udev"]
+args = ["--sbindir=$PREFIX/bin", "--enable-compat-symlinks"]

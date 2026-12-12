@@ -1,7 +1,7 @@
 [socat]
 style = "autotools"
-record = "b13837309b2556a5bab0963f4666920e66586fd226febdc61059ec56df2a2aba"
-from = "f4a092ce6d43efe7fa155b99743af4ebd3d513e4012c65e967c98fabfc7a5c94"
+record = "67c4dd0647b302526b0bfd779f33535485bc34cf9a36285b7ef17aeb17251b6b"
+from = "850e1b5c1c777bbe29ce7727c6c053875e192072cc43bc1601b4e96a4a7d3027"
 deps = []
 
 [[socat.sources]]

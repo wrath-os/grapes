@@ -1,7 +1,7 @@
 [gettext]
 style = "autotools"
-record = "1b12c945dab2109724892df0b14fae82b159c0db9a39c990de007f1f63b72069"
-from = "cccf500543b7b55c9ef7bc38f817bc3445988e6154340ed6ed6820fcade321c8"
+record = "176b5ed354b0df6ff98f106cc3b33b11d7ad4fd4e364c1c6b1e252914a5b117e"
+from = "15c76d90e520aa66fbf7fc45bcd2364a46ad4a508d63bbd9803d480af783f237"
 deps = []
 
 [[gettext.sources]]

@@ -1,7 +1,7 @@
 [imagemagick]
 style = "autotools"
-record = "6fde13b1b6bccd95750b275b2a20e771f354671e42afca76f43fc945435d47dc"
-from = "9281410c593bb9ac31785655e71901bbe565cc6e00494a56a52d16beea01ec98"
+record = "9e47553660a6b1d972597537b881c354d27e986c73c6ff24180c0576132856e5"
+from = "e1d04ab1db1925bb8524dff98c40b72d2bdc6bf00b5bb5a8e24e80c218a420f5"
 deps = []
 
 [[imagemagick.sources]]

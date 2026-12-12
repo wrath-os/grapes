@@ -1,7 +1,7 @@
 [automake]
 style = "autotools"
-record = "b13837309b2556a5bab0963f4666920e66586fd226febdc61059ec56df2a2aba"
-from = "d15b15878add7781f05d59d16acdb3008e56877267bf81761fc1275091b76086"
+record = "67c4dd0647b302526b0bfd779f33535485bc34cf9a36285b7ef17aeb17251b6b"
+from = "6607dbb7536ba16e936659449d39a5dcd7a928dddda5be4f4de46d479fa3ddc4"
 deps = []
 
 [[automake.sources]]

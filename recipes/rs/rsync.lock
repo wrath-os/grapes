@@ -1,7 +1,7 @@
 [rsync]
 style = "autotools"
-record = "e994cd8fa0f10c806cd624d39f99c7d6db594b7d954d2249d182fdf0d0c00a28"
-from = "89b5e52821a2aca81ef9e36e908bfa6112d68fe3abf10184684d0ec0ec61bf44"
+record = "6613cbc0bb5a79f9b2c612110476704d817c6a67211653f4d645ff4719e9ed0a"
+from = "a21c17e5462fbfdfe24ba2fb1d2f08cb479dc28e6690e9f872d744182dff564c"
 deps = []
 
 [[rsync.sources]]

@@ -1,7 +1,7 @@
 [libdaemon]
 style = "autotools"
-record = "8c7953e354c23c6cd4ead41bf2211ded78d5dfc20f24e106ed7274b92fc8cb61"
-from = "a4e3568127370ef8dd907574e82728145594d663bead2dad06cb9f8c0614dd25"
+record = "8886cd415c8857e9d6781a8efdfb6a3a2e33230665ed881dd9cae18f53c4b0fb"
+from = "1cdbd959301c4eb9ba15e711cdf7b0dd664dfd089f6a33c6bbb21de5cabb0cce"
 deps = []
 
 [[libdaemon.sources]]

@@ -1,7 +1,7 @@
 [bluez]
 style = "autotools"
-record = "e9db19bbab7e7273a8164b358e2cc6f542c7bd345ca3b5add826544ca20d431e"
-from = "22808fc6726d5208a51b055a771e9f6d0ea2dfed7a925ee9c54155d28f953dea"
+record = "9e1684749c0bdbc690fbd984b7c630a2b88929a0011033343898774f9d91c660"
+from = "046479403b597c896b541fdd23b9a93653e4d30b52b2c97c412ba95b303cad26"
 deps = []
 
 [[bluez.sources]]

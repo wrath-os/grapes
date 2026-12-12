@@ -1,7 +1,7 @@
 [graphviz]
 style = "autotools"
-record = "a22760a9855f507b4f268b255de8640a47dd6188a7199511e8bbd7c0b51fc39c"
-from = "3fd7c34284e9b7519df5c461b1a2c653cac99d3f64424301d8c760fbdcf43c66"
+record = "e4f8c28fbe65b26f1c57374b686bd8281eaabf050b344c26aeeca9f1cd1dc488"
+from = "ec52b06a5c6eadab042b591f526e573ad5fd1f839d9e4357ce0793d2c0d53db2"
 deps = []
 
 [[graphviz.sources]]

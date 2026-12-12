@@ -1,7 +1,7 @@
 [swtpm]
 style = "autotools"
-record = "a9f23bb5fa53f79f385e72f3874205600ea6f3f377282030044085a909528bad"
-from = "5bb6f5713758bb362434df2cb5238adf0ac470a41f1bb56bb6c8fefc834d5a57"
+record = "3aabd25a0bae238b68e6efea314271b9a955eb516b9784fcf418adc22be84718"
+from = "3764a014b7ae546cddecf8348e7dbb028b3c556864e32e19a9dfe76feaece23a"
 deps = []
 
 [[swtpm.sources]]

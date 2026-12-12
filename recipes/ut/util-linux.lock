@@ -1,7 +1,7 @@
 [util-linux]
 style = "autotools"
-record = "97133846beaf595bca2a7da656ffb812f816d38add1221ed8aa242112f746a71"
-from = "6fb00b73c268a46dc48a01d76cbf65d85e16cd1f94992ca3295e162a57f71176"
+record = "e5145658367407314f7cfccfa7f5b29af3e9098cdb80d797d37f36f3a89f093f"
+from = "fba088dfc7f0c3faf60ab3316e67749323f8644f58744e230ee5d44e772279e3"
 deps = []
 
 [[util-linux.sources]]

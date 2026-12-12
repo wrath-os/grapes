@@ -1,7 +1,7 @@
 [psmisc]
 style = "autotools"
-record = "3fc2923e78f0ff926e2c00882c4e068a92f8810e33b1727e1f02775b5c99c1ff"
-from = "ca74d88faee35199e6503be643e76f4ae95efa78f3033d8bbac103d5c69a9731"
+record = "8ca094e5355d09cc8d5a76165fdeb979b940c2e2f708e7d23fa1c639cc2774ef"
+from = "bd5ba9383cc5b7b0aaac79df3757d464c878c8db3cad653915d491bae62738ff"
 deps = []
 
 [[psmisc.sources]]

@@ -1,7 +1,7 @@
 [coccinelle]
 style = "autotools"
-record = "3b47f64e48099679d51fabb866e5485be13c7fed5223eec68521eb1477b130d8"
-from = "9df9adab1c2411f0feec110b5083564e21f62efcb7d40a727000e30486e3b309"
+record = "38e5c1964f41301ec3157d9eed09c2282a8e58ef54fcac89140c2a015035fe90"
+from = "978350f883ccf62ecea65e15c8167c5ec394f05e2c27f52605f28d7380fc775d"
 deps = []
 
 [[coccinelle.sources]]

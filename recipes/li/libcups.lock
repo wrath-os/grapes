@@ -1,7 +1,7 @@
 [libcups]
 style = "autotools"
-record = "e9480947f215fdb4d9bb90067c1b3d9d34026ae08c42200ccd3c86d737e56db6"
-from = "478c8fa8d74e6f9415050783bd5126d2dc1dcd53b44cff4437ef49b76384d0a7"
+record = "19e4b86e7564cccb13dd6c656243c4aea35251f527301e81e6c159a4f9ef7a66"
+from = "3e7fe9a3b96a443aeeaa9cf2b98e6e9020b63519e10ce5f991e25402317b201b"
 deps = []
 
 [[libcups.sources]]

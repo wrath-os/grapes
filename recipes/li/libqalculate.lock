@@ -1,7 +1,7 @@
 [libqalculate]
 style = "autotools"
-record = "c73c08727337b687cdfb42a8d27dbc4e237d3dc9f9cbb99b5fc76fd10bccf694"
-from = "6c5ca2684cbb0635d19408377220c42141aaf48206488abf2dd4ff36ec391103"
+record = "4ebe14e1d172ad7ca43290d187499a4dd2c5132a77e0ed71aa6f820bc50ae0d4"
+from = "1e57d323ace1d778ddac9f03cd1ba1c3550d73cb00de14f19f64a924855db1aa"
 deps = []
 
 [[libqalculate.sources]]

@@ -1,7 +1,7 @@
 [libgpg-error]
 style = "autotools"
-record = "af49716334a9414ffe1354e073b90951845960b92d87c4be62b67da438cea2a8"
-from = "3c92c4277eac49a98d9ea1b76c22a68f29475a465a5be04b53946c5720332674"
+record = "a24036fb2c2208ecbc0b36bb2e58098ba0d0eebf4606c87dc435faede16ef2f7"
+from = "2c7efae03ab5884a42a41f4796680ccf4fd2f54174514aa678a8c39f9f5a8d3f"
 deps = []
 
 [[libgpg-error.sources]]

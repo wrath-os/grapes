@@ -1,7 +1,7 @@
 [jansson]
 style = "autotools"
-record = "8b25dabebdb5904b3967c639b090e0e907022c41f0c3b6ad4b420eaa783294a3"
-from = "c6b231b0faf499e7bc773cf3e9bf526e74a74c7a45053079cdc6c5b137c27eea"
+record = "0c055e4b845bb3ffa1cdce701e5b459839a7fda5774b2d7e02beedb29134ab06"
+from = "9d46690ec72432fbbf883cf3b1fe4e3b31f4cf4f07244eb08609522c1fa9695b"
 deps = []
 
 [[jansson.sources]]
