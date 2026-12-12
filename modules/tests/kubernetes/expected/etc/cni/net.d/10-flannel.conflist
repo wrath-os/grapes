@@ -1,0 +1,20 @@
+{
+  "cniVersion": "1.0.0",
+  "name": "flannel",
+  "plugins": [
+    {
+      "delegate": {
+        "hairpinMode": true,
+        "isDefaultGateway": true
+      },
+      "type": "flannel"
+    },
+    {
+      "backend": "nftables",
+      "capabilities": {
+        "portMappings": true
+      },
+      "type": "portmap"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+[Unit]
+After=kubernetes.service
+Description=Replace the Kubernetes certificates about to end
+Requisite=kubernetes.service
+
+[Service]
+ExecStart=/run/system/bin/systemctl reload kubernetes.service
+Type=oneshot

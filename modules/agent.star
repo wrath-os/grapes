@@ -21,9 +21,12 @@ def check_grants(ctx: Context, rules: list[typing.Any], remote: bool) -> None:
             if verb in PUSHING:
                 ctx.error("agent.allow", ("`%s` comes with `push`, which allows every verb " +
                                           "that runs a system the caller chooses") % verb)
-            elif verb not in GRANTS and not (verb.startswith("command:") and len(verb) > 8):
+            elif verb not in GRANTS and not (
+                verb.partition(":")[0] in ["command", "get"] and verb.partition(":")[2]
+            ):
                 ctx.error("agent.allow", ("there's no `%s` to allow; a rule allows %s, or " +
-                                          "`command:NAME` for a command a module adds") % (
+                                          "`command:NAME` for a command a module adds, or " +
+                                          "`get:KIND` for what its services say") % (
                     verb,
                     ", ".join(["`%s`" % grant for grant in GRANTS]),
                 ))
@@ -135,7 +138,8 @@ module(
                               "`dmesg`, `units` or a `bundle` of them; `follow` to catch up " +
                               "as upgrading would; `reboot`; `provide` and `store`; `push` " +
                               "to run any system they send; `command:NAME` to run a command " +
-                              "a module adds; or `*`.",
+                              "a module adds; `get:KIND` to read how its services say they " +
+                              "are, such as `get:kubernetes`; or `*`.",
                     ),
                 })),
                 doc = "Who may use the agent, and for what, besides what `provide.people` allows.",

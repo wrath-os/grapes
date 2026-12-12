@@ -1,0 +1,10 @@
+. {
+    bind 10.96.0.10
+    errors
+    kubernetes cluster.local in-addr.arpa ip6.arpa {
+        kubeconfig /var/lib/kubelet/kubeconfig
+        fallthrough in-addr.arpa ip6.arpa
+    }
+    forward . 127.0.0.53
+    cache 30
+}

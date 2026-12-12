@@ -234,6 +234,23 @@
 - `services.keyd.keyboards.<name>.ids`: a list of items that are each a string, default ["*"]. Which keyboards, as keyd names them: `*` for every one, or IDs such as `0001:0001` from `keyd monitor`.
 - `services.keyd.keyboards.<name>.settings`: any value, default {}. keyd's sections, such as `main.capslock = "overload(control, esc)"` for Escape when tapped and Control when held.
 
+### kubernetes
+
+- `services.kubernetes.cluster`: a string, default "kubernetes". The cluster's name, as kubeconfigs call it.
+- `services.kubernetes.control_plane`: a boolean, optional. Whether this is a control plane, for a role, whose machines' names aren't known here. Otherwise its hostname says.
+- `services.kubernetes.control_planes`: a table whose values are each a string, default {}. The machines that run etcd and the API, by hostname, each with the address the others reach it at. One, or three to lose one and go on.
+- `services.kubernetes.enable`: a boolean, default false. Whether it's on.
+- `services.kubernetes.endpoint`: a string, optional. A name or an address people reach the API at, for kubeconfigs. A control plane's own address without one.
+- `services.kubernetes.kubelet`: any value, default {}. Settings for the kubelet's own configuration, such as `maxPods = 200`.
+- `services.kubernetes.labels`: a table whose values are each a string, default {}. Labels the node joins with.
+- `services.kubernetes.network`: one of "flannel", "none", default "flannel". What connects pods: `flannel`, with kube-proxy for services, or `none` for one you install in the cluster, such as Cilium.
+- `services.kubernetes.node_networks`: a list of items that are each a string, default []. The prefixes nodes' addresses are in, such as `["10.0.0.0/24"]`: which of a machine's addresses its node uses, and who the firewall lets reach what only nodes talk to.
+- `services.kubernetes.open_firewall`: a boolean, default true. Open the API's port to everyone, and what nodes say to each other to `node_networks`.
+- `services.kubernetes.pod_cidr`: a string, default "10.244.0.0/16". Where pods' addresses come from. Each node gets a part of it.
+- `services.kubernetes.service_cidr`: a string, default "10.96.0.0/12". Where services' addresses come from. DNS has the tenth.
+- `services.kubernetes.tunnel`: one of "vxlan", "wireguard", default "vxlan". How flannel carries packets between nodes. `wireguard` encrypts them, for nodes that reach each other over a network that isn't yours.
+- `services.kubernetes.workloads`: a boolean, optional. Whether any pod may run on this node. Control planes are kept for the cluster's own unless there's only one.
+
 ### mime
 
 - `mime.defaults`: a table whose values are each a string, default {}. The program that opens each type, by its desktop entry, such as `{ "text/html" = "firefox.desktop", "x-scheme-handler/https" = "firefox.desktop" }`. A package the system has must ship each entry.
@@ -398,6 +415,7 @@
 - `secrets.<name>.mode`: an integer, default 256. Its permissions, such as `0o440` to let the group read it too.
 - `secrets.<name>.owner`: a string, default "root". The user who owns the decrypted file, such as the one a service runs as.
 - `secrets.<name>.path`: an absolute path or one starting with `~/`, optional. Another place to link the decrypted file from, such as a key in a home directory.
+- `secrets.<name>.recipients`: a list of items that are each a string, optional. Public keys it's encrypted to, instead of everyone in `system.secret_recipients`, to keep it from machines that have other secrets here.
 - `system.secret_identities`: a list of items that are each an absolute path or one starting with `~/`, default ["/etc/ssh/ssh_host_ed25519_key"]. Private keys on the machine that decrypt its secrets.
 - `system.secret_recipients`: a list of items that are each a string, default []. Public keys `wrath secret` encrypts to: the machine's host key, and the keys of whoever edits its secrets.
 

@@ -1,0 +1,17 @@
+[Unit]
+After=kubernetes.service
+After=etcd.service
+Description=Give this etcd its vote once it has caught up
+PartOf=etcd.service
+Requires=kubernetes.service
+StartLimitIntervalSec=0
+
+[Service]
+ExecStart=/run/system/bin/wrath kube join --promote
+RemainAfterExit=yes
+Restart=on-failure
+RestartSec=3
+Type=oneshot
+
+[Install]
+WantedBy=kubernetes.target

@@ -1,0 +1,16 @@
+[Unit]
+After=kubernetes.service
+After=kubelet.service
+Description=Carries pods' packets between nodes
+Requires=kubernetes.service
+StartLimitIntervalSec=0
+
+[Service]
+Environment=PATH=/run/system/bin
+EnvironmentFile=/run/kubernetes/node.env
+ExecStart=/run/system/bin/flanneld --kube-subnet-mgr=true --kubeconfig-file=/var/lib/kubelet/kubeconfig --net-config-path=/etc/kubernetes/flannel.json --iface=${NODE_IP} --ip-masq=true
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=kubernetes.target

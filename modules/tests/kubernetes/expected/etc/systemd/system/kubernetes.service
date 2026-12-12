@@ -1,0 +1,19 @@
+[Unit]
+After=network-online.target
+AssertPathExists=/run/wrath/secrets/kubernetes-node
+AssertPathExists=/run/wrath/secrets/kubernetes-control-plane
+Description=Get this machine's Kubernetes node ready to start
+Wants=network-online.target
+
+[Service]
+ExecReload=/run/system/bin/wrath kube prepare --restart
+ExecStart=/run/system/bin/wrath kube prepare
+ExecStartPost=/run/system/bin/rm -f /run/kubernetes/changed
+ExecStartPost=/run/system/bin/systemctl start --no-block kubernetes.target
+RemainAfterExit=yes
+StateDirectory=kubernetes
+StateDirectoryMode=0700
+Type=oneshot
+
+[Install]
+WantedBy=multi-user.target

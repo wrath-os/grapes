@@ -1,0 +1,23 @@
+[Unit]
+After=kubernetes.service
+After=containerd.service
+After=kubernetes-api.service
+Description=Runs the pods Kubernetes gives this node
+Requires=kubernetes.service
+StartLimitIntervalSec=0
+
+[Service]
+EnvironmentFile=/run/kubernetes/node.env
+ExecStart=/run/system/bin/kubelet --config=/etc/kubernetes/kubelet.json --bootstrap-kubeconfig=%d/join.kubeconfig --kubeconfig=/var/lib/kubelet/kubeconfig --cert-dir=/var/lib/kubelet/pki --hostname-override=${NODE_NAME} --node-ip=${NODE_IP} --node-labels=example.com/disk=fast
+ExecStartPost=/run/system/bin/bash -c 'until [ -e /var/lib/kubelet/pki/kubelet-client-current.pem ]; do sleep 0.5; done'
+KillMode=process
+LoadCredential=join.kubeconfig:/run/kubernetes/join.kubeconfig
+OOMScoreAdjust=-999
+Restart=always
+RestartSec=3
+StateDirectory=kubelet
+TimeoutStartSec=infinity
+Type=notify
+
+[Install]
+WantedBy=kubernetes.target

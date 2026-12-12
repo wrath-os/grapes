@@ -1,0 +1,37 @@
+[Unit]
+After=kubernetes.service
+After=kube-apiserver.service
+Description=Kubernetes' scheduler
+Requires=kubernetes.service
+StartLimitIntervalSec=0
+
+[Service]
+CapabilityBoundingSet=
+DynamicUser=yes
+ExecStart=/run/system/bin/kube-scheduler --client-ca-file=%d/ca.crt --requestheader-client-ca-file=%d/front-proxy-ca.crt --kubeconfig=%d/kube-scheduler.kubeconfig --authentication-kubeconfig=%d/kube-scheduler.kubeconfig --authorization-kubeconfig=%d/kube-scheduler.kubeconfig --bind-address=127.0.0.1 --profiling=false
+LoadCredential=ca.crt:/run/kubernetes/ca.crt
+LoadCredential=front-proxy-ca.crt:/run/kubernetes/front-proxy-ca.crt
+LoadCredential=kube-scheduler.kubeconfig:/run/kubernetes/kube-scheduler.kubeconfig
+LockPersonality=yes
+NoNewPrivileges=yes
+PrivateDevices=yes
+PrivateTmp=yes
+ProtectClock=yes
+ProtectControlGroups=yes
+ProtectHome=yes
+ProtectHostname=yes
+ProtectKernelLogs=yes
+ProtectKernelModules=yes
+ProtectKernelTunables=yes
+ProtectSystem=strict
+Restart=always
+RestartSec=3
+RestrictAddressFamilies=AF_INET
+RestrictAddressFamilies=AF_INET6
+RestrictAddressFamilies=AF_UNIX
+RestrictNamespaces=yes
+RestrictRealtime=yes
+SystemCallArchitectures=native
+
+[Install]
+WantedBy=kubernetes.target
