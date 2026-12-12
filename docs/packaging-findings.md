@@ -1346,3 +1346,41 @@ style (Starlark), the builder (Rust), or the recipe.
   tried to write into, and the system directory that gathers it, when there is one.
 - **Belongs in:** wrath's hints.
 - **Status:** fixed for CUPS; `lib/pcsc` isn't gathered yet, since ccid goes in `share`.
+
+### Drivers found by a bare file name, with no library path to find it on
+- **Seen in:** libglvnd and Mesa, and NVIDIA's driver: glvnd's EGL reads vendor files whose
+  `library_path` is a bare name, GLX dlopens `libGLX_NAME.so.0`, NVIDIA's EGL reads its platform
+  files from `/usr/share/egl`, and Mesa's GBM loads `NAME_gbm.so` from its own `lib/gbm`.
+- **What happened:** nothing would have been found: there is no global library path, and each
+  driver is in a package of its own.
+- **What we did:** libglvnd reads vendor files from `/run/system/share/glvnd/egl_vendor.d` and
+  loads GLX drivers from links in `/run/system/share/glvnd/glx`; each driver's vendor file names
+  its library by full path. GBM also looks in `/run/system/share/gbm`. The nvidia module writes
+  NVIDIA's EGL platform files into `/etc/egl`, naming `/run/system/lib`.
+- **What would prevent it:** a check that reads a package's JSON under `share/glvnd`,
+  `share/vulkan` and `share/egl` and fails on a `library_path` with no directory.
+- **Belongs in:** wrath's checks.
+- **Status:** fixed for Mesa and NVIDIA.
+
+### A release archive missing the git submodules the build insists on
+- **Seen in:** obs-studio, whose plugins' CMake fails without `obs-browser` and `obs-websocket`
+  even with `ENABLE_BROWSER=OFF` and `ENABLE_WEBSOCKET=OFF`.
+- **What happened:** configure stopped at "Required submodule 'obs-browser' not available".
+- **What we did:** `prepare` deletes the two checks from `plugins/CMakeLists.txt`.
+- **What would prevent it:** a hint for "submodule ... not available" that points at `.gitmodules`
+  and says to add the submodule as a source `into` its path, or to drop the check.
+- **Belongs in:** wrath's hints.
+- **Status:** worked around in obs-studio.
+
+### One tool version needing headers newer than the shared recipe
+- **Seen in:** spirv-llvm-translator, which needs the SPIR-V headers commit its
+  `spirv-headers-tag.conf` names, newer than the Vulkan SDK's release the spirv-headers recipe
+  pins; and spirv-tools, which generates code from grammar files the headers' install leaves out.
+- **What happened:** compile errors for undeclared `OpSubgroupBitcastShuffleINTEL` and the like,
+  and a missing `spir-v.xml`.
+- **What we did:** both take SPIR-V headers' source as a second source, `into` the directory
+  their build reads, at the commit they name.
+- **What would prevent it:** a hint for a project with a `*-tag.conf` or `DEPS` file naming a
+  commit, saying to pin that commit as a source.
+- **Belongs in:** wrath's hints.
+- **Status:** worked around in both recipes.
