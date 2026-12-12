@@ -1,0 +1,19 @@
+[[package]]
+id = "iptables"
+version = "1.8.13"
+description = "Firewall rules as iptables writes them, kept by nftables"
+scope = "runtime"
+deps = ["libmnl", "libnftnl", "pkgconf"]
+sources = [{ url = "https://www.netfilter.org/pub/iptables/iptables-{version}.tar.xz" }]
+smoke = ["bin/iptables --version | grep -q nf_tables", "bin/ip6tables-save --version"]
+
+[package.autotools]
+args = ["--sbindir=$PREFIX/bin", "--disable-static"]
+# It always builds the old backend too, and gives that one the plain names.
+install = '''
+cd $DEST$PREFIX/bin
+rm *-legacy*
+for name in *; do
+    [ "$(readlink $name)" != xtables-legacy-multi ] || ln -sf xtables-nft-multi $name
+done
+'''

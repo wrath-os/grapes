@@ -20,3 +20,14 @@ smoke = ["bin/etcdctl version"]
 
 [package.go]
 dir = "etcdctl"
+
+[[package]]
+id = "etcdutl"
+version = "3.7.4"
+description = "Works on etcd's files when it isn't running, as restoring a snapshot does"
+scope = "runtime"
+sources = [{ url = "https://github.com/etcd-io/etcd/archive/v{version}/etcd-{version}.tar.gz" }]
+smoke = ["bin/etcdutl version"]
+
+[package.go]
+dir = "etcdutl"

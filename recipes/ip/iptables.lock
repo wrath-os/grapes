@@ -1,0 +1,9 @@
+[iptables]
+style = "autotools"
+record = "029f3e1dfb816e05639ec0e091c56c3190ba4ba39fb2b4fc8d9e64e2c018fa23"
+from = "a7592400af478a435ccd07224389c6d62a32c42f91cee233f1768a1939ffeb53"
+deps = []
+
+[[iptables.sources]]
+url = "https://www.netfilter.org/pub/iptables/iptables-1.8.13.tar.xz"
+hash = "1afcd33da9e8f913ace6a2126788162e207e26f5d5e29c6573c0e581ffc58b99"

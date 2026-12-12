@@ -1,0 +1,31 @@
+[[package]]
+id = "flannel"
+version = "0.28.11"
+description = "A network between containers on several machines, for Kubernetes"
+homepage = "https://github.com/flannel-io/flannel"
+scope = "runtime"
+sources = [{ url = "https://github.com/flannel-io/flannel/archive/v{version}/flannel-{version}.tar.gz" }]
+smoke = ["bin/flanneld --version"]
+
+# The UDP backend is for kernels without VXLAN, and the only part that needs cgo.
+[package.go]
+ldflags = "-X github.com/flannel-io/flannel/pkg/version.Version=v0.28.11"
+before = "sed -i '/pkg\\/backend\\/udp\"/d' main.go"
+install = "mv $DEST$PREFIX/bin/flannel $DEST$PREFIX/bin/flanneld\n"
+
+[[package]]
+id = "flannel-cni-plugin"
+version = "1.9.1-flannel3"
+description = "Puts containers on flannel's network, through the CNI bridge plugin"
+homepage = "https://github.com/flannel-io/cni-plugin"
+scope = "runtime"
+deps = ["cni-plugins"]
+sources = [{ url = "https://github.com/flannel-io/cni-plugin/archive/v{version}/cni-plugin-{version}.tar.gz" }]
+
+[package.go]
+ldflags = "-X main.Program=flannel -X main.Version=v1.9.1-flannel3"
+install = '''
+mkdir -p $DEST$PREFIX/libexec/cni
+mv $DEST$PREFIX/bin/cni-plugin $DEST$PREFIX/libexec/cni/flannel
+rmdir $DEST$PREFIX/bin
+'''

@@ -1,6 +1,6 @@
 [[package]]
 id = "kubectl"
-version = "1.37.3"
+version = "1.37.4"
 description = "Command-line client for Kubernetes"
 scope = "runtime"
 sources = [{ url = "https://github.com/kubernetes/kubernetes/archive/v{version}/kubernetes-{version}.tar.gz" }]
@@ -8,11 +8,11 @@ smoke = ["bin/kubectl version --client"]
 
 [package.go]
 packages = ["./cmd/kubectl"]
-ldflags = "-X k8s.io/component-base/version.gitVersion=v1.37.3 -X k8s.io/component-base/version.gitMajor=1 -X k8s.io/component-base/version.gitMinor=37 -X k8s.io/component-base/version.gitTreeState=clean"
+ldflags = "-X k8s.io/component-base/version.gitVersion=v1.37.4 -X k8s.io/component-base/version.gitMajor=1 -X k8s.io/component-base/version.gitMinor=37 -X k8s.io/component-base/version.gitTreeState=clean"
 
 [[package]]
 id = "kubelet"
-version = "1.37.3"
+version = "1.37.4"
 description = "Kubernetes node agent, with kubeadm for setting up clusters"
 scope = "runtime"
 sources = [{ url = "https://github.com/kubernetes/kubernetes/archive/v{version}/kubernetes-{version}.tar.gz" }]
@@ -20,4 +20,62 @@ smoke = ["bin/kubelet --version", "bin/kubeadm version -o short"]
 
 [package.go]
 packages = ["./cmd/kubelet", "./cmd/kubeadm"]
-ldflags = "-X k8s.io/component-base/version.gitVersion=v1.37.3 -X k8s.io/component-base/version.gitMajor=1 -X k8s.io/component-base/version.gitMinor=37 -X k8s.io/component-base/version.gitTreeState=clean"
+ldflags = "-X k8s.io/component-base/version.gitVersion=v1.37.4 -X k8s.io/component-base/version.gitMajor=1 -X k8s.io/component-base/version.gitMinor=37 -X k8s.io/component-base/version.gitTreeState=clean"
+
+[[package]]
+id = "kubernetes-control-plane"
+version = "1.37.4"
+description = "Kubernetes' API server, controller manager and scheduler"
+scope = "runtime"
+sources = [{ url = "https://github.com/kubernetes/kubernetes/archive/v{version}/kubernetes-{version}.tar.gz" }]
+smoke = [
+  "bin/kube-apiserver --version", "bin/kube-controller-manager --version",
+  "bin/kube-scheduler --version",
+]
+
+[package.go]
+packages = ["./cmd/kube-apiserver", "./cmd/kube-controller-manager", "./cmd/kube-scheduler"]
+ldflags = "-X k8s.io/component-base/version.gitVersion=v1.37.4 -X k8s.io/component-base/version.gitMajor=1 -X k8s.io/component-base/version.gitMinor=37 -X k8s.io/component-base/version.gitTreeState=clean"
+
+[[package]]
+id = "kube-proxy"
+version = "1.37.4"
+description = "Kubernetes' network proxy, which gives services their addresses on each node"
+scope = "runtime"
+sources = [{ url = "https://github.com/kubernetes/kubernetes/archive/v{version}/kubernetes-{version}.tar.gz" }]
+smoke = ["bin/kube-proxy --version"]
+
+[package.go]
+packages = ["./cmd/kube-proxy"]
+ldflags = "-X k8s.io/component-base/version.gitVersion=v1.37.4 -X k8s.io/component-base/version.gitMajor=1 -X k8s.io/component-base/version.gitMinor=37 -X k8s.io/component-base/version.gitTreeState=clean"
+
+# The container that holds a pod's namespaces, as an image to import, so a node starts pods
+# without a registry.
+[[package]]
+id = "kubernetes-pause"
+version = "1.37.4"
+description = "The container image that holds a Kubernetes pod's namespaces"
+scope = "runtime"
+arch_names = { x86_64 = "amd64", aarch64 = "arm64" }
+sources = [{ url = "https://raw.githubusercontent.com/kubernetes/kubernetes/v{version}/build/pause/linux/pause.c", file = true, into = "pause.c" }]
+script = '''
+gcc -Os -static -DVERSION={version} -o pause pause.c
+strip pause
+blob() { # moves a file among the image's blobs by its digest, and prints it
+    digest=$(sha256sum "$1" | cut -d' ' -f1)
+    mv "$1" image/blobs/sha256/$digest
+    echo $digest
+}
+mkdir -p image/blobs/sha256 root
+install -m755 pause root/pause
+tar --sort=name --owner=0 --group=0 --numeric-owner --mtime=@1 -C root -cf layer pause
+layer_size=$(stat -c%s layer) layer=$(blob layer)
+printf '{"architecture":"{arch_name}","os":"linux","config":{"Entrypoint":["/pause"],"User":"65535:65535"},"rootfs":{"type":"layers","diff_ids":["sha256:%s"]}}' $layer > config
+config_size=$(stat -c%s config) config=$(blob config)
+printf '{"schemaVersion":2,"mediaType":"application/vnd.oci.image.manifest.v1+json","config":{"mediaType":"application/vnd.oci.image.config.v1+json","digest":"sha256:%s","size":%s},"layers":[{"mediaType":"application/vnd.oci.image.layer.v1.tar","digest":"sha256:%s","size":%s}]}'     $config $config_size $layer $layer_size > manifest
+manifest_size=$(stat -c%s manifest) manifest=$(blob manifest)
+printf '{"schemaVersion":2,"manifests":[{"mediaType":"application/vnd.oci.image.manifest.v1+json","digest":"sha256:%s","size":%s,"annotations":{"io.containerd.image.name":"wrath.local/pause:system","org.opencontainers.image.ref.name":"{version}"}}]}'     $manifest $manifest_size > image/index.json
+printf '{"imageLayoutVersion":"1.0.0"}' > image/oci-layout
+mkdir -p $DEST$PREFIX/share/kubernetes
+tar --sort=name --owner=0 --group=0 --numeric-owner --mtime=@1 -C image -cf $DEST$PREFIX/share/kubernetes/pause.tar .
+'''
