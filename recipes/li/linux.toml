@@ -73,6 +73,21 @@ want --module VETH --module NFT_NAT --module NFT_MASQ --module NFT_REDIR \
     --module NFT_FIB_INET --module NFT_FIB_IPV4 --module NFT_FIB_IPV6
 # It marks the connections it masquerades.
 want --enable NETFILTER_ADVANCED --enable NF_CONNTRACK_MARK
+# What systemd holds a service to: how much memory and CPU it gets, and how fast it reads and
+# writes. And how long work waits for each, which systemd-oomd goes by.
+want --enable MEMCG --enable CFS_BANDWIDTH --enable BLK_DEV_THROTTLING --enable PSI
+# Kubernetes: kube-proxy's load balancing in nftables, networks between nodes, what a network
+# policy needs to turn traffic away, and bridges whose traffic goes past the firewall too.
+want --module NFT_NUMGEN --module NFT_HASH --module NFT_LIMIT --module NFT_LOG \
+    --module NFT_QUOTA --module NFT_REJECT --module VXLAN --module GENEVE --module WIREGUARD \
+    --module MACVLAN --module IPVLAN --module BRIDGE_NETFILTER
+# Cilium does its networking in BPF, with XFRM for IPsec, netkit for pods' interfaces, and
+# iptables' matches to hand traffic to its proxy.
+want --enable BPF_JIT --module NET_CLS_BPF --module NET_SCH_INGRESS --module NET_SCH_FQ \
+    --enable NETKIT --module INET_ESP --module INET6_ESP \
+    --module NETFILTER_XT_TARGET_TPROXY --module NETFILTER_XT_TARGET_CT \
+    --module NETFILTER_XT_MATCH_SOCKET --module NFT_COMPAT --module IP_SET \
+    --module IP_SET_HASH_IP --module NETFILTER_XT_SET
 # What iwd does its cryptography with: the kernel's ciphers and keys, which it asks for through
 # sockets and keyrings. And simulated radios, for testing wifi in a VM.
 want --enable CRYPTO_USER_API_HASH --enable CRYPTO_USER_API_SKCIPHER --enable KEYS \
