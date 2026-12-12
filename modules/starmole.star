@@ -47,8 +47,19 @@ def _config(ctx: Context, cfg: dict[str, typing.Any]) -> dict[str, typing.Any]:
         if key in net:
             network[key] = net[key]
     config = {"network": network}
-    if cfg["allow"]:
-        config["allow"] = [_rule(rule) for rule in cfg["allow"]]
+    allow = [_rule(rule) for rule in cfg["allow"]]
+    # Whoever `agent.allow` names on another machine may reach the agent, so that one list says
+    # who may do what. starmole reads the same `tag:`, `group:`, `user:`, `name:` and `node:`.
+    agent = ctx.read("agent")
+    if agent["expose"] == "remote":
+        callers = {r["from"]: True for r in agent["allow"] if not r["from"].startswith("local")}
+        if callers:
+            allow.append({
+                "from": sorted(callers.keys()),
+                "caps": ["service:wrath", "service:wrath-ui"],
+            })
+    if allow:
+        config["allow"] = allow
     if cfg["services"]:
         config["services"] = cfg["services"]
     if cfg["peers"]:

@@ -2,7 +2,7 @@
 # `users` group reaches, and with starmole, another machine's wrath reaches it as the `wrath`
 # service, and the starmole console shows its page as `wrath-ui`.
 # systemd starts one agent for each connection, and `agent.allow` says which callers may use
-# which verbs.
+# which verbs; starmole lets the callers it names on other machines reach the agent.
 
 STARMOLE_SOCKET = "/run/wrath-agent.sock"
 BLOCK_SOCKET = "/run/wrath-agent-block.sock"

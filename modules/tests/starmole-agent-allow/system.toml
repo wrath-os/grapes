@@ -1,0 +1,19 @@
+# One list says who may use the agent: rules for other machines also let them reach it through
+# starmole, next to what starmole already allows.
+[system]
+hostname = "box"
+
+[users.ada]
+extra_groups = ["wheel"]
+
+[services.starmole]
+enable = true
+network = { id = "9a41c7f2b0e6d3a8c5f1b7e4d2a9c6f3b8e5d1a7c4f2b9e6d3a8c5f1b7e4d2a9", port = 7777 }
+allow = [{ from = ["member"], caps = ["service:status"] }]
+
+[agent]
+allow = [
+  { from = "group:ops", verbs = ["status", "plan", "logs"] },
+  { from = "node:4f1e", verbs = ["push"] },
+  { from = "local:ada", verbs = ["status"] },
+]

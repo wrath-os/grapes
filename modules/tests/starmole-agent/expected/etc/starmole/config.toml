@@ -1,5 +1,5 @@
 [[allow]]
-caps = ["service:wrath"]
+caps = ["service:wrath", "service:wrath-ui"]
 from = ["tag:admin"]
 
 [daemon]
