@@ -1,0 +1,13 @@
+[[package]]
+id = "drbd-kmod"
+version = "9.3.5"
+description = "DRBD's kernel module, for the kernel linux-dev was prepared from"
+scope = "runtime"
+deps = ["linux-dev", "elfutils", "perl", "coccinelle"]
+sources = [{ url = "https://pkg.linbit.com//downloads/drbd/9/drbd-{version}.tar.gz" }]
+script = '''
+release=$(cat $WRATH_DEP_linux_dev/build/include/config/kernel.release)
+make -j$NPROC KDIR=$WRATH_DEP_linux_dev/build
+make install KDIR=$WRATH_DEP_linux_dev/build DESTDIR=$DEST$PREFIX KVER=$release DEPMOD=true
+rm -f $DEST$PREFIX/lib/modules/*/modules.*
+'''

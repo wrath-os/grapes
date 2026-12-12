@@ -1,0 +1,22 @@
+[[package]]
+id = "drbd-utils"
+version = "9.36.1"
+description = "drbdadm and drbdsetup, which set up DRBD's replicated disks"
+scope = "runtime"
+deps = ["pkgconf", "flex", "systemd"]
+sources = [{ url = "https://pkg.linbit.com//downloads/drbd/utils/drbd-utils-{version}.tar.gz" }]
+smoke = ["bin/drbdadm --version >/dev/null"]
+
+[package.autotools]
+args = [
+  "--sysconfdir=/etc", "--localstatedir=/var", "--sbindir=$PREFIX/bin",
+  "--with-udev", "--with-prebuiltman", "--without-84support", "--without-heartbeat",
+  "--without-pacemaker", "--without-rgmanager", "--with-initscripttype=systemd",
+  "--with-systemdunitdir=$PREFIX/lib/systemd/system",
+  "--with-systemdpresetdir=$PREFIX/lib/systemd/system-preset",
+  "--with-tmpfilesdir=$PREFIX/lib/tmpfiles.d",
+]
+# The udev rules go with the package, where the system gathers them from.
+prepare = '''
+sed -i 's#udevdir=$($PKG_CONFIG --variable=udevdir udev)#udevdir=$PREFIX/lib/udev#' configure
+'''

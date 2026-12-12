@@ -1,0 +1,9 @@
+[drbd-utils]
+style = "autotools"
+record = "8dff75026aa6a5b5e3f8883b28838ba00cec88678c5c66affc7a3f886325eeda"
+from = "40242d6aad9d349cb8f01b5fb5b77483a096e9a4beeb383a74b1788fd0a92480"
+deps = []
+
+[[drbd-utils.sources]]
+url = "https://pkg.linbit.com//downloads/drbd/utils/drbd-utils-9.36.1.tar.gz"
+hash = "336c76e348d10482f4832f08c19fba7956c53b1dd502de308a7cd20ed094e44c"

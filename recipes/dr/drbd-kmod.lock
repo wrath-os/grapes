@@ -1,0 +1,5 @@
+[drbd-kmod]
+
+[[drbd-kmod.sources]]
+url = "https://pkg.linbit.com//downloads/drbd/9/drbd-9.3.5.tar.gz"
+hash = "9153b96feb3c9e47ad3de31c2eb0f8b5f6ae0486ff6fcad55a3738cb75831ea1"

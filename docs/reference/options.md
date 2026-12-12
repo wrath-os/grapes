@@ -106,6 +106,16 @@
 - `unlock.ssh.port`: an integer, default 2222. The port the initrd's SSH listens on.
 - `unlock.tpm2`: a boolean, default false. Enroll the machine's TPM at install, so its disks unlock without a passphrase while the PCRs in `pcrs` stay the same.
 
+### drbd
+
+- `services.drbd.enable`: a boolean, default false. Whether it's on.
+- `services.drbd.open_firewall`: a boolean, default true. Open the resources' ports.
+- `services.drbd.resources.<name>.device`: a string, required. The replicated disk, such as `/dev/drbd0`.
+- `services.drbd.resources.<name>.disk`: a string, required. The disk under it on this machine.
+- `services.drbd.resources.<name>.nodes.<name>.address`: a string, required. The address its peers reach it at.
+- `services.drbd.resources.<name>.nodes.<name>.id`: an integer from 0 to 31, required. The node's number, from 0 to 31, unique in the resource.
+- `services.drbd.resources.<name>.port`: an integer from 1 to 65535, default 7789. The TCP port its nodes talk on.
+
 ### files
 
 - `files.<name>.format`: one of "json", "kdl", "systemd", "toml", optional. What to write `settings` as: `systemd` is `[Section]` and `key=value` lines.
