@@ -1,7 +1,7 @@
 [greed]
 style = "cargo"
 record = "3dc8d425722ae6a832af6413ad1934258012c63f59f92e4cf0cd6556d70590b7"
-from = "7aa08e70cc8d402a6d1849af2b20b8fd817da06d1e0b397eefd02aa3a640463b"
+from = "c00ebb22f1304bce6db26c3369a1a7f291d36a471cff6a120a96ca3a2fb0922a"
 deps = ["rust-bin"]
 
 [[greed.sources]]
@@ -11,3 +11,7 @@ hash = "b3841eed669ebc752dac7de4c1e25348b6b487bc2c45634846ed3cd7a538460c"
 [[greed.sources]]
 url = "https://github.com/johnae/greed/archive/v0.4.4/greed-0.4.4.tar.gz"
 hash = "a5a31b94f3aff1c45a8ad225854cde9331a05a88ed36bdf329db1578dd7d5dea"
+
+[[greed.sources]]
+url = "https://github.com/johnae/greed/archive/v0.4.5/greed-0.4.5.tar.gz"
+hash = "9e1d53af7fa4917f2e747a9a3730ee7fdbeb5dfbf062a8558f259a1d8ac089a4"
