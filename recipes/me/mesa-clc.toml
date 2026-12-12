@@ -1,0 +1,23 @@
+[[package]]
+id = "mesa-clc"
+version = "26.3.0"
+description = "Mesa's compiler for the shaders its drivers carry, from OpenCL C, for building Mesa"
+scope = "runtime"
+deps = [
+  "meson", "ninja", "pkgconf", "python3", "mako", "markupsafe", "pyyaml", "packaging",
+  "expat", "zlib", "zstd", "bison-final", "flex", "m4-final", "llvm", "libclc", "spirv-tools",
+  "spirv-llvm-translator",
+]
+sources = [{ url = "https://archive.mesa3d.org/mesa-{version}.tar.xz" }]
+smoke = ["bin/mesa_clc --help >/dev/null"]
+
+# Only mesa_clc and vtn_bindgen2, with LLVM, so that Mesa itself builds Intel's drivers without
+# carrying LLVM. Each Mesa version needs its own.
+[package.meson]
+args = [
+  "-D mesa-clc=enabled", "-D install-mesa-clc=true", "-D static-libclc=all",
+  "-D llvm=enabled", "-D shared-llvm=enabled", "-D gallium-drivers=", "-D vulkan-drivers=",
+  "-D platforms=", "-D glx=disabled", "-D egl=disabled", "-D gbm=disabled",
+  "-D opengl=false", "-D gles1=disabled", "-D gles2=disabled", "-D valgrind=disabled",
+  "-D libunwind=disabled", "-D lmsensors=disabled", "-D build-tests=false",
+]

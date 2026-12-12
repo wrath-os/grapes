@@ -1,0 +1,31 @@
+[[package]]
+id = "libclc"
+version = "23.1.5"
+description = "OpenCL C's library as SPIR-V, which Mesa compiles its drivers' own shaders with"
+scope = "runtime"
+deps = ["cmake", "ninja", "python3", "llvm", "spirv-llvm-translator"]
+sources = [{ url = "https://github.com/llvm/llvm-project/releases/download/llvmorg-{version}/llvm-project-{version}.src.tar.xz" }]
+
+# The 64-bit SPIR-V target, which Mesa reads. A build makes one target, named by its triple.
+[package.cmake]
+source = "libclc"
+args = [
+  "-DLLVM_DIR=$WRATH_DEP_llvm/lib/cmake/llvm", "-DCMAKE_CLC_COMPILER=$WRATH_DEP_llvm/bin/clang",
+  "-DLLVM_SPIRV=$WRATH_DEP_spirv_llvm_translator/bin/llvm-spirv",
+  "-DLLVM_DEFAULT_TARGET_TRIPLE=spirv64-unknown-unknown",
+]
+# Mesa finds it through libclc.pc, which libclc no longer writes, and takes it into its own
+# build by the name older libclc gave it.
+install = '''
+clc=$DEST$PREFIX/share/clc
+test -s $clc/spirv64-unknown-unknown/libclc.spv
+ln -s spirv64-unknown-unknown/libclc.spv $clc/spirv64-mesa3d-.spv
+mkdir -p $DEST$PREFIX/share/pkgconfig
+cat > $DEST$PREFIX/share/pkgconfig/libclc.pc <<EOF2
+libexecdir=$PREFIX/share/clc
+
+Name: libclc
+Description: OpenCL C's library
+Version: 23.1.5
+EOF2
+'''

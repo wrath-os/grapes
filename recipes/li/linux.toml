@@ -41,6 +41,8 @@ want --enable PCI --enable BLK_DEV_NVME --enable USB_SUPPORT --enable USB \
     --enable EFI_PARTITION --enable R8169 --enable REALTEK_PHY --disable DRM_RADEON
 # AMD graphics, such as the Framework Desktop's, loaded once the root and its firmware are there.
 want --module DRM_AMDGPU --enable DRM_AMD_DC --enable HSA_AMD
+# Intel graphics: i915 for GPUs up to Alder Lake, xe for newer ones such as Lunar Lake and Arc.
+want --module DRM_I915 --module DRM_XE
 # The VM tests talk to their agent over vsock. Install encrypts disks, unlocked by passphrase or TPM.
 want --enable VSOCKETS --enable VIRTIO_VSOCKETS --enable MD --enable BLK_DEV_DM \
     --enable DM_CRYPT --enable CRYPTO_XTS --enable CRYPTO_AES_NI_INTEL --enable TCG_TPM \

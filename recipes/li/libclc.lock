@@ -1,0 +1,9 @@
+[libclc]
+style = "cmake"
+record = "8aa7325561a626a33ef15f5a6391c4eb56672c750419e17f4eff0f41a8478842"
+from = "4bf5943939e0608a4f327a25a8efa350c12725405ba6abbf51bef8ab22f0444a"
+deps = ["pkgconf"]
+
+[[libclc.sources]]
+url = "https://github.com/llvm/llvm-project/releases/download/llvmorg-23.1.5/llvm-project-23.1.5.src.tar.xz"
+hash = "fb50b1eac93ddeb3aa8dab4cfe324dff74f4a9c2bdee6160c9e36188f8d06a6e"

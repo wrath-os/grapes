@@ -1,0 +1,9 @@
+[mesa-clc]
+style = "meson"
+record = "33509b7723a443b15834da695603f53d7b099edb9d51ea38cf77515f2487d438"
+from = "382dd51cc74766af8c0b86236f9dcf3c33eb51c90da20ae3ee3f00ac05cb9259"
+deps = []
+
+[[mesa-clc.sources]]
+url = "https://archive.mesa3d.org/mesa-26.3.0.tar.xz"
+hash = "91d729aa68bb89e4ec857841300bbe922bcb3e52b1f97566ca83930d3b28343a"
