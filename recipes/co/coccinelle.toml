@@ -1,0 +1,11 @@
+[[package]]
+id = "coccinelle"
+version = "1.3.3"
+description = "spatch, which rewrites C by semantic patches, as kernel modules do for each kernel"
+scope = "runtime"
+deps = ["ocaml-4", "python3", "pkgconf"]
+sources = [{ url = "https://coccinelle.gitlabpages.inria.fr/website/distrib/coccinelle-{version}.tar.gz" }]
+smoke = ["bin/spatch --version"]
+
+[package.autotools]
+args = ["--enable-python", "--with-python=python3"]

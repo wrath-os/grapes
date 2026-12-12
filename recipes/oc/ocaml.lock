@@ -7,3 +7,13 @@ deps = []
 [[ocaml.sources]]
 url = "https://github.com/ocaml/ocaml/archive/5.5.2/ocaml-5.5.2.tar.gz"
 hash = "bb3ffef5e4fce4f04915b9f254f570663311e1f227fd669aa87a5ef7de9a1523"
+
+[ocaml-4]
+style = "autotools"
+record = "dfdb09a9724bec1bc612f0eab36f73103038cf7c7b4d3badc42330474d232aa2"
+from = "dae4599e1e3462995719478356cd01d57243715977146545ca08570389d96096"
+deps = []
+
+[[ocaml-4.sources]]
+url = "https://github.com/ocaml/ocaml/archive/4.14.2/ocaml-4.14.2.tar.gz"
+hash = "c2d706432f93ba85bd3383fa451d74543c32a4e84a1afaf3e8ace18f7f097b43"
