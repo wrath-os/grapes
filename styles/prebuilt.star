@@ -2,11 +2,11 @@
 # hour or more and their own toolchains to compile. The build is copied whole into a directory of
 # its own and its programs pointed at our loader and libraries.
 #
-# Only programs are changed. Each gets our loader, and its own directory and the recipe's
-# dependencies' libraries as an old-style run path (DT_RPATH), which the loader also uses for the
-# libraries the program loads, and those load, when they have no run path of their own. Libraries
-# are left as built: Mozilla's pack their relocations with code of their own that breaks when a
-# tool moves their sections.
+# Each program gets our loader, and its own directory and the recipe's dependencies' libraries as
+# an old-style run path (DT_RPATH), which the loader also uses for the libraries the program
+# loads, and those load, when they have no run path of their own. Libraries are left as built
+# unless a recipe names them for the programs' run path: Mozilla's pack their relocations with
+# code of their own that breaks when a tool moves their sections.
 
 PATCH = """loader=$WRATH_LOADER
 rpath='$ORIGIN':$(printf '%s\\n' $WRATH_LINK_FLAGS | sed -n 's/^-Wl,-rpath,//p' | paste -sd: -)
@@ -19,14 +19,16 @@ done
 """
 
 # Programs built elsewhere bind every function as they start, so a library or function missing
-# here is a program that won't start on the machine. The loader resolves each program and
-# library, as `ldd -r` does, with the build's directory and the run path the programs give the
-# libraries they load. A Node addon, `*.node`, takes Node's own functions from the program that
-# loads it, so those are left out.
+# here is a program that won't start on the machine. The loader resolves each program as it would
+# start, with only its own run path, and each library, as `ldd -r` does, with the build's
+# directory and the run path the programs give the libraries they load. A Node addon, `*.node`,
+# takes Node's own functions from the program that loads it, so those are left out.
 CHECK = """missing=$(find "$app" -type f \\( -name '*.so' -o -name '*.so.*' -o -perm -u+x \\) |
   sort | while read -r file; do
     [ "$(head -c 4 "$file" | od -An -c | tr -d ' ')" = '177ELF' ] || continue
-    LD_LIBRARY_PATH="$app:$(dirname "$file"):$rpath" LD_TRACE_LOADED_OBJECTS=1 LD_WARN=yes \\
+    path="$app:$(dirname "$file"):$rpath"
+    readelf -l "$file" | grep -q 'program interpreter' && path=
+    LD_LIBRARY_PATH="$path" LD_TRACE_LOADED_OBJECTS=1 LD_WARN=yes \\
       LD_BIND_NOW=yes "$loader" "$file" 2>&1 | grep -E 'not found|undefined symbol' |
       sed "s#^#${file#$app/}: #" |
       grep -vE '\\.node: undefined symbol: (napi_|node_api_|uv_)' || true
@@ -48,16 +50,18 @@ rm "$deb" "$member"
 
 def build(recipe: Recipe, options: dict[str, typing.Any]) -> dict[str, typing.Any]:
     lib = options["dir"] or recipe.id
-    lines = []
-    if options["deb"]:
-        lines.append((DEB % shell.quoted(options["deb"])).rstrip("\n"))
-    lines += [
+    script = DEB % shell.quoted(options["deb"]) if options["deb"] else ""
+    lines = [
         "app=$DEST$PREFIX/lib/" + lib,
         "mkdir -p $app $DEST$PREFIX/bin",
         "cp -r %s/. $app/" % shell.quoted(options["from"] or "."),
     ]
     lines += ["rm -rf $app/" + path for path in options["remove"]]
-    script = "".join([line + "\n" for line in lines]) + PATCH + CHECK
+    script += "".join([line + "\n" for line in lines]) + PATCH
+    for path in options["libraries"]:
+        file = "$app/" + shell.quoted(path)
+        script += "chmod u+w %s\npatchelf --set-rpath \"$rpath\" %s\n" % (file, file)
+    script += CHECK
     exports = "".join([
         "export %s=%s\n" % (name, shell.quoted(value))
         for name, value in sorted(options["env"].items())
@@ -108,6 +112,13 @@ style(
             default = "",
             doc = "The directory of the source the build is in, such as `usr/lib/slack` in a " +
                   "Debian package; the whole source when empty.",
+        ),
+        "libraries": option(
+            types.list(types.str),
+            default = [],
+            doc = "Libraries in the build with a run path of their own, such as " +
+                  "`[\"libcef.so\"]`, which get the programs' instead: with their own, the " +
+                  "loader looks for what they need only there.",
         ),
         "remove": option(
             types.list(types.str),

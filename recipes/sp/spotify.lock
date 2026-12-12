@@ -1,0 +1,9 @@
+[spotify]
+style = "prebuilt"
+record = "c30d6d5bb7ca7c1b9811de4930a3243ac1325f835e5e2c194c33e36147a25be8"
+from = "08d38e430f90b82868c83d977466f4da4c73e727abea57cdce4301c6ab281798"
+deps = ["patchelf", "xz", "zstd"]
+
+[[spotify.sources]]
+url = "https://repository.spotify.com/pool/non-free/s/spotify-client/spotify-client_1.3.12.2781.g1dd5c2566d12_amd64.deb"
+hash = "c93a8778219af5df4dc44220522d16b2ca187ecdeec57731cadb2cfc57ca96b8"

@@ -1,0 +1,9 @@
+[libayatana-appindicator]
+style = "cmake"
+record = "f150a741094a3c242feddf58329ff60226b9c01b976fadac6675065eff3893ae"
+from = "bc695886030d7cdff96e643012189ffdd4f66d91dad3f480b3500a1d4c683437"
+deps = ["cmake", "ninja"]
+
+[[libayatana-appindicator.sources]]
+url = "https://github.com/AyatanaIndicators/libayatana-appindicator/archive/refs/tags/0.6.1.tar.gz"
+hash = "56c0b938ffaa3e17b10c38d3e54c16d316f41f0da61949eda028adbf19ee767f"

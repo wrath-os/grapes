@@ -1,7 +1,7 @@
 [slack]
 style = "prebuilt"
-record = "418874d72ce3f4962098d1e8a25bb76c8e5bb92f7fe05ed4f250807062cda01d"
-from = "fcdca24c1c97e5572e3ef5fa9881c2db90484cb47bcce7005d60bdfc65abaffd"
+record = "0a555f879c4a2bf352f9d97ec2374288e09de9c7b6a6a9b36cb0e1245f9a3658"
+from = "b8a4c8184d9ac2816b54abee6685cb72db23ed1c9b8e6dff1df3bfcced3795fa"
 deps = ["patchelf", "xz", "zstd"]
 
 [[slack.sources]]

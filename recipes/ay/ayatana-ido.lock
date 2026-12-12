@@ -1,0 +1,9 @@
+[ayatana-ido]
+style = "cmake"
+record = "df7947a1c8587713efbcfacb42f2fe759d79c539131c97a3ae92f5e15f8b99a8"
+from = "69663d57ef01ab2feece28e1fb7daf7a97fd056ab4824cab76c059622b6bee9d"
+deps = ["cmake", "ninja"]
+
+[[ayatana-ido.sources]]
+url = "https://github.com/AyatanaIndicators/ayatana-ido/archive/refs/tags/0.10.4.tar.gz"
+hash = "bd59abd5f1314e411d0d55ce3643e91cef633271f58126be529de5fb71c5ab38"

@@ -1,0 +1,9 @@
+[libdbusmenu]
+style = "autotools"
+record = "17a58be385d2c048d1f577a464c9085fd9c668d453fa52c642c07ad1b6b7d0db"
+from = "fe56cef133a1ae152eba069208642b7f5d3e352729022793982c236796c10e18"
+deps = []
+
+[[libdbusmenu.sources]]
+url = "https://launchpad.net/libdbusmenu/16.04/16.04.0/+download/libdbusmenu-16.04.0.tar.gz"
+hash = "b9cc4a2acd74509435892823607d966d424bd9ad5d0b00938f27240a1bfa878a"

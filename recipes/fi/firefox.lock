@@ -1,7 +1,7 @@
 [firefox]
 style = "prebuilt"
-record = "d564e2b9404c90dd223fb0cf6394099a42282625377ee502c584bea03e4e343a"
-from = "8a73d95ef60aee3e9963f7798adef992d8bf3e68fc4168e1dde91564f985cd17"
+record = "5685d218639fc81e89c266940cc41f3d8cb9c17b094c483cae97e36041a463be"
+from = "9ba60cd7a5c1c5b06eb03d06d24db2baf97cab6b37a2b3c4b8994650c7ef2471"
 deps = ["patchelf"]
 
 [[firefox.sources]]

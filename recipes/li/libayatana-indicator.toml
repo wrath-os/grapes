@@ -1,0 +1,12 @@
+# Ayatana's indicators: the menus and icons a panel shows for programs, over D-Bus.
+[[package]]
+id = "libayatana-indicator"
+version = "0.9.5"
+description = "Indicators, the icons and menus a panel shows for programs"
+scope = "runtime"
+deps = ["pkgconf", "glib", "gtk3", "ayatana-ido"]
+propagates = ["glib", "gtk3", "ayatana-ido"]
+sources = [{ url = "https://github.com/AyatanaIndicators/libayatana-indicator/archive/refs/tags/{version}.tar.gz" }]
+
+[package.cmake]
+args = ["-DENABLE_LOADER=OFF"]

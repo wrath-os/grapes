@@ -1,0 +1,18 @@
+# Tray icons with menus for programs, as Ayatana's application indicators: Spotify's, for one.
+[[package]]
+id = "libayatana-appindicator"
+version = "0.6.1"
+description = "Tray icons with menus, as application indicators"
+scope = "runtime"
+deps = ["pkgconf", "glib", "gtk3", "libdbusmenu", "libayatana-indicator"]
+propagates = ["glib", "gtk3", "libdbusmenu"]
+sources = [{ url = "https://github.com/AyatanaIndicators/libayatana-appindicator/archive/refs/tags/{version}.tar.gz" }]
+
+[package.cmake]
+args = ["-DENABLE_GTKDOC=OFF", "-DENABLE_BINDINGS_VALA=OFF", "-DENABLE_BINDINGS_MONO=OFF"]
+# Its introspection data needs GTK 3's, which nothing here has; programs link it from C.
+prepare = '''
+sed -i '/^find_package(GObjectIntrospection REQUIRED)$/,/^add_custom_target(src ALL/d' \
+    src/CMakeLists.txt
+! grep -q GObjectIntrospection src/CMakeLists.txt
+'''

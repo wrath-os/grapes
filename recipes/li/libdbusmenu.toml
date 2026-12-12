@@ -1,0 +1,32 @@
+# Menus sent over D-Bus, which tray icons use for theirs.
+[[package]]
+id = "libdbusmenu"
+version = "16.04.0"
+description = "Menus sent over D-Bus, for tray icons"
+scope = "runtime"
+deps = ["pkgconf", "gettext", "glib", "gtk3"]
+propagates = ["glib", "gtk3"]
+sources = [{ url = "https://launchpad.net/libdbusmenu/16.04/{version}/+download/libdbusmenu-{version}.tar.gz" }]
+
+[package.autotools]
+args = [
+  "--disable-static", "--disable-tests", "--disable-dumper", "--disable-vala",
+  "--enable-introspection=no", "--disable-gtk-doc", "--with-gtk=3",
+]
+# Its flags make every warning an error, and newer GLib warns.
+cflags = ["-Wno-error"]
+# configure insists on intltool, which only the translations use: they're left out, and configure
+# is given stand-ins that say they're new enough.
+prepare = '''
+mkdir -p .intltool
+for tool in update merge extract; do
+    printf '#!/bin/sh\necho "intltool-%s (intltool) 0.51.0"\n' $tool > .intltool/intltool-$tool
+    chmod +x .intltool/intltool-$tool
+done
+printf '#!/bin/sh\n' > .intltool/perl
+chmod +x .intltool/perl
+export PATH=$PWD/.intltool:$PATH INTLTOOL_PERL=$PWD/.intltool/perl
+# Without tests, configure never decides whether they run under Valgrind, then asks.
+export HAVE_VALGRIND_TRUE='#' HAVE_VALGRIND_FALSE=
+sed -i -e 's/^\tdocs \\$/\t\\/' -e 's/^\tpo$//' Makefile.in
+'''

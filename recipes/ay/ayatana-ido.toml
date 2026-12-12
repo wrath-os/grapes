@@ -1,0 +1,17 @@
+# Ayatana's menu widgets for indicators: sliders, calendars and the like in a tray icon's menu.
+[[package]]
+id = "ayatana-ido"
+version = "0.10.4"
+description = "Menu widgets for tray icons and indicators"
+scope = "runtime"
+deps = ["pkgconf", "glib", "gtk3"]
+propagates = ["glib", "gtk3"]
+sources = [{ url = "https://github.com/AyatanaIndicators/ayatana-ido/archive/refs/tags/{version}.tar.gz" }]
+
+[package.cmake]
+# Its bindings for other languages need Vala, which nothing here uses.
+prepare = '''
+sed -i 's/find_package(GObjectIntrospection REQUIRED QUIET)/set(INTROSPECTION_FOUND OFF)/' \
+    src/CMakeLists.txt
+grep -q 'set(INTROSPECTION_FOUND OFF)' src/CMakeLists.txt
+'''

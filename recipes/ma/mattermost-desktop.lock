@@ -1,7 +1,7 @@
 [mattermost-desktop]
 style = "prebuilt"
-record = "444f40b84284ea8304f3a64a0a21e653e6ce3d4f6b025c765ca966812b5171d3"
-from = "2d89adad2a4c9e033c7fa9c61b00a94cdb7d191605ef304f2cd52c8a8ebab77a"
+record = "b13d7d1525b92da483138768515bbd37e2f9edd8a592f5961ddc6287c94335db"
+from = "cba467594dc997decc932d30975480258c8452a1db780374b9055d1145862a59"
 deps = ["patchelf"]
 
 [[mattermost-desktop.sources]]

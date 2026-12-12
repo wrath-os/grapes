@@ -1,0 +1,9 @@
+[libayatana-indicator]
+style = "cmake"
+record = "e0b8a7864fb9ab2a4c77d6324aa1e518f79d9f8510cf8432c758b29217412540"
+from = "2b6f374167c7d3078458a9b89e0ed271f0c27bf2f82cf4ae344041b775895075"
+deps = ["cmake", "ninja"]
+
+[[libayatana-indicator.sources]]
+url = "https://github.com/AyatanaIndicators/libayatana-indicator/archive/refs/tags/0.9.5.tar.gz"
+hash = "73d71c908b803f12e4a5ecd8392511b58afbdd0c82ad7909611a17bb7847c5c8"

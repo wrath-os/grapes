@@ -1,7 +1,7 @@
 [deno]
 style = "prebuilt"
-record = "b909eb3191d2b527d91843b721ee76707b7833486c03b656fc95db949b11c06f"
-from = "9fa45f5e230476f747b9b773becd6d109602bf45a5f13d8216ba02de9ecf34db"
+record = "9d748faf0c5e25d3febce342c42896c0ced8f19b3c6bad9a09494241d79d537e"
+from = "c372d03dbd2a425944b428ab450f8a39fa025cafbdf807c2940ba5f8100b2737"
 deps = ["patchelf"]
 
 [[deno.sources]]

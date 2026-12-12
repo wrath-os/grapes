@@ -1,7 +1,7 @@
 [zen-browser]
 style = "prebuilt"
-record = "2342c61a908d8417ae0662efb323b22531f95457ad074898fbcee719be9b34e1"
-from = "5b9eb6dd64924ab30fff9ae0a66ab8d51e54c16dcb3f8140e00e52bac35a2b62"
+record = "074a2e4e973a4381df5fd94d1bfb949bc343ad54cfcef281a92cb97806635378"
+from = "c8a97b0c3c3d7c7ecceb0475010875530b6003d449ceb1e07229b4b47df89caf"
 deps = ["patchelf"]
 
 [[zen-browser.sources]]
