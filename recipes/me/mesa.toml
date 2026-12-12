@@ -7,7 +7,7 @@ deps = [
   "meson", "ninja", "pkgconf", "python3", "mako", "markupsafe", "pyyaml", "packaging", "libdrm",
   "wayland", "wayland-protocols", "expat", "elfutils", "systemd", "bison-final", "flex",
   "m4-final", "glslang", "libglvnd", "libX11", "libxcb", "libXext", "libXfixes",
-  "libxshmfence", "libXrandr", "libXxf86vm", "xorgproto", "mesa-clc",
+  "libxshmfence", "libXrandr", "libXxf86vm", "xorgproto", "mesa-clc", "libva",
 ]
 # Programs link OpenGL and EGL from libglvnd, which hands each call to the driver.
 propagates = ["libglvnd"]
@@ -19,6 +19,7 @@ sources = [{ url = "https://archive.mesa3d.org/mesa-{version}.tar.xz" }]
 # machine without one here, such as a VM. EGL and GBM for Wayland compositors, and GLX for
 # programs that draw with desktop OpenGL through X, as XWayland gives them. Each goes through
 # libglvnd. GBM also looks in the system's share for other drivers' backends, such as NVIDIA's.
+# Video is encoded and decoded on AMD GPUs through VA-API, H.264 and H.265 included.
 [package.meson]
 args = [
   "-D platforms=wayland,x11", "-D gallium-drivers=radeonsi,iris,crocus,softpipe",
@@ -26,7 +27,7 @@ args = [
   "-D llvm=disabled", "-D egl=enabled", "-D gbm=enabled", "-D gles2=enabled", "-D glx=dri",
   "-D glvnd=enabled", "-D gbm-backends-path=$PREFIX/lib/gbm:/run/system/share/gbm",
   "-D xlib-lease=disabled", "-D valgrind=disabled",
-  "-D libunwind=disabled", "-D lmsensors=disabled", "-D video-codecs=all",
+  "-D libunwind=disabled", "-D lmsensors=disabled", "-D video-codecs=all", "-D gallium-va=enabled",
   "-D microsoft-clc=disabled", "-D amd-use-llvm=false", "-D build-tests=false",
 ]
 # libglvnd finds the EGL driver by the file this names, and the GLX one by a link in
@@ -37,6 +38,7 @@ sed -i "s#\"libEGL_mesa.so.0\"#\"$PREFIX/lib/libEGL_mesa.so.0\"#" \
 grep -q "$PREFIX/lib/libEGL_mesa.so.0" $DEST$PREFIX/share/glvnd/egl_vendor.d/50_mesa.json
 mkdir -p $DEST$PREFIX/share/glvnd/glx
 ln -s $PREFIX/lib/libGLX_mesa.so.0 $DEST$PREFIX/share/glvnd/glx/libGLX_mesa.so.0
+test -e $DEST$PREFIX/lib/dri/radeonsi_drv_video.so
 '''
 
 # Drawing text and shapes: images, fonts and their shaping, and the 2D libraries on top.
