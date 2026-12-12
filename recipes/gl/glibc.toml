@@ -24,6 +24,8 @@ slibdir=$PREFIX/lib
 rtlddir=$PREFIX/lib
 sbindir=$PREFIX/bin
 rootsbindir=$PREFIX/bin
+# Locales are the running system's, so programs started with an empty environment have them too.
+complocaledir=/run/system/lib/locale
 # The loader checks trusted directories with a memcmp the compiler would turn into pieces of the
 # path in immediates, which nothing can rewrite once the package moves to its address.
 CFLAGS-dl-load.c += -fno-builtin-memcmp

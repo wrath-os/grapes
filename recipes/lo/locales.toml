@@ -3,7 +3,7 @@ id = "locales"
 description = "Compiled glibc locale data, for language and region settings"
 scope = "runtime"
 script = '''
-# Each locale compiled into a directory of its own for glibc to find through LOCPATH.
+# Each locale compiled into a directory of its own, where glibc looks in the system.
 mkdir -p $DEST$PREFIX/lib/locale
 for entry in $OPTION_locales; do
     name=${entry%/*}

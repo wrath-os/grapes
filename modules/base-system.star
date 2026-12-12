@@ -89,7 +89,6 @@ def locale_environment(ctx: Context) -> list[tuple[str, ...]]:
     if built:
         ctx.build(LOCALES, package = "locales", options = {"locales": built})
         ctx.package(LOCALES)
-        variables.append(("LOCPATH", SYSTEM + "/lib/locale"))
     return variables
 
 def os_release(ctx: Context) -> None:
