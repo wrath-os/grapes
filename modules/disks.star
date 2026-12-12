@@ -5,7 +5,11 @@
 
 device = types.record(
     count = option(types.int, default = 1, doc = "How many such disks the machine has."),
-    kind = option(types.one_of(["nvme", "sata", "virtio", "any"]), default = "any"),
+    kind = option(
+        types.one_of(["nvme", "sata", "virtio", "any"]),
+        default = "any",
+        doc = "What kind of disk to look for, when the machine has several kinds.",
+    ),
     at_least = option(types.str, optional = True, doc = "The smallest size, such as `500G`."),
     paths = option(
         types.list(types.str),
@@ -21,8 +25,16 @@ partition = types.record(
         optional = True,
         doc = "A filesystem on just this partition. One on several is under `filesystems`.",
     ),
-    mount = option(types.path, optional = True),
-    options = option(types.list(types.str)),
+    mount = option(
+        types.path,
+        optional = True,
+        doc = "Where the system mounts it, such as `/boot`.",
+    ),
+    options = option(
+        types.list(types.str),
+        doc = "Mount options, such as `noatime`. The boot partition gets `umask=0077` unless " +
+              "they set a mask of their own.",
+    ),
     encrypt = option(types.bool, default = False, doc = "Encrypted with LUKS."),
     on = option(
         types.one_of(["all", "first"]),
@@ -40,8 +52,15 @@ disk = types.record(
 )
 
 subvolume = types.record(
-    mount = option(types.path, optional = True),
-    options = option(types.list(types.str)),
+    mount = option(
+        types.path,
+        optional = True,
+        doc = "Where the system mounts it, such as `/home`.",
+    ),
+    options = option(
+        types.list(types.str),
+        doc = "Mount options for this subvolume, or dataset, such as `noatime`.",
+    ),
 )
 
 filesystem = types.record(
@@ -60,8 +79,16 @@ filesystem = types.record(
         required = True,
         doc = "Partitions as `<disk>.<partition>`, on every disk that has them.",
     ),
-    mount = option(types.path, optional = True),
-    options = option(types.list(types.str)),
+    mount = option(
+        types.path,
+        optional = True,
+        doc = "Where the system mounts the filesystem's top, apart from its subvolumes.",
+    ),
+    options = option(
+        types.list(types.str),
+        doc = "Mount options for the filesystem's top, such as `compress=zstd`. Each " +
+              "subvolume has its own.",
+    ),
     subvolumes = option(types.map(subvolume)),
     degraded = option(
         types.one_of(["boot", "stop"]),
@@ -72,7 +99,7 @@ filesystem = types.record(
 )
 
 ssh = types.record(
-    port = option(types.int, default = 2222),
+    port = option(types.int, default = 2222, doc = "The port the initrd's SSH listens on."),
     authorized_keys = option(
         types.list(types.str),
         doc = "Public keys allowed to log in to the initrd and unlock the disks. Without any, " +

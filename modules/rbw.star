@@ -19,7 +19,11 @@ module(
     options = {},
     user_options = {
         "programs.rbw": types.record(
-            enable = option(types.bool, default = False),
+            enable = option(
+                types.bool,
+                default = False,
+                doc = "Install rbw and pinentry, and write rbw's settings.",
+            ),
             settings = option(
                 types.freeform,
                 default = {},

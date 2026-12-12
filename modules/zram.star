@@ -17,7 +17,11 @@ module(
                 default = "ram / 2",
                 doc = "How big it is, as an expression of `ram`, in megabytes.",
             ),
-            algorithm = option(types.str, default = "zstd"),
+            algorithm = option(
+                types.str,
+                default = "zstd",
+                doc = "How it compresses, such as `lz4` for speed over size.",
+            ),
         ),
     },
     enable = False,

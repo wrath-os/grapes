@@ -4,11 +4,31 @@
 load("lib/home.star", "home_of")
 
 user = types.record(
-    description = option(types.str, optional = True, account = True),
-    uid = option(types.int, optional = True, account = True),
-    group = option(types.str, default = "users", account = True),
-    extra_groups = option(types.set(types.str), account = True),
-    home = option(types.path, optional = True, account = True),
+    description = option(
+        types.str,
+        optional = True,
+        account = True,
+        doc = "The user's full name, or what a system account is for.",
+    ),
+    uid = option(
+        types.int,
+        optional = True,
+        account = True,
+        doc = "The user's id, such as 1000, to match another machine's. One is picked without it.",
+    ),
+    group = option(types.str, default = "users", account = True, doc = "The primary group."),
+    extra_groups = option(
+        types.set(types.str),
+        account = True,
+        doc = "Other groups the user is in, such as `wheel` for sudo.",
+    ),
+    home = option(
+        types.path,
+        optional = True,
+        account = True,
+        doc = "The home directory. `/home/<name>` without it, or `/var/empty` for a system " +
+              "account.",
+    ),
     initial_hashed_password = option(
         types.str,
         optional = True,
@@ -22,8 +42,16 @@ user = types.record(
         doc = "The login shell: `bash`, `zsh`, `fish` or `nushell`, which the system then has, " +
               "or the path of another. Bash when unset.",
     ),
-    system = option(types.bool, default = False, account = True),
-    packages = option(types.set(types.str)),
+    system = option(
+        types.bool,
+        default = False,
+        account = True,
+        doc = "An account for a service to run as, which nobody logs in to.",
+    ),
+    packages = option(
+        types.set(types.str),
+        doc = "Packages for this user alone, on their PATH, such as `ripgrep`.",
+    ),
     linger = option(
         types.bool,
         default = False,

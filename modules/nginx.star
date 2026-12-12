@@ -3,15 +3,26 @@
 load("lib/boot_health.star", "boot_health", "gate_boot")
 
 site = types.record(
-    domains = option(types.set(types.str)),
-    root = option(types.path, optional = True),
-    proxy = option(types.str, optional = True),
+    domains = option(
+        types.set(types.str),
+        doc = "The names the site answers to, such as `example.org`.",
+    ),
+    root = option(types.path, optional = True, doc = "A directory of files to serve."),
+    proxy = option(
+        types.str,
+        optional = True,
+        doc = "A server to pass requests to instead, such as `http://127.0.0.1:3000`.",
+    ),
 )
 
 instance = types.record(
-    enable = option(types.bool, default = False),
-    port = option(types.port, default = 80),
-    open_firewall = option(types.bool, default = False),
+    enable = option(types.bool, default = False, doc = "Run this instance."),
+    port = option(types.port, default = 80, doc = "The port its sites listen on."),
+    open_firewall = option(
+        types.bool,
+        default = False,
+        doc = "Open `port` in the firewall, so other machines reach it.",
+    ),
     boot_health = boot_health(),
     sites = types.map(site),
 )

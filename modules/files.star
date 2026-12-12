@@ -12,7 +12,12 @@ FORMATS = {
 }
 
 fields = {
-    "text": option(types.str, optional = True, runtime = True),
+    "text": option(
+        types.str,
+        optional = True,
+        runtime = True,
+        doc = "The file's text, as it's written.",
+    ),
     "source": option(
         types.file,
         optional = True,
@@ -31,7 +36,11 @@ fields = {
     ),
     "mode": option(types.int, optional = True, doc = "0644, or 0400 with secrets in the text."),
     "owner": option(types.str, optional = True, doc = "Only for text with secrets; root."),
-    "group": option(types.str, optional = True),
+    "group": option(
+        types.str,
+        optional = True,
+        doc = "The group that owns the file, such as one a service runs as, to let it read it.",
+    ),
 }
 
 file = types.record(

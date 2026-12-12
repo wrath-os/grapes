@@ -53,28 +53,48 @@ DROPPED_CAPABILITIES = [
 
 device = types.record(
     id = option(types.str, doc = "The device ID, as Syncthing shows it."),
-    addresses = option(types.list(types.str), default = ["dynamic"]),
+    addresses = option(
+        types.list(types.str),
+        default = ["dynamic"],
+        doc = "Where to reach it, such as `tcp://nas.lan:22000`. `dynamic` finds it by " +
+              "discovery.",
+    ),
 )
 
 folder = types.record(
     path = option(types.path, doc = "Where the folder is; `~/` is the instance user's home."),
-    label = option(types.str, optional = True),
+    label = option(types.str, optional = True, doc = "The name Syncthing shows for it."),
     devices = option(types.set(types.str), doc = "Names of devices to share with."),
     versioning = types.record(
-        type = option(types.one_of(VERSIONING), default = "none"),
-        params = types.map(types.str),
+        type = option(
+            types.one_of(VERSIONING),
+            default = "none",
+            doc = "How old versions of changed or deleted files are kept, if at all.",
+        ),
+        params = option(
+            types.map(types.str),
+            doc = "Settings for the versioning `type`, such as `keep = \"10\"` for `simple`.",
+        ),
     ),
 )
 
 instance = types.record(
-    user = option(types.str, default = "syncthing"),
+    user = option(
+        types.str,
+        default = "syncthing",
+        doc = "The user it runs as, such as yourself to sync folders in your home.",
+    ),
     group = option(
         types.str,
         optional = True,
         doc = "Defaults to `syncthing` for the default user, else `users`.",
     ),
     port = option(types.port, default = 8384, doc = "Port of the web interface on localhost."),
-    data_dir = option(types.path, default = "/var/lib/syncthing"),
+    data_dir = option(
+        types.path,
+        default = "/var/lib/syncthing",
+        doc = "Its home, where its database is kept.",
+    ),
     config_dir = option(
         types.path,
         optional = True,
@@ -92,7 +112,11 @@ instance = types.record(
         runtime = True,
         doc = "A file with the device's private key, or a secret.",
     ),
-    open_firewall = option(types.bool, default = False),
+    open_firewall = option(
+        types.bool,
+        default = False,
+        doc = "Open the sync port, 22000, and local discovery's, 21027.",
+    ),
     devices = types.map(device),
     folders = types.map(folder),
 )

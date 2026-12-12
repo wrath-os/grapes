@@ -110,7 +110,11 @@ module(
     options = {},
     user_options = {
         "programs.git": types.record(
-            enable = option(types.bool, default = False),
+            enable = option(
+                types.bool,
+                default = False,
+                doc = "Install git and write `~/.config/git/config`.",
+            ),
             name = option(types.str, optional = True, doc = "Instead of `identity.name`."),
             email = option(types.str, optional = True, doc = "Instead of `identity.email`."),
             signing_key = option(
@@ -124,7 +128,11 @@ module(
                 default = {},
                 doc = "Anything else, as `section.key` or `section.subsection.key`.",
             ),
-            includes = option(types.list(include)),
+            includes = option(
+                types.list(include),
+                doc = "Settings that apply only where a `condition` holds, each as " +
+                      "`{ condition = \"gitdir:~/work/\", settings = { ... } }`.",
+            ),
             lfs = option(types.bool, default = False, doc = "Large files with Git LFS."),
             delta = option(
                 types.bool,

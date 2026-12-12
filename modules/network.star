@@ -5,6 +5,13 @@
 
 NETWORK_DIR = "/etc/systemd/network/"
 
+def sections(file: str, example: str) -> typing.Any:
+    """Anything else for a systemd file of this kind, by section."""
+    return types.map(option(
+        types.map(types.str),
+        doc = "Settings for the `%s` file's section of this name, such as %s." % (file, example),
+    ))
+
 route = types.record(
     to = option(
         types.str,
@@ -40,7 +47,11 @@ network = types.record(
         required = True,
         doc = "Interface names to configure; globs like `enp*` work.",
     ),
-    dhcp = option(types.one_of(["yes", "no", "ipv4", "ipv6"]), default = "yes"),
+    dhcp = option(
+        types.one_of(["yes", "no", "ipv4", "ipv6"]),
+        default = "yes",
+        doc = "Which addresses DHCP configures: `no` for an interface with static addresses.",
+    ),
     priority = option(
         types.range(0, 99),
         default = 50,
@@ -79,7 +90,7 @@ network = types.record(
               "`priority` and `family`.",
     ),
     vrf = option(types.str, optional = True, doc = "The VRF device this interface belongs to."),
-    mtu = option(types.int, optional = True),
+    mtu = option(types.int, optional = True, doc = "The interface's MTU, such as 9000."),
     rp_filter = option(
         types.one_of(["strict", "loose", "off"]),
         optional = True,
@@ -92,7 +103,7 @@ network = types.record(
         optional = True,
         doc = "Forward packets arriving on this interface, over IPv4 and IPv6.",
     ),
-    sections = types.map(types.map(types.str)),
+    sections = sections(".network", "`Network.LLDP = \"yes\"`"),
 )
 
 link = types.record(
@@ -109,22 +120,22 @@ link = types.record(
         default = {},
         doc = "Which ports: every one of these that's given has to match.",
     ),
-    mtu = option(types.int, optional = True),
+    mtu = option(types.int, optional = True, doc = "The ports' MTU, such as 9000."),
     ring_buffers = option(
         types.record(
-            rx = option(types.int, optional = True),
-            tx = option(types.int, optional = True),
+            rx = option(types.int, optional = True, doc = "Receive ring entries, such as 4096."),
+            tx = option(types.int, optional = True, doc = "Transmit ring entries, such as 4096."),
         ),
         default = {},
         doc = "The NIC's receive and transmit ring sizes, as `ethtool -G` sets them.",
     ),
-    sections = types.map(types.map(types.str)),
+    sections = sections(".link", "`Link.WakeOnLan = \"magic\"`"),
 )
 
 DEVICE_KINDS = ["bond", "vlan", "bridge", "vrf", "dummy"]
 
 device = types.record(
-    kind = option(types.one_of(DEVICE_KINDS), required = True),
+    kind = option(types.one_of(DEVICE_KINDS), required = True, doc = "What sort of device."),
     on = option(
         types.str,
         optional = True,
@@ -144,18 +155,26 @@ device = types.record(
                     "balance-tlb", "balance-alb",
                 ]),
                 default = "active-backup",
+                doc = "How the bond spreads traffic: `active-backup` uses one port at a time, " +
+                      "`802.3ad` is LACP, which the switch has to speak too.",
             ),
-            lacp_rate = option(types.one_of(["slow", "fast"]), optional = True),
+            lacp_rate = option(
+                types.one_of(["slow", "fast"]),
+                optional = True,
+                doc = "How often LACP partners talk, for `802.3ad`.",
+            ),
             hash = option(
                 types.one_of(["layer2", "layer2+3", "layer3+4", "encap2+3", "encap3+4"]),
                 optional = True,
+                doc = "What picks a port for each flow, such as `layer3+4` for addresses and " +
+                      "ports.",
             ),
             miimon = option(types.str, optional = True, doc = "Such as `100ms`."),
         ),
         default = {},
     ),
-    mtu = option(types.int, optional = True),
-    sections = types.map(types.map(types.str)),
+    mtu = option(types.int, optional = True, doc = "The device's MTU, such as 9000."),
+    sections = sections(".netdev", "`Bridge.STP = \"yes\"`"),
 )
 
 DNS_KEYS = {
@@ -492,9 +511,23 @@ module(
                 types.list(types.str),
                 doc = "Servers to use when no network provides one.",
             ),
-            dnssec = option(types.one_of(["yes", "no", "allow-downgrade"]), optional = True),
-            dns_over_tls = option(types.one_of(["yes", "no", "opportunistic"]), optional = True),
-            cache = option(types.one_of(["yes", "no", "no-negative"]), optional = True),
+            dnssec = option(
+                types.one_of(["yes", "no", "allow-downgrade"]),
+                optional = True,
+                doc = "Check DNSSEC signatures. `allow-downgrade` checks them where the server " +
+                      "supports it.",
+            ),
+            dns_over_tls = option(
+                types.one_of(["yes", "no", "opportunistic"]),
+                optional = True,
+                doc = "Ask over TLS. `opportunistic` falls back to plain DNS where the server " +
+                      "has no TLS.",
+            ),
+            cache = option(
+                types.one_of(["yes", "no", "no-negative"]),
+                optional = True,
+                doc = "Cache answers. `no-negative` caches only names that exist.",
+            ),
         ),
     },
     render = render,

@@ -8,8 +8,8 @@ rule = types.record(
     args = option(types.list(types.str), optional = True),
 )
 
-def stack() -> Option:
-    return option(types.ordered(rule))
+def stack(doc: str) -> Option:
+    return option(types.ordered(rule), doc = doc)
 
 KINDS = ["account", "auth", "password", "session"]
 
@@ -28,10 +28,10 @@ module(
     name = "pam",
     options = {
         "security.pam.services": types.map(types.record(
-            account = stack(),
-            auth = stack(),
-            password = stack(),
-            session = stack(),
+            account = stack("Rules for whether an account may log in now, such as `pam_unix.so`."),
+            auth = stack("Rules for who someone is: a password, a fingerprint or a key."),
+            password = stack("Rules for changing a password."),
+            session = stack("Rules run as a session starts and ends, such as `pam_systemd.so`."),
         )),
     },
     render = render,

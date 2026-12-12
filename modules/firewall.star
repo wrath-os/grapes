@@ -269,8 +269,14 @@ module(
     name = "firewall",
     options = {
         "networking.firewall": types.record(
-            allowed_tcp_ports = option(types.set(types.port)),
-            allowed_udp_ports = option(types.set(types.port)),
+            allowed_tcp_ports = option(
+                types.set(types.port),
+                doc = "TCP ports open on every interface, such as 443 for a web server.",
+            ),
+            allowed_udp_ports = option(
+                types.set(types.port),
+                doc = "UDP ports open on every interface, such as 51820 for WireGuard.",
+            ),
             trusted_interfaces = option(
                 types.set(types.str),
                 doc = "Interfaces whose traffic is always accepted, such as a VPN's.",
@@ -298,7 +304,11 @@ module(
                       "with a smaller MTU on the way.",
             ),
             tables = option(
-                types.map(types.record(file = option(types.file, required = True))),
+                types.map(types.record(file = option(
+                    types.file,
+                    required = True,
+                    doc = "The nftables file that defines the table.",
+                ))),
                 doc = "nftables tables of the configuration's own, by family and name, such as " +
                       "`\"inet prefilter\" = { file = \"nft/prefilter.nft\" }`, loaded with the " +
                       "firewall's.",

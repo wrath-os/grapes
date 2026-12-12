@@ -14,7 +14,7 @@
 ### appearance
 
 - `users.<name>.appearance.cursor`: a string, default "Adwaita". The cursor theme.
-- `users.<name>.appearance.cursor_size`: an integer from 8 to 256, default 24.
+- `users.<name>.appearance.cursor_size`: an integer from 8 to 256, default 24. The cursor's size in pixels, such as 32 on a high-resolution screen.
 - `users.<name>.appearance.dark`: a boolean, optional. Dark rather than light, for programs that follow the desktop's choice.
 - `users.<name>.appearance.icons`: a string, default "Adwaita". The icon theme.
 
@@ -34,8 +34,8 @@
 - `boot.health.resolve`: a list of items that are each a string, default []. Names that must resolve.
 - `boot.health.tcp`: a list of items that are each a string, default []. Addresses as `host:port` that must accept a connection.
 - `boot.health.within`: a string, default "15min". How long a boot has to pass its checks before it reboots and uses up a try.
-- `boot.kernel_params`: a list of items that are each a string, default [].
-- `boot.loader`: one of "systemd-boot", default "systemd-boot".
+- `boot.kernel_params`: a list of items that are each a string, default []. More options on the kernel's command line, such as `quiet` or `amd_pstate=active`.
+- `boot.loader`: one of "systemd-boot", default "systemd-boot". The boot loader, which lists each generation in its menu.
 - `boot.reboot_after_panic`: a string, default "10s". Reboot this long after a kernel panic, so the boot uses up a try. Empty to wait.
 - `boot.secure_boot`: a boolean, default false. Sign what the machine boots with its own keys, which `wrath secret machine` makes, and enroll them when its firmware is in setup mode.
 - `boot.tries`: an integer, optional. How many times the boot loader starts a new generation that doesn't boot well before it starts the last good one instead. 3 without it.
@@ -78,22 +78,22 @@
 
 - `disks.<name>.devices.at_least`: a string, optional. The smallest size, such as `500G`.
 - `disks.<name>.devices.count`: an integer, default 1. How many such disks the machine has.
-- `disks.<name>.devices.kind`: one of "nvme", "sata", "virtio", "any", default "any".
+- `disks.<name>.devices.kind`: one of "nvme", "sata", "virtio", "any", default "any". What kind of disk to look for, when the machine has several kinds.
 - `disks.<name>.devices.paths`: a list of items that are each a string, default []. The disks themselves, such as `/dev/disk/by-id/...`, for a machine that isn't a role. Instead of `count`, `kind` and `at_least`.
 - `disks.<name>.partitions.<name>.encrypt`: a boolean, default false. Encrypted with LUKS.
 - `disks.<name>.partitions.<name>.format`: one of "vfat", "ext4", "xfs", "btrfs", "swap", optional. A filesystem on just this partition. One on several is under `filesystems`.
-- `disks.<name>.partitions.<name>.mount`: an absolute path or one starting with `~/`, optional.
+- `disks.<name>.partitions.<name>.mount`: an absolute path or one starting with `~/`, optional. Where the system mounts it, such as `/boot`.
 - `disks.<name>.partitions.<name>.on`: one of "all", "first", default "all". Whether every one of the disks gets the partition, or only the first.
-- `disks.<name>.partitions.<name>.options`: a list of items that are each a string, default [].
+- `disks.<name>.partitions.<name>.options`: a list of items that are each a string, default []. Mount options, such as `noatime`. The boot partition gets `umask=0077` unless they set a mask of their own.
 - `disks.<name>.partitions.<name>.size`: a string, required. Such as `1G`, or `rest` for what's left on the disk.
 - `filesystems.<name>.degraded`: one of "boot", "stop", default "boot". With a disk of a RAID missing, boot from the others and say so, or stop until someone boots it by hand.
 - `filesystems.<name>.format`: one of "btrfs", "zfs", default "btrfs". With `zfs`, the filesystem is a pool by its name, and its subvolumes are datasets.
-- `filesystems.<name>.mount`: an absolute path or one starting with `~/`, optional.
+- `filesystems.<name>.mount`: an absolute path or one starting with `~/`, optional. Where the system mounts the filesystem's top, apart from its subvolumes.
 - `filesystems.<name>.on`: a list of items that are each a string, required. Partitions as `<disk>.<partition>`, on every disk that has them.
-- `filesystems.<name>.options`: a list of items that are each a string, default [].
+- `filesystems.<name>.options`: a list of items that are each a string, default []. Mount options for the filesystem's top, such as `compress=zstd`. Each subvolume has its own.
 - `filesystems.<name>.raid`: one of "single", "raid1", default "single". `raid1` keeps a copy on each partition: a mirror, for ZFS.
-- `filesystems.<name>.subvolumes.<name>.mount`: an absolute path or one starting with `~/`, optional.
-- `filesystems.<name>.subvolumes.<name>.options`: a list of items that are each a string, default [].
+- `filesystems.<name>.subvolumes.<name>.mount`: an absolute path or one starting with `~/`, optional. Where the system mounts it, such as `/home`.
+- `filesystems.<name>.subvolumes.<name>.options`: a list of items that are each a string, default []. Mount options for this subvolume, or dataset, such as `noatime`.
 - `image.live`: a boolean, default false. Whether this is the system an image boots: from the image's own root, without the disks, filesystems and kept state the configuration describes, which `wrath install` puts the configured system on. `wrath build --image` sets it.
 - `state.path`: an absolute path or one starting with `~/`, optional. A mount to keep things in. With this, `/` is erased at every boot.
 - `state.root_size`: a string, default "25%". How much memory `/` can use, as a size or a share of memory.
@@ -102,26 +102,26 @@
 - `unlock.recovery.command`: a list of items that are each a string, default []. A program that takes the recovery keys instead, on its standard input as `NAME KEY` lines, with the machine's name as its argument: a password manager's, a vault's.
 - `unlock.recovery.keep`: one of "esp", "print", "none", default "esp". Where the recovery keys go. `esp`: encrypted to `system.secret_recipients` but the machine, on the boot partition, where `wrath unlock recovery-key` reads them with an admin's key, and shown once. `print`: shown once, kept nowhere. `none`: no recovery key.
 - `unlock.ssh.authorized_keys`: a list of items that are each a string, default []. Public keys allowed to log in to the initrd and unlock the disks. Without any, the initrd has no SSH.
-- `unlock.ssh.port`: an integer, default 2222.
+- `unlock.ssh.port`: an integer, default 2222. The port the initrd's SSH listens on.
 - `unlock.tpm2`: a boolean, default false. Enroll the machine's TPM at install, so its disks unlock without a passphrase while the PCRs in `pcrs` stay the same.
 
 ### files
 
 - `files.<name>.format`: one of "json", "kdl", "systemd", "toml", optional. What to write `settings` as: `systemd` is `[Section]` and `key=value` lines.
-- `files.<name>.group`: a string, optional.
+- `files.<name>.group`: a string, optional. The group that owns the file, such as one a service runs as, to let it read it.
 - `files.<name>.mode`: an integer, optional. 0644, or 0400 with secrets in the text.
 - `files.<name>.owner`: a string, optional. Only for text with secrets; root.
 - `files.<name>.restart`: a list of items that are each a string, default []. Services that read this file, restarted when it changes.
 - `files.<name>.settings`: any value, optional. The file's contents as TOML, written out in `format`.
 - `files.<name>.source`: a file in the configuration, such as `wezterm/wezterm.lua`, optional. The file whose text this is.
-- `files.<name>.text`: a string, optional.
+- `files.<name>.text`: a string, optional. The file's text, as it's written.
 - `users.<name>.files.<name>.format`: one of "json", "kdl", "systemd", "toml", optional. What to write `settings` as: `systemd` is `[Section]` and `key=value` lines.
-- `users.<name>.files.<name>.group`: a string, optional.
+- `users.<name>.files.<name>.group`: a string, optional. The group that owns the file, such as one a service runs as, to let it read it.
 - `users.<name>.files.<name>.mode`: an integer, optional. 0644, or 0400 with secrets in the text.
 - `users.<name>.files.<name>.owner`: a string, optional. Only for text with secrets; root.
 - `users.<name>.files.<name>.settings`: any value, optional. The file's contents as TOML, written out in `format`.
 - `users.<name>.files.<name>.source`: a file in the configuration, such as `wezterm/wezterm.lua`, optional. The file whose text this is.
-- `users.<name>.files.<name>.text`: a string, optional.
+- `users.<name>.files.<name>.text`: a string, optional. The file's text, as it's written.
 
 ### firefox
 
@@ -132,12 +132,12 @@
 ### firewall
 
 - `networking.firewall.allow_ping`: a boolean, default true. Answer pings, over IPv4 and IPv6.
-- `networking.firewall.allowed_tcp_ports`: a list of items that are each an integer from 1 to 65535, default [].
-- `networking.firewall.allowed_udp_ports`: a list of items that are each an integer from 1 to 65535, default [].
+- `networking.firewall.allowed_tcp_ports`: a list of items that are each an integer from 1 to 65535, default []. TCP ports open on every interface, such as 443 for a web server.
+- `networking.firewall.allowed_udp_ports`: a list of items that are each an integer from 1 to 65535, default []. UDP ports open on every interface, such as 51820 for WireGuard.
 - `networking.firewall.clamp_mss`: a list of items that are each a table, default []. TCP connections forwarded out of an interface have their segment size clamped, each as `{ out = ..., mss = ..., family = ... }`, for links with a smaller MTU on the way.
 - `networking.firewall.enable`: a boolean, default true. Whether it's on.
 - `networking.firewall.forward`: a list of items that are each a table, default []. Forwarding allowed from a zone or interface to another, each as `{ source = ..., to = ... }`; replies are allowed back. With any, everything else forwarded through the machine is dropped, so a container runtime's forwarding needs a pair too.
-- `networking.firewall.tables.<name>.file`: a file in the configuration, such as `wezterm/wezterm.lua`, required.
+- `networking.firewall.tables.<name>.file`: a file in the configuration, such as `wezterm/wezterm.lua`, required. The nftables file that defines the table.
 - `networking.firewall.trusted_interfaces`: a list of items that are each a string, default []. Interfaces whose traffic is always accepted, such as a VPN's.
 - `networking.firewall.zones.<name>.drop_spoofed`: a boolean, default false. Drop packets arriving on the zone's interfaces from private, documentation and other ranges no internet host has, before anything else sees them. For an interface facing the internet with public addresses on the far side.
 - `networking.firewall.zones.<name>.interfaces`: a list of items that are each a string, default []. The interfaces in the zone; globs like `br*` work. Without any, every interface.
@@ -159,7 +159,7 @@
 
 ### fprintd
 
-- `services.fprintd.enable`: a boolean, default false.
+- `services.fprintd.enable`: a boolean, default false. Log in and use sudo with a fingerprint, tried before the password. `fprintd-enroll` records one.
 
 ### fwupd
 
@@ -177,9 +177,9 @@
 - `users.<name>.programs.git.attributes`: a list of items that are each a string, default []. Attributes for every repository, such as `* merge=mergiraf`.
 - `users.<name>.programs.git.delta`: a boolean, default false. Show diffs with delta. Its own options go in `settings.delta`.
 - `users.<name>.programs.git.email`: a string, optional. Instead of `identity.email`.
-- `users.<name>.programs.git.enable`: a boolean, default false.
+- `users.<name>.programs.git.enable`: a boolean, default false. Install git and write `~/.config/git/config`.
 - `users.<name>.programs.git.ignores`: a list of items that are each a string, default []. Patterns every repository ignores.
-- `users.<name>.programs.git.includes`: a list of items that are each a table, default [].
+- `users.<name>.programs.git.includes`: a list of items that are each a table, default []. Settings that apply only where a `condition` holds, each as `{ condition = "gitdir:~/work/", settings = { ... } }`.
 - `users.<name>.programs.git.lfs`: a boolean, default false. Large files with Git LFS.
 - `users.<name>.programs.git.mergiraf`: a boolean, default false. Resolve merge conflicts by syntax with mergiraf, where it knows the language.
 - `users.<name>.programs.git.name`: a string, optional. Instead of `identity.name`.
@@ -188,19 +188,19 @@
 
 ### identity
 
-- `users.<name>.identity.email`: a string, optional.
+- `users.<name>.identity.email`: a string, optional. The email commits are made under.
 - `users.<name>.identity.name`: a string, optional. The name commits are made under.
-- `users.<name>.identity.repositories.<name>.email`: a string, optional.
-- `users.<name>.identity.repositories.<name>.name`: a string, optional.
+- `users.<name>.identity.repositories.<name>.email`: a string, optional. The email used there.
+- `users.<name>.identity.repositories.<name>.name`: a string, optional. The name used there.
 - `users.<name>.identity.repositories.<name>.sign`: a boolean, optional. `false` to sign nothing there.
-- `users.<name>.identity.repositories.<name>.signing_key`: an absolute path or one starting with `~/`, optional.
+- `users.<name>.identity.repositories.<name>.signing_key`: an absolute path or one starting with `~/`, optional. The key that signs there, such as a work key.
 - `users.<name>.identity.signing_key`: an absolute path or one starting with `~/`, optional. An SSH private key, or a secret, that signs commits and tags.
 
 ### jujutsu
 
 - `users.<name>.programs.jujutsu.delta`: a boolean, default false. Show diffs with delta. Its own options go in git's `settings.delta`.
 - `users.<name>.programs.jujutsu.email`: a string, optional. Instead of `identity.email`.
-- `users.<name>.programs.jujutsu.enable`: a boolean, default false.
+- `users.<name>.programs.jujutsu.enable`: a boolean, default false. Install Jujutsu and write `~/.config/jj/config.toml`.
 - `users.<name>.programs.jujutsu.mergiraf`: a boolean, default false. `jj resolve` resolves conflicts by syntax with mergiraf.
 - `users.<name>.programs.jujutsu.name`: a string, optional. Instead of `identity.name`.
 - `users.<name>.programs.jujutsu.settings`: any value, default {}. Anything else in jj's config, such as `ui.editor`.
@@ -229,44 +229,44 @@
 
 ### network
 
-- `networking.devices.<name>.bond.hash`: one of "layer2", "layer2+3", "layer3+4", "encap2+3", "encap3+4", optional.
-- `networking.devices.<name>.bond.lacp_rate`: one of "slow", "fast", optional.
+- `networking.devices.<name>.bond.hash`: one of "layer2", "layer2+3", "layer3+4", "encap2+3", "encap3+4", optional. What picks a port for each flow, such as `layer3+4` for addresses and ports.
+- `networking.devices.<name>.bond.lacp_rate`: one of "slow", "fast", optional. How often LACP partners talk, for `802.3ad`.
 - `networking.devices.<name>.bond.miimon`: a string, optional. Such as `100ms`.
-- `networking.devices.<name>.bond.mode`: one of "balance-rr", "active-backup", "balance-xor", "broadcast", "802.3ad", "balance-tlb", "balance-alb", default "active-backup".
-- `networking.devices.<name>.kind`: one of "bond", "vlan", "bridge", "vrf", "dummy", required.
+- `networking.devices.<name>.bond.mode`: one of "balance-rr", "active-backup", "balance-xor", "broadcast", "802.3ad", "balance-tlb", "balance-alb", default "active-backup". How the bond spreads traffic: `active-backup` uses one port at a time, `802.3ad` is LACP, which the switch has to speak too.
+- `networking.devices.<name>.kind`: one of "bond", "vlan", "bridge", "vrf", "dummy", required. What sort of device.
 - `networking.devices.<name>.members`: a list of items that are each a string, default []. For a bond or bridge, what joins it: links, devices, or interface names.
-- `networking.devices.<name>.mtu`: an integer, optional.
+- `networking.devices.<name>.mtu`: an integer, optional. The device's MTU, such as 9000.
 - `networking.devices.<name>.on`: a string, optional. For a VLAN, the interface it's on: a device, a link, or an interface name.
-- `networking.devices.<name>.sections.<name>`: a table whose values are each a string, required.
+- `networking.devices.<name>.sections.<name>`: a table whose values are each a string, default {}. Settings for the `.netdev` file's section of this name, such as `Bridge.STP = "yes"`.
 - `networking.devices.<name>.table`: an integer, optional. For a VRF, its routing table.
 - `networking.devices.<name>.vlan`: an integer from 1 to 4094, optional. For a VLAN, its id.
-- `networking.dns.cache`: one of "yes", "no", "no-negative", optional.
-- `networking.dns.dns_over_tls`: one of "yes", "no", "opportunistic", optional.
-- `networking.dns.dnssec`: one of "yes", "no", "allow-downgrade", optional.
+- `networking.dns.cache`: one of "yes", "no", "no-negative", optional. Cache answers. `no-negative` caches only names that exist.
+- `networking.dns.dns_over_tls`: one of "yes", "no", "opportunistic", optional. Ask over TLS. `opportunistic` falls back to plain DNS where the server has no TLS.
+- `networking.dns.dnssec`: one of "yes", "no", "allow-downgrade", optional. Check DNSSEC signatures. `allow-downgrade` checks them where the server supports it.
 - `networking.dns.fallback`: a list of items that are each a string, default []. Servers to use when no network provides one.
 - `networking.links.<name>.match.driver`: a string, optional. Such as `mlx5_core`.
 - `networking.links.<name>.match.mac`: a string, optional. The port's permanent MAC address.
 - `networking.links.<name>.match.names`: a list of items that are each a string, default []. Names the kernel gave the ports; globs like `enp*` work.
 - `networking.links.<name>.match.path`: a string, optional. Such as `pci-0000:41:00.*`.
-- `networking.links.<name>.mtu`: an integer, optional.
-- `networking.links.<name>.ring_buffers.rx`: an integer, optional.
-- `networking.links.<name>.ring_buffers.tx`: an integer, optional.
-- `networking.links.<name>.sections.<name>`: a table whose values are each a string, required.
+- `networking.links.<name>.mtu`: an integer, optional. The ports' MTU, such as 9000.
+- `networking.links.<name>.ring_buffers.rx`: an integer, optional. Receive ring entries, such as 4096.
+- `networking.links.<name>.ring_buffers.tx`: an integer, optional. Transmit ring entries, such as 4096.
+- `networking.links.<name>.sections.<name>`: a table whose values are each a string, default {}. Settings for the `.link` file's section of this name, such as `Link.WakeOnLan = "magic"`.
 - `networking.loopback.addresses`: a list of items that are each a string, default []. Addresses on `lo` besides its own, such as `fd00::1/128` for a service announced over BGP.
 - `networking.networks.<name>.accept_ra`: a boolean, optional. Accept IPv6 router advertisements.
 - `networking.networks.<name>.addresses`: a list of items that are each a string, default []. Static addresses with their prefix length, such as `2001:db8::10/64`. A machine value works, as `${machine.address}/64`.
-- `networking.networks.<name>.dhcp`: one of "yes", "no", "ipv4", "ipv6", default "yes".
+- `networking.networks.<name>.dhcp`: one of "yes", "no", "ipv4", "ipv6", default "yes". Which addresses DHCP configures: `no` for an interface with static addresses.
 - `networking.networks.<name>.forwarding`: a boolean, optional. Forward packets arriving on this interface, over IPv4 and IPv6.
 - `networking.networks.<name>.ignore_carrier_loss`: a string, optional. How long to keep the configuration when the link drops, such as `3s`.
 - `networking.networks.<name>.ipv6_privacy`: a boolean, default false. Use temporary IPv6 addresses.
 - `networking.networks.<name>.match`: a list of items that are each a string, required. Interface names to configure; globs like `enp*` work.
-- `networking.networks.<name>.mtu`: an integer, optional.
+- `networking.networks.<name>.mtu`: an integer, optional. The interface's MTU, such as 9000.
 - `networking.networks.<name>.priority`: an integer from 0 to 99, default 50. Orders the file among others; the first file matching an interface applies.
 - `networking.networks.<name>.required_for_online`: a boolean, default true. Whether the machine needs this network to count as online.
 - `networking.networks.<name>.routes`: a list of items that are each a table, default []. Static routes, each with `to` (the default route without one), `via`, `table` (a VRF's name, a number or `main`) and `metric`.
 - `networking.networks.<name>.rp_filter`: one of "strict", "loose", "off", optional. IPv4 reverse path filtering on this interface. The kernel uses the higher of this and `net.ipv4.conf.all.rp_filter` (off 0, strict 1, loose 2), so `off` needs that off too.
 - `networking.networks.<name>.rules`: a list of items that are each a table, default []. Policy routing rules, each with `table` and any of `source`, `to`, `incoming`, `priority` and `family`.
-- `networking.networks.<name>.sections.<name>`: a table whose values are each a string, required.
+- `networking.networks.<name>.sections.<name>`: a table whose values are each a string, default {}. Settings for the `.network` file's section of this name, such as `Network.LLDP = "yes"`.
 - `networking.networks.<name>.vrf`: a string, optional. The VRF device this interface belongs to.
 
 ### networkd
@@ -276,12 +276,12 @@
 ### nginx
 
 - `services.nginx.<name>.boot_health`: a boolean, default false. A boot counts as good only once this service runs, so a generation where it doesn't come up goes back to the last good one.
-- `services.nginx.<name>.enable`: a boolean, default false.
-- `services.nginx.<name>.open_firewall`: a boolean, default false.
-- `services.nginx.<name>.port`: an integer from 1 to 65535, default 80.
-- `services.nginx.<name>.sites.<name>.domains`: a list of items that are each a string, default [].
-- `services.nginx.<name>.sites.<name>.proxy`: a string, optional.
-- `services.nginx.<name>.sites.<name>.root`: an absolute path or one starting with `~/`, optional.
+- `services.nginx.<name>.enable`: a boolean, default false. Run this instance.
+- `services.nginx.<name>.open_firewall`: a boolean, default false. Open `port` in the firewall, so other machines reach it.
+- `services.nginx.<name>.port`: an integer from 1 to 65535, default 80. The port its sites listen on.
+- `services.nginx.<name>.sites.<name>.domains`: a list of items that are each a string, default []. The names the site answers to, such as `example.org`.
+- `services.nginx.<name>.sites.<name>.proxy`: a string, optional. A server to pass requests to instead, such as `http://127.0.0.1:3000`.
+- `services.nginx.<name>.sites.<name>.root`: an absolute path or one starting with `~/`, optional. A directory of files to serve.
 
 ### niri
 
@@ -299,7 +299,7 @@
 - `notify.events`: a list of items that are each one of "boot_failed", "upgrade_failed", default []. The events that are sent: `boot_failed`, `upgrade_failed`. Without any, all of them.
 - `notify.to.<name>.command`: a list of items that are each a string, default []. For `command`: a program and its arguments, given the event as JSON on stdin.
 - `notify.to.<name>.events`: a list of items that are each one of "boot_failed", "upgrade_failed", default []. The events this place hears. Without any, those in `notify.events`.
-- `notify.to.<name>.kind`: one of "webhook", "command", required.
+- `notify.to.<name>.kind`: one of "webhook", "command", required. How events get there: posted to `url`, or given to `command`.
 - `notify.to.<name>.url`: a string, optional. For `webhook`: where the event is posted as JSON. It can be a secret.
 
 ### nushell
@@ -313,22 +313,22 @@
 
 - `services.ollama.acceleration`: one of "auto", "cpu", "rocm", "vulkan", "cuda", default "auto". Which GPUs to use; `auto` picks what the system's packages support.
 - `services.ollama.enable`: a boolean, default false. Whether it's on.
-- `services.ollama.environment`: a table whose values are each a string, required.
+- `services.ollama.environment`: a table whose values are each a string, default {}. More environment variables for the service, such as `OLLAMA_KEEP_ALIVE = "1h"`.
 - `services.ollama.host`: a string, default "127.0.0.1". Address to listen on.
-- `services.ollama.open_firewall`: a boolean, default false.
-- `services.ollama.port`: an integer from 1 to 65535, default 11434.
+- `services.ollama.open_firewall`: a boolean, default false. Open `port` in the firewall, for a `host` other machines reach.
+- `services.ollama.port`: an integer from 1 to 65535, default 11434. The port its API listens on.
 - `services.ollama.rocm_gfx`: a string, optional. The GPU model ROCm should assume, such as `11.0.0`, when it misdetects one.
 
 ### packages
 
-- `packages`: a list of items that are each a string, default [].
+- `packages`: a list of items that are each a string, default []. Packages for everyone on the machine, or in the project's shell, such as `ripgrep`. `wrath search` finds them.
 
 ### pam
 
-- `security.pam.services.<name>.account`: a list of items that are each a table, default [].
-- `security.pam.services.<name>.auth`: a list of items that are each a table, default [].
-- `security.pam.services.<name>.password`: a list of items that are each a table, default [].
-- `security.pam.services.<name>.session`: a list of items that are each a table, default [].
+- `security.pam.services.<name>.account`: a list of items that are each a table, default []. Rules for whether an account may log in now, such as `pam_unix.so`.
+- `security.pam.services.<name>.auth`: a list of items that are each a table, default []. Rules for who someone is: a password, a fingerprint or a key.
+- `security.pam.services.<name>.password`: a list of items that are each a table, default []. Rules for changing a password.
+- `security.pam.services.<name>.session`: a list of items that are each a table, default []. Rules run as a session starts and ends, such as `pam_systemd.so`.
 
 ### pcscd
 
@@ -362,7 +362,7 @@
 
 ### rbw
 
-- `users.<name>.programs.rbw.enable`: a boolean, default false.
+- `users.<name>.programs.rbw.enable`: a boolean, default false. Install rbw and pinentry, and write rbw's settings.
 - `users.<name>.programs.rbw.settings`: any value, default {}. rbw's settings, such as `email`, `base_url` and `lock_timeout`. `pinentry` defaults to `pinentry-auto` on a desktop and `pinentry-curses` elsewhere.
 
 ### restic
@@ -380,8 +380,8 @@
 
 - `secrets.<name>.file`: a string, optional. The encrypted file, relative to the configuration. Defaults to `secrets/<name>.age`.
 - `secrets.<name>.group`: a string, optional. Defaults to the owner's group.
-- `secrets.<name>.mode`: an integer, default 256.
-- `secrets.<name>.owner`: a string, default "root".
+- `secrets.<name>.mode`: an integer, default 256. Its permissions, such as `0o440` to let the group read it too.
+- `secrets.<name>.owner`: a string, default "root". The user who owns the decrypted file, such as the one a service runs as.
 - `secrets.<name>.path`: an absolute path or one starting with `~/`, optional. Another place to link the decrypted file from, such as a key in a home directory.
 - `system.secret_identities`: a list of items that are each an absolute path or one starting with `~/`, default ["/etc/ssh/ssh_host_ed25519_key"]. Private keys on the machine that decrypt its secrets.
 - `system.secret_recipients`: a list of items that are each a string, default []. Public keys `wrath secret` encrypts to: the machine's host key, and the keys of whoever edits its secrets.
@@ -394,14 +394,14 @@
 
 - `services.ssh.boot_health`: a boolean, default false. A boot counts as good only once this service runs, so a generation where it doesn't come up goes back to the last good one.
 - `services.ssh.enable`: a boolean, default false. Whether it's on.
-- `services.ssh.open_firewall`: a boolean, default true.
+- `services.ssh.open_firewall`: a boolean, default true. Open `port` in the firewall. Turn it off to reach SSH only over a VPN.
 - `services.ssh.password_authentication`: a boolean, default false. Also let people log in with a password.
-- `services.ssh.port`: an integer from 1 to 65535, default 22.
+- `services.ssh.port`: an integer from 1 to 65535, default 22. The port sshd listens on.
 - `users.<name>.authorized_keys`: a list of items that are each a string, default []. Public keys that can log in as this user over SSH.
 
 ### ssh-client
 
-- `users.<name>.programs.ssh.enable`: a boolean, default false.
+- `users.<name>.programs.ssh.enable`: a boolean, default false. Write `~/.ssh/config`.
 - `users.<name>.programs.ssh.hosts`: a table whose values are each any value, default {}. Settings for each `Host` pattern, such as `"*".ServerAliveInterval = 15`, or a `Match` line. `*` comes last, since ssh takes the first value it finds.
 - `users.<name>.programs.ssh.includes`: a list of items that are each a string, default []. Files ssh reads first, such as `~/.ssh/config.d/*.conf`.
 
@@ -419,32 +419,32 @@
 - `services.starmole.operators`: a list of items that are each a string, optional. Who may use the daemon besides root. Defaults to the users in `wheel`.
 - `services.starmole.peers`: a list of items that are each a table, default []. Machines known by node id, without certificates.
 - `services.starmole.services.<name>.connect`: a string, required. `IP:PORT` or a Unix socket's path.
-- `services.starmole.services.<name>.identity`: a boolean, default false.
+- `services.starmole.services.<name>.identity`: a boolean, default false. Start each connection with a line saying which machine calls.
 
 ### state
 
 - `state.directories`: a list of items that are each a string, default []. Kept as they are.
-- `state.files`: a list of items that are each a string, default [].
-- `users.<name>.state.directories`: a list of items that are each a string, default [].
-- `users.<name>.state.files`: a list of items that are each a string, default [].
+- `state.files`: a list of items that are each a string, default []. Single files to keep, such as `/etc/machine-id`.
+- `users.<name>.state.directories`: a list of items that are each a string, default []. Directories in the home to keep, such as `.ssh` or `Documents`.
+- `users.<name>.state.files`: a list of items that are each a string, default []. Single files in the home to keep, such as `.zsh_history`.
 
 ### syncthing
 
 - `services.syncthing.<name>.cert`: an absolute path or one starting with `~/`, optional. A file with the device's certificate, or a secret.
 - `services.syncthing.<name>.config_dir`: an absolute path or one starting with `~/`, optional. Defaults to `.config/syncthing` in the data directory.
-- `services.syncthing.<name>.data_dir`: an absolute path or one starting with `~/`, default "/var/lib/syncthing".
-- `services.syncthing.<name>.devices.<name>.addresses`: a list of items that are each a string, default ["dynamic"].
+- `services.syncthing.<name>.data_dir`: an absolute path or one starting with `~/`, default "/var/lib/syncthing". Its home, where its database is kept.
+- `services.syncthing.<name>.devices.<name>.addresses`: a list of items that are each a string, default ["dynamic"]. Where to reach it, such as `tcp://nas.lan:22000`. `dynamic` finds it by discovery.
 - `services.syncthing.<name>.devices.<name>.id`: a string, required. The device ID, as Syncthing shows it.
 - `services.syncthing.<name>.folders.<name>.devices`: a list of items that are each a string, default []. Names of devices to share with.
-- `services.syncthing.<name>.folders.<name>.label`: a string, optional.
+- `services.syncthing.<name>.folders.<name>.label`: a string, optional. The name Syncthing shows for it.
 - `services.syncthing.<name>.folders.<name>.path`: an absolute path or one starting with `~/`, required. Where the folder is; `~/` is the instance user's home.
-- `services.syncthing.<name>.folders.<name>.versioning.params`: a table whose values are each a string, required.
-- `services.syncthing.<name>.folders.<name>.versioning.type`: one of "none", "simple", "staggered", "trashcan", "external", default "none".
+- `services.syncthing.<name>.folders.<name>.versioning.params`: a table whose values are each a string, default {}. Settings for the versioning `type`, such as `keep = "10"` for `simple`.
+- `services.syncthing.<name>.folders.<name>.versioning.type`: one of "none", "simple", "staggered", "trashcan", "external", default "none". How old versions of changed or deleted files are kept, if at all.
 - `services.syncthing.<name>.group`: a string, optional. Defaults to `syncthing` for the default user, else `users`.
 - `services.syncthing.<name>.key`: an absolute path or one starting with `~/`, optional. A file with the device's private key, or a secret.
-- `services.syncthing.<name>.open_firewall`: a boolean, default false.
+- `services.syncthing.<name>.open_firewall`: a boolean, default false. Open the sync port, 22000, and local discovery's, 21027.
 - `services.syncthing.<name>.port`: an integer from 1 to 65535, default 8384. Port of the web interface on localhost.
-- `services.syncthing.<name>.user`: a string, default "syncthing".
+- `services.syncthing.<name>.user`: a string, default "syncthing". The user it runs as, such as yourself to sync folders in your home.
 
 ### system
 
@@ -456,7 +456,7 @@
 - `services.tailscale.boot_health`: a boolean, default false. A boot counts as good only once this service runs, so a generation where it doesn't come up goes back to the last good one.
 - `services.tailscale.enable`: a boolean, default false. Whether it's on.
 - `services.tailscale.flags`: a list of items that are each a string, default []. More flags for tailscaled.
-- `services.tailscale.interface`: a string, default "tailscale0".
+- `services.tailscale.interface`: a string, default "tailscale0". The name of the tailnet's interface.
 - `services.tailscale.open_firewall`: a boolean, default false. Open the UDP port.
 - `services.tailscale.port`: an integer from 1 to 65535, default 41641. UDP port for direct connections.
 - `services.tailscale.trust_interface`: a boolean, default false. Accept all traffic arriving over the tailnet.
@@ -484,25 +484,25 @@
 
 - `users.<name>.services.<name>.autostart`: a boolean, default true. Whether it starts on its own: with the session for a home, with `wrath up` for a project. Otherwise it's started by hand.
 - `users.<name>.services.<name>.command`: a list of items that are each a string, required. The program and its arguments. Programs on PATH need no path.
-- `users.<name>.services.<name>.description`: a string, optional.
-- `users.<name>.services.<name>.environment`: a table whose values are each a string, default {}.
+- `users.<name>.services.<name>.description`: a string, optional. What it is, shown in status and logs. Its name without one.
+- `users.<name>.services.<name>.environment`: a table whose values are each a string, default {}. Environment variables it runs with, such as `PORT = "8080"`.
 - `users.<name>.services.<name>.needs`: a list of items that are each a string, default []. Other services of the same home or project, which start first.
 - `users.<name>.services.<name>.ready`: a string, default "started". When it counts as started: `started`, `exit` for a task that runs once, or `tcp:PORT` once something listens there.
-- `users.<name>.services.<name>.restart`: one of "on-failure", "always", "never", default "on-failure".
+- `users.<name>.services.<name>.restart`: one of "on-failure", "always", "never", default "on-failure". When it's started again after it stops.
 - `users.<name>.services.<name>.systemd`: any value, default {}. Unit settings only systemd has, by section, such as `Service.Nice`.
 
 ### users
 
-- `users.<name>.description`: a string, optional.
-- `users.<name>.extra_groups`: a list of items that are each a string, default [].
-- `users.<name>.group`: a string, default "users".
-- `users.<name>.home`: an absolute path or one starting with `~/`, optional.
+- `users.<name>.description`: a string, optional. The user's full name, or what a system account is for.
+- `users.<name>.extra_groups`: a list of items that are each a string, default []. Other groups the user is in, such as `wheel` for sudo.
+- `users.<name>.group`: a string, default "users". The primary group.
+- `users.<name>.home`: an absolute path or one starting with `~/`, optional. The home directory. `/home/<name>` without it, or `/var/empty` for a system account.
 - `users.<name>.initial_hashed_password`: a string, optional. The password hash a new account starts with. `passwd` on the machine replaces it.
 - `users.<name>.linger`: a boolean, default false. Start the user's services at boot instead of at their first login. Without it, lingering turned on with `loginctl` is turned off again.
-- `users.<name>.packages`: a list of items that are each a string, default [].
+- `users.<name>.packages`: a list of items that are each a string, default []. Packages for this user alone, on their PATH, such as `ripgrep`.
 - `users.<name>.shell`: a string, optional. The login shell: `bash`, `zsh`, `fish` or `nushell`, which the system then has, or the path of another. Bash when unset.
-- `users.<name>.system`: a boolean, default false.
-- `users.<name>.uid`: an integer, optional.
+- `users.<name>.system`: a boolean, default false. An account for a service to run as, which nobody logs in to.
+- `users.<name>.uid`: an integer, optional. The user's id, such as 1000, to match another machine's. One is picked without it.
 
 ### wireless
 
@@ -524,7 +524,7 @@
 
 ### zram
 
-- `zram.algorithm`: a string, default "zstd".
+- `zram.algorithm`: a string, default "zstd". How it compresses, such as `lz4` for speed over size.
 - `zram.enable`: a boolean, default false. Whether it's on.
 - `zram.size`: a string, default "ram / 2". How big it is, as an expression of `ram`, in megabytes.
 
@@ -551,17 +551,17 @@
 
 ### packages
 
-- `packages`: a list of items that are each a string, default [].
+- `packages`: a list of items that are each a string, default []. Packages for everyone on the machine, or in the project's shell, such as `ripgrep`. `wrath search` finds them.
 
 ### project-services
 
 - `services.<name>.autostart`: a boolean, default true. Whether it starts on its own: with the session for a home, with `wrath up` for a project. Otherwise it's started by hand.
 - `services.<name>.command`: a list of items that are each a string, required. The program and its arguments. Programs on PATH need no path.
-- `services.<name>.description`: a string, optional.
-- `services.<name>.environment`: a table whose values are each a string, default {}.
+- `services.<name>.description`: a string, optional. What it is, shown in status and logs. Its name without one.
+- `services.<name>.environment`: a table whose values are each a string, default {}. Environment variables it runs with, such as `PORT = "8080"`.
 - `services.<name>.needs`: a list of items that are each a string, default []. Other services of the same home or project, which start first.
 - `services.<name>.ready`: a string, default "started". When it counts as started: `started`, `exit` for a task that runs once, or `tcp:PORT` once something listens there.
-- `services.<name>.restart`: one of "on-failure", "always", "never", default "on-failure".
+- `services.<name>.restart`: one of "on-failure", "always", "never", default "on-failure". When it's started again after it stops.
 - `services.<name>.systemd`: any value, default {}. Unit settings only systemd has, by section, such as `Service.Nice`.
 
 ### scripts

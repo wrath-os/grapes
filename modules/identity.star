@@ -16,7 +16,7 @@ module(
     user_options = {
         "identity": types.record(
             name = option(types.str, optional = True, doc = "The name commits are made under."),
-            email = option(types.str, optional = True),
+            email = option(types.str, optional = True, doc = "The email commits are made under."),
             signing_key = option(
                 types.path,
                 optional = True,
@@ -25,9 +25,14 @@ module(
             ),
             repositories = option(
                 types.map(types.record(
-                    name = option(types.str, optional = True),
-                    email = option(types.str, optional = True),
-                    signing_key = option(types.path, optional = True, runtime = True),
+                    name = option(types.str, optional = True, doc = "The name used there."),
+                    email = option(types.str, optional = True, doc = "The email used there."),
+                    signing_key = option(
+                        types.path,
+                        optional = True,
+                        runtime = True,
+                        doc = "The key that signs there, such as a work key.",
+                    ),
                     sign = option(
                         types.bool,
                         optional = True,

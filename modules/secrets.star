@@ -9,9 +9,17 @@ secret = types.record(
         optional = True,
         doc = "The encrypted file, relative to the configuration. Defaults to `secrets/<name>.age`.",
     ),
-    owner = option(types.str, default = "root"),
+    owner = option(
+        types.str,
+        default = "root",
+        doc = "The user who owns the decrypted file, such as the one a service runs as.",
+    ),
     group = option(types.str, optional = True, doc = "Defaults to the owner's group."),
-    mode = option(types.int, default = 0o400),
+    mode = option(
+        types.int,
+        default = 0o400,
+        doc = "Its permissions, such as `0o440` to let the group read it too.",
+    ),
     path = option(
         types.path,
         optional = True,

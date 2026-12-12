@@ -107,7 +107,11 @@ module(
             services = option(
                 types.map(types.record(
                     connect = option(types.str, doc = "`IP:PORT` or a Unix socket's path."),
-                    identity = option(types.bool, default = False),
+                    identity = option(
+                        types.bool,
+                        default = False,
+                        doc = "Start each connection with a line saying which machine calls.",
+                    ),
                 )),
                 doc = "What this machine offers by name.",
             ),

@@ -5,14 +5,25 @@
 load("lib/merge.star", "merge")
 
 service = types.record(
-    description = option(types.str, optional = True),
+    description = option(
+        types.str,
+        optional = True,
+        doc = "What it is, shown in status and logs. Its name without one.",
+    ),
     command = option(
         types.list(types.str),
         required = True,
         doc = "The program and its arguments. Programs on PATH need no path.",
     ),
-    environment = option(types.map(types.str)),
-    restart = option(types.one_of(["on-failure", "always", "never"]), default = "on-failure"),
+    environment = option(
+        types.map(types.str),
+        doc = "Environment variables it runs with, such as `PORT = \"8080\"`.",
+    ),
+    restart = option(
+        types.one_of(["on-failure", "always", "never"]),
+        default = "on-failure",
+        doc = "When it's started again after it stops.",
+    ),
     needs = option(
         types.set(types.str),
         doc = "Other services of the same home or project, which start first.",

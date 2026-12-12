@@ -48,13 +48,17 @@ module(
     name = "ssh",
     options = {
         "services.ssh": types.record(
-            port = option(types.port, default = 22),
+            port = option(types.port, default = 22, doc = "The port sshd listens on."),
             password_authentication = option(
                 types.bool,
                 default = False,
                 doc = "Also let people log in with a password.",
             ),
-            open_firewall = option(types.bool, default = True),
+            open_firewall = option(
+                types.bool,
+                default = True,
+                doc = "Open `port` in the firewall. Turn it off to reach SSH only over a VPN.",
+            ),
             boot_health = boot_health(),
         ),
     },

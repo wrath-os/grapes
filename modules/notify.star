@@ -34,7 +34,11 @@ esac
 """
 
 place = types.record(
-    kind = option(types.one_of(["webhook", "command"]), required = True),
+    kind = option(
+        types.one_of(["webhook", "command"]),
+        required = True,
+        doc = "How events get there: posted to `url`, or given to `command`.",
+    ),
     url = option(
         types.str,
         optional = True,

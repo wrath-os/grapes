@@ -38,7 +38,7 @@ module(
     options = {},
     user_options = {
         "programs.ssh": types.record(
-            enable = option(types.bool, default = False),
+            enable = option(types.bool, default = False, doc = "Write `~/.ssh/config`."),
             hosts = option(
                 types.map(types.freeform),
                 default = {},

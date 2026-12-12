@@ -90,14 +90,22 @@ module(
                 doc = "Which GPUs to use; `auto` picks what the system's packages support.",
             ),
             host = option(types.str, default = "127.0.0.1", doc = "Address to listen on."),
-            port = option(types.port, default = 11434),
-            open_firewall = option(types.bool, default = False),
+            port = option(types.port, default = 11434, doc = "The port its API listens on."),
+            open_firewall = option(
+                types.bool,
+                default = False,
+                doc = "Open `port` in the firewall, for a `host` other machines reach.",
+            ),
             rocm_gfx = option(
                 types.str,
                 optional = True,
                 doc = "The GPU model ROCm should assume, such as `11.0.0`, when it misdetects one.",
             ),
-            environment = types.map(types.str),
+            environment = option(
+                types.map(types.str),
+                doc = "More environment variables for the service, such as " +
+                      "`OLLAMA_KEEP_ALIVE = \"1h\"`.",
+            ),
         ),
     },
     enable = False,

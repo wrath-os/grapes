@@ -23,6 +23,13 @@ def render(ctx: Context) -> None:
 
 module(
     name = "fprintd",
-    options = {"services.fprintd.enable": option(types.bool, default = False)},
+    options = {
+        "services.fprintd.enable": option(
+            types.bool,
+            default = False,
+            doc = "Log in and use sudo with a fingerprint, tried before the password. " +
+                  "`fprintd-enroll` records one.",
+        ),
+    },
     render = render,
 )

@@ -56,7 +56,11 @@ module(
     name = "tailscale",
     options = {
         "services.tailscale": types.record(
-            interface = option(types.str, default = "tailscale0"),
+            interface = option(
+                types.str,
+                default = "tailscale0",
+                doc = "The name of the tailnet's interface.",
+            ),
             port = option(types.port, default = 41641, doc = "UDP port for direct connections."),
             open_firewall = option(types.bool, default = False, doc = "Open the UDP port."),
             trust_interface = option(

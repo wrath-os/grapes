@@ -8,8 +8,14 @@ ALWAYS_KEPT = ["/etc/wrath", "/var/lib/wrath"]
 ACCOUNTS = "/var/lib/wrath/accounts"
 
 kept = types.record(
-    directories = option(types.set(types.str)),
-    files = option(types.set(types.str)),
+    directories = option(
+        types.set(types.str),
+        doc = "Directories in the home to keep, such as `.ssh` or `Documents`.",
+    ),
+    files = option(
+        types.set(types.str),
+        doc = "Single files in the home to keep, such as `.zsh_history`.",
+    ),
 )
 
 def check_inside(ctx: Context, at: str | list[str], path: str) -> None:
@@ -94,7 +100,10 @@ module(
     name = "state",
     options = {
         "state.directories": option(types.set(types.str), doc = "Kept as they are."),
-        "state.files": option(types.set(types.str)),
+        "state.files": option(
+            types.set(types.str),
+            doc = "Single files to keep, such as `/etc/machine-id`.",
+        ),
     },
     user_options = {"state": option(kept, default = {})},
     render = render,

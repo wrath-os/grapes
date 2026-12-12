@@ -44,7 +44,11 @@ module(
     options = {},
     user_options = {
         "programs.jujutsu": types.record(
-            enable = option(types.bool, default = False),
+            enable = option(
+                types.bool,
+                default = False,
+                doc = "Install Jujutsu and write `~/.config/jj/config.toml`.",
+            ),
             name = option(types.str, optional = True, doc = "Instead of `identity.name`."),
             email = option(types.str, optional = True, doc = "Instead of `identity.email`."),
             signing_key = option(

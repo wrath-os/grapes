@@ -59,7 +59,11 @@ module(
             ),
             icons = option(types.str, default = "Adwaita", doc = "The icon theme."),
             cursor = option(types.str, default = "Adwaita", doc = "The cursor theme."),
-            cursor_size = option(types.range(8, 256), default = 24),
+            cursor_size = option(
+                types.range(8, 256),
+                default = 24,
+                doc = "The cursor's size in pixels, such as 32 on a high-resolution screen.",
+            ),
         ),
     },
     render = render,

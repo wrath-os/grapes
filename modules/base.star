@@ -85,8 +85,16 @@ module(
     name = "base",
     options = {
         "boot": types.record(
-            loader = option(types.one_of(["systemd-boot"]), default = "systemd-boot"),
-            kernel_params = option(types.list(types.str)),
+            loader = option(
+                types.one_of(["systemd-boot"]),
+                default = "systemd-boot",
+                doc = "The boot loader, which lists each generation in its menu.",
+            ),
+            kernel_params = option(
+                types.list(types.str),
+                doc = "More options on the kernel's command line, such as `quiet` or " +
+                      "`amd_pstate=active`.",
+            ),
             secure_boot = option(
                 types.bool,
                 default = False,
