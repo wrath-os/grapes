@@ -322,6 +322,56 @@ style (Starlark), the builder (Rust), or the recipe.
 - **Belongs in:** a style for helix's grammars, or the cargo style's options.
 - **Status:** open.
 
+### cgo programs keep every build dependency in their run path
+
+- **Seen in:** ollama, podman and ipp-usb: their programs' run paths name Go, binutils, gawk, bash
+  and, for ollama, shaderc, so each is a runtime reference and in the package's closure.
+- **What happened:** cgo links with the compiler wrapper's flags, which give a run path entry for
+  every dependency's `lib`, whether the program loads anything from it or not. A build of ollama
+  also left `/build/src/...` in the run path of llama.cpp's libraries.
+- **What we did:** nothing yet; the programs work, the closures are bigger than they need be.
+- **What would prevent it:** the builder dropping run path entries no `NEEDED` library is found
+  in, and entries under `/build`, after the install, for every package.
+- **Belongs in:** the builder.
+- **Status:** open.
+
+### configure insists on intltool when only translations use it
+
+- **Seen in:** libdbusmenu, whose configure checks for intltool, its Perl and XML::Parser, and
+  gettext, for the `po` directory alone.
+- **What happened:** configure stopped at each in turn.
+- **What we did:** the recipe gives configure stand-ins for the intltool scripts and their Perl,
+  takes gettext, and leaves `po` out of the build.
+- **What would prevent it:** an intltool recipe, with Perl's XML::Parser, when a second project
+  needs it; until then the stand-ins are short.
+- **Belongs in:** the recipe.
+- **Status:** worked around in libdbusmenu.
+
+### Introspection that a project builds whatever its options say
+
+- **Seen in:** ayatana-ido, which needs Vala inside its introspection block, and
+  libayatana-appindicator, whose introspection needs GTK 3's, which grapes didn't have.
+- **What happened:** CMake stopped at `find_package(Vala REQUIRED)` and the scanner at a missing
+  `Gtk-3.0.gir`.
+- **What we did:** `prepare` takes the block out of the project's CMake, and a `grep` checks it
+  did. Nothing here uses their bindings.
+- **What would prevent it:** a Vala recipe, and gtk3-gir, so the block can stay.
+- **Belongs in:** the recipes.
+- **Status:** worked around; gtk3-gir exists now, for GIMP.
+
+### Typelibs name their libraries without a path
+
+- **Seen in:** GIMP, which runs its Python plug-ins in the build to make its splash: PyGObject
+  loaded Pango's typelib, which names `libpango-1.0.so.0`, and Python's run path doesn't have it.
+- **What happened:** the plug-in failed to import `Gimp`, and the build stopped.
+- **What we did:** GIMP's build sets `LD_LIBRARY_PATH` from its dependencies' run paths, and
+  installs `environ/wrath.env`, which GIMP gives its plug-ins: the libraries, typelibs and
+  PyGObject they load.
+- **What would prevent it:** the `-gir` recipes writing each library's store path into the
+  typelib, so any program loading it through introspection finds it.
+- **Belongs in:** the `-gir` recipes, or a step every typelib goes through.
+- **Status:** worked around in GIMP.
+
 ## Prevented
 
 ### A plan fetched every recipe's sources
@@ -933,6 +983,39 @@ style (Starlark), the builder (Rust), or the recipe.
   `view = false`; or the prebuilt style finding gcc's runtime library itself.
 - **Belongs in:** the builder's message, then the prebuilt style.
 - **Status:** worked around.
+
+### A library's own run path hides the program's
+
+- **Seen in:** Spotify, whose `libcef.so` has `RUNPATH=$ORIGIN`: the loader looked for NSS and
+  the rest only in Spotify's directory, and the program didn't start.
+- **What happened:** the prebuilt style's check traced every file with `LD_LIBRARY_PATH` set to
+  the programs' run path, which found what the loader at run time doesn't, so it passed. The
+  smoke caught it.
+- **What we did:** programs are traced as they start, without `LD_LIBRARY_PATH`, and the
+  prebuilt style's `libraries` gives a named library the programs' run path.
+- **What would prevent it:** the check, now: it fails with the libraries the program misses.
+- **Belongs in:** the prebuilt style.
+- **Status:** prevented for every prebuilt recipe; all of them pass it.
+
+### Node addons take Node's functions from the program
+
+- **Seen in:** Slack, whose `*.node` addons leave `napi_*` functions to Electron, which loads them.
+- **What happened:** the prebuilt style's check reported each as an undefined symbol.
+- **What we did:** the check leaves out `napi_`, `node_api_` and `uv_` symbols of `*.node` files,
+  and still reports their missing libraries: Slack's keymap addon needed libxkbfile.
+- **What would prevent it:** the check, now.
+- **Belongs in:** the prebuilt style.
+- **Status:** prevented.
+
+### Builds published only as Debian packages
+
+- **Seen in:** Slack and Spotify, which publish no tarball for Linux.
+- **What happened:** sources unpack tarballs and zips; a `.deb` is an `ar` archive around one.
+- **What we did:** the prebuilt style's `deb` names a package fetched as a file and unpacks its
+  data in its place, and `from` takes the build from a directory in it, such as `usr/lib/slack`.
+- **What would prevent it:** the style, now.
+- **Belongs in:** the prebuilt style.
+- **Status:** prevented.
 
 ## Working on recipes
 
