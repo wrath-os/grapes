@@ -5,6 +5,8 @@ OnFailure=wrath-upgrade-failed.target
 Wants=network-online.target
 
 [Service]
+CPUWeight=20
 ExecStart=/run/system/bin/wrath apply --automatic
 ExecStartPost=/run/system/bin/wrath clean --yes --keep 3
+IOWeight=20
 Type=oneshot

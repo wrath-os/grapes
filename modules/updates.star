@@ -29,6 +29,9 @@ def render(ctx: Context) -> None:
             "Type": "oneshot",
             # The running system's own wrath, which a switch moves on with it.
             "ExecStart": "/run/system/bin/wrath apply --automatic",
+            # What it builds waits for what the machine is for.
+            "CPUWeight": 20,
+            "IOWeight": 20,
         },
     }
     if ctx.read("updates.clean"):
