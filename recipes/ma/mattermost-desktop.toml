@@ -1,0 +1,36 @@
+# Mattermost's desktop app, Electron as Mattermost builds it for any distribution. It brings its
+# own FFmpeg and Vulkan loader; GTK, NSS and what Chromium loads as it runs are the system's. It
+# sandboxes itself with user namespaces, so the setuid helper is left out.
+[[package]]
+id = "mattermost-desktop"
+version = "6.4.1"
+description = "Desktop app for Mattermost, the team chat"
+scope = "runtime"
+deps = [
+  "glib", "nss", "nspr", "at-spi2-core", "libcups", "dbus", "expat", "mesa", "libdrm", "systemd",
+  "libX11", "libxcb", "libXcomposite", "libXdamage", "libXext", "libXfixes", "libXrandr",
+  "libxkbcommon", "pango", "cairo", "gtk3", "alsa-lib", "libpulse", "pipewire", "wayland",
+]
+arch_names = { x86_64 = "x64", aarch64 = "arm64" }
+sources = [{ url = "https://github.com/mattermost/desktop/releases/download/v{version}/mattermost-desktop-{version}-linux-{arch_name}.tar.gz" }]
+smoke = ["bin/mattermost-desktop --version"]
+
+[package.prebuilt]
+programs = { mattermost-desktop = "com.Mattermost.Desktop" }
+remove = ["chrome-sandbox", "create_desktop_file.sh"]
+install = '''
+mkdir -p $DEST$PREFIX/share/icons/hicolor/256x256/apps $DEST$PREFIX/share/applications
+cp $app/app_icon.png $DEST$PREFIX/share/icons/hicolor/256x256/apps/mattermost-desktop.png
+cat > $DEST$PREFIX/share/applications/mattermost-desktop.desktop <<EOF
+[Desktop Entry]
+Type=Application
+Name=Mattermost
+Comment=Team chat
+Exec=mattermost-desktop %U
+Icon=mattermost-desktop
+StartupWMClass=com.Mattermost.Desktop
+Terminal=false
+Categories=Network;InstantMessaging;
+MimeType=x-scheme-handler/mattermost;
+EOF
+'''

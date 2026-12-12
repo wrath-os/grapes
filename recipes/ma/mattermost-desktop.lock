@@ -1,0 +1,9 @@
+[mattermost-desktop]
+style = "prebuilt"
+record = "444f40b84284ea8304f3a64a0a21e653e6ce3d4f6b025c765ca966812b5171d3"
+from = "2d89adad2a4c9e033c7fa9c61b00a94cdb7d191605ef304f2cd52c8a8ebab77a"
+deps = ["patchelf"]
+
+[[mattermost-desktop.sources]]
+url = "https://github.com/mattermost/desktop/releases/download/v6.4.1/mattermost-desktop-6.4.1-linux-x64.tar.gz"
+hash = "45af4b842ebea7f8794b31828c63d5df962a0b0e2e74877f75089fba0cf8339a"
