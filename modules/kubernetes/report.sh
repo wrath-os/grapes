@@ -73,7 +73,7 @@ if [ -n "$asked" ]; then
 fi
 
 if systemctl -q is-failed kubernetes-upgraded.service; then
-    say false "ready$etcd, but not with the system it was upgraded to, so other nodes wait"
+    say false "ready$etcd, but not with the system it was upgraded to, so it keeps its turn"
 fi
 if [ -n "$etcd" ] && systemctl -q is-failed kubernetes-snapshot.service; then
     say false "ready$etcd, but saving the cluster's state failed"

@@ -91,7 +91,7 @@ def access() -> dict[str, typing.Any]:
             ],
         },
         binding("wrath:node", "wrath:node", "Group", "system:nodes"),
-        # Nodes say whose turn it is to upgrade.
+        # Nodes say which of them have their turn to upgrade.
         {
             "apiVersion": "rbac.authorization.k8s.io/v1",
             "kind": "Role",
@@ -371,8 +371,8 @@ def report(ctx: Context) -> None:
     })
 
 def upgrades(ctx: Context, controls: bool) -> None:
-    """Has nodes go one at a time through what stops any of their parts. A part that's started
-    with others, such as everything with `kubernetes.service`, is here by what it's started with."""
+    """Has nodes take turns at what stops any of their parts. A part that's started with others,
+    such as everything with `kubernetes.service`, is here by what it's started with."""
     parts = ["kubernetes", "containerd", "kubelet", "kubernetes-api", "flanneld", "kube-proxy"]
     if controls:
         parts += ["etcd", "kube-apiserver", "kube-controller-manager", "kube-scheduler"]
@@ -808,6 +808,15 @@ def render(ctx: Context) -> None:
             ("only the minor version before `version` can be gone back to, which is 1.%d; " +
              "without `behave_as`, the cluster is %s") % (int(version[2:]) - 1, version),
         )
+    limits = cfg["upgrades"]
+    if limits["workers"] < 1:
+        ctx.error("services.kubernetes.upgrades.workers", "at least one has to go at a time")
+    elif limits["failed"] < 0 or limits["failed"] >= limits["workers"]:
+        ctx.error(
+            "services.kubernetes.upgrades.failed",
+            "those that failed count among the `workers` that go at once, so fewer than %d can" %
+            limits["workers"],
+        )
     dns, api = [
         nth_address(ctx, "services.kubernetes.service_cidr", cfg["service_cidr"], n)
         for n in [10, 1]
@@ -818,6 +827,7 @@ def render(ctx: Context) -> None:
         "control_planes": planes,
         "version": version,
         "behave_as": cfg.get("behave_as", ""),
+        "upgrades": limits,
         "node_networks": cfg["node_networks"],
         "api_address": api,
         "endpoint": cfg.get("endpoint", ""),
@@ -968,6 +978,20 @@ module(
                       "cluster's own unless there's only one.",
             ),
             labels = option(types.map(types.str), doc = "Labels the node joins with."),
+            upgrades = types.record(
+                workers = option(
+                    types.int,
+                    default = 1,
+                    doc = "How many workers may upgrade at once. Control planes always go one at " +
+                          "a time, with no worker beside them.",
+                ),
+                failed = option(
+                    types.int,
+                    default = 0,
+                    doc = "How many workers may have failed to upgrade before the rest wait. " +
+                          "They count among the `workers` that go at once until they're well.",
+                ),
+            ),
             snapshots = types.record(
                 when = option(
                     types.str,

@@ -1,7 +1,8 @@
 #!/bin/sh
-# Has a say before an upgrade that restarts this node's parts or the machine. Nodes go one at a
-# time: which one has its turn is in the cluster, in the `wrath-upgrade` ConfigMap. Exits with 75 to
-# wait, and says why. Once this node has its turn, pods are moved off it if they can't stay.
+# Has a say before an upgrade that restarts this node's parts or the machine. Control planes go one
+# at a time, and workers as many at once as `upgrades.workers` says: the nodes that have their turn
+# are in the cluster, in the `wrath-upgrade` ConfigMap, as `turn.NODE`. Exits with 75 to wait, and
+# says why. Once this node has its turn, pods are moved off it if they can't stay.
 set -eu
 . /run/kubernetes/node.env
 wait_for() { echo "$1"; exit 75; }
@@ -113,41 +114,77 @@ if [ -e "$admin" ] && [ -n "$OTHERS" ]; then
     done
 fi
 
-turn() { kube -n kube-system get configmap wrath-upgrade -o json; }
-# set_turn JQ [ARGS]: changes the turn, unless another node changed it since `$turn` was read.
+turns() { kube -n kube-system get configmap wrath-upgrade -o json; }
+mine() { echo "$turns" | jq -ce --arg turn "turn.$NODE_NAME" '.data[$turn] // "" | fromjson?'; }
+# set_turn TURN: makes this node's turn TURN, unless the turns changed since `$turns` was read.
 set_turn() {
-    echo "$turn" | jq "$@" | kube replace -f - >/dev/null
+    echo "$turns" | jq --arg turn "turn.$NODE_NAME" --arg mine "$1" '.data[$turn] = $mine' |
+        kube replace -f - >/dev/null 2>&1
+}
+# change_turn JQ [ARGS]: changes this node's turn. Others may change theirs meanwhile, so it tries
+# again. `kube upgrade --resume` may have taken this one's.
+change_turn() {
+    for _ in 1 2 3 4 5; do
+        if turns=$(turns); then
+            mine=$(mine) || refuse "someone took this node's turn"
+            ! set_turn "$(echo "$mine" | jq -c "$@")" || return 0
+        fi
+        sleep 1
+    done
+    return 1
+}
+# A control plane goes alone, also as it becomes one or is one no more.
+alone=$(jq .control_plane "$WRATH_INPUT")
+[ ! -e "$admin" ] || alone=true
+# Why this node can't go now, if it can't: which others have their turn, and whether they got
+# through. One that has had its turn for an hour and a half didn't, though it can't say so.
+waits() {
+    echo "$turns" | jq -r --arg turn "turn.$NODE_NAME" --argjson now "$(date +%s)" \
+        --argjson alone "$alone" --slurpfile input "$WRATH_INPUT" '$input[0].upgrades as $limits
+        | [.data // {} | to_entries[] | select((.key | startswith("turn.")) and .key != $turn)
+            | {name: .key[5:]} + (.value | fromjson)] as $others
+        | [$others[] | select(.failed or .at < $now - 5400) | .name] as $failed
+        | ($others | map(select(.alone)) + . | .[0]
+            | "\(.name) is upgrading, since \(.since)") as $first
+        | if $others == [] then empty
+          elif $alone or any($others[]; .alone) then $first
+          elif ($failed | length) > $limits.failed then
+            "\($failed | join(", ")) didn'\''t get through an upgrade"
+          elif ($others | length) < $limits.workers then empty
+          elif ($others | length) == 1 then $first
+          else "\($others | length) workers are upgrading, and no more go at once" end'
 }
 # A cluster from before there were turns has nowhere to keep one.
-[ ! -e "$admin" ] || turn >/dev/null 2>&1 ||
+[ ! -e "$admin" ] || turns >/dev/null 2>&1 ||
     kube -n kube-system create configmap wrath-upgrade >/dev/null 2>&1 || true
-turn=$(turn) || wait_for "the cluster doesn't say whose turn it is yet"
-holder=$(echo "$turn" | jq -r '.data.node // ""')
-undo='"$WRATH_SYSTEM/etc/wrath/commands/kube-after-upgrade" --undo >&2 || true'
-# Reads the turn again, which `kube upgrade --resume` may have given to another node.
-keeps_turn() {
-    turn=$(turn) || refuse "the cluster's API doesn't answer"
-    [ "$(echo "$turn" | jq -r '.data.node // ""')" = "$NODE_NAME" ] ||
-        refuse "someone took this node's turn"
-}
-if [ "$holder" != "$NODE_NAME" ]; then
-    [ -z "$holder" ] ||
-        wait_for "$(echo "$turn" | jq -r '"\(.data.node) is upgrading, since \(.data.since)"')"
-    set_turn --arg node "$NODE_NAME" --arg since "$(date -u '+%Y-%m-%d %H:%M UTC')" \
-        '.data += {node: $node, since: $since}' 2>/dev/null ||
-        wait_for "another node took its turn first"
+turns=$(turns) || wait_for "the cluster doesn't say whose turn it is yet"
+trap 'exit 1' INT TERM
+if ! mine >/dev/null; then
+    for try in 1 2 3 4 5; do
+        why=$(waits)
+        [ -z "$why" ] || wait_for "$why"
+        # From here, anything but going on gives the turn back. That includes a try that seemed to
+        # fail, as its answer may have been lost.
+        trap '"$WRATH_SYSTEM/etc/wrath/commands/kube-after-upgrade" --undo >&2 || true' EXIT
+        # It may still wait to give up a turn someone took, and would give up this one.
+        systemctl stop kubernetes-upgraded.service 2>/dev/null || true
+        ! set_turn "$(jq -nc --arg since "$(date -u '+%Y-%m-%d %H:%M UTC')" \
+            --argjson at "$(date +%s)" --argjson alone "$alone" '$ARGS.named')" || break
+        [ "$try" -lt 5 ] || wait_for "other nodes took their turns first"
+        sleep 1
+        turns=$(turns) || wait_for "the cluster's API doesn't answer"
+    done
 else
     # It has its turn from an upgrade that didn't work out, and this one comes after it. If this
-    # one doesn't go on either, the node only gives up the turn once it's well.
-    undo='systemctl start --no-block kubernetes-upgraded.service'
-    trap "$undo" EXIT
+    # one doesn't go on either, the node only gives up the turn once it's well. If it failed, it
+    # counts as failed until then.
+    trap 'systemctl start --no-block kubernetes-upgraded.service' EXIT
     systemctl stop kubernetes-upgraded.service
-    set_turn 'del(.data.system)' || wait_for "the turn changed just now"
+    change_turn --argjson at "$(date +%s)" \
+        'del(.system) | .failed = (.failed or .at < $at - 5400) | .at = $at' ||
+        wait_for "this node's turn can't be changed now"
 fi
-# From here, anything but going on gives the turn back.
-trap "$undo" EXIT
-trap 'exit 1' INT TERM
-# Another node may have upgraded between the first look and the turn. None can now.
+# A control plane may have upgraded between the first look and the turn. None can now.
 look
 
 if [ -n "$before" ]; then
@@ -163,8 +200,7 @@ elsewhere=$(echo "$nodes" | jq --arg name "$NODE_NAME" '[.items[]
     | select(any(.spec.taints[]?; .effect == "NoSchedule") | not)] | length')
 if [ "$elsewhere" -gt 0 ] && { [ -n "$WRATH_REBOOT" ] || [ "$new" != "$now" ]; }; then
     if [ "$(echo "$node" | jq .spec.unschedulable)" != true ]; then
-        keeps_turn
-        set_turn '.data.cordoned = "yes"' || refuse "saying that the node is cordoned failed"
+        change_turn '.cordoned = true' || refuse "saying that the node is cordoned failed"
         kube cordon "$NODE_NAME" >&2 || refuse "keeping new pods off this node failed"
     fi
     echo "moving pods off $NODE_NAME" >&2
@@ -203,7 +239,6 @@ ${stays:-$(echo "$pods" | head -n 1 | cut -d' ' -f1,2 | tr ' ' /)}"
 fi
 
 # What it has to come back with. Without this, it never went on.
-keeps_turn
-set_turn --arg system "$(readlink -f "$WRATH_SYSTEM")" '.data.system = $system' ||
+change_turn --arg system "$(readlink -f "$WRATH_SYSTEM")" '.system = $system' ||
     refuse "keeping the turn failed"
 trap - EXIT

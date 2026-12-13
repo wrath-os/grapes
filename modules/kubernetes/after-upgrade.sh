@@ -1,8 +1,9 @@
 #!/bin/sh
 # Once this node is past an upgrade and well again, lets pods back on it and gives up its turn, so
-# the next node can go. A node that isn't keeps its turn, which stops the others. With `--boot`, as
-# a unit runs it when the machine starts, it waits for as long as that takes. With `--undo`, the
-# upgrade didn't go on, so there's nothing to wait for.
+# the next node can go. A node that isn't keeps its turn and says there that it failed, which stops
+# the others, unless more may fail. With `--boot`, as a unit runs it when the machine starts, it
+# waits for as long as that takes. With `--undo`, the upgrade didn't go on, so there's nothing to
+# wait for.
 set -eu
 mode=${1:-}
 . /run/kubernetes/node.env
@@ -16,9 +17,31 @@ else
     [ -e "$KUBECONFIG" ] || exit 0
 fi
 kube() { kubectl --request-timeout=15s "$@"; }
-turn() { kube -n kube-system get configmap wrath-upgrade -o json; }
-holder() { echo "$turn" | jq -r '.data.node // ""'; }
-overdue() { [ "$mode" != --boot ] && [ "$(date +%s)" -ge "$ends" ]; }
+turns() { kube -n kube-system get configmap wrath-upgrade -o json; }
+# This node's turn, if it has one.
+mine() { echo "$turns" | jq -ce --arg turn "turn.$NODE_NAME" '.data[$turn] // "" | fromjson?'; }
+# change JQ: changes the turns, where this node's is `$turn`. Others may change theirs meanwhile, so
+# each try reads them again. Once `kube upgrade --resume` took this one's, nothing needs changing.
+change() {
+    for _ in 1 2 3 4 5; do
+        if turns=$(turns); then
+            mine >/dev/null || return 0
+            ! echo "$turns" | jq --arg turn "turn.$NODE_NAME" "$1" |
+                kube replace -f - >/dev/null 2>&1 || return 0
+        fi
+        sleep 1
+    done
+    return 1
+}
+failed=
+# Says in the cluster that this node didn't get through, once.
+fails() {
+    [ -z "$failed" ] || return 0
+    ! change '.data[$turn] |= (fromjson | .failed = true | tojson)' || failed=yes
+}
+# Seconds since the machine started, as its clock may be set right after that.
+uptime() { cut -d. -f1 /proc/uptime; }
+late() { [ "$(uptime)" -ge "$ends" ]; }
 
 # Whether everything here runs as it should, and if not, what doesn't.
 well() {
@@ -48,14 +71,14 @@ well() {
 [ "$mode" = --boot ] || trap 'systemctl start --no-block kubernetes-upgraded.service' EXIT
 done_with() { trap - EXIT; exit 0; }
 [ "$mode" = --undo ] && patience=60 || patience=900
-ends=$(($(date +%s) + patience)) said=
-until turn=$(turn 2>/dev/null); do
-    ! overdue || { echo "the API doesn't answer"; exit 1; }
+ends=$(($(uptime) + patience)) said=
+until turns=$(turns 2>/dev/null); do
+    [ "$mode" = --boot ] || ! late || { echo "the API doesn't answer"; exit 1; }
     sleep 5
 done
-[ "$(holder)" = "$NODE_NAME" ] || done_with
+mine=$(mine) || done_with
 if [ "$mode" = --boot ]; then
-    system=$(echo "$turn" | jq -r '.data.system // ""')
+    system=$(echo "$mine" | jq -r '.system // ""')
     if [ -n "$system" ] && [ "$system" != "$(readlink -f /run/system)" ]; then
         # One that's a generation here, or that `wrath try` switched to, ran, and something is
         # wrong with it. Any other was never switched to, such as when the power went just before.
@@ -63,38 +86,37 @@ if [ "$mode" = --boot ]; then
             [ "$(readlink -f "$ran")" = "$system" ] || continue
             echo "this node came back from an upgrade with another system than the upgrade's, so" \
                 "it keeps its turn and the other nodes wait" >&2
+            fails
+            # With anything but 3, its unit tries again.
+            [ -n "$failed" ] || exit 1
             exit 3
         done
         echo "the upgrade ended before this node switched to its system, so the next one can go" >&2
     fi
 fi
 
+# The API may have been away for long, and this node can't be well without it.
+[ "$mode" != --boot ] || ends=$(($(uptime) + patience))
 until [ "$mode" = --undo ] || why=$(well); do
     [ "$why" = "$said" ] || echo "waiting: $why" >&2
     said=$why
-    if overdue; then
-        echo "$why, 15 minutes after the upgrade; the other nodes wait for it"
-        exit 1
+    if late; then
+        fails
+        if [ "$mode" != --boot ]; then
+            echo "$why, 15 minutes after the upgrade, so it keeps its turn"
+            exit 1
+        fi
     fi
     sleep 3
 done
 
-# `kube upgrade --resume` may have given the turn to another node since, so each try reads it again.
-for _ in 1 2 3 4 5; do
-    turn=$(turn)
-    [ "$(holder)" = "$NODE_NAME" ] || done_with
-    # Someone else may have cordoned it before, and has a reason to.
-    if [ "$(echo "$turn" | jq -r '.data.cordoned // ""')" = yes ]; then
-        kube uncordon "$NODE_NAME" >&2
-    fi
-    if echo "$turn" | jq 'del(.data.node, .data.since, .data.system, .data.cordoned)' |
-        kube replace -f - >/dev/null; then
-        # What failed for an upgrade before is over too.
-        [ "$mode" = --boot ] ||
-            systemctl reset-failed kubernetes-upgraded.service 2>/dev/null || true
-        done_with
-    fi
-    sleep 1
-done
-echo "giving up this node's turn failed"
-exit 1
+turns=$(turns)
+mine=$(mine) || done_with
+# Someone else may have cordoned it before, and has a reason to.
+if [ "$(echo "$mine" | jq .cordoned)" = true ]; then
+    kube uncordon "$NODE_NAME" >&2
+fi
+change 'del(.data[$turn])' || { echo "giving up this node's turn failed"; exit 1; }
+# What failed for an upgrade before is over too.
+[ "$mode" = --boot ] || systemctl reset-failed kubernetes-upgraded.service 2>/dev/null || true
+done_with

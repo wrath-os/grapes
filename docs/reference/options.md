@@ -258,6 +258,8 @@
 - `services.kubernetes.snapshots.keep`: an integer, default 7. How many of those to keep. Ones you make yourself stay.
 - `services.kubernetes.snapshots.when`: a string, default "daily". When control planes save the cluster's state in `/var/lib/kubernetes/snapshots`, as a systemd calendar time.
 - `services.kubernetes.tunnel`: one of "vxlan", "wireguard", default "vxlan". How flannel carries packets between nodes. `wireguard` encrypts them, for nodes that reach each other over a network that isn't yours.
+- `services.kubernetes.upgrades.failed`: an integer, default 0. How many workers may have failed to upgrade before the rest wait. They count among the `workers` that go at once until they're well.
+- `services.kubernetes.upgrades.workers`: an integer, default 1. How many workers may upgrade at once. Control planes always go one at a time, with no worker beside them.
 - `services.kubernetes.version`: one of "1.37", "1.36", "1.35", optional. The minor version of Kubernetes, the same on every node. A cluster of several has to say, and a machine on its own gets the newest. It goes up one at a time, and never down, unless `behave_as` has kept the way back.
 - `services.kubernetes.workloads`: a boolean, optional. Whether any pod may run on this node. Control planes are kept for the cluster's own unless there's only one.
 

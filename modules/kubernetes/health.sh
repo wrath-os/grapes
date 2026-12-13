@@ -39,7 +39,11 @@ wrong() {
             | "\($name) isn'\''t ready: \(.message)"),
           (select(.spec.unschedulable) | "\($name) takes no new pods")'
     kube -n kube-system get configmap wrath-upgrade -o json 2>/dev/null |
-        jq -r 'select(.data.node) | .data | "\(.node) is upgrading, since \(.since)"' || true
+        jq -r --argjson now "$(date +%s)" '.data // {} | to_entries[]
+            | select(.key | startswith("turn.")) | {name: .key[5:]} + (.value | fromjson)
+            | if .failed or .at < $now - 5400
+                then "\(.name) didn'\''t get through its upgrade, which began \(.since)"
+                else "\(.name) is upgrading, since \(.since)" end' || true
 }
 
 ends=$(($(date +%s) + 900))
