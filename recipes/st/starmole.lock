@@ -25,6 +25,10 @@ url = "git+https://github.com/starmole-dev/starmole#b805320c06986635c31512cdd91b
 hash = "ddd0a7321992f0fc0e2c3338fd5c637461ccd3573b67e40614ec1c2be87686b3"
 
 [[starmole.sources]]
+url = "git+https://github.com/starmole-dev/starmole#cedbbe7743b13ff472c8fd1d5f18ccf43966c15c"
+hash = "c3c3b8d40b5388ab5b9c4f6fa490e2f131198d5e61a814437e60c17015b9988f"
+
+[[starmole.sources]]
 url = "git+https://github.com/starmole-dev/starmole#d41d71e9081196b8ca0ba10d036c593dc501e19e"
 hash = "4af9d336bc5f042a5afa98aa547781e8e1f73a82621d3b6b119e58322a4df273"
 

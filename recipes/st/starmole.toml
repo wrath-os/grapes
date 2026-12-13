@@ -5,7 +5,7 @@ id = "starmole"
 version = "0.3.1"
 description = "Mesh of machines that reach each other by name"
 scope = "runtime"
-sources = [{ url = "git+https://github.com/starmole-dev/starmole#e8ca5e8365af37eee1157ce85207da9035a49355" }]
+sources = [{ url = "git+https://github.com/starmole-dev/starmole#cedbbe7743b13ff472c8fd1d5f18ccf43966c15c" }]
 smoke = ["bin/starmole --help"]
 
 [package.cargo]
