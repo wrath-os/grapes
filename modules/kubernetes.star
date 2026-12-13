@@ -48,13 +48,23 @@ def nth_address(ctx: Context, at: str, cidr: str, n: int) -> str:
     value += n - value % beyond
     return ".".join([str((value >> shift) & 255) for shift in [24, 16, 8, 0]])
 
-def binding(name: str, role: str, kind: str, subject: str) -> dict[str, typing.Any]:
-    """Gives the user or group `subject` a cluster role."""
+def binding(
+        name: str,
+        role: str,
+        kind: str,
+        subject: str,
+        namespace: str = "") -> dict[str, typing.Any]:
+    """Gives the user or group `subject` a cluster role, or a role in `namespace`."""
+    scope = "" if namespace else "Cluster"
     return {
         "apiVersion": "rbac.authorization.k8s.io/v1",
-        "kind": "ClusterRoleBinding",
-        "metadata": {"name": name},
-        "roleRef": {"apiGroup": "rbac.authorization.k8s.io", "kind": "ClusterRole", "name": role},
+        "kind": scope + "RoleBinding",
+        "metadata": {"name": name} | ({"namespace": namespace} if namespace else {}),
+        "roleRef": {
+            "apiGroup": "rbac.authorization.k8s.io",
+            "kind": scope + "Role",
+            "name": role,
+        },
         "subjects": [{"apiGroup": "rbac.authorization.k8s.io", "kind": kind, "name": subject}],
     }
 
@@ -78,6 +88,19 @@ def access() -> dict[str, typing.Any]:
             ],
         },
         binding("wrath:node", "wrath:node", "Group", "system:nodes"),
+        # Nodes say whose turn it is to upgrade.
+        {
+            "apiVersion": "rbac.authorization.k8s.io/v1",
+            "kind": "Role",
+            "metadata": {"name": "wrath:upgrade", "namespace": "kube-system"},
+            "rules": [{
+                "apiGroups": [""],
+                "resources": ["configmaps"],
+                "resourceNames": ["wrath-upgrade"],
+                "verbs": ["get", "update"],
+            }],
+        },
+        binding("wrath:upgrade", "wrath:upgrade", "Group", "system:nodes", "kube-system"),
         binding("wrath:node-proxier", "system:node-proxier", "Group", "system:nodes"),
         binding("wrath:node-join", "system:node-bootstrapper", "Group", "system:bootstrappers"),
         binding("wrath:node-approve", signing + "nodeclient", "Group", "system:bootstrappers"),
@@ -339,6 +362,33 @@ def report(ctx: Context) -> None:
         "Install": {"WantedBy": "kubernetes.target"},
     })
 
+def upgrades(ctx: Context, controls: bool) -> None:
+    """Has nodes go one at a time through what stops any of their parts. A part that's started
+    with others, such as everything with `kubernetes.service`, is here by what it's started with."""
+    parts = ["kubernetes", "containerd", "kubelet", "kubernetes-api", "flanneld", "kube-proxy"]
+    if controls:
+        parts += ["etcd", "kube-apiserver", "kube-controller-manager", "kube-scheduler"]
+    ctx.guard(
+        [part + ".service" for part in parts],
+        before = "kube before-upgrade",
+        after = "kube after-upgrade",
+    )
+    ctx.unit("kubernetes-upgraded.service", {
+        "Unit": {
+            "Description": "Give up this node's turn to upgrade, once it's well again",
+            "Requisite": "kubernetes.service",
+            "After": ["kubernetes.service", "kubelet.service"],
+        },
+        "Service": {
+            "ExecStart": BIN + "wrath kube after-upgrade --boot",
+            "Restart": "on-failure",
+            "RestartSec": "10s",
+            # It runs another system than it should, which trying again doesn't change.
+            "RestartPreventExitStatus": 3,
+        },
+        "Install": {"WantedBy": "kubernetes.target"},
+    })
+
 def snapshots(ctx: Context, cfg: dict[str, typing.Any]) -> None:
     """Saves the cluster's state on a timer. Each control plane does, as any of them may be the one
     that's lost."""
@@ -481,9 +531,10 @@ def node(ctx: Context, cfg: dict[str, typing.Any], controls: bool, dns: str) -> 
         "TimeoutStartSec": "infinity",
     }, after = ["containerd.service", "kubernetes-api.service"], restart_on = [KUBELET_CONFIG])
 
-    servers = [
-        "    server %s %s:6443" % control for control in sorted(cfg["control_planes"].items())
-    ]
+    # A control plane uses its own API server: a kubelet can't be newer than the one it asks, and
+    # while control planes upgrade, another's may be older.
+    planes = {"here": "127.0.0.1"} if controls else cfg["control_planes"]
+    servers = ["    server %s %s:6443" % control for control in sorted(planes.items())]
     ctx.file(BALANCER_CONFIG, lines([
         "defaults",
         "    mode tcp",
@@ -598,7 +649,7 @@ def open_firewall(ctx: Context, cfg: dict[str, typing.Any], controls: bool) -> N
         }})
 
 def commands(ctx: Context, input: dict[str, typing.Any], controls: bool) -> None:
-    """The scripts beside this module, each `kube NAME`. Workers only have the first three."""
+    """The scripts beside this module, each `kube NAME`. Workers only have the first five."""
     tools = ["coreutils", "jq", "openssl", "kubectl", "sed", "systemd"]
 
     def script(name: str, uses: list[str], doc: str, operation: bool = False) -> None:
@@ -623,6 +674,16 @@ def commands(ctx: Context, input: dict[str, typing.Any], controls: bool) -> None
         "Show this node, and from a control plane the cluster's nodes and etcd.",
     )
     script("report", ["etcdctl", "grep"], "Keep what the agent and the console say of this node.")
+    script(
+        "before-upgrade",
+        ["etcdctl"],
+        "Wait for this node's turn to upgrade, and move pods off it when they can't stay.",
+    )
+    script(
+        "after-upgrade",
+        ["curl", "etcdctl", "kubelet"],
+        "Let pods back once this node is well, and let the next one upgrade.",
+    )
     if not controls:
         return
     script(
@@ -642,6 +703,16 @@ def commands(ctx: Context, input: dict[str, typing.Any], controls: bool) -> None
         "Take a machine that's gone for good out of the cluster, by its name.",
     )
     script("access", [], "Apply the access nodes and admins have, as the API does when it starts.")
+    script(
+        "health",
+        ["etcdctl"],
+        "Say whether the whole cluster is well, or with `--wait`, wait until it is.",
+    )
+    script(
+        "upgrade",
+        ["grep"],
+        "Have every node upgrade now, in turn, or with `--resume`, go on without one that's stuck.",
+    )
     script("snapshot", ["etcdctl"], "Save the cluster's state in /var/lib/kubernetes/snapshots.")
     script(
         "kubeconfig",
@@ -672,16 +743,6 @@ def render(ctx: Context) -> None:
         ctx.error(
             "services.kubernetes.control_plane",
             "`%s` isn't in `control_planes`, which says at what address others reach it" % hostname,
-        )
-    # Upgrades that switch on their own don't wait for each other, and etcd stops without most of
-    # its members. One that waits for a reboot changes nothing by itself.
-    if (controls and len(planes) > 1 and ctx.read("updates.automatic") and
-        ctx.read("updates.switch") != "boot"):
-        ctx.error(
-            "updates.automatic",
-            "control planes that upgrade on their own can all restart at once, which stops the " +
-            "cluster; leave it out for them, or set `updates.switch = \"boot\"` and reboot one " +
-            "at a time",
         )
     dns, api = [
         nth_address(ctx, "services.kubernetes.service_cidr", cfg["service_cidr"], n)
@@ -759,6 +820,7 @@ def render(ctx: Context) -> None:
     if cfg["network"] == "flannel":
         flannel(ctx, cfg)
 
+    upgrades(ctx, controls)
     if controls:
         control_plane(ctx, cfg)
         snapshots(ctx, cfg["snapshots"])

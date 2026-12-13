@@ -32,6 +32,42 @@ node=$(timeout 15 kubectl --kubeconfig=/var/lib/kubelet/kubeconfig get node "$NO
 ready=$(echo "$node" | jq -r '.status.conditions[] | select(.type == "Ready")
     | if .status == "True" then "" else .message end')
 [ -z "$ready" ] || say false "not ready: $ready$etcd"
+
+# `kube upgrade` writes in the cluster when it asked every node to upgrade. Each starts what its
+# timer would, and notes on itself how that went, with when it was asked as its name: nodes' clocks
+# aren't the same.
+kube() { kubectl --request-timeout=10s --kubeconfig=/var/lib/kubelet/kubeconfig "$@"; }
+unit=wrath-upgrade.service
+asked=$(kube -n kube-system get configmap wrath-upgrade -o json 2>/dev/null |
+    jq -r '.data.asked // ""') || asked=
+seen=/var/lib/kubernetes/asked # when it was asked, and when that was seen here
+if [ -n "$asked" ]; then
+    # One that runs already may have an older configuration, so it's asked again after that.
+    if [ "$(head -n 1 "$seen" 2>/dev/null)" != "$asked" ] && [ -e "/etc/systemd/system/$unit" ] &&
+        [ "$(systemctl show -P SubState "$unit")" != start ]; then
+        mkdir -p "${seen%/*}"
+        printf '%s\n%s\n' "$asked" "$(date -u '+%Y-%m-%d %H:%M:%S')" > "$seen"
+        systemctl start --no-block "$unit"
+    fi
+    outcome=
+    if [ ! -e "/etc/systemd/system/$unit" ]; then
+        outcome='{"kind": "failed", "message": "it has no `updates.automatic`"}'
+    elif [ "$(head -n 1 "$seen" 2>/dev/null)" = "$asked" ]; then
+        outcome=$(jq --arg since "$(tail -n 1 "$seen")" \
+            'select(.at >= $since) | {kind, message}' /wrath/system/upgrade.json 2>/dev/null) ||
+            outcome=
+    fi
+    [ -n "$outcome" ] || outcome='{"kind": "running"}'
+    note=$(echo "$outcome" | jq -c --arg asked "$asked" '. + {asked: $asked}')
+    noted=$(echo "$node" | jq -r '.metadata.annotations["wrath.build/upgrade"] // ""')
+    if [ "$note" != "$noted" ]; then
+        kube annotate --overwrite node "$NODE_NAME" "wrath.build/upgrade=$note" >/dev/null || true
+    fi
+fi
+
+if systemctl -q is-failed kubernetes-upgraded.service; then
+    say false "ready$etcd, but not with the system it was upgraded to, so other nodes wait"
+fi
 if [ -n "$etcd" ] && systemctl -q is-failed kubernetes-snapshot.service; then
     say false "ready$etcd, but saving the cluster's state failed"
 fi

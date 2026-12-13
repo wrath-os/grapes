@@ -9,7 +9,7 @@ systemctl list-units --all --plain --no-legend --output=json \
         # These run now and then, or once.
         | select(.active == "failed" or (.unit | IN("kubernetes.service",
             "kubernetes-renew.service", "kubernetes-report.service",
-            "kubernetes-snapshot.service") | not))
+            "kubernetes-snapshot.service", "kubernetes-upgraded.service") | not))
         | "  \(.unit) is \(.active) (\(.sub))"'
 [ -e /run/kubernetes/admin.kubeconfig ] || exit 0
 . /run/kubernetes/etcdctl.env

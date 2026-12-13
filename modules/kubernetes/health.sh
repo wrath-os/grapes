@@ -1,0 +1,51 @@
+#!/bin/sh
+# Says whether the whole cluster is well, and what isn't. With `--wait`, until it is, or for 15
+# minutes.
+set -eu
+case $#/${1:-} in
+    0/ | 1/--wait) ;;
+    *) echo "error: it takes \`--wait\` and nothing else" >&2; exit 2 ;;
+esac
+. /run/kubernetes/etcdctl.env
+export KUBECONFIG=/run/kubernetes/admin.kubeconfig
+kube() { kubectl --request-timeout=15s "$@"; }
+
+# What's wrong, a line each.
+wrong() {
+    [ -e "$JOINED" ] || { echo "this control plane is in no cluster yet"; return; }
+    nodes=$(kube get nodes -o json 2>/dev/null) ||
+        { echo "the API doesn't answer on this control plane"; return; }
+    members=$(etcdctl member list -w json 2>/dev/null) ||
+        { echo "etcd doesn't answer on this control plane"; return; }
+    for plane in $(jq -r '.control_planes | to_entries[] | "\(.key)=\(.value)"' "$WRATH_INPUT"); do
+        name=${plane%%=*} address=${plane#*=}
+        state=$(echo "$members" | jq -r --arg name "$name" '[.members[] | select(.name == $name)
+            | if .isLearner then "learner" else "member" end][0] // "none"')
+        case $state in
+            none) echo "$name isn't among etcd's members" ;;
+            learner) echo "etcd on $name is catching up" ;;
+            *) ETCDCTL_ENDPOINTS=https://$address:2379 etcdctl endpoint health >/dev/null 2>&1 ||
+                echo "etcd isn't healthy on $name" ;;
+        esac
+        kube --server="https://$address:6443" get --raw /readyz >/dev/null 2>&1 ||
+            echo "the API isn't ready on $name"
+    done
+    echo "$nodes" | jq -r '.items[] | .metadata.name as $name
+        | (.status.conditions[] | select(.type == "Ready" and .status != "True")
+            | "\($name) isn'\''t ready: \(.message)"),
+          (select(.spec.unschedulable) | "\($name) takes no new pods")'
+    kube -n kube-system get configmap wrath-upgrade -o json 2>/dev/null |
+        jq -r 'select(.data.node) | .data | "\(.node) is upgrading, since \(.since)"' || true
+}
+
+ends=$(($(date +%s) + 900))
+until found=$(wrong) && [ -z "$found" ]; do
+    if [ "${1:-}" != --wait ] || [ "$(date +%s)" -ge "$ends" ]; then
+        echo "$found"
+        exit 1
+    fi
+    sleep 5
+done
+echo "the cluster is well"
+kube get nodes -o json | jq -r '[.items[].status.nodeInfo.kubeletVersion] | group_by(.)[]
+    | "\(length) \(if length == 1 then "node runs" else "nodes run" end) Kubernetes \(.[0])"'
