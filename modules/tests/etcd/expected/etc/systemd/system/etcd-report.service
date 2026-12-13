@@ -1,0 +1,10 @@
+[Unit]
+Description=Say how this etcd member is
+
+[Service]
+Environment=EVERY=15
+ExecStart=/run/system/bin/wrath etcd report
+LogLevelMax=notice
+RuntimeDirectory=wrath/status/etcd
+RuntimeDirectoryPreserve=yes
+Type=oneshot

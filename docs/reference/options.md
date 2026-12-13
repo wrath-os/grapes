@@ -116,6 +116,12 @@
 - `services.drbd.resources.<name>.nodes.<name>.id`: an integer from 0 to 31, required. The node's number, from 0 to 31, unique in the resource.
 - `services.drbd.resources.<name>.port`: an integer from 1 to 65535, default 7789. The TCP port its nodes talk on.
 
+### etcd
+
+- `services.etcd.enable`: a boolean, default false. Whether it's on.
+- `services.etcd.networks`: a list of items that are each a string, default []. The prefixes members' addresses are in, such as `["10.0.0.0/24"]`: which of a machine's addresses it uses, and who may reach it.
+- `services.etcd.open_firewall`: a boolean, default true. Let `networks` reach etcd's ports.
+
 ### files
 
 - `files.<name>.format`: one of "json", "kdl", "systemd", "toml", optional. What to write `settings` as: `systemd` is `[Section]` and `key=value` lines.

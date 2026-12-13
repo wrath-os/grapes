@@ -1,0 +1,10 @@
+[Unit]
+Description=Say how this etcd member is, every so often
+
+[Timer]
+AccuracySec=1
+OnActiveSec=5
+OnUnitActiveSec=15
+
+[Install]
+WantedBy=timers.target

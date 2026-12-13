@@ -1,0 +1,32 @@
+[Unit]
+After=network-online.target
+ConditionPathExists=/var/lib/etcd-member/assignment.json
+Description=etcd, as a member of a cluster
+StartLimitIntervalSec=0
+Wants=network-online.target
+
+[Service]
+CapabilityBoundingSet=
+DynamicUser=yes
+EnvironmentFile=/var/lib/etcd-member/etcd.env
+ExecStart=/run/system/bin/etcd --name=${NODE_NAME} --data-dir=/var/lib/etcd/data --listen-client-urls=https://127.0.0.1:2379,https://${NODE_IP}:2379 --advertise-client-urls=https://${NODE_IP}:2379 --listen-peer-urls=https://${NODE_IP}:2380 --cert-file=%d/node.crt --key-file=%d/node.key --trusted-ca-file=%d/ca.crt --client-cert-auth=true --peer-cert-file=%d/node.crt --peer-key-file=%d/node.key --peer-trusted-ca-file=%d/ca.crt --peer-client-cert-auth=true
+LoadCredential=node.crt:/var/lib/etcd-member/pki/node.crt
+LoadCredential=node.key:/var/lib/etcd-member/pki/node.key
+LoadCredential=ca.crt:/var/lib/etcd-member/pki/ca.crt
+Nice=-10
+NoNewPrivileges=yes
+PrivateDevices=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+Restart=always
+RestartSec=2
+RestrictAddressFamilies=AF_INET
+RestrictAddressFamilies=AF_INET6
+RestrictAddressFamilies=AF_UNIX
+StateDirectory=etcd
+StateDirectoryMode=0700
+Type=exec
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,7 @@
+# A machine that can be in an etcd cluster, with nothing here of which.
+[networking]
+dhcp = true
+
+[services.etcd]
+enable = true
+networks = ["10.0.0.0/24"]
