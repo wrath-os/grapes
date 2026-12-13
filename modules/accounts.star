@@ -94,6 +94,13 @@ def account_files(
     shells = {"/bin/sh": None, SW + "sh": None, SW + "bash": None}
     for name in sorted(users):
         u = users[name]
+        if name in ["root", "nobody"]:
+            ctx.error(
+                ["users", name],
+                "every system has `%s` already; declare a user of your own, in the `wheel` " % name +
+                "group to become root with `sudo`",
+            )
+            continue
         shell = shell_path(u.get("shell", "bash"))
         if shell == None:
             ctx.error(
