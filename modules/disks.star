@@ -201,7 +201,10 @@ def grow_root(ctx: Context) -> None:
     they have. A partition laid out by hand that repart can't fit, such as one ending off its
     4K grain, keeps its size, and its filesystem still grows to fill it. The definitions stay out
     of /etc/repart.d, where systemd's own repart unit would try them on every boot and fail
-    once the root fills its disk."""
+    once the root fills its disk. systemd mounts an image's /boot by itself, and checks it first
+    if there's a program to do it with: one damaged by lost power turns read-only otherwise, and
+    the system can't be changed after that."""
+    ctx.package("dosfstools")
     ctx.file("/etc/grow-root/50-root.conf", formats.systemd({
         "Partition": {"Type": "linux-generic"},
     }))
