@@ -1,0 +1,50 @@
+[[package]]
+id = "kubectl-1.36"
+version = "1.36.8"
+description = "Command-line client for Kubernetes"
+scope = "runtime"
+sources = [{ url = "https://github.com/kubernetes/kubernetes/archive/v{version}/kubernetes-{version}.tar.gz" }]
+smoke = ["bin/kubectl version --client"]
+
+[package.go]
+packages = ["./cmd/kubectl"]
+ldflags = "-X k8s.io/component-base/version.gitVersion=v1.36.8 -X k8s.io/component-base/version.gitMajor=1 -X k8s.io/component-base/version.gitMinor=36 -X k8s.io/component-base/version.gitTreeState=clean"
+
+[[package]]
+id = "kubelet-1.36"
+version = "1.36.8"
+description = "Kubernetes node agent, with kubeadm for setting up clusters"
+scope = "runtime"
+sources = [{ url = "https://github.com/kubernetes/kubernetes/archive/v{version}/kubernetes-{version}.tar.gz" }]
+smoke = ["bin/kubelet --version", "bin/kubeadm version -o short"]
+
+[package.go]
+packages = ["./cmd/kubelet", "./cmd/kubeadm"]
+ldflags = "-X k8s.io/component-base/version.gitVersion=v1.36.8 -X k8s.io/component-base/version.gitMajor=1 -X k8s.io/component-base/version.gitMinor=36 -X k8s.io/component-base/version.gitTreeState=clean"
+
+[[package]]
+id = "kubernetes-control-plane-1.36"
+version = "1.36.8"
+description = "Kubernetes' API server, controller manager and scheduler"
+scope = "runtime"
+sources = [{ url = "https://github.com/kubernetes/kubernetes/archive/v{version}/kubernetes-{version}.tar.gz" }]
+smoke = [
+  "bin/kube-apiserver --version", "bin/kube-controller-manager --version",
+  "bin/kube-scheduler --version",
+]
+
+[package.go]
+packages = ["./cmd/kube-apiserver", "./cmd/kube-controller-manager", "./cmd/kube-scheduler"]
+ldflags = "-X k8s.io/component-base/version.gitVersion=v1.36.8 -X k8s.io/component-base/version.gitMajor=1 -X k8s.io/component-base/version.gitMinor=36 -X k8s.io/component-base/version.gitTreeState=clean"
+
+[[package]]
+id = "kube-proxy-1.36"
+version = "1.36.8"
+description = "Kubernetes' network proxy, which gives services their addresses on each node"
+scope = "runtime"
+sources = [{ url = "https://github.com/kubernetes/kubernetes/archive/v{version}/kubernetes-{version}.tar.gz" }]
+smoke = ["bin/kube-proxy --version"]
+
+[package.go]
+packages = ["./cmd/kube-proxy"]
+ldflags = "-X k8s.io/component-base/version.gitVersion=v1.36.8 -X k8s.io/component-base/version.gitMajor=1 -X k8s.io/component-base/version.gitMinor=36 -X k8s.io/component-base/version.gitTreeState=clean"

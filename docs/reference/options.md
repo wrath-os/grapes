@@ -251,6 +251,7 @@
 - `services.kubernetes.snapshots.keep`: an integer, default 7. How many of those to keep. Ones you make yourself stay.
 - `services.kubernetes.snapshots.when`: a string, default "daily". When control planes save the cluster's state in `/var/lib/kubernetes/snapshots`, as a systemd calendar time.
 - `services.kubernetes.tunnel`: one of "vxlan", "wireguard", default "vxlan". How flannel carries packets between nodes. `wireguard` encrypts them, for nodes that reach each other over a network that isn't yours.
+- `services.kubernetes.version`: one of "1.37", "1.36", "1.35", optional. The minor version of Kubernetes, the same on every node. A cluster of several has to say, and a machine on its own gets the newest. It goes up one at a time, and never down.
 - `services.kubernetes.workloads`: a boolean, optional. Whether any pod may run on this node. Control planes are kept for the cluster's own unless there's only one.
 
 ### mime
@@ -512,6 +513,7 @@
 - `updates.clean`: a boolean, default true. Whether an automatic upgrade that worked then removes older generations, keeping `updates.keep`, and what only they used, as `wrath clean` does.
 - `updates.from`: a string, optional. Where machines running this configuration upgrade from, such as `github:owner/repo//dir`. `wrath apply` with no configuration given fetches the newest commit there.
 - `updates.keep`: an integer, default 3. How many generations before the current one an automatic upgrade keeps when it cleans.
+- `updates.reboot`: a boolean, default false. Whether the machine reboots when an automatic upgrade has changes that wait for a boot. Modules with a say in it, such as Kubernetes, have it first.
 - `updates.switch`: one of "auto", "now", "boot", default "auto". What an automatic upgrade does: `now` switches, `boot` makes it the system booted next, and `auto` switches when every change takes effect live or at the next login, and otherwise waits for the next boot.
 - `updates.token`: an absolute path or one starting with `~/`, optional. A GitHub token that can read `updates.from`, and the private sources its lock pins, such as `{ secret = "github-token" }`. Without it, upgrades use `GH_TOKEN` or the token `gh` is logged in with.
 

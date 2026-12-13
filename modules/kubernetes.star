@@ -8,6 +8,9 @@
 RUN = "/run/kubernetes"
 PKI = "/var/lib/kubernetes/pki"
 NODE = RUN + "/node.env"
+# The minor versions there are, newest first. The newest one's packages are the ones without a
+# version in their names.
+VERSIONS = ["1.37", "1.36", "1.35"]
 KUBELET_CONFIG = "/etc/kubernetes/kubelet.json"
 PROXY_CONFIG = "/etc/kubernetes/kube-proxy.json"
 FLANNEL_CONFIG = "/etc/kubernetes/flannel.json"
@@ -200,7 +203,7 @@ CONFINED = {
 }
 
 def control_plane(ctx: Context, cfg: dict[str, typing.Any]) -> None:
-    ctx.package("kubernetes-control-plane")
+    ctx.package(versioned(cfg, "kubernetes-control-plane"))
     ctx.package("etcd")
     ctx.package("etcdctl")
     ctx.file(ACCESS, formats.json(access()))
@@ -425,17 +428,22 @@ def snapshots(ctx: Context, cfg: dict[str, typing.Any]) -> None:
         "Install": {"WantedBy": "kubernetes.target"},
     })
 
+def versioned(cfg: dict[str, typing.Any], package: str) -> str:
+    """`package`, one of Kubernetes' own, at the version the cluster runs."""
+    version = cfg.get("version", VERSIONS[0])
+    return package if version == VERSIONS[0] else "%s-%s" % (package, version)
+
 def node(ctx: Context, cfg: dict[str, typing.Any], controls: bool, dns: str) -> None:
     for package in [
         "containerd",
         "runc",
         "cni-plugins",
         "kubernetes-pause",
-        "kubelet",
+        versioned(cfg, "kubelet"),
         "haproxy",
         "coredns",
         "crictl",
-        "kubectl",
+        versioned(cfg, "kubectl"),
     ]:
         ctx.package(package)
     ctx.file(CONTAINERD_CONFIG, formats.toml({
@@ -585,7 +593,7 @@ def node(ctx: Context, cfg: dict[str, typing.Any], controls: bool, dns: str) -> 
 def flannel(ctx: Context, cfg: dict[str, typing.Any]) -> None:
     ctx.package("flannel")
     ctx.package("flannel-cni-plugin")
-    ctx.package("kube-proxy")
+    ctx.package(versioned(cfg, "kube-proxy"))
     # Both make their rules with nft. Flannel also looks for rules it once made with iptables, and
     # doesn't start without it.
     ctx.package("nftables")
@@ -648,9 +656,13 @@ def open_firewall(ctx: Context, cfg: dict[str, typing.Any], controls: bool) -> N
             "tcp": ["2379-2380"],
         }})
 
-def commands(ctx: Context, input: dict[str, typing.Any], controls: bool) -> None:
+def commands(
+        ctx: Context,
+        cfg: dict[str, typing.Any],
+        input: dict[str, typing.Any],
+        controls: bool) -> None:
     """The scripts beside this module, each `kube NAME`. Workers only have the first five."""
-    tools = ["coreutils", "jq", "openssl", "kubectl", "sed", "systemd"]
+    tools = ["coreutils", "jq", "openssl", versioned(cfg, "kubectl"), "sed", "systemd"]
 
     def script(name: str, uses: list[str], doc: str, operation: bool = False) -> None:
         ctx.command(
@@ -681,7 +693,7 @@ def commands(ctx: Context, input: dict[str, typing.Any], controls: bool) -> None
     )
     script(
         "after-upgrade",
-        ["curl", "etcdctl", "kubelet"],
+        ["curl", "etcdctl"],
         "Let pods back once this node is well, and let the next one upgrade.",
     )
     if not controls:
@@ -743,6 +755,13 @@ def render(ctx: Context) -> None:
         ctx.error(
             "services.kubernetes.control_plane",
             "`%s` isn't in `control_planes`, which says at what address others reach it" % hostname,
+        )
+    # A cluster of one can take what it gets. With more, they have to agree, and go up together.
+    if "version" not in cfg and (len(planes) > 1 or (hostname and not controls)):
+        ctx.error(
+            "services.kubernetes",
+            ("say which Kubernetes the cluster runs, such as `version = \"%s\"`, so an update " +
+             "doesn't bring it a newer one before you want it") % VERSIONS[0],
         )
     dns, api = [
         nth_address(ctx, "services.kubernetes.service_cidr", cfg["service_cidr"], n)
@@ -824,7 +843,7 @@ def render(ctx: Context) -> None:
     if controls:
         control_plane(ctx, cfg)
         snapshots(ctx, cfg["snapshots"])
-    commands(ctx, input, controls)
+    commands(ctx, cfg, input, controls)
 
 module(
     name = "kubernetes",
@@ -834,6 +853,13 @@ module(
                 types.str,
                 default = "kubernetes",
                 doc = "The cluster's name, as kubeconfigs call it.",
+            ),
+            version = option(
+                types.one_of(VERSIONS),
+                optional = True,
+                doc = "The minor version of Kubernetes, the same on every node. A cluster of " +
+                      "several has to say, and a machine on its own gets the newest. It goes up " +
+                      "one at a time, and never down.",
             ),
             control_planes = option(
                 types.map(types.str),
