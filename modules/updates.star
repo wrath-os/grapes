@@ -29,6 +29,11 @@ def render(ctx: Context) -> None:
             "Type": "oneshot",
             # The running system's own wrath, which a switch moves on with it.
             "ExecStart": "/run/system/bin/wrath apply --automatic",
+            # What it ends with when a module's guard says not to go on yet. Going straight to
+            # the next try, it hasn't failed in between.
+            "RestartForceExitStatus": 75,
+            "RestartSec": "2min",
+            "RestartMode": "direct",
             # What it builds waits for what the machine is for.
             "CPUWeight": 20,
             "IOWeight": 20,
@@ -79,6 +84,12 @@ module(
             doc = "What an automatic upgrade does: `now` switches, `boot` makes it the " +
                   "system booted next, and `auto` switches when every change takes effect " +
                   "live or at the next login, and otherwise waits for the next boot.",
+        ),
+        "updates.reboot": option(
+            types.bool,
+            default = False,
+            doc = "Whether the machine reboots when an automatic upgrade has changes that wait " +
+                  "for a boot. Modules with a say in it, such as Kubernetes, have it first.",
         ),
         "updates.token": option(
             types.path,
