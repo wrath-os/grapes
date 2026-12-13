@@ -57,9 +57,15 @@ done
 if [ "$mode" = --boot ]; then
     system=$(echo "$turn" | jq -r '.data.system // ""')
     if [ -n "$system" ] && [ "$system" != "$(readlink -f /run/system)" ]; then
-        echo "this node came back from an upgrade with another system than the upgrade's, so it" \
-            "keeps its turn and the other nodes wait" >&2
-        exit 3
+        # One that's a generation here, or that `wrath try` switched to, ran, and something is
+        # wrong with it. Any other was never switched to, such as when the power went just before.
+        for ran in /wrath/system/generations/* /wrath/system/trying; do
+            [ "$(readlink -f "$ran")" = "$system" ] || continue
+            echo "this node came back from an upgrade with another system than the upgrade's, so" \
+                "it keeps its turn and the other nodes wait" >&2
+            exit 3
+        done
+        echo "the upgrade ended before this node switched to its system, so the next one can go" >&2
     fi
 fi
 
