@@ -17,6 +17,10 @@ wrong() {
         { echo "the API doesn't answer on this control plane"; return; }
     members=$(etcdctl member list -w json 2>/dev/null) ||
         { echo "etcd doesn't answer on this control plane"; return; }
+    etcdctl alarm list -w json 2>/dev/null | jq -r --argjson members "$members" '.alarms[]?
+        | select(.alarm == 1) | .memberID as $id
+        | ($members.members[] | select(.ID == $id) | .name) as $name
+        | "etcd on \($name) is out of space"'
     for plane in $(jq -r '.control_planes | to_entries[] | "\(.key)=\(.value)"' "$WRATH_INPUT"); do
         name=${plane%%=*} address=${plane#*=}
         state=$(echo "$members" | jq -r --arg name "$name" '[.members[] | select(.name == $name)
@@ -49,3 +53,5 @@ done
 echo "the cluster is well"
 kube get nodes -o json | jq -r '[.items[].status.nodeInfo.kubeletVersion] | group_by(.)[]
     | "\(length) \(if length == 1 then "node runs" else "nodes run" end) Kubernetes \(.[0])"'
+jq -r 'select(.behave_as != "") | "control planes are on \(.version) and can go back to " +
+    "\(.behave_as), until `behave_as` is taken out"' "$WRATH_INPUT"

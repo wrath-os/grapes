@@ -8,6 +8,7 @@ systemctl list-units --all --plain --no-legend --output=json \
     jq -r '.[] | select(.active != "active")
         # These run now and then, or once.
         | select(.active == "failed" or (.unit | IN("kubernetes.service",
+            "kubernetes-compare.service",
             "kubernetes-renew.service", "kubernetes-report.service",
             "kubernetes-snapshot.service", "kubernetes-upgraded.service") | not))
         | "  \(.unit) is \(.active) (\(.sub))"'

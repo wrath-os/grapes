@@ -242,6 +242,7 @@
 
 ### kubernetes
 
+- `services.kubernetes.behave_as`: one of "1.37", "1.36", "1.35", optional. The minor version before `version`, for control planes to act as after an upgrade. Nodes' kubelets stay at it, nothing new is stored, and the cluster can go back to it. Take it out to finish the upgrade.
 - `services.kubernetes.cluster`: a string, default "kubernetes". The cluster's name, as kubeconfigs call it.
 - `services.kubernetes.control_plane`: a boolean, optional. Whether this is a control plane, for a role, whose machines' names aren't known here. Otherwise its hostname says.
 - `services.kubernetes.control_planes`: a table whose values are each a string, default {}. The machines that run etcd and the API, by hostname, each with the address the others reach it at. One, or three to lose one and go on.
@@ -257,7 +258,7 @@
 - `services.kubernetes.snapshots.keep`: an integer, default 7. How many of those to keep. Ones you make yourself stay.
 - `services.kubernetes.snapshots.when`: a string, default "daily". When control planes save the cluster's state in `/var/lib/kubernetes/snapshots`, as a systemd calendar time.
 - `services.kubernetes.tunnel`: one of "vxlan", "wireguard", default "vxlan". How flannel carries packets between nodes. `wireguard` encrypts them, for nodes that reach each other over a network that isn't yours.
-- `services.kubernetes.version`: one of "1.37", "1.36", "1.35", optional. The minor version of Kubernetes, the same on every node. A cluster of several has to say, and a machine on its own gets the newest. It goes up one at a time, and never down.
+- `services.kubernetes.version`: one of "1.37", "1.36", "1.35", optional. The minor version of Kubernetes, the same on every node. A cluster of several has to say, and a machine on its own gets the newest. It goes up one at a time, and never down, unless `behave_as` has kept the way back.
 - `services.kubernetes.workloads`: a boolean, optional. Whether any pod may run on this node. Control planes are kept for the cluster's own unless there's only one.
 
 ### mime

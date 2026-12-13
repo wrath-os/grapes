@@ -138,11 +138,11 @@ for user in kube-controller-manager kube-scheduler admin; do
         kubeconfig "$user" 127.0.0.1:6443
 done
 # etcd makes JOINED in one go when it's in a cluster. What it makes before that may be from a try
-# that failed, and says nothing.
+# that failed, and says nothing. DIFFERS is beside it, so it goes when the data does.
 cat > "$run/etcdctl.env" <<ENV
 export ETCDCTL_CACERT=$run/etcd-ca.crt ETCDCTL_CERT=$pki/etcd.crt ETCDCTL_KEY=$pki/etcd.key
 export ETCDCTL_ENDPOINTS=https://127.0.0.1:2379 NODE_NAME=$name NODE_IP=$address
-JOINED=/var/lib/etcd/member/wal
+JOINED=/var/lib/etcd/member/wal DIFFERS=/var/lib/etcd/member/differs
 OTHERS=$(jq -r --arg name "$name" \
     '[.control_planes | del(.[$name])[] | "https://\(.):2379"] | join(",")' "$WRATH_INPUT")
 ENV

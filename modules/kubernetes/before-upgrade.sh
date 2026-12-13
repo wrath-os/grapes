@@ -32,29 +32,73 @@ if [ -e "$admin" ] && [ -n "$OTHERS" ]; then
     etcdctl endpoint health >/dev/null 2>&1 || export ETCDCTL_ENDPOINTS="$OTHERS"
 fi
 
-nodes=$(kube get nodes -o json) || wait_for "the cluster's API doesn't answer"
-node=$(echo "$nodes" | jq --arg name "$NODE_NAME" '.items[] | select(.metadata.name == $name)')
-# Not in the cluster, so it has nothing in it to disrupt.
-[ -n "$node" ] || exit 0
-
 # Versions as their minor number, such as 37.
 minor() { sed 's/^[^0-9]*1\.\([0-9]*\).*/\1/'; }
-new=$("$WRATH_SYSTEM/bin/kubelet" --version | minor)
-now=$(echo "$node" | jq -r .status.nodeInfo.kubeletVersion | minor)
-planes=$(echo "$nodes" | jq -r '.items[]
-    | select(.metadata.labels | has("node-role.kubernetes.io/control-plane"))
-    | .status.nodeInfo.kubeletVersion' | minor | sort -n)
-oldest=$(echo "$planes" | head -n 1)
-if [ -e "$admin" ]; then
-    [ "$new" -ge "$now" ] ||
-        refuse "the cluster runs Kubernetes 1.$now, which can't go back to 1.$new"
-    # One that's at the version already, such as after a try that failed, has nothing to skip.
-    [ "$new" = "$now" ] || [ "$new" -le $((oldest + 1)) ] ||
-        refuse "Kubernetes goes up one minor version at a time, and a control plane still runs \
+# That of the API server in SYSTEM, where a worker has none.
+api_in() { [ ! -e "$1/bin/kube-apiserver" ] || "$1/bin/kube-apiserver" --version | minor; }
+
+# Looks at the cluster's nodes, and whether their versions go with the new one here. Sets `before`
+# to what to save the cluster's state as first, if this is the node to do that.
+look() {
+    nodes=$(kube get nodes -o json) || wait_for "the cluster's API doesn't answer"
+    node=$(echo "$nodes" | jq --arg name "$NODE_NAME" '.items[] | select(.metadata.name == $name)')
+    # Not in the cluster, so it has nothing in it to disrupt.
+    [ -n "$node" ] || exit 0
+
+    new=$("$WRATH_SYSTEM/bin/kubelet" --version | minor)
+    now=$(echo "$node" | jq -r .status.nodeInfo.kubeletVersion | minor)
+    planes=$(echo "$nodes" | jq -r '.items[]
+        | select(.metadata.labels | has("node-role.kubernetes.io/control-plane"))
+        | .status.nodeInfo.kubeletVersion' | minor | sort -n)
+    oldest=$(echo "$planes" | head -n 1)
+    before=
+    if [ -e "$admin" ]; then
+        [ "$new" -ge "$now" ] ||
+            refuse "the cluster runs Kubernetes 1.$now, which can't go back to 1.$new"
+        # One that's at the version already, such as after a try that failed, has nothing to skip.
+        [ "$new" = "$now" ] || [ "$new" -le $((oldest + 1)) ] ||
+            refuse "Kubernetes goes up one minor version at a time, and a control plane still runs \
 1.$oldest: go to 1.$((oldest + 1)) before 1.$new"
-elif [ "$new" -gt "${oldest:-0}" ]; then
-    wait_for "control planes go first, and one still runs Kubernetes 1.$oldest"
-fi
+
+        # The API server can be a minor version ahead of the one it acts as, which the kubelet has. It
+        # can go back as long as no control plane acts as the newer one.
+        new_api=$(api_in "$WRATH_SYSTEM")
+        now_api=$(api_in /run/system)
+        if [ -n "$new_api" ] && [ "$new_api" != "$now_api" ]; then
+            # What this one acts as, its kubelet is too, also when the cluster doesn't have that yet.
+            apis=$now_api acting="$planes
+$(/run/system/bin/kubelet --version | minor)"
+            for url in $(echo "$OTHERS" | tr ',' ' '); do
+                if ! api=$(kube --server="${url%:*}:6443" get --raw /version); then
+                    # It's at least what its kubelet is, so this can be enough to know.
+                    [ "$new_api" -le $((oldest + 1)) ] ||
+                        wait_for "the API doesn't answer at ${url%:*}:6443"
+                    continue
+                fi
+                apis="$apis
+$(echo "$api" | jq -r .gitVersion | minor)"
+                acting="$acting
+$(echo "$api" | jq -r .emulationMinor)"
+            done
+            oldest_api=$(echo "$apis" | sort -n | head -n 1)
+            [ "$new_api" -le $((oldest_api + 1)) ] ||
+                refuse "a control plane still runs Kubernetes 1.$oldest_api: go to \
+1.$((oldest_api + 1)) before 1.$new_api"
+            newest=$(echo "$acting" | sort -n | tail -n 1)
+            [ "$new_api" -gt "$now_api" ] || [ "$new_api" -ge "$newest" ] ||
+                refuse "a control plane acts as Kubernetes 1.$newest already, so the cluster can't go \
+back to 1.$new_api"
+            # The first control plane to run a newer version, or below to act as one, saves what there
+            # was before.
+            [ "$(echo "$apis" | sort -n | tail -n 1)" -ge "$new_api" ] || before=before-1.$new_api
+        fi
+        [ -n "$before" ] || [ "$(echo "$planes" | tail -n 1)" -ge "$new" ] ||
+            before=before-acting-as-1.$new
+    elif [ "$new" -gt "${oldest:-0}" ]; then
+        wait_for "control planes go first, and one still runs Kubernetes 1.$oldest"
+    fi
+}
+look
 
 if [ -e "$admin" ] && [ -n "$OTHERS" ]; then
     # Without this one, every other that has a vote has to be there.
@@ -103,12 +147,12 @@ fi
 # From here, anything but going on gives the turn back.
 trap "$undo" EXIT
 trap 'exit 1' INT TERM
+# Another node may have upgraded between the first look and the turn. None can now.
+look
 
-if [ "$new" != "$now" ] && [ -e "$admin" ] &&
-    [ "$(echo "$planes" | tail -n 1)" -lt "$new" ]; then
-    echo "saving the cluster's state before 1.$new" >&2
-    /run/system/bin/wrath kube snapshot "before-1.$new" >&2 ||
-        refuse "saving the cluster's state failed"
+if [ -n "$before" ]; then
+    echo "saving the cluster's state as $before" >&2
+    /run/system/bin/wrath kube snapshot "$before" >&2 || refuse "saving the cluster's state failed"
 fi
 
 # Pods go on while the node's programs restart, but not through a reboot, nor may a kubelet find

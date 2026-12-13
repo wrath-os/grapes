@@ -50,6 +50,12 @@ ENV
 [ -e "$JOINED" ] || rm -rf "${JOINED%/*}"
 said=
 while true; do
+    if [ -e "$DIFFERS" ]; then
+        [ -n "$said" ] || echo "its data isn't what most control planes have, so it doesn't start"
+        said=1
+        sleep 3
+        continue
+    fi
     # It has a cluster's state, from before or from a snapshot `kube bootstrap` restored.
     if [ -e "$JOINED" ]; then
         rm -f "$asked"

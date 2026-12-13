@@ -203,7 +203,7 @@ CONFINED = {
 }
 
 def control_plane(ctx: Context, cfg: dict[str, typing.Any]) -> None:
-    ctx.package(versioned(cfg, "kubernetes-control-plane"))
+    ctx.package(versioned("kubernetes-control-plane", cfg.get("version", VERSIONS[0])))
     ctx.package("etcd")
     ctx.package("etcdctl")
     ctx.file(ACCESS, formats.json(access()))
@@ -245,6 +245,8 @@ def control_plane(ctx: Context, cfg: dict[str, typing.Any]) -> None:
         "client-ca-file": "%d/ca.crt",
         "requestheader-client-ca-file": "%d/front-proxy-ca.crt",
     }
+    if "behave_as" in cfg:
+        clients["emulated-version"] = cfg["behave_as"]
     unit(ctx, "kube-apiserver", "Kubernetes' API", CONFINED | {
         "Type": "notify",
         "TimeoutStartSec": "infinity",
@@ -392,6 +394,31 @@ def upgrades(ctx: Context, controls: bool) -> None:
         "Install": {"WantedBy": "kubernetes.target"},
     })
 
+def compare(ctx: Context) -> None:
+    """Has control planes compare what their etcd holds, now and then, as reading all of it takes
+    the disk a while."""
+    ctx.unit("kubernetes-compare.service", {
+        "Unit": {
+            "Description": "Compare this etcd's data with the other control planes'",
+            "Requisite": "kubernetes.service",
+            "After": ["kubernetes.service", "etcd.service"],
+        },
+        "Service": {"Type": "oneshot", "ExecStart": BIN + "wrath kube compare"},
+    })
+    ctx.unit("kubernetes-compare.timer", {
+        "Unit": {
+            "Description": "Compare this etcd's data with the other control planes', regularly",
+            "PartOf": "kubernetes.service",
+        },
+        # Soon after a start too, which is when a disk's mistakes show.
+        "Timer": {
+            "OnActiveSec": "2min",
+            "OnCalendar": "00/2:00",
+            "RandomizedOffsetSec": "1h",
+        },
+        "Install": {"WantedBy": "kubernetes.target"},
+    })
+
 def snapshots(ctx: Context, cfg: dict[str, typing.Any]) -> None:
     """Saves the cluster's state on a timer. Each control plane does, as any of them may be the one
     that's lost."""
@@ -428,9 +455,12 @@ def snapshots(ctx: Context, cfg: dict[str, typing.Any]) -> None:
         "Install": {"WantedBy": "kubernetes.target"},
     })
 
-def versioned(cfg: dict[str, typing.Any], package: str) -> str:
-    """`package`, one of Kubernetes' own, at the version the cluster runs."""
-    version = cfg.get("version", VERSIONS[0])
+def acts_as(cfg: dict[str, typing.Any]) -> str:
+    """The version the API acts as, which kubelets and the like mustn't be newer than."""
+    return cfg.get("behave_as") or cfg.get("version", VERSIONS[0])
+
+def versioned(package: str, version: str) -> str:
+    """`package`, one of Kubernetes' own, at `version`."""
     return package if version == VERSIONS[0] else "%s-%s" % (package, version)
 
 def node(ctx: Context, cfg: dict[str, typing.Any], controls: bool, dns: str) -> None:
@@ -439,11 +469,11 @@ def node(ctx: Context, cfg: dict[str, typing.Any], controls: bool, dns: str) -> 
         "runc",
         "cni-plugins",
         "kubernetes-pause",
-        versioned(cfg, "kubelet"),
+        versioned("kubelet", acts_as(cfg)),
         "haproxy",
         "coredns",
         "crictl",
-        versioned(cfg, "kubectl"),
+        versioned("kubectl", acts_as(cfg)),
     ]:
         ctx.package(package)
     ctx.file(CONTAINERD_CONFIG, formats.toml({
@@ -593,7 +623,7 @@ def node(ctx: Context, cfg: dict[str, typing.Any], controls: bool, dns: str) -> 
 def flannel(ctx: Context, cfg: dict[str, typing.Any]) -> None:
     ctx.package("flannel")
     ctx.package("flannel-cni-plugin")
-    ctx.package(versioned(cfg, "kube-proxy"))
+    ctx.package(versioned("kube-proxy", acts_as(cfg)))
     # Both make their rules with nft. Flannel also looks for rules it once made with iptables, and
     # doesn't start without it.
     ctx.package("nftables")
@@ -662,7 +692,7 @@ def commands(
         input: dict[str, typing.Any],
         controls: bool) -> None:
     """The scripts beside this module, each `kube NAME`. Workers only have the first five."""
-    tools = ["coreutils", "jq", "openssl", versioned(cfg, "kubectl"), "sed", "systemd"]
+    tools = ["coreutils", "jq", "openssl", versioned("kubectl", acts_as(cfg)), "sed", "systemd"]
 
     def script(name: str, uses: list[str], doc: str, operation: bool = False) -> None:
         ctx.command(
@@ -725,6 +755,11 @@ def commands(
         ["grep"],
         "Have every node upgrade now, in turn, or with `--resume`, go on without one that's stuck.",
     )
+    script(
+        "compare",
+        ["etcdctl"],
+        "Compare etcd's data here with the other control planes', and stop it if it's wrong.",
+    )
     script("snapshot", ["etcdctl"], "Save the cluster's state in /var/lib/kubernetes/snapshots.")
     script(
         "kubeconfig",
@@ -763,6 +798,13 @@ def render(ctx: Context) -> None:
             ("say which Kubernetes the cluster runs, such as `version = \"%s\"`, so an update " +
              "doesn't bring it a newer one before you want it") % VERSIONS[0],
         )
+    version = cfg.get("version", VERSIONS[0])
+    if "behave_as" in cfg and int(cfg["behave_as"][2:]) != int(version[2:]) - 1:
+        ctx.error(
+            "services.kubernetes.behave_as",
+            ("only the minor version before `version` can be gone back to, which is 1.%d; " +
+             "without `behave_as`, the cluster is %s") % (int(version[2:]) - 1, version),
+        )
     dns, api = [
         nth_address(ctx, "services.kubernetes.service_cidr", cfg["service_cidr"], n)
         for n in [10, 1]
@@ -771,6 +813,8 @@ def render(ctx: Context) -> None:
         "cluster": cfg["cluster"],
         "control_plane": controls,
         "control_planes": planes,
+        "version": version,
+        "behave_as": cfg.get("behave_as", ""),
         "node_networks": cfg["node_networks"],
         "api_address": api,
         "endpoint": cfg.get("endpoint", ""),
@@ -843,6 +887,7 @@ def render(ctx: Context) -> None:
     if controls:
         control_plane(ctx, cfg)
         snapshots(ctx, cfg["snapshots"])
+        compare(ctx)
     commands(ctx, cfg, input, controls)
 
 module(
@@ -859,7 +904,14 @@ module(
                 optional = True,
                 doc = "The minor version of Kubernetes, the same on every node. A cluster of " +
                       "several has to say, and a machine on its own gets the newest. It goes up " +
-                      "one at a time, and never down.",
+                      "one at a time, and never down, unless `behave_as` has kept the way back.",
+            ),
+            behave_as = option(
+                types.one_of(VERSIONS),
+                optional = True,
+                doc = "The minor version before `version`, for control planes to act as after an " +
+                      "upgrade. Nodes' kubelets stay at it, nothing new is stored, and the " +
+                      "cluster can go back to it. Take it out to finish the upgrade.",
             ),
             control_planes = option(
                 types.map(types.str),

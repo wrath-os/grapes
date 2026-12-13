@@ -15,10 +15,17 @@ etcd=
 if [ -e /run/kubernetes/etcdctl.env ]; then
     . /run/kubernetes/etcdctl.env
     [ -e "$JOINED" ] || say null "in no cluster yet"
+    [ ! -e "$DIFFERS" ] || say false "etcd here had other data than the rest, so it's stopped; \
+it needs theirs"
     members=$(etcdctl member list --consistency=s 2>&1) || case $members in
         *learner*) say null "catching up with the other control planes" ;;
         *) say false "etcd doesn't answer here" ;;
     esac
+    case $(etcdctl alarm list 2>/dev/null) in
+        *NOSPACE*) say false "etcd is out of space, so nothing in the cluster can change" ;;
+    esac
+    ! systemctl -q is-failed kubernetes-compare.service ||
+        say false "control planes' etcds have different data, and no half agrees"
     # How many answer, and how many have a vote. The cluster goes on with more than half.
     all=$(echo "$members" | grep -c ', false$') || true
     up=$(etcdctl endpoint health --cluster 2>&1 | grep -c 'is healthy') || true
