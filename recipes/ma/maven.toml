@@ -6,7 +6,8 @@ description = "Build and dependency management tool for Java projects"
 scope = "runtime"
 deps = ["openjdk"]
 runtime_deps = ["openjdk"]
-sources = [{ url = "https://dlcdn.apache.org/maven/maven-3/{version}/binaries/apache-maven-{version}-bin.tar.gz" }]
+# The archive keeps each release, where the download site drops one once a newer is out.
+sources = [{ url = "https://archive.apache.org/dist/maven/maven-3/{version}/binaries/apache-maven-{version}-bin.tar.gz" }]
 smoke = ["bin/mvn --version"]
 script = '''
 mkdir -p $DEST$PREFIX/lib/maven $DEST$PREFIX/bin
