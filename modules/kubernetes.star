@@ -339,6 +339,42 @@ def report(ctx: Context) -> None:
         "Install": {"WantedBy": "kubernetes.target"},
     })
 
+def snapshots(ctx: Context, cfg: dict[str, typing.Any]) -> None:
+    """Saves the cluster's state on a timer. Each control plane does, as any of them may be the one
+    that's lost."""
+    if cfg["keep"] < 1:
+        ctx.error("services.kubernetes.snapshots.keep", "keep at least one")
+    ctx.unit("kubernetes-snapshot.service", {
+        "Unit": {
+            "Description": "Save the Kubernetes cluster's state",
+            "Requisite": "kubernetes.service",
+            "After": ["kubernetes.service", "etcd.service"],
+            # etcd may be starting, so it has three tries before it has failed.
+            "StartLimitIntervalSec": "1h",
+            "StartLimitBurst": 3,
+        },
+        "Service": {
+            "Type": "oneshot",
+            "ExecStart": BIN + "wrath kube snapshot",
+            "Environment": "KEEP=%d" % cfg["keep"],
+            "Restart": "on-failure",
+            "RestartSec": "1min",
+        },
+    })
+    ctx.unit("kubernetes-snapshot.timer", {
+        "Unit": {
+            "Description": "Save the Kubernetes cluster's state " + cfg["when"],
+            "PartOf": "kubernetes.service",
+        },
+        "Timer": {
+            "OnCalendar": cfg["when"],
+            "RandomizedDelaySec": "15m",
+            # A machine that was off at the time saves it when it's back.
+            "Persistent": True,
+        },
+        "Install": {"WantedBy": "kubernetes.target"},
+    })
+
 def node(ctx: Context, cfg: dict[str, typing.Any], controls: bool, dns: str) -> None:
     for package in [
         "containerd",
@@ -637,6 +673,16 @@ def render(ctx: Context) -> None:
             "services.kubernetes.control_plane",
             "`%s` isn't in `control_planes`, which says at what address others reach it" % hostname,
         )
+    # Upgrades that switch on their own don't wait for each other, and etcd stops without most of
+    # its members. One that waits for a reboot changes nothing by itself.
+    if (controls and len(planes) > 1 and ctx.read("updates.automatic") and
+        ctx.read("updates.switch") != "boot"):
+        ctx.error(
+            "updates.automatic",
+            "control planes that upgrade on their own can all restart at once, which stops the " +
+            "cluster; leave it out for them, or set `updates.switch = \"boot\"` and reboot one " +
+            "at a time",
+        )
     dns, api = [
         nth_address(ctx, "services.kubernetes.service_cidr", cfg["service_cidr"], n)
         for n in [10, 1]
@@ -715,6 +761,7 @@ def render(ctx: Context) -> None:
 
     if controls:
         control_plane(ctx, cfg)
+        snapshots(ctx, cfg["snapshots"])
     commands(ctx, input, controls)
 
 module(
@@ -778,6 +825,19 @@ module(
                       "cluster's own unless there's only one.",
             ),
             labels = option(types.map(types.str), doc = "Labels the node joins with."),
+            snapshots = types.record(
+                when = option(
+                    types.str,
+                    default = "daily",
+                    doc = "When control planes save the cluster's state in " +
+                          "`/var/lib/kubernetes/snapshots`, as a systemd calendar time.",
+                ),
+                keep = option(
+                    types.int,
+                    default = 7,
+                    doc = "How many of those to keep. Ones you make yourself stay.",
+                ),
+            ),
             kubelet = option(
                 types.freeform,
                 default = {},

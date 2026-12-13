@@ -32,4 +32,7 @@ node=$(timeout 15 kubectl --kubeconfig=/var/lib/kubelet/kubeconfig get node "$NO
 ready=$(echo "$node" | jq -r '.status.conditions[] | select(.type == "Ready")
     | if .status == "True" then "" else .message end')
 [ -z "$ready" ] || say false "not ready: $ready$etcd"
+if [ -n "$etcd" ] && systemctl -q is-failed kubernetes-snapshot.service; then
+    say false "ready$etcd, but saving the cluster's state failed"
+fi
 say true "ready$etcd"

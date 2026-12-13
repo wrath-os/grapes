@@ -1,0 +1,11 @@
+[Unit]
+Description=Save the Kubernetes cluster's state daily
+PartOf=kubernetes.service
+
+[Timer]
+OnCalendar=daily
+Persistent=yes
+RandomizedDelaySec=15m
+
+[Install]
+WantedBy=kubernetes.target

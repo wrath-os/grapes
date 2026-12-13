@@ -248,6 +248,8 @@
 - `services.kubernetes.open_firewall`: a boolean, default true. Open the API's port to everyone, and what nodes say to each other to `node_networks`.
 - `services.kubernetes.pod_cidr`: a string, default "10.244.0.0/16". Where pods' addresses come from. Each node gets a part of it.
 - `services.kubernetes.service_cidr`: a string, default "10.96.0.0/12". Where services' addresses come from. DNS has the tenth.
+- `services.kubernetes.snapshots.keep`: an integer, default 7. How many of those to keep. Ones you make yourself stay.
+- `services.kubernetes.snapshots.when`: a string, default "daily". When control planes save the cluster's state in `/var/lib/kubernetes/snapshots`, as a systemd calendar time.
 - `services.kubernetes.tunnel`: one of "vxlan", "wireguard", default "vxlan". How flannel carries packets between nodes. `wireguard` encrypts them, for nodes that reach each other over a network that isn't yours.
 - `services.kubernetes.workloads`: a boolean, optional. Whether any pod may run on this node. Control planes are kept for the cluster's own unless there's only one.
 

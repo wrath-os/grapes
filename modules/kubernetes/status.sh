@@ -6,7 +6,10 @@ echo "$NODE_NAME at $NODE_IP"
 systemctl list-units --all --plain --no-legend --output=json \
     'kube*.service' etcd.service containerd.service flanneld.service |
     jq -r '.[] | select(.active != "active")
-        | select(.unit | IN("kubernetes.service", "kubernetes-renew.service") | not)
+        # These run now and then, or once.
+        | select(.active == "failed" or (.unit | IN("kubernetes.service",
+            "kubernetes-renew.service", "kubernetes-report.service",
+            "kubernetes-snapshot.service") | not))
         | "  \(.unit) is \(.active) (\(.sub))"'
 [ -e /run/kubernetes/admin.kubeconfig ] || exit 0
 . /run/kubernetes/etcdctl.env

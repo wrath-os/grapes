@@ -1,0 +1,14 @@
+[Unit]
+After=kubernetes.service
+After=etcd.service
+Description=Save the Kubernetes cluster's state
+Requisite=kubernetes.service
+StartLimitBurst=3
+StartLimitIntervalSec=1h
+
+[Service]
+Environment=KEEP=7
+ExecStart=/run/system/bin/wrath kube snapshot
+Restart=on-failure
+RestartSec=1min
+Type=oneshot
