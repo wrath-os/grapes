@@ -289,6 +289,9 @@ def control_plane(ctx: Context, cfg: dict[str, typing.Any]) -> None:
             "authorization-mode": "Node,RBAC",
             "enable-admission-plugins": "NodeRestriction",
             "anonymous-auth": "false",
+            # As Kubernetes is elsewhere: networks and storage need it. Whoever may make pods can
+            # mount the node's files anyway. Pod Security says which namespaces may do either.
+            "allow-privileged": "true",
             "token-auth-file": "%d/tokens.csv",
             "encryption-provider-config": "%d/encryption.json",
             "audit-policy-file": AUDIT,
