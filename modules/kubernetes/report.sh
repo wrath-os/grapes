@@ -3,7 +3,6 @@
 # With EVERY, how many seconds apart it runs.
 set -eu
 file=$RUNTIME_DIRECTORY/status.json
-. /run/kubernetes/node.env
 say() { # say HEALTHY MESSAGE
     jq -n --argjson healthy "$1" --arg message "$2" --argjson every "$EVERY" \
         '{healthy: $healthy, message: $message, every: $every}' > "$file.new"
@@ -11,6 +10,8 @@ say() { # say HEALTHY MESSAGE
     exit 0
 }
 
+[ -e /run/kubernetes/node.env ] || say null "in no cluster, and free to join one"
+. /run/kubernetes/node.env
 etcd=
 if [ -e /run/kubernetes/etcdctl.env ]; then
     . /run/kubernetes/etcdctl.env
@@ -32,6 +33,23 @@ it needs theirs"
     etcd=", $up of $all control planes up"
     [ "$up" -gt $((all / 2)) ] || say false "too few control planes answer here$etcd"
 fi
+# Control planes come and go, and a machine that was let in reaches those there are now. This
+# comes before what the node says of itself: a new one isn't ready yet, and the control plane it
+# came in by may go soon.
+planes=/var/lib/kubernetes/control-planes.json
+if [ -e "$planes" ] && now=$(timeout 15 kubectl --kubeconfig=/var/lib/kubelet/kubeconfig get nodes \
+    -l node-role.kubernetes.io/control-plane -o json | jq -S '[.items[] | {
+        key: .metadata.name,
+        value: (.status.addresses[] | select(.type == "InternalIP") | .address)
+    }] | from_entries') &&
+    [ "$now" != "{}" ] && [ "$now" != "$(jq -S . "$planes")" ]; then
+    echo "$now" > "$planes.new"
+    mv "$planes.new" "$planes"
+    /run/system/bin/wrath kube prepare
+    # A control plane reaches its own API, whichever others there are.
+    [ -n "$etcd" ] || systemctl --no-block try-restart kubernetes-api.service
+fi
+
 systemctl -q is-active kubelet.service || say false "the kubelet isn't running$etcd"
 node=$(timeout 15 kubectl --kubeconfig=/var/lib/kubelet/kubeconfig get node "$NODE_NAME" \
     -o json 2> "$file.error") ||

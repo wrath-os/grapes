@@ -1,6 +1,10 @@
 #!/bin/sh
 # Shows this node and, from a control plane, the cluster's nodes and etcd's members.
 set -eu
+if [ ! -e /run/kubernetes/node.env ]; then
+    echo "in no cluster, and free to join one"
+    exit 0
+fi
 . /run/kubernetes/node.env
 echo "$NODE_NAME at $NODE_IP"
 systemctl list-units --all --plain --no-legend --output=json \

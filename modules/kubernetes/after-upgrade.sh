@@ -6,6 +6,7 @@
 # wait for.
 set -eu
 mode=${1:-}
+[ -e /run/kubernetes/node.env ] || exit 0
 . /run/kubernetes/node.env
 admin=/run/kubernetes/admin.kubeconfig
 if [ -e "$admin" ]; then

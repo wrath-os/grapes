@@ -1,94 +1,68 @@
 #!/bin/sh
-# Decides how this machine's etcd starts, when it starts with nothing: as the first member of a
-# new cluster, when someone asked for one here with `kube bootstrap` or there's only one control
-# plane, or as a learner in the cluster the other control planes have. Until there is one, it
-# waits. With `--promote`, gives a learner its vote once it has caught up.
+# Joins the cluster that answered this machine's request, and waits until it has this node, and for
+# a control plane, until its etcd has a vote. With `--created FILE`, as `kube create` calls it, the
+# answer is this machine's own, and there's nothing to wait for yet.
 set -eu
-. /run/kubernetes/etcdctl.env
-asked=/var/lib/kubernetes/bootstrap
-peer=https://$NODE_IP:2380
-
-# What the other control planes' etcd says. Why none answers is kept for the message below.
-others() {
-    ETCDCTL_ENDPOINTS=$OTHERS etcdctl --command-timeout=5s "$@" 2> /run/kubernetes/etcdctl.error
-}
-
-# Each member as `id,status,name,peer,client,learner`. One that hasn't started has no name.
-members() {
-    others member list | sed 's/, /,/g'
-}
-
-# The id of the member at this machine's address, with whatever else its line has to match.
-mine() {
-    members | sed -n "s|^\([0-9a-f]*\),.*,$peer,$1\$|\1|p"
-}
-
-if [ "${1:-}" = --promote ]; then
-    [ -n "$OTHERS" ] || exit 0
-    # Those that have a vote already, and the one that began the cluster, have nothing to do.
-    until [ -n "$(mine '.*,false')" ]; do
-        id=$(mine '.*,true')
-        [ -z "$id" ] || others member promote "$id" >/dev/null || true
-        sleep 2
-    done
-    exit 0
+umask 077
+fail() { echo "error: $1" >&2; exit 2; }
+state=/var/lib/kubernetes kubelet=/var/lib/kubelet
+[ ! -e "$state/assignment.json" ] ||
+    fail "this machine is in \`$(jq -r .cluster "$state/assignment.json")\` already"
+created=
+[ "${1:-}" != --created ] || { created=1; shift; }
+[ "$#" -eq 1 ] || fail "it takes what \`wrath kube admit\` printed on a control plane"
+[ -s "$state/node.key" ] || fail "this machine hasn't asked yet, with \`wrath kube request\`"
+bad="that isn't what \`wrath kube admit\` prints"
+made=$(mktemp -d)
+trap 'rm -rf "$made"' EXIT
+if [ -n "$created" ]; then
+    cp "$1" "$made/answer"
+else
+    echo "$1" | base64 -d 2>/dev/null > "$made/answer" || fail "$bad"
+fi
+part=worker
+[ "$(jq -r .control_plane "$WRATH_INPUT")" != true ] || part=control-plane
+jq -e --arg part "$part" '.kind == "kubernetes" and .part == $part
+    and all(.cluster, .name, .address, .ca, .crt; strings) and (.peers | length > 0)
+    and all(.peers | to_entries[]; (.key | test("^[a-z0-9-]+$")) and (.value | test("^[0-9.]+$")))
+    ' "$made/answer" >/dev/null 2>&1 || fail "$bad"
+jq -j .ca "$made/answer" > "$made/ca"
+jq -j .crt "$made/answer" > "$made/crt"
+openssl verify -CAfile "$made/ca" "$made/crt" >/dev/null 2>&1 || fail "$bad"
+[ "$(openssl x509 -in "$made/crt" -noout -pubkey)" = \
+    "$(openssl pkey -in "$state/node.key" -pubout)" ] ||
+    fail "that answer was made for another machine, or for an older request of this one"
+if [ "$part" = control-plane ] && [ -z "$created" ]; then
+    jq -j '.keys // ""' "$made/answer" | base64 -d 2>/dev/null |
+        age -d -i "$state/node.age" > "$state/keys.json.new" 2>/dev/null ||
+        fail "the cluster's keys in that answer aren't encrypted to this machine"
+    [ "$(jq -j '."ca.crt"' "$state/keys.json.new")" = "$(cat "$made/ca")" ] || fail "$bad"
+    mv "$state/keys.json.new" "$state/keys.json"
 fi
 
-start() { # start STATE MEMBERS: what etcd reads when it has no data
-    # The token gives every new cluster an id of its own, so members of one that was here before
-    # don't take this one for theirs.
-    cat > /run/kubernetes/etcd.env <<ENV
-ETCD_INITIAL_CLUSTER_TOKEN=$NODE_NAME-$(date +%s)
-ETCD_INITIAL_CLUSTER_STATE=$1
-ETCD_INITIAL_CLUSTER=$2
-ETCD_INITIAL_ADVERTISE_PEER_URLS=$peer
-ENV
-    exit 0
-}
-
-# What's left of a start that failed would have etcd begin a cluster of its own.
-[ -e "$JOINED" ] || rm -rf "${JOINED%/*}"
-said=
-while true; do
-    if [ -e "$DIFFERS" ]; then
-        [ -n "$said" ] || echo "its data isn't what most control planes have, so it doesn't start"
-        said=1
-        sleep 3
-        continue
-    fi
-    # It has a cluster's state, from before or from a snapshot `kube bootstrap` restored.
-    if [ -e "$JOINED" ]; then
-        rm -f "$asked"
-        exit 0
-    fi
-    # Someone may have asked here, and then made the cluster on another control plane instead.
-    if [ -e "$asked" ] && [ -n "$OTHERS" ] && others member list --consistency=s >/dev/null; then
-        rm "$asked"
-    fi
-    if [ -e "$asked" ] || [ -z "$OTHERS" ]; then
-        rm -f "$asked"
-        echo "starting a new cluster"
-        start new "$NODE_NAME=$peer"
-    fi
-    if others member list >/dev/null; then
-        # This machine has no data, so a member with its address or name is one that's gone.
-        for id in $(members | sed -n -e "s|^\([0-9a-f]*\),.*,$peer,.*|\1|p" \
-            -e "s|^\([0-9a-f]*\),[^,]*,$NODE_NAME,.*|\1|p"); do
-            others member remove "$id"
-        done
-        # One learner at a time: with another catching up, this waits its turn.
-        if others member add "$NODE_NAME" --learner --peer-urls="$peer" >/dev/null; then
-            # NAME=PEER for each, and this one's name, which it has none of until it starts.
-            all=$(members | sed -e "s|^[^,]*,[^,]*,[^,]*,$peer,.*|$NODE_NAME=$peer|" \
-                -e 's|^[^,]*,[^,]*,\([^,]*\),\([^,]*\),.*|\1=\2|' | paste -sd ,)
-            echo "joining as a learner"
-            start existing "$all"
-        fi
-    fi
-    if [ -z "$said" ]; then
-        echo "waiting for a cluster to join, or for \`wrath kube bootstrap\` to make one here:" \
-            "$(tail -n 1 /run/kubernetes/etcdctl.error)"
-        said=1
-    fi
-    sleep 3
+# As the kubelet keeps it, so it renews this one as it would its own.
+mkdir -p "$kubelet/pki"
+cat "$made/crt" "$state/node.key" > "$kubelet/pki/kubelet-client-joined.pem"
+ln -sfn kubelet-client-joined.pem "$kubelet/pki/kubelet-client-current.pem"
+jq .peers "$made/answer" > "$state/control-planes.json.new"
+mv "$state/control-planes.json.new" "$state/control-planes.json"
+jq 'del(.crt, .keys)' "$made/answer" > "$state/assignment.json.new"
+mv "$state/assignment.json.new" "$state/assignment.json"
+rm -f "$state/node.key" "$state/node.age"
+systemctl start kubernetes.service
+[ -z "$created" ] || exit 0
+name=$(jq -r .name "$made/answer") tries=0
+export KUBECONFIG=$kubelet/kubeconfig
+until why=$(kubectl --request-timeout=5s get node "$name" 2>&1); do
+    tries=$((tries + 1))
+    [ "$tries" -lt 150 ] || fail "the cluster doesn't have $name yet: $(echo "$why" | tail -n 1); \
+\`journalctl -u kubelet\` may say why"
+    sleep 1
 done
+tries=0
+until [ "$part" = worker ] || systemctl -q is-active etcd-promote.service; do
+    tries=$((tries + 1))
+    [ "$tries" -lt 300 ] || fail "etcd on $name has no vote yet; \`journalctl -u etcd\` may say why"
+    sleep 1
+done
+echo "$name joined $(jq -r .cluster "$made/answer")"

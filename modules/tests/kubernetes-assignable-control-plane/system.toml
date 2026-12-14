@@ -1,0 +1,13 @@
+# A control plane that makes a cluster, or that one lets in, while it runs.
+[system]
+hostname = "cp1"
+
+[networking]
+dhcp = true
+
+[services.kubernetes]
+enable = true
+version = "1.37"
+node_networks = ["10.0.0.0/24"]
+control_plane = true
+access = { "group:ops" = "cluster-admin", "local:ann" = "view" }

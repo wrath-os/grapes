@@ -9,7 +9,7 @@ StartLimitIntervalSec=0
 CapabilityBoundingSet=
 DynamicUser=yes
 EnvironmentFile=/run/kubernetes/node.env
-ExecStart=/run/system/bin/kube-apiserver --client-ca-file=%d/ca.crt --requestheader-client-ca-file=%d/front-proxy-ca.crt --advertise-address=${NODE_IP} --secure-port=6443 --tls-cert-file=%d/api.crt --tls-private-key-file=%d/api.key --etcd-servers=https://127.0.0.1:2379 --etcd-cafile=%d/etcd-ca.crt --etcd-certfile=%d/api-to-etcd.crt --etcd-keyfile=%d/api-to-etcd.key --kubelet-client-certificate=%d/api-to-kubelet.crt --kubelet-client-key=%d/api-to-kubelet.key --kubelet-preferred-address-types=InternalIP,Hostname --proxy-client-cert-file=%d/front-proxy.crt --proxy-client-key-file=%d/front-proxy.key --requestheader-allowed-names=wrath:front-proxy --requestheader-username-headers=X-Remote-User --requestheader-group-headers=X-Remote-Group --requestheader-extra-headers-prefix=X-Remote-Extra- --enable-aggregator-routing=true --service-account-issuer=https://kubernetes.default.svc.cluster.local --service-account-signing-key-file=%d/service-accounts.key --service-account-key-file=%d/service-accounts.pub --service-cluster-ip-range=10.96.0.0/12 --authorization-mode=Node,RBAC --enable-admission-plugins=NodeRestriction --anonymous-auth=false --allow-privileged=true --token-auth-file=%d/tokens.csv --encryption-provider-config=%d/encryption.json --audit-policy-file=/etc/kubernetes/audit.json --audit-log-path=- --profiling=false
+ExecStart=/run/system/bin/kube-apiserver --client-ca-file=%d/ca.crt --requestheader-client-ca-file=%d/front-proxy-ca.crt --advertise-address=${NODE_IP} --secure-port=6443 --tls-cert-file=%d/api.crt --tls-private-key-file=%d/api.key --etcd-servers=https://127.0.0.1:2379 --etcd-cafile=%d/etcd-ca.crt --etcd-certfile=%d/api-to-etcd.crt --etcd-keyfile=%d/api-to-etcd.key --kubelet-client-certificate=%d/api-to-kubelet.crt --kubelet-client-key=%d/api-to-kubelet.key --kubelet-preferred-address-types=InternalIP,Hostname --proxy-client-cert-file=%d/front-proxy.crt --proxy-client-key-file=%d/front-proxy.key --requestheader-allowed-names=wrath:front-proxy --requestheader-username-headers=X-Remote-User --requestheader-group-headers=X-Remote-Group --requestheader-extra-headers-prefix=X-Remote-Extra- --enable-aggregator-routing=true --service-account-issuer=https://kubernetes.default.svc.cluster.local --service-account-signing-key-file=%d/service-accounts.key --service-account-key-file=%d/service-accounts.pub --service-cluster-ip-range=10.96.0.0/12 --authorization-mode=Node,RBAC --enable-admission-plugins=NodeRestriction --anonymous-auth=false --allow-privileged=true --encryption-provider-config=%d/encryption.json --audit-policy-file=/etc/kubernetes/audit.json --audit-log-path=- --profiling=false --token-auth-file=%d/tokens.csv
 LoadCredential=api.crt:/var/lib/kubernetes/pki/api.crt
 LoadCredential=api.key:/var/lib/kubernetes/pki/api.key
 LoadCredential=api-to-kubelet.crt:/var/lib/kubernetes/pki/api-to-kubelet.crt
@@ -23,8 +23,8 @@ LoadCredential=etcd-ca.crt:/run/kubernetes/etcd-ca.crt
 LoadCredential=front-proxy-ca.crt:/run/kubernetes/front-proxy-ca.crt
 LoadCredential=service-accounts.key:/run/kubernetes/service-accounts.key
 LoadCredential=service-accounts.pub:/run/kubernetes/service-accounts.pub
-LoadCredential=tokens.csv:/run/kubernetes/tokens.csv
 LoadCredential=encryption.json:/run/kubernetes/encryption.json
+LoadCredential=tokens.csv:/run/kubernetes/tokens.csv
 LockPersonality=yes
 NoNewPrivileges=yes
 PrivateDevices=yes

@@ -13,6 +13,7 @@ case $hours in
     [1-9] | [1-9][0-9] | 1[0-6][0-9]) ;;
     *) fail "\`--hours\` takes a number up to 169, about a week" ;;
 esac
+[ -e /run/kubernetes/etcdctl.env ] || fail "this machine is in no cluster"
 . /run/kubernetes/etcdctl.env
 run=/run/kubernetes
 made=$(mktemp -d)

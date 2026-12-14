@@ -4,6 +4,8 @@
 # nothing. With `--resume`, takes the turn from the nodes that didn't get through, or the one it
 # names, for the others to go on without them.
 set -eu
+[ -e /run/kubernetes/etcdctl.env ] ||
+    { echo "error: this machine is in no cluster" >&2; exit 2; }
 . /run/kubernetes/etcdctl.env
 export KUBECONFIG=/run/kubernetes/admin.kubeconfig
 kube() { kubectl --request-timeout=15s "$@"; }

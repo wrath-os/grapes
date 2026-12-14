@@ -6,6 +6,8 @@ case $#/${1:-} in
     0/ | 1/--wait) ;;
     *) echo "error: it takes \`--wait\` and nothing else" >&2; exit 2 ;;
 esac
+[ -e /run/kubernetes/etcdctl.env ] ||
+    { echo "error: this machine is in no cluster" >&2; exit 2; }
 . /run/kubernetes/etcdctl.env
 export KUBECONFIG=/run/kubernetes/admin.kubeconfig
 kube() { kubectl --request-timeout=15s "$@"; }
@@ -21,7 +23,8 @@ wrong() {
         | select(.alarm == 1) | .memberID as $id
         | ($members.members[] | select(.ID == $id) | .name) as $name
         | "etcd on \($name) is out of space"'
-    for plane in $(jq -r '.control_planes | to_entries[] | "\(.key)=\(.value)"' "$WRATH_INPUT"); do
+    for plane in $(jq -r '.control_planes | to_entries[] | "\(.key)=\(.value)"' \
+        /run/kubernetes/cluster.json); do
         name=${plane%%=*} address=${plane#*=}
         state=$(echo "$members" | jq -r --arg name "$name" '[.members[] | select(.name == $name)
             | if .isLearner then "learner" else "member" end][0] // "none"')

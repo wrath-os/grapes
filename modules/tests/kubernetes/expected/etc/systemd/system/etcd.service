@@ -10,7 +10,7 @@ DynamicUser=yes
 EnvironmentFile=-/run/kubernetes/etcd.env
 EnvironmentFile=/run/kubernetes/node.env
 ExecStart=/run/system/bin/etcd --name=${NODE_NAME} --data-dir=/var/lib/etcd --listen-client-urls=https://127.0.0.1:2379,https://${NODE_IP}:2379 --advertise-client-urls=https://${NODE_IP}:2379 --listen-peer-urls=https://${NODE_IP}:2380 --cert-file=%d/etcd.crt --key-file=%d/etcd.key --trusted-ca-file=%d/ca.crt --client-cert-auth=true --peer-cert-file=%d/etcd.crt --peer-key-file=%d/etcd.key --peer-trusted-ca-file=%d/ca.crt --peer-client-cert-auth=true
-ExecStartPre=+/run/system/bin/wrath kube join
+ExecStartPre=+/run/system/bin/wrath kube join-etcd
 IOSchedulingClass=best-effort
 IOSchedulingPriority=0
 LoadCredential=etcd.crt:/var/lib/kubernetes/pki/etcd.crt

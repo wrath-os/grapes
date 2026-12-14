@@ -1,0 +1,11 @@
+# A worker that a cluster lets in while it runs, so nothing here says which.
+[system]
+hostname = "w1"
+
+[networking]
+dhcp = true
+
+[services.kubernetes]
+enable = true
+version = "1.37"
+node_networks = ["10.0.0.0/24"]

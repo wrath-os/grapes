@@ -11,6 +11,8 @@ case $#/${1:-} in
     *) fail "it takes \`--from NAME\`, for a snapshot to start from, and nothing else" ;;
 esac
 [ -z "$snapshot" ] || [ -s "$snapshot" ] || fail "there's no snapshot $snapshot"
+[ -e /run/kubernetes/etcdctl.env ] ||
+    { echo "error: this machine is in no cluster" >&2; exit 2; }
 . /run/kubernetes/etcdctl.env
 [ ! -e "$JOINED" ] || fail "this control plane is in a cluster already"
 # One answers for itself even when too few are up for the cluster to.

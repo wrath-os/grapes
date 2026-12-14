@@ -1,8 +1,11 @@
 # A Kubernetes node. A cluster is the machines whose configurations share these options: those in
-# `control_planes` run etcd and the API, and any other is a worker. Every part is a package run by
-# systemd, so a node needs no registry to be one. What depends on the machine or the moment, its
-# address, its certificates and joining etcd, is left to the scripts beside this module, which
-# are commands too.
+# `control_planes` run etcd and the API, and any other is a worker. A machine that lists none waits
+# to be given a cluster while it runs: one is made with `kube create` and `bootstrap`, and the rest
+# are let in with `kube request`, `admit` and `join`.
+#
+# Every part is a package run by systemd, so a node needs no registry to be one. What depends on the
+# machine or the moment, its address, its certificates and joining etcd, is left to the scripts
+# beside this module, which are commands too.
 
 # Where the scripts put what units read, remade at every boot, and what they keep.
 RUN = "/run/kubernetes"
@@ -20,6 +23,10 @@ ACCESS = "/etc/kubernetes/access.json"
 AUDIT = "/etc/kubernetes/audit.json"
 NAMES = "/etc/kubernetes/names.json"
 CONTAINERD_CONFIG = "/etc/containerd/config.toml"
+
+# What a worker that was let into a cluster joined with. It's there once the machine is in one, and
+# no generation changes it.
+ASSIGNMENT = "/var/lib/kubernetes/assignment.json"
 
 # The kubelet's credentials in the cluster, which what else runs on the node uses too.
 KUBECONFIG = "/var/lib/kubelet/kubeconfig"
@@ -71,7 +78,7 @@ def binding(
         "subjects": [{"apiGroup": "rbac.authorization.k8s.io", "kind": kind, "name": subject}],
     }
 
-def access() -> dict[str, typing.Any]:
+def access(roles: dict[str, str], assignable: bool) -> dict[str, typing.Any]:
     """Who may do what in the cluster before anyone says more: nodes join and run their part of
     the network, and `wrath:admins`, whom `kube kubeconfig` signs certificates for, do anything."""
     signing = "system:certificates.k8s.io:certificatesigningrequests:"
@@ -105,12 +112,59 @@ def access() -> dict[str, typing.Any]:
         },
         binding("wrath:upgrade", "wrath:upgrade", "Group", "system:nodes", "kube-system"),
         binding("wrath:node-proxier", "system:node-proxier", "Group", "system:nodes"),
-        binding("wrath:node-join", "system:node-bootstrapper", "Group", "system:bootstrappers"),
-        binding("wrath:node-approve", signing + "nodeclient", "Group", "system:bootstrappers"),
-        binding("wrath:node-renew", signing + "selfnodeclient", "Group", "system:nodes"),
         binding("wrath:api-to-kubelet", "system:kubelet-api-admin", "User", "wrath:api-server"),
         binding("wrath:admins", "cluster-admin", "Group", "wrath:admins"),
-    ]}
+    ] + [
+        binding("wrath:caller:" + caller, role, "Group", "caller:" + caller) | {"metadata": {
+            "name": "wrath:caller:" + caller,
+            "labels": {"wrath.build/access": ""},
+        }}
+        for caller, role in sorted(roles.items())
+    ] + only_admitted() + ([] if assignable else [
+        # Nodes whose configuration names the cluster join with the token they share.
+        binding("wrath:node-join", "system:node-bootstrapper", "Group", "system:bootstrappers"),
+        binding("wrath:node-approve", signing + "nodeclient", "Group", "system:bootstrappers"),
+    ])}
+
+def only_admitted() -> list[dict[str, typing.Any]]:
+    """Keeps a machine that was taken out from adding its node again with the certificate it has."""
+    return [
+        {
+            "apiVersion": "admissionregistration.k8s.io/v1",
+            "kind": "ValidatingAdmissionPolicy",
+            "metadata": {"name": "gone.wrath.build"},
+            "spec": {
+                "failurePolicy": "Fail",
+                "paramKind": {"apiVersion": "v1", "kind": "ConfigMap"},
+                "matchConstraints": {"resourceRules": [{
+                    "apiGroups": [""],
+                    "apiVersions": ["v1"],
+                    "operations": ["CREATE"],
+                    "resources": ["nodes"],
+                }]},
+                "validations": [{
+                    "expression": "!has(params.data) || " +
+                                  "!(('gone.' + object.metadata.name) in params.data)",
+                    "message": "this machine was taken out of the cluster; " +
+                               "`wrath kube admit` lets it in again",
+                }],
+            },
+        },
+        {
+            "apiVersion": "admissionregistration.k8s.io/v1",
+            "kind": "ValidatingAdmissionPolicyBinding",
+            "metadata": {"name": "gone.wrath.build"},
+            "spec": {
+                "policyName": "gone.wrath.build",
+                "validationActions": ["Deny"],
+                "paramRef": {
+                    "name": "wrath-machines",
+                    "namespace": "kube-system",
+                    "parameterNotFoundAction": "Allow",
+                },
+            },
+        },
+    ]
 
 def audit() -> dict[str, typing.Any]:
     """What people change, run in pods and read of secrets, and which service accounts read
@@ -202,17 +256,17 @@ CONFINED = {
     "CapabilityBoundingSet": "",
 }
 
-def control_plane(ctx: Context, cfg: dict[str, typing.Any]) -> None:
+def control_plane(ctx: Context, cfg: dict[str, typing.Any], assignable: bool) -> None:
     ctx.package(versioned("kubernetes-control-plane", cfg.get("version", VERSIONS[0])))
     ctx.package("etcd")
     ctx.package("etcdctl")
-    ctx.file(ACCESS, formats.json(access()))
+    ctx.file(ACCESS, formats.json(access(cfg["access"], assignable)))
     ctx.file(AUDIT, formats.json(audit()))
     unit(ctx, "etcd", "etcd, which holds the Kubernetes cluster's state", CONFINED | {
         "Type": "notify",
         # Until the cluster is there to join, or made, which a person may be a while in doing.
         "TimeoutStartSec": "infinity",
-        "ExecStartPre": "+" + BIN + "wrath kube join",
+        "ExecStartPre": "+" + BIN + "wrath kube join-etcd",
         "EnvironmentFile": ["-%s/etcd.env" % RUN, NODE],
         "StateDirectory": "etcd",
         "StateDirectoryMode": "0700",
@@ -238,7 +292,7 @@ def control_plane(ctx: Context, cfg: dict[str, typing.Any]) -> None:
         "IOSchedulingPriority": 0,
     })
     unit(ctx, "etcd-promote", "Give this etcd its vote once it has caught up", ONCE | {
-        "ExecStart": BIN + "wrath kube join --promote",
+        "ExecStart": BIN + "wrath kube join-etcd --promote",
     }, after = ["etcd.service"], part_of = "etcd.service")
 
     clients = {
@@ -247,6 +301,7 @@ def control_plane(ctx: Context, cfg: dict[str, typing.Any]) -> None:
     }
     if "behave_as" in cfg:
         clients["emulated-version"] = cfg["behave_as"]
+    tokens = {} if assignable else {"token-auth-file": "%d/tokens.csv"}
     unit(ctx, "kube-apiserver", "Kubernetes' API", CONFINED | {
         "Type": "notify",
         "TimeoutStartSec": "infinity",
@@ -259,9 +314,8 @@ def control_plane(ctx: Context, cfg: dict[str, typing.Any]) -> None:
                 "front-proxy-ca.crt",
                 "service-accounts.key",
                 "service-accounts.pub",
-                "tokens.csv",
                 "encryption.json",
-            ])
+            ] + (["tokens.csv"] if tokens else []))
         ),
         "ExecStart": command("kube-apiserver", clients | {
             "advertise-address": "${NODE_IP}",
@@ -292,12 +346,11 @@ def control_plane(ctx: Context, cfg: dict[str, typing.Any]) -> None:
             # As Kubernetes is elsewhere: networks and storage need it. Whoever may make pods can
             # mount the node's files anyway. Pod Security says which namespaces may do either.
             "allow-privileged": "true",
-            "token-auth-file": "%d/tokens.csv",
             "encryption-provider-config": "%d/encryption.json",
             "audit-policy-file": AUDIT,
             "audit-log-path": "-",
             "profiling": "false",
-        }),
+        } | tokens),
     }, after = ["etcd.service"], restart_on = [AUDIT])
     for name, description, flags, extra in [
         ("kube-controller-manager", "Kubernetes' controllers", clients | {
@@ -307,6 +360,8 @@ def control_plane(ctx: Context, cfg: dict[str, typing.Any]) -> None:
             "cluster-name": cfg["cluster"],
             "cluster-signing-cert-file": "%d/ca.crt",
             "cluster-signing-key-file": "%d/ca.key",
+            # A certificate can't be revoked, so a node's doesn't last long past the node.
+            "cluster-signing-duration": "720h",
             "root-ca-file": "%d/ca.crt",
             "service-account-private-key-file": "%d/service-accounts.key",
             "use-service-account-credentials": "true",
@@ -325,7 +380,28 @@ def control_plane(ctx: Context, cfg: dict[str, typing.Any]) -> None:
         }, after = ["kube-apiserver.service"])
     unit(ctx, "kubernetes-access", "Say who may do what in the Kubernetes cluster", ONCE | {
         "ExecStart": BIN + "wrath kube access",
+        "RuntimeDirectory": "kubernetes-access",
     }, after = ["kube-apiserver.service"], restart_on = [ACCESS])
+    ctx.unit("kubernetes-approve.service", {
+        "Unit": {
+            "Description": "Let nodes renew their certificates",
+            "Requisite": "kubernetes.service",
+            "After": ["kubernetes.service", "kube-apiserver.service"],
+        },
+        "Service": {
+            "Type": "oneshot",
+            "ExecStart": BIN + "wrath kube approve",
+            "LogLevelMax": "notice",
+        },
+    })
+    ctx.unit("kubernetes-approve.timer", {
+        "Unit": {
+            "Description": "Let nodes renew their certificates, every so often",
+            "PartOf": "kubernetes.service",
+        },
+        "Timer": {"OnActiveSec": 30, "OnUnitActiveSec": 30, "AccuracySec": 5},
+        "Install": {"WantedBy": "kubernetes.target"},
+    })
     ctx.unit("kubernetes-renew.service", {
         "Unit": {
             "Description": "Replace the Kubernetes certificates about to end",
@@ -344,14 +420,14 @@ def control_plane(ctx: Context, cfg: dict[str, typing.Any]) -> None:
         "Install": {"WantedBy": "timers.target"},
     })
 
-def report(ctx: Context) -> None:
-    """Has the node say how it is, where the agent reads it."""
+def report(ctx: Context, assignable: bool) -> None:
+    """Has the node say how it is, where the agent reads it. One that's `assignable` also says when
+    it's in no cluster."""
     ctx.unit("kubernetes-report.service", {
         "Unit": {
             "Description": "Say how this Kubernetes node is",
-            "Requisite": "kubernetes.service",
             "After": "kubernetes.service",
-        },
+        } | ({} if assignable else {"Requisite": "kubernetes.service"}),
         "Service": {
             "Type": "oneshot",
             "ExecStart": BIN + "wrath kube report",
@@ -364,10 +440,9 @@ def report(ctx: Context) -> None:
     ctx.unit("kubernetes-report.timer", {
         "Unit": {
             "Description": "Say how this Kubernetes node is, every so often",
-            "PartOf": "kubernetes.service",
-        },
+        } | ({} if assignable else {"PartOf": "kubernetes.service"}),
         "Timer": {"OnActiveSec": 5, "OnUnitActiveSec": REPORT_EVERY, "AccuracySec": 5},
-        "Install": {"WantedBy": "kubernetes.target"},
+        "Install": {"WantedBy": "timers.target" if assignable else "kubernetes.target"},
     })
 
 def upgrades(ctx: Context, controls: bool) -> None:
@@ -422,6 +497,29 @@ def compare(ctx: Context) -> None:
         "Install": {"WantedBy": "kubernetes.target"},
     })
 
+def sign_in(ctx: Context, roles: dict[str, str]) -> None:
+    """Lets those `access` names get a certificate through the agent. What it's good for is their
+    role in the cluster."""
+    for caller in roles:
+        kind, _, name = caller.partition(":")
+        if kind not in ["tag", "group", "user", "name", "node", "local", "local-group"] or not name:
+            ctx.error("services.kubernetes.access", ("`%s` isn't a caller: say who as in " +
+                                                     "`agent.allow`, such as `group:ops`") % caller)
+        elif len("caller:" + caller) > 64:
+            ctx.error(
+                "services.kubernetes.access",
+                "`%s` is too long for a certificate; use a name, a tag or a group" % caller,
+            )
+        elif kind == "tag" and roles[caller] == "cluster-admin":
+            ctx.warn("services.kubernetes.access", ("whoever hands out the tag of `%s` can do " +
+                                                    "anything in the cluster; a group from a " +
+                                                    "sign-in you trust is safer") % caller)
+    if roles:
+        ctx.set("agent.commands", {
+            "kube credential": sorted(roles),
+            "kube membership": sorted(roles),
+        })
+
 def snapshots(ctx: Context, cfg: dict[str, typing.Any]) -> None:
     """Saves the cluster's state on a timer. Each control plane does, as any of them may be the one
     that's lost."""
@@ -466,7 +564,12 @@ def versioned(package: str, version: str) -> str:
     """`package`, one of Kubernetes' own, at `version`."""
     return package if version == VERSIONS[0] else "%s-%s" % (package, version)
 
-def node(ctx: Context, cfg: dict[str, typing.Any], controls: bool, dns: str) -> None:
+def node(
+        ctx: Context,
+        cfg: dict[str, typing.Any],
+        controls: bool,
+        assignable: bool,
+        dns: str) -> None:
     for package in [
         "containerd",
         "runc",
@@ -544,9 +647,12 @@ def node(ctx: Context, cfg: dict[str, typing.Any], controls: bool, dns: str) -> 
             {"key": "node-role.kubernetes.io/control-plane", "effect": "NoSchedule"},
         ],
     } | cfg["kubelet"]))
-    flags = {
-        "config": KUBELET_CONFIG,
-        "bootstrap-kubeconfig": "%d/join.kubeconfig",
+    flags = {"config": KUBELET_CONFIG}
+    joins = {}
+    if not assignable:
+        flags["bootstrap-kubeconfig"] = "%d/join.kubeconfig"
+        joins["LoadCredential"] = from_run(["join.kubeconfig"])
+    flags |= {
         "kubeconfig": KUBECONFIG,
         "cert-dir": "/var/lib/kubelet/pki",
         "hostname-override": "${NODE_NAME}",
@@ -558,7 +664,6 @@ def node(ctx: Context, cfg: dict[str, typing.Any], controls: bool, dns: str) -> 
     unit(ctx, "kubelet", "Runs the pods Kubernetes gives this node", {
         "Type": "notify",
         "EnvironmentFile": NODE,
-        "LoadCredential": from_run(["join.kubeconfig"]),
         "StateDirectory": "kubelet",
         "ExecStart": command("kubelet", flags),
         # It has started once the cluster knows it, which is when what uses its credentials can.
@@ -570,10 +675,12 @@ def node(ctx: Context, cfg: dict[str, typing.Any], controls: bool, dns: str) -> 
         "KillMode": "process",
         "OOMScoreAdjust": -999,
         "TimeoutStartSec": "infinity",
-    }, after = ["containerd.service", "kubernetes-api.service"], restart_on = [KUBELET_CONFIG])
+    } | joins, after = ["containerd.service", "kubernetes-api.service"],
+        restart_on = [KUBELET_CONFIG])
 
     # A control plane uses its own API server: a kubelet can't be newer than the one it asks, and
-    # while control planes upgrade, another's may be older.
+    # while control planes upgrade, another's may be older. One that's let in while it runs has them
+    # added by `kube prepare`.
     planes = {"here": "127.0.0.1"} if controls else cfg["control_planes"]
     servers = ["    server %s %s:6443" % control for control in sorted(planes.items())]
     ctx.file(BALANCER_CONFIG, lines([
@@ -589,10 +696,15 @@ def node(ctx: Context, cfg: dict[str, typing.Any], controls: bool, dns: str) -> 
         "listen api",
         "    bind " + BALANCER,
     ] + servers))
+    balancer = {"ExecStart": "%shaproxy -Ws -f %s" % (BIN, BALANCER_CONFIG)}
+    if assignable:
+        balancer = {
+            "ExecStart": BIN + "haproxy -Ws -f %d/haproxy.cfg",
+            "LoadCredential": from_run(["haproxy.cfg"]),
+        }
     unit(ctx, "kubernetes-api", "Reaches a control plane that answers, from this node", CONFINED | {
         "Type": "notify",
-        "ExecStart": "%shaproxy -Ws -f %s" % (BIN, BALANCER_CONFIG),
-    }, restart_on = [BALANCER_CONFIG])
+    } | balancer, restart_on = [BALANCER_CONFIG])
 
     # Pods ask the node they're on, which answers on the address every node gives DNS.
     ctx.file("/etc/systemd/network/30-kube-dns.netdev", formats.systemd({
@@ -682,10 +794,15 @@ def open_firewall(ctx: Context, cfg: dict[str, typing.Any], controls: bool) -> N
         },
         "kubernetes-pods": {"sources": [cfg["pod_cidr"]], "tcp": [53, 10250], "udp": [53]},
     })
+    # A network installed in the cluster, such as Cilium, may pass pods' traffic through a proxy.
+    if not flannel:
+        ctx.set("networking.firewall.transparent_proxies", True)
     if controls:
         ctx.set("networking.firewall.allowed_tcp_ports", [6443])
         ctx.set("networking.firewall.zones", {"kubernetes-etcd": {
-            "sources": sorted(cfg["control_planes"].values()),
+            # Which machines are control planes isn't known here when they're let in while they
+            # run. etcd answers only those with a certificate that control planes make.
+            "sources": sorted(cfg["control_planes"].values()) or cfg["node_networks"],
             "tcp": ["2379-2380"],
         }})
 
@@ -693,16 +810,23 @@ def commands(
         ctx: Context,
         cfg: dict[str, typing.Any],
         input: dict[str, typing.Any],
-        controls: bool) -> None:
-    """The scripts beside this module, each `kube NAME`. Workers only have the first five."""
+        controls: bool,
+        assignable: bool) -> None:
+    """The scripts beside this module, each `kube NAME`. Workers have few of them."""
     tools = ["coreutils", "jq", "openssl", versioned("kubectl", acts_as(cfg)), "sed", "systemd"]
 
-    def script(name: str, uses: list[str], doc: str, operation: bool = False) -> None:
+    def script(
+            name: str,
+            uses: list[str],
+            doc: str,
+            operation: bool = False,
+            run: str = "",
+            extra: dict[str, str] = {}) -> None:
         ctx.command(
             "kube " + name,
-            run = "kubernetes/%s.sh" % name,
+            run = "kubernetes/%s.sh" % (run or name),
             uses = tools + uses,
-            input = input,
+            input = input | extra,
             root = True,
             operation = operation,
             doc = doc,
@@ -719,6 +843,13 @@ def commands(
         "Show this node, and from a control plane the cluster's nodes and etcd.",
     )
     script("report", ["etcdctl", "grep"], "Keep what the agent and the console say of this node.")
+    if controls:
+        script(
+            "credential",
+            ["grep"],
+            "Print a certificate for whoever asks that works for 15 minutes, for kubectl.",
+        )
+    script("membership", [], "Print which cluster this machine is in, and as what, as JSON.")
     script(
         "before-upgrade",
         ["etcdctl"],
@@ -729,8 +860,48 @@ def commands(
         ["curl", "etcdctl"],
         "Let pods back once this node is well, and let the next one upgrade.",
     )
+    sealing = ["age"] if controls else []
+    if assignable:
+        script(
+            "request",
+            ["iproute2", "openssh"] + sealing,
+            "Print what `kube admit` needs on a control plane, to let this machine in.",
+        )
+        script(
+            "leave",
+            ["crictl", "iproute2"] + (["etcdctl"] if controls else []),
+            "Take this machine out of its cluster, once its pods moved. `--force` doesn't wait.",
+        )
+        script(
+            "join",
+            sealing,
+            "Join the cluster whose `kube admit` printed what this is given.",
+            operation = True,
+        )
     if not controls:
         return
+    if assignable:
+        script(
+            "create",
+            sealing,
+            "Begin a cluster here, and print its keys encrypted to whom `--keys-for` names.",
+        )
+        script("keys", [], "Make a cluster's keys in the directory this runs in, for `create`.")
+        script(
+            "admit-control-plane",
+            ["openssh"] + sealing,
+            "Let in a control plane, as `kube admit` does a worker. It gets the cluster's keys.",
+            run = "admit",
+            extra = {"admits": "control-plane"},
+        )
+    script("sign", [], "Sign a node's certificate, for `create` and `admit`.")
+    script(
+        "admit",
+        ["openssh"],
+        "Let in the worker whose `kube request` printed what this is given. With `--replace`, " +
+        "also when its name was another machine's.",
+    )
+    script("approve", [], "Let nodes renew their certificates, but not those taken out.")
     script(
         "bootstrap",
         ["etcdctl", "etcdutl"],
@@ -738,7 +909,7 @@ def commands(
         operation = True,
     )
     script(
-        "join",
+        "join-etcd",
         ["etcdctl"],
         "Join the cluster's etcd, as etcd does when it starts with nothing.",
     )
@@ -773,9 +944,8 @@ def commands(
 def render(ctx: Context) -> None:
     cfg = ctx.read("services.kubernetes")
     planes = cfg["control_planes"]
-    if not planes:
-        ctx.error("services.kubernetes.control_planes", "a cluster needs a control plane")
-        return
+    # One that lists no control planes is given a cluster while it runs.
+    assignable = not planes
     if not cfg["node_networks"]:
         ctx.error(
             "services.kubernetes.node_networks",
@@ -789,13 +959,13 @@ def render(ctx: Context) -> None:
     # A role's machines are only named on the machine, so a role says what they are.
     hostname = ctx.read("system").get("hostname")
     controls = cfg.get("control_plane", hostname in planes)
-    if hostname and controls and hostname not in planes:
+    if planes and hostname and controls and hostname not in planes:
         ctx.error(
             "services.kubernetes.control_plane",
             "`%s` isn't in `control_planes`, which says at what address others reach it" % hostname,
         )
     # A cluster of one can take what it gets. With more, they have to agree, and go up together.
-    if "version" not in cfg and (len(planes) > 1 or (hostname and not controls)):
+    if "version" not in cfg and (len(planes) != 1 or (hostname and not controls)):
         ctx.error(
             "services.kubernetes",
             ("say which Kubernetes the cluster runs, such as `version = \"%s\"`, so an update " +
@@ -825,6 +995,10 @@ def render(ctx: Context) -> None:
         "cluster": cfg["cluster"],
         "control_plane": controls,
         "control_planes": planes,
+        "assignable": assignable,
+        "runs": acts_as(cfg),
+        # What every node's units and firewall are made from, so `kube admit` compares them.
+        "shares": {key: cfg[key] for key in ["network", "pod_cidr", "service_cidr", "tunnel"]},
         "version": version,
         "behave_as": cfg.get("behave_as", ""),
         "upgrades": limits,
@@ -834,14 +1008,16 @@ def render(ctx: Context) -> None:
         "balancer": BALANCER,
     }
 
-    made = [JOIN] + ([KEYS] if controls else [])
-    ctx.set("secrets", {name: {} for name in made})
-    ctx.generate(
-        [KEYS, JOIN],
-        run = "kubernetes/keys.sh",
-        uses = ["coreutils", "jq", "openssl"],
-        input = {"cluster": cfg["cluster"]},
-    )
+    made = []
+    if not assignable:
+        made = [JOIN] + ([KEYS] if controls else [])
+        ctx.set("secrets", {name: {} for name in made})
+        ctx.generate(
+            [KEYS, JOIN],
+            run = "kubernetes/keys.sh",
+            uses = ["coreutils", "jq", "openssl"],
+            input = {"cluster": cfg["cluster"]},
+        )
 
     ctx.set("kernel.modules", ["br_netfilter", "overlay"])
     ctx.set("kernel.sysctl", {
@@ -867,9 +1043,10 @@ def render(ctx: Context) -> None:
             "Description": "Get this machine's Kubernetes node ready to start",
             "Wants": "network-online.target",
             "After": "network-online.target",
+        } | ({"ConditionPathExists": ASSIGNMENT} if assignable else {
             # Naming them also starts this again when the cluster's keys change.
             "AssertPathExists": paths,
-        },
+        }),
         "Service": {
             "Type": "oneshot",
             "RemainAfterExit": True,
@@ -891,17 +1068,18 @@ def render(ctx: Context) -> None:
         for key in ["cluster", "control_planes", "node_networks", "api_address", "endpoint"]
     }))
     ctx.reload("kubernetes.service", on = [NAMES])
-    node(ctx, cfg, controls, dns)
-    report(ctx)
+    node(ctx, cfg, controls, assignable, dns)
+    report(ctx, assignable)
     if cfg["network"] == "flannel":
         flannel(ctx, cfg)
 
     upgrades(ctx, controls)
     if controls:
-        control_plane(ctx, cfg)
+        control_plane(ctx, cfg, assignable)
         snapshots(ctx, cfg["snapshots"])
+        sign_in(ctx, cfg["access"])
         compare(ctx)
-    commands(ctx, cfg, input, controls)
+    commands(ctx, cfg, input, controls, assignable)
 
 module(
     name = "kubernetes",
@@ -929,13 +1107,21 @@ module(
             control_planes = option(
                 types.map(types.str),
                 doc = "The machines that run etcd and the API, by hostname, each with the " +
-                      "address the others reach it at. One, or three to lose one and go on.",
+                      "address the others reach it at. One, or three to lose one and go on. " +
+                      "Without any, this machine is given a cluster while it runs, with " +
+                      "`wrath cluster`.",
             ),
             control_plane = option(
                 types.bool,
                 optional = True,
                 doc = "Whether this is a control plane, for a role, whose machines' names " +
                       "aren't known here. Otherwise its hostname says.",
+            ),
+            access = option(
+                types.map(types.str),
+                doc = "Who may use the cluster through `wrath cluster login`, each with one of " +
+                      "its cluster roles, such as `{ \"group:dev\" = \"view\" }`. Callers are " +
+                      "named as in `agent.allow`. Other ways to sign in aren't affected.",
             ),
             node_networks = option(
                 types.list(types.str),

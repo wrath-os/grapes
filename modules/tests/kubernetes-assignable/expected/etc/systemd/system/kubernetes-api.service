@@ -1,0 +1,35 @@
+[Unit]
+After=kubernetes.service
+Description=Reaches a control plane that answers, from this node
+Requires=kubernetes.service
+StartLimitIntervalSec=0
+
+[Service]
+CapabilityBoundingSet=
+DynamicUser=yes
+ExecStart=/run/system/bin/haproxy -Ws -f %d/haproxy.cfg
+LoadCredential=haproxy.cfg:/run/kubernetes/haproxy.cfg
+LockPersonality=yes
+NoNewPrivileges=yes
+PrivateDevices=yes
+PrivateTmp=yes
+ProtectClock=yes
+ProtectControlGroups=yes
+ProtectHome=yes
+ProtectHostname=yes
+ProtectKernelLogs=yes
+ProtectKernelModules=yes
+ProtectKernelTunables=yes
+ProtectSystem=strict
+Restart=always
+RestartSec=3
+RestrictAddressFamilies=AF_INET
+RestrictAddressFamilies=AF_INET6
+RestrictAddressFamilies=AF_UNIX
+RestrictNamespaces=yes
+RestrictRealtime=yes
+SystemCallArchitectures=native
+Type=notify
+
+[Install]
+WantedBy=kubernetes.target

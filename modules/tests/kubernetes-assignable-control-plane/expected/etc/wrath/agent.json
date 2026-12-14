@@ -1,0 +1,31 @@
+{
+  "allow": [
+    {
+      "from": "group:ops",
+      "verbs": [
+        "command:kube credential"
+      ]
+    },
+    {
+      "from": "local:ann",
+      "verbs": [
+        "command:kube credential"
+      ]
+    },
+    {
+      "from": "group:ops",
+      "verbs": [
+        "command:kube membership"
+      ]
+    },
+    {
+      "from": "local:ann",
+      "verbs": [
+        "command:kube membership"
+      ]
+    }
+  ],
+  "provide": {
+    "build": "yes"
+  }
+}

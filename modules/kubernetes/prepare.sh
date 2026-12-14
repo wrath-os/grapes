@@ -7,17 +7,55 @@
 set -eu
 umask 077
 run=/run/kubernetes pki=/var/lib/kubernetes/pki secrets=/run/wrath/secrets
+assignment=/var/lib/kubernetes/assignment.json
 input() { jq -r "$1" "$WRATH_INPUT"; }
 fail() { echo "error: $1" >&2; exit 1; }
-controls=$(input .control_plane)
-for secret in kubernetes-node $([ "$controls" != true ] || echo kubernetes-control-plane); do
+put() { # put FILE: replaces a file at once, with what it's given. The report runs this too.
+    new=$(mktemp "$1.XXXXXX") && cat > "$new" && mv "$new" "$1"
+}
+cluster=$(input .cluster) planes=$(input '.control_planes | tojson')
+controls=$(input .control_plane) assigned=$(input .assignable)
+name=$(tr '[:upper:]' '[:lower:]' < /proc/sys/kernel/hostname)
+
+# A machine that was let into a cluster has what it joined with, and its certificate.
+if [ "$assigned" = true ]; then
+    admitted=$(jq -r .name "$assignment")
+    [ "$admitted" = "$name" ] || fail "this machine is called \`$name\` now, and the cluster let \
+it in as \`$admitted\`; \`wrath kube leave --force\`, and join again"
+    mkdir -p "$run"
+    jq -j .ca "$assignment" | put "$run/ca.crt"
+    cluster=$(jq -r .cluster "$assignment") address=$(jq -r .address "$assignment")
+    planes=$(cat /var/lib/kubernetes/control-planes.json)
+    { cat /etc/kubernetes/haproxy.cfg &&
+        jq -r 'to_entries[] | "    server \(.key) \(.value):6443"' \
+            /var/lib/kubernetes/control-planes.json; } | put "$run/haproxy.cfg"
+    jq --arg server "https://$(input .balancer)" --arg ca "$run/ca.crt" '{
+        apiVersion: "v1", kind: "Config", "current-context": .cluster,
+        clusters: [{name: .cluster, cluster: {server: $server, "certificate-authority": $ca}}],
+        users: [{name: "node", user: {
+            "client-certificate": "/var/lib/kubelet/pki/kubelet-client-current.pem",
+            "client-key": "/var/lib/kubelet/pki/kubelet-client-current.pem"
+        }}],
+        contexts: [{name: .cluster, context: {cluster: .cluster, user: "node"}}]
+    }' "$assignment" | put /var/lib/kubelet/kubeconfig
+fi
+
+mkdir -p "$run" "$pki"
+# The cluster this is in and its control planes, as declared or as they are now.
+jq -n --arg cluster "$cluster" --argjson planes "$planes" \
+    '{cluster: $cluster, control_planes: $planes}' | put "$run/cluster.json"
+
+declared=kubernetes-node
+[ "$controls" != true ] || declared="$declared kubernetes-control-plane"
+[ "$assigned" != true ] || declared=
+for secret in $declared; do
     [ -s "$secrets/$secret" ] ||
         fail "the secret \`$secret\` isn't here; \`wrath secret generate\` makes it"
 done
-mkdir -p "$run" "$pki"
 
-name=$(tr '[:upper:]' '[:lower:]' < /proc/sys/kernel/hostname)
-if [ "$controls" = true ]; then
+if [ "$assigned" = true ]; then
+    :
+elif [ "$controls" = true ]; then
     address=$(jq -r --arg name "$name" '.control_planes[$name] // ""' "$WRATH_INPUT")
     [ -n "$address" ] || fail "this machine is called \`$name\`, and \`control_planes\` lists \
 $(input '.control_planes | keys | join(", ")')"
@@ -37,17 +75,13 @@ else
     done
 fi
 
-put() { # put FILE: replaces a file at once, with what it's given
-    cat > "$1.new" && mv "$1.new" "$1"
-}
-
 printf 'NODE_NAME=%s\nNODE_IP=%s\n' "$name" "$address" | put "$run/node.env"
 
 # kubeconfig NAME SERVER: a kubeconfig carrying all it needs, with the user's fields as it's given
 # them. Keys are never among a command's arguments, which anyone on the machine can read.
 kubeconfig() {
     jq --arg server "https://$2" --rawfile ca "$run/ca.crt" \
-        --arg cluster "$(input .cluster)" '{
+        --arg cluster "$cluster" '{
             apiVersion: "v1", kind: "Config", "current-context": $cluster,
             clusters: [{name: $cluster, cluster: {
                 server: $server, "certificate-authority-data": ($ca | @base64)
@@ -57,9 +91,10 @@ kubeconfig() {
         }' | put "$run/$1.kubeconfig"
 }
 
-joining=$secrets/kubernetes-node
-jq -j '."ca.crt"' "$joining" | put "$run/ca.crt"
-jq '{token}' "$joining" | kubeconfig join "$(input .balancer)"
+if [ "$assigned" != true ]; then
+    jq -j '."ca.crt"' "$secrets/kubernetes-node" | put "$run/ca.crt"
+    jq '{token}' "$secrets/kubernetes-node" | kubeconfig join "$(input .balancer)"
+fi
 [ "$controls" = true ] || exit 0
 
 # With a clock that's behind, certificates would end before the cluster began.
@@ -70,11 +105,13 @@ until [ "$(date +%s)" -ge "$began" ]; do
 done
 
 keys=$secrets/kubernetes-control-plane
+[ "$assigned" != true ] || keys=/var/lib/kubernetes/keys.json
 for file in $(jq -r 'keys[] | select(contains("."))' "$keys"); do
     jq -j --arg file "$file" '.[$file]' "$keys" | put "$run/$file"
 done
-jq -r '"\(.token),system:bootstrap:wrath,wrath,\"system:bootstrappers\""' "$keys" |
-    put "$run/tokens.csv"
+[ "$assigned" = true ] ||
+    jq -r '"\(.token),system:bootstrap:wrath,wrath,\"system:bootstrappers\""' "$keys" |
+        put "$run/tokens.csv"
 jq '{
     apiVersion: "apiserver.config.k8s.io/v1", kind: "EncryptionConfiguration",
     resources: [{resources: ["secrets"], providers: [
@@ -143,8 +180,9 @@ cat > "$run/etcdctl.env" <<ENV
 export ETCDCTL_CACERT=$run/etcd-ca.crt ETCDCTL_CERT=$pki/etcd.crt ETCDCTL_KEY=$pki/etcd.key
 export ETCDCTL_ENDPOINTS=https://127.0.0.1:2379 NODE_NAME=$name NODE_IP=$address
 JOINED=/var/lib/etcd/member/wal DIFFERS=/var/lib/etcd/member/differs
+ASSIGNED=$([ "$assigned" != true ] || echo 1)
 OTHERS=$(jq -r --arg name "$name" \
-    '[.control_planes | del(.[$name])[] | "https://\(.):2379"] | join(",")' "$WRATH_INPUT")
+    '[.control_planes | del(.[$name])[] | "https://\(.):2379"] | join(",")' "$run/cluster.json")
 ENV
 
 [ "${1:-}" = --restart ] && [ -e "$changed" ] || exit 0

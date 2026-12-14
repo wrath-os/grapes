@@ -4,6 +4,8 @@
 # are in the cluster, in the `wrath-upgrade` ConfigMap, as `turn.NODE`. Exits with 75 to wait, and
 # says why. Once this node has its turn, pods are moved off it if they can't stay.
 set -eu
+# A worker that's in no cluster has nothing to ask.
+[ -e /run/kubernetes/node.env ] || exit 0
 . /run/kubernetes/node.env
 wait_for() { echo "$1"; exit 75; }
 refuse() { echo "$1"; exit 1; }

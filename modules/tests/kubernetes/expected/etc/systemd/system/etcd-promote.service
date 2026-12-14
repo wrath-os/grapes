@@ -7,7 +7,7 @@ Requires=kubernetes.service
 StartLimitIntervalSec=0
 
 [Service]
-ExecStart=/run/system/bin/wrath kube join --promote
+ExecStart=/run/system/bin/wrath kube join-etcd --promote
 RemainAfterExit=yes
 Restart=on-failure
 RestartSec=3

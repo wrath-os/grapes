@@ -4,6 +4,8 @@
 # With KEEP, as the timer runs it, only that many of the timer's own stay.
 set -eu
 umask 077
+[ -e /run/kubernetes/etcdctl.env ] ||
+    { echo "error: this machine is in no cluster" >&2; exit 2; }
 . /run/kubernetes/etcdctl.env
 if [ -n "${KEEP:-}" ] && [ ! -e "$JOINED" ]; then
     echo "in no cluster yet, so there's nothing to save"

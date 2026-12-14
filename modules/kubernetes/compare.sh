@@ -4,6 +4,8 @@
 # etcd stops until it has their data. etcd's own checks would stop the whole cluster, or keep those
 # whose data is right from starting.
 set -eu
+[ -e /run/kubernetes/etcdctl.env ] ||
+    { echo "error: this machine is in no cluster" >&2; exit 2; }
 . /run/kubernetes/etcdctl.env
 [ -e "$JOINED" ] && [ ! -e "$DIFFERS" ] && [ -n "$OTHERS" ] || exit 0
 

@@ -8,7 +8,7 @@ StartLimitIntervalSec=0
 [Service]
 CapabilityBoundingSet=
 DynamicUser=yes
-ExecStart=/run/system/bin/kube-controller-manager --client-ca-file=%d/ca.crt --requestheader-client-ca-file=%d/front-proxy-ca.crt --allocate-node-cidrs=true --cluster-cidr=10.244.0.0/16 --service-cluster-ip-range=10.96.0.0/12 --cluster-name=prod --cluster-signing-cert-file=%d/ca.crt --cluster-signing-key-file=%d/ca.key --root-ca-file=%d/ca.crt --service-account-private-key-file=%d/service-accounts.key --use-service-account-credentials=true --flex-volume-plugin-dir=/var/lib/kubelet/volumeplugins --kubeconfig=%d/kube-controller-manager.kubeconfig --authentication-kubeconfig=%d/kube-controller-manager.kubeconfig --authorization-kubeconfig=%d/kube-controller-manager.kubeconfig --bind-address=127.0.0.1 --profiling=false
+ExecStart=/run/system/bin/kube-controller-manager --client-ca-file=%d/ca.crt --requestheader-client-ca-file=%d/front-proxy-ca.crt --allocate-node-cidrs=true --cluster-cidr=10.244.0.0/16 --service-cluster-ip-range=10.96.0.0/12 --cluster-name=prod --cluster-signing-cert-file=%d/ca.crt --cluster-signing-key-file=%d/ca.key --cluster-signing-duration=720h --root-ca-file=%d/ca.crt --service-account-private-key-file=%d/service-accounts.key --use-service-account-credentials=true --flex-volume-plugin-dir=/var/lib/kubelet/volumeplugins --kubeconfig=%d/kube-controller-manager.kubeconfig --authentication-kubeconfig=%d/kube-controller-manager.kubeconfig --authorization-kubeconfig=%d/kube-controller-manager.kubeconfig --bind-address=127.0.0.1 --profiling=false
 LoadCredential=ca.crt:/run/kubernetes/ca.crt
 LoadCredential=front-proxy-ca.crt:/run/kubernetes/front-proxy-ca.crt
 LoadCredential=kube-controller-manager.kubeconfig:/run/kubernetes/kube-controller-manager.kubeconfig
