@@ -2,10 +2,10 @@
 # do, from shells to forwards to named services.
 [[package]]
 id = "starmole"
-version = "0.3.1"
+version = "0.3.2"
 description = "Mesh of machines that reach each other by name"
 scope = "runtime"
-sources = [{ url = "git+https://github.com/starmole-dev/starmole#cedbbe7743b13ff472c8fd1d5f18ccf43966c15c" }]
+sources = [{ url = "git+https://github.com/starmole-dev/starmole#1723b35173089e9f3a348e84b97571f3bdfed739" }]
 smoke = ["bin/starmole --help"]
 
 [package.cargo]
