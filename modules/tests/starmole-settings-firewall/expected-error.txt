@@ -1,0 +1,6 @@
+error: the system's firewall is nftables, which starmole can't open; set `services.starmole.network.port`, which opens it
+  --> modules/tests/starmole-settings-firewall/system.toml:10:24
+   |
+10 | network = { firewall = true }
+   |                        ^^^^ `services.starmole.settings.network.firewall` is set here
+   = reported by modules/starmole.star

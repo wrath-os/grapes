@@ -1,0 +1,6 @@
+error: this has an option of its own, `services.starmole.network.port`
+  --> modules/tests/starmole-settings-twice/system.toml:10:20
+   |
+10 | network = { port = 7777 }
+   |                    ^^^^ `services.starmole.settings.network.port` is set here
+   = reported by modules/starmole.star

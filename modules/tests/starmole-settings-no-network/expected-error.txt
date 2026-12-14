@@ -1,0 +1,6 @@
+error: config.toml is kept by hand until `services.starmole.network.id` is set, so these would go nowhere
+ --> modules/tests/starmole-settings-no-network/system.toml:7:31
+  |
+7 | settings = { tun = { enable = true } }
+  |                               ^^^^ `services.starmole.settings` is set here
+  = reported by modules/starmole.star

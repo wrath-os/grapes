@@ -6,6 +6,20 @@
 # `[network] firewall = false` there, since the system's firewall is nftables.
 
 load("lib/boot_health.star", "boot_health", "gate_boot")
+load("lib/merge.star", "merge")
+
+# What in config.toml has an option of its own, by where it is there.
+OPTIONS = {
+    "network.id": "network.id",
+    "network.issuer": "network.issuer",
+    "network.relays": "network.relays",
+    "network.address_lookup": "network.address_lookup",
+    "network.port": "network.port",
+    "daemon.operators": "operators",
+    "allow": "allow",
+    "services": "services",
+    "peer": "peers",
+}
 
 def render(ctx: Context) -> None:
     cfg = ctx.read("services.starmole")
@@ -13,6 +27,7 @@ def render(ctx: Context) -> None:
     ctx.package("starmole")
 
     net = cfg["network"]
+    check_settings(ctx, cfg["settings"], "id" in net)
     if "id" in net:
         ctx.file("/etc/starmole/config.toml", formats.toml(_config(ctx, cfg)))
     ctx.file("/etc/tmpfiles.d/starmole.conf", "d /etc/starmole 0700 root root -\n")
@@ -37,6 +52,30 @@ def render(ctx: Context) -> None:
 
     if cfg["open_firewall"] and "port" in net:
         ctx.set("networking.firewall.allowed_udp_ports", [net["port"]])
+
+def check_settings(ctx: Context, settings: dict[str, typing.Any], written: bool) -> None:
+    if settings and not written:
+        ctx.error(
+            "services.starmole.settings",
+            "config.toml is kept by hand until `services.starmole.network.id` is set, " +
+            "so these would go nowhere",
+        )
+    network = settings.get("network")
+    if type(network) == "dict" and "firewall" in network:
+        ctx.error(
+            ["services", "starmole", "settings", "network", "firewall"],
+            "the system's firewall is nftables, which starmole can't open; set " +
+            "`services.starmole.network.port`, which opens it",
+        )
+    for place, name in OPTIONS.items():
+        section, _, key = place.partition(".")
+        given = settings.get(section)
+        if given != None and (not key or type(given) != "dict" or key in given):
+            at = place.split(".") if type(given) == "dict" else [section]
+            ctx.error(
+                ["services", "starmole", "settings"] + at,
+                "this has an option of its own, `services.starmole.%s`" % name,
+            )
 
 def _config(ctx: Context, cfg: dict[str, typing.Any]) -> dict[str, typing.Any]:
     net = cfg["network"]
@@ -72,7 +111,7 @@ def _config(ctx: Context, cfg: dict[str, typing.Any]) -> dict[str, typing.Any]:
         operators = [user for user, u in ctx.read("users").items() if "wheel" in u["extra_groups"]]
     if operators:
         config["daemon"] = {"operators": sorted(operators)}
-    return config
+    return merge(config, cfg["settings"])
 
 def _rule(rule: dict[str, typing.Any]) -> dict[str, typing.Any]:
     out = {"from": rule["from"], "caps": rule["caps"]}
@@ -130,18 +169,50 @@ module(
                 doc = "What this machine offers by name.",
             ),
             peers = option(
-                types.list(types.record(
-                    name = option(types.str),
-                    node = option(types.str),
-                    caps = option(types.list(types.str)),
-                    addrs = option(types.list(types.str)),
-                )),
+                types.list(types.record(**{
+                    "name": option(types.str),
+                    "node": option(types.str),
+                    "caps": option(types.list(types.str)),
+                    "as": option(
+                        types.list(types.str),
+                        optional = True,
+                        doc = "Local users its sessions run as.",
+                    ),
+                    "addrs": option(types.list(types.str)),
+                    "ipv4": option(
+                        types.str,
+                        optional = True,
+                        doc = "Its IPv4 address on the tunnel.",
+                    ),
+                    "routes": option(
+                        types.list(types.str),
+                        optional = True,
+                        doc = "Subnets behind it this machine may route to.",
+                    ),
+                    "forward": option(
+                        types.list(types.str),
+                        optional = True,
+                        doc = "Local forwards through it, always on, such as " +
+                              "`8250:localhost:8250`.",
+                    ),
+                    "socks": option(
+                        types.str,
+                        optional = True,
+                        doc = "A SOCKS5 proxy through it, always on, at `PORT` or `ADDR:PORT`.",
+                    ),
+                })),
                 doc = "Machines known by node id, without certificates.",
             ),
             operators = option(
                 types.list(types.str),
                 optional = True,
                 doc = "Who may use the daemon besides root. Defaults to the users in `wheel`.",
+            ),
+            settings = option(
+                types.freeform,
+                default = {},
+                doc = "Anything else starmole's config.toml takes, such as " +
+                      "`tun = { enable = true }` or what `expose` lets others forward to.",
             ),
             open_firewall = option(types.bool, default = True, doc = "Open `network.port`."),
             boot_health = boot_health(),

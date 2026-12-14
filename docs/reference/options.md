@@ -465,6 +465,7 @@
 - `services.starmole.peers`: a list of items that are each a table, default []. Machines known by node id, without certificates.
 - `services.starmole.services.<name>.connect`: a string, required. `IP:PORT` or a Unix socket's path.
 - `services.starmole.services.<name>.identity`: a boolean, default false. Start each connection with a line saying which machine calls.
+- `services.starmole.settings`: any value, default {}. Anything else starmole's config.toml takes, such as `tun = { enable = true }` or what `expose` lets others forward to.
 
 ### state
 

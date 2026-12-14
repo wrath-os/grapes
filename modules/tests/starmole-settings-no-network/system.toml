@@ -1,0 +1,7 @@
+# Without the network's id config.toml is kept by hand, so settings would go nowhere.
+[system]
+hostname = "box"
+
+[services.starmole]
+enable = true
+settings = { tun = { enable = true } }

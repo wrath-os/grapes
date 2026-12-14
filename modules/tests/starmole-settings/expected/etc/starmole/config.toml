@@ -1,0 +1,36 @@
+[daemon]
+operators = ["john"]
+
+[expose]
+forward = ["127.0.0.1:22"]
+
+[network]
+address_lookup = true
+firewall = false
+id = "9a41c7f2b0e6d3a8c5f1b7e4d2a9c6f3b8e5d1a7c4f2b9e6d3a8c5f1b7e4d2a9"
+port = 7777
+relays = ["default"]
+ssh_ca = ["ssh-ed25519 AAAA ca"]
+
+[[peer]]
+addrs = []
+as = ["john"]
+caps = ["shell"]
+forward = ["8250:localhost:8250"]
+ipv4 = "100.64.0.9"
+name = "nas"
+node = "c07e4b1d9a2f6e8b3d5c1a7f4e9b2d6c8a3f5e1b7d9c2a4f6e8b1d3c5a7f9e2b"
+routes = ["192.168.1.0/24"]
+socks = "1080"
+
+[services.wrath]
+connect = "/run/wrath-agent.sock"
+identity = true
+
+[services.wrath-ui]
+connect = "/run/wrath-agent-block.sock"
+identity = true
+
+[tun]
+accept_routes = ["10.0.0.0/8"]
+enable = true

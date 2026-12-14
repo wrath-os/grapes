@@ -1,0 +1,6 @@
+error: this has an option of its own, `services.starmole.peers`
+  --> modules/tests/starmole-settings-peer/system.toml:10:8
+   |
+10 | peer = [{ name = "nas", node = "c07e" }]
+   |        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ `services.starmole.settings.peer` is set here
+   = reported by modules/starmole.star
