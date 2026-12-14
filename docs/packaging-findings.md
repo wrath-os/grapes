@@ -1435,3 +1435,17 @@ style (Starlark), the builder (Rust), or the recipe.
   Restarting kube-proxy twice was enough.
 - **Belongs in:** the base system.
 - **Status:** fixed; `native-kubernetes` restarts it twice.
+
+### A kernel without what a service expects of it
+- **Seen in:** linux, whose configuration grew one need at a time. It had no iptables matches, no
+  `SNAT` target and no BTF, and of servers' network cards only a few of Intel's and Broadcom's.
+- **What happened:** the kubelet logged that it couldn't write its rules and went on, so nodes were
+  ready. Cilium started too, but pods couldn't reach the internet, and 37 of its 82 tests failed.
+  Its log said why, once a minute. Most servers would have had no network at all.
+- **What we did:** compared the configuration with those of kernels that run clusters, and took what
+  they have for networks, storage and servers, nearly all as modules. `want` stops the build when
+  an option isn't taken, which found six whose dependencies were off.
+- **What would prevent it:** a scenario with software that asks more of the kernel than ours does,
+  and a list from upstream to check against, such as Cilium's of the options it needs.
+- **Belongs in:** the kernel's recipe.
+- **Status:** fixed; `native-cilium` runs Cilium's own tests.

@@ -1,0 +1,9 @@
+[pahole]
+style = "cmake"
+record = "b6317caad73d385e4a073753fa7b12e0bafcc30d388f979e1449b97bec137478"
+from = "17b9c4dd359b5f86339bc3a7319a89d68a27e364e3c36bf4d3f529b6b7bf9c0b"
+deps = ["cmake", "ninja", "pkgconf"]
+
+[[pahole.sources]]
+url = "https://fedorapeople.org/~acme/dwarves/dwarves-1.32.tar.xz"
+hash = "319cbf319e9fc92065a5407ce47eb868d73566f3d4840a56832734e4579df947"

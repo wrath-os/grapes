@@ -1,0 +1,12 @@
+[[package]]
+id = "pahole"
+version = "1.32"
+description = "Shows how C structures are laid out, and writes the kernel's types for BPF"
+scope = "runtime"
+deps = ["elfutils", "zlib"]
+propagates = ["elfutils"]
+sources = [{ url = "https://fedorapeople.org/~acme/dwarves/dwarves-{version}.tar.xz" }]
+smoke = ["bin/pahole --version"]
+
+[package.cmake]
+args = ["-D__LIB=lib"]
