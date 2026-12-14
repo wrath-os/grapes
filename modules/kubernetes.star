@@ -637,7 +637,7 @@ def flannel(ctx: Context, cfg: dict[str, typing.Any]) -> None:
             "hostname-override": "${NODE_NAME}",
         }),
         "Environment": "PATH=/run/system/bin",
-    }, after = ["kubelet.service"], restart_on = [PROXY_CONFIG])
+    }, after = ["kubelet.service"], restart_on = [PROXY_CONFIG, "/etc/protocols"])
 
 def open_firewall(ctx: Context, cfg: dict[str, typing.Any], controls: bool) -> None:
     flannel = cfg["network"] == "flannel"

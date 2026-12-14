@@ -5,6 +5,33 @@ SYSTEM = "/run/system"
 LOCALES = "system-locales"
 CERTIFICATES = "/etc/ssl/certs/ca-certificates.crt"
 JOURNAL_DIR_CONF = "/etc/tmpfiles.d/journal.conf"
+# What programs call the protocols IP carries, with their numbers.
+PROTOCOLS = {
+    "ip": 0,
+    "icmp": 1,
+    "igmp": 2,
+    "ipencap": 4,
+    "tcp": 6,
+    "udp": 17,
+    "dccp": 33,
+    "ipv6": 41,
+    "ipv6-route": 43,
+    "ipv6-frag": 44,
+    "gre": 47,
+    "esp": 50,
+    "ah": 51,
+    "ipv6-icmp": 58,
+    "ipv6-nonxt": 59,
+    "ipv6-opts": 60,
+    "ospf": 89,
+    "pim": 103,
+    "ipcomp": 108,
+    "vrrp": 112,
+    "l2tp": 115,
+    "sctp": 132,
+    "udplite": 136,
+    "mpls-in-ip": 137,
+}
 
 PACKAGES = [
     "bash",
@@ -193,6 +220,12 @@ def render(ctx: Context) -> None:
     ctx.file("/etc/hosts", "".join([
         "%s %s\n" % (address, " ".join(names))
         for address, names in hosts
+    ]))
+    # nft writes a protocol's number where it finds no name, and kube-proxy, which reads what nft
+    # writes, then takes its own rules for someone else's.
+    ctx.file("/etc/protocols", lines([
+        "%s %d %s" % (name, number, name.upper())
+        for name, number in PROTOCOLS.items()
     ]))
     # With avahi, `.local` names are asked over mDNS, and one it doesn't find isn't asked of DNS.
     mdns = ["mdns_minimal", "[NOTFOUND=return]"] if ctx.read("services.avahi.enable") else []

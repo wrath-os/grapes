@@ -1423,3 +1423,15 @@ style (Starlark), the builder (Rust), or the recipe.
 - **What would prevent it:** a scenario that uses the service instead of asking whether it's up.
 - **Belongs in:** the docs on testing modules.
 - **Status:** fixed; `native-cluster` sends a request between pods on two nodes.
+
+### A name looked up in a file the system doesn't have
+- **Seen in:** nft, which looks up protocols in `/etc/protocols` and writes `6` for `tcp` when
+  there's no such file. kube-proxy reads what it writes.
+- **What happened:** an hour after it started, kube-proxy read its rules back, didn't recognize
+  them and deleted them. Every service that existed then stopped answering until it changed. No
+  program logged an error.
+- **What we did:** every system has `/etc/protocols`.
+- **What would prevent it:** a scenario that does what a service otherwise does after an hour.
+  Restarting kube-proxy twice was enough.
+- **Belongs in:** the base system.
+- **Status:** fixed; `native-kubernetes` restarts it twice.
