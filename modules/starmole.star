@@ -94,7 +94,10 @@ def _config(ctx: Context, cfg: dict[str, typing.Any]) -> dict[str, typing.Any]:
     # who may do what. starmole reads the same `tag:`, `group:`, `user:`, `name:` and `node:`.
     agent = ctx.read("agent")
     if agent["expose"] == "remote":
-        callers = {r["from"]: True for r in agent["allow"] if not r["from"].startswith("local")}
+        named = [rule["from"] for rule in agent["allow"]]
+        for some in agent["commands"].values():
+            named.extend(some)
+        callers = {caller: True for caller in named if not caller.startswith("local")}
         if callers:
             allow.append({
                 "from": sorted(callers.keys()),

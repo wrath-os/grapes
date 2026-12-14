@@ -94,6 +94,8 @@ def render(ctx: Context) -> None:
                                          "only with `expose = \"remote\"` and starmole " +
                                          "running") % rule["from"])
     rules = [{"from": rule["from"], "verbs": rule["verbs"]} for rule in cfg["allow"]]
+    for command, callers in sorted(cfg["commands"].items()):
+        rules.extend([{"from": caller, "verbs": ["command:" + command]} for caller in callers])
     if cfg["provide"]["people"]:
         for name, u in sorted(users.items()):
             if not u["system"]:
@@ -143,6 +145,12 @@ module(
                     ),
                 })),
                 doc = "Who may use the agent, and for what, besides what `provide.people` allows.",
+            ),
+            commands = option(
+                types.map(types.set(types.str)),
+                doc = "Who may run a command a module adds, by its name, besides what `allow` " +
+                      "says. Every file and module that says so counts, such as " +
+                      "`services.kubernetes.access` for signing in.",
             ),
             expose = option(
                 types.one_of(["remote", "local", "off"]),

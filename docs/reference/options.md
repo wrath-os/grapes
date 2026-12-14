@@ -7,6 +7,7 @@
 ### agent
 
 - `agent.allow`: a list of items that are each a table, default []. Who may use the agent, and for what, besides what `provide.people` allows.
+- `agent.commands`: a table whose values are each a list of items that are each a string, default {}. Who may run a command a module adds, by its name, besides what `allow` says. Every file and module that says so counts, such as `services.kubernetes.access` for signing in.
 - `agent.expose`: one of "remote", "local", "off", default "remote". Where the agent answers: `remote` on this machine and, with starmole running, from other machines; `local` only on this machine; `off` nowhere, so nobody gets packages or a home through it either.
 - `agent.provide.build`: one of "yes", "fetched", "system", default "yes". What the agent may do for them: `yes` builds what no cache this machine trusts has, in the sandbox; `fetched` only fetches from those caches; `system` only fetches packages the running system's grapes has.
 - `agent.provide.people`: a boolean, default true. Everyone the configuration declares, but system accounts, may get packages and keep a home of their own without sudo.
@@ -155,6 +156,7 @@
 - `networking.firewall.enable`: a boolean, default true. Whether it's on.
 - `networking.firewall.forward`: a list of items that are each a table, default []. Forwarding allowed from a zone or interface to another, each as `{ source = ..., to = ... }`; replies are allowed back. With any, everything else forwarded through the machine is dropped, so a container runtime's forwarding needs a pair too.
 - `networking.firewall.tables.<name>.file`: a file in the configuration, such as `wezterm/wezterm.lua`, required. The nftables file that defines the table.
+- `networking.firewall.transparent_proxies`: a boolean, default false. Accept what the kernel hands to a transparent proxy here, as networks for pods do for their proxies. Only programs with the right to change the network make such a proxy.
 - `networking.firewall.trusted_interfaces`: a list of items that are each a string, default []. Interfaces whose traffic is always accepted, such as a VPN's.
 - `networking.firewall.zones.<name>.drop_spoofed`: a boolean, default false. Drop packets arriving on the zone's interfaces from private, documentation and other ranges no internet host has, before anything else sees them. For an interface facing the internet with public addresses on the far side.
 - `networking.firewall.zones.<name>.interfaces`: a list of items that are each a string, default []. The interfaces in the zone; globs like `br*` work. Without any, every interface.
@@ -242,10 +244,11 @@
 
 ### kubernetes
 
+- `services.kubernetes.access`: a table whose values are each a string, default {}. Who may use the cluster through `wrath cluster login`, each with one of its cluster roles, such as `{ "group:dev" = "view" }`. Callers are named as in `agent.allow`. Other ways to sign in aren't affected.
 - `services.kubernetes.behave_as`: one of "1.37", "1.36", "1.35", optional. The minor version before `version`, for control planes to act as after an upgrade. Nodes' kubelets stay at it, nothing new is stored, and the cluster can go back to it. Take it out to finish the upgrade.
 - `services.kubernetes.cluster`: a string, default "kubernetes". The cluster's name, as kubeconfigs call it.
 - `services.kubernetes.control_plane`: a boolean, optional. Whether this is a control plane, for a role, whose machines' names aren't known here. Otherwise its hostname says.
-- `services.kubernetes.control_planes`: a table whose values are each a string, default {}. The machines that run etcd and the API, by hostname, each with the address the others reach it at. One, or three to lose one and go on.
+- `services.kubernetes.control_planes`: a table whose values are each a string, default {}. The machines that run etcd and the API, by hostname, each with the address the others reach it at. One, or three to lose one and go on. Without any, this machine is given a cluster while it runs, with `wrath cluster`.
 - `services.kubernetes.enable`: a boolean, default false. Whether it's on.
 - `services.kubernetes.endpoint`: a string, optional. A name or an address people reach the API at, for kubeconfigs. A control plane's own address without one.
 - `services.kubernetes.kubelet`: any value, default {}. Settings for the kubelet's own configuration, such as `maxPods = 200`.

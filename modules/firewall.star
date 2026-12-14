@@ -227,6 +227,8 @@ def render(ctx: Context) -> None:
         # Replies from a DHCPv6 server, which come from its port to the client's link-local one.
         "    ip6 daddr fe80::/64 udp sport 547 udp dport 546 accept",
     ]
+    if firewall["transparent_proxies"]:
+        rules.append("    socket transparent 1 accept")
     for name in firewall["trusted_interfaces"]:
         rules.append("    iifname \"%s\" accept" % name)
     for port in firewall["allowed_tcp_ports"]:
@@ -280,6 +282,13 @@ module(
             trusted_interfaces = option(
                 types.set(types.str),
                 doc = "Interfaces whose traffic is always accepted, such as a VPN's.",
+            ),
+            transparent_proxies = option(
+                types.bool,
+                default = False,
+                doc = "Accept what the kernel hands to a transparent proxy here, as networks " +
+                      "for pods do for their proxies. Only programs with the right to change " +
+                      "the network make such a proxy.",
             ),
             allow_ping = option(
                 types.bool,
