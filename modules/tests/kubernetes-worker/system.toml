@@ -1,4 +1,5 @@
-# A worker, whose pods' network is one installed in the cluster.
+# A worker, whose pods' network is one installed in the cluster, which also gives services their
+# addresses.
 [system]
 hostname = "w1"
 secret_recipients = ["age1752tz55mdpnqrasdfja6pzw76jhqf532f2dhr5jpkngrfhz5ec0sax8ykl"]
@@ -12,5 +13,6 @@ version = "1.37"
 node_networks = ["10.0.0.0/24"]
 control_planes = { cp1 = "10.0.0.1" }
 network = "none"
+services = "none"
 labels = { "example.com/disk" = "fast" }
 kubelet = { maxPods = 200 }

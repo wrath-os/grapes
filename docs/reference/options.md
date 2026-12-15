@@ -253,11 +253,12 @@
 - `services.kubernetes.endpoint`: a string, optional. A name or an address people reach the API at, for kubeconfigs. A control plane's own address without one.
 - `services.kubernetes.kubelet`: any value, default {}. Settings for the kubelet's own configuration, such as `maxPods = 200`.
 - `services.kubernetes.labels`: a table whose values are each a string, default {}. Labels the node joins with.
-- `services.kubernetes.network`: one of "flannel", "none", default "flannel". What connects pods: `flannel`, with kube-proxy for services, or `none` for one you install in the cluster, such as Cilium.
+- `services.kubernetes.network`: one of "flannel", "none", default "flannel". What connects pods: `flannel`, or `none` for one you install in the cluster, such as Cilium.
 - `services.kubernetes.node_networks`: a list of items that are each a string, default []. The prefixes nodes' addresses are in, such as `["10.0.0.0/24"]`: which of a machine's addresses its node uses, and who the firewall lets reach what only nodes talk to.
 - `services.kubernetes.open_firewall`: a boolean, default true. Open the API's port to everyone, and what nodes say to each other to `node_networks`.
 - `services.kubernetes.pod_cidr`: a string, default "10.244.0.0/16". Where pods' addresses come from. Each node gets a part of it.
 - `services.kubernetes.service_cidr`: a string, default "10.96.0.0/12". Where services' addresses come from. DNS has the tenth.
+- `services.kubernetes.services`: one of "kube-proxy", "none", default "kube-proxy". What gives services their addresses on each node: `kube-proxy`, or `none` for a network that does it itself, such as Cilium in place of kube-proxy.
 - `services.kubernetes.snapshots.keep`: an integer, default 7. How many of those to keep. Ones you make yourself stay.
 - `services.kubernetes.snapshots.when`: a string, default "daily". When control planes save the cluster's state in `/var/lib/kubernetes/snapshots`, as a systemd calendar time.
 - `services.kubernetes.tunnel`: one of "vxlan", "wireguard", default "vxlan". How flannel carries packets between nodes. `wireguard` encrypts them, for nodes that reach each other over a network that isn't yours.

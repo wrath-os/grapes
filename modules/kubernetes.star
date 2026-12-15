@@ -737,9 +737,8 @@ def node(
 def flannel(ctx: Context, cfg: dict[str, typing.Any]) -> None:
     ctx.package("flannel")
     ctx.package("flannel-cni-plugin")
-    ctx.package(versioned("kube-proxy", acts_as(cfg)))
-    # Both make their rules with nft. Flannel also looks for rules it once made with iptables, and
-    # doesn't start without it.
+    # It makes its rules with nft, and also looks for rules it once made with iptables, and doesn't
+    # start without it.
     ctx.package("nftables")
     ctx.package("iptables")
     ctx.file(FLANNEL_CONFIG, formats.json({
@@ -766,6 +765,10 @@ def flannel(ctx: Context, cfg: dict[str, typing.Any]) -> None:
         }),
         "Environment": "PATH=/run/system/bin",
     }, after = ["kubelet.service"], restart_on = [FLANNEL_CONFIG])
+
+def kube_proxy(ctx: Context, cfg: dict[str, typing.Any]) -> None:
+    ctx.package(versioned("kube-proxy", acts_as(cfg)))
+    ctx.package("nftables")
     ctx.file(PROXY_CONFIG, formats.json({
         "apiVersion": "kubeproxy.config.k8s.io/v1alpha1",
         "kind": "KubeProxyConfiguration",
@@ -1020,7 +1023,10 @@ def render(ctx: Context) -> None:
         "assignable": assignable,
         "runs": acts_as(cfg),
         # What every node's units and firewall are made from, so `kube admit` compares them.
-        "shares": {key: cfg[key] for key in ["network", "pod_cidr", "service_cidr", "tunnel"]},
+        "shares": {
+            key: cfg[key]
+            for key in ["network", "services", "pod_cidr", "service_cidr", "tunnel"]
+        },
         "version": version,
         "behave_as": cfg.get("behave_as", ""),
         "upgrades": limits,
@@ -1094,6 +1100,8 @@ def render(ctx: Context) -> None:
     report(ctx, assignable)
     if cfg["network"] == "flannel":
         flannel(ctx, cfg)
+    if cfg["services"] == "kube-proxy":
+        kube_proxy(ctx, cfg)
 
     upgrades(ctx, controls)
     if controls:
@@ -1170,8 +1178,15 @@ module(
             network = option(
                 types.one_of(["flannel", "none"]),
                 default = "flannel",
-                doc = "What connects pods: `flannel`, with kube-proxy for services, or `none` " +
-                      "for one you install in the cluster, such as Cilium.",
+                doc = "What connects pods: `flannel`, or `none` for one you install in the " +
+                      "cluster, such as Cilium.",
+            ),
+            services = option(
+                types.one_of(["kube-proxy", "none"]),
+                default = "kube-proxy",
+                doc = "What gives services their addresses on each node: `kube-proxy`, or " +
+                      "`none` for a network that does it itself, such as Cilium in place of " +
+                      "kube-proxy.",
             ),
             tunnel = option(
                 types.one_of(["vxlan", "wireguard"]),
