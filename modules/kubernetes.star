@@ -866,14 +866,14 @@ def commands(
             "Print a certificate for whoever asks that works for 15 minutes, for kubectl.",
         )
     script("membership", [], "Print which cluster this machine is in, and as what, as JSON.")
-    script(
+    program(
         "before-upgrade",
         ["etcdctl"],
         "Wait for this node's turn to upgrade, and move pods off it when they can't stay.",
     )
-    script(
+    program(
         "after-upgrade",
-        ["curl", "etcdctl"],
+        ["etcdctl"],
         "Let pods back once this node is well, and let the next one upgrade.",
     )
     sealing = ["age"] if controls else []
@@ -916,7 +916,7 @@ def commands(
         "also when its name was another machine's.",
     )
     program("approve", [], "Let nodes renew their certificates, but not those taken out.")
-    script(
+    program(
         "bootstrap",
         ["etcdctl", "etcdutl"],
         "Make a new cluster, starting here, or bring one back with `--from` and a snapshot's name.",
@@ -933,22 +933,29 @@ def commands(
         "Take a machine that's gone for good out of the cluster, by its name.",
     )
     program("access", [], "Apply the access nodes and admins have, as the API does when it starts.")
-    script(
+    program(
         "health",
         ["etcdctl"],
         "Say whether the whole cluster is well, or with `--wait`, wait until it is.",
     )
-    script(
+    program(
         "upgrade",
-        ["grep"],
+        [],
         "Have every node upgrade now, in turn, or with `--resume`, go on without one that's stuck.",
     )
-    script(
+    program(
+        "hold",
+        [],
+        "Keep a node, or with none named every node, from taking a turn to upgrade. `--why` " +
+        "says why, for those who look.",
+    )
+    program("release", [], "Let a node, or with none named every node, take a turn again.")
+    program(
         "compare",
         ["etcdctl"],
         "Compare etcd's data here with the other control planes', and stop it if it's wrong.",
     )
-    script("snapshot", ["etcdctl"], "Save the cluster's state in /var/lib/kubernetes/snapshots.")
+    program("snapshot", ["etcdctl"], "Save the cluster's state in /var/lib/kubernetes/snapshots.")
     script(
         "kubeconfig",
         [],
