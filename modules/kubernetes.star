@@ -853,19 +853,20 @@ def commands(
         ["iproute2"],
         "Write what this node's parts start from, and replace certificates about to end.",
     )
-    script(
+    program(
         "status",
         ["etcdctl"],
-        "Show this node, and from a control plane the cluster's nodes and etcd.",
+        "Show this node, and from a control plane the cluster's nodes and etcd. `--json` gives " +
+        "the fields the agent reads.",
     )
-    script("report", ["etcdctl", "grep"], "Keep what the agent and the console say of this node.")
+    program("report", ["etcdctl"], "Keep what the agent and the console say of this node.")
     if controls:
         script(
             "credential",
             ["grep"],
             "Print a certificate for whoever asks that works for 15 minutes, for kubectl.",
         )
-    script("membership", [], "Print which cluster this machine is in, and as what, as JSON.")
+    program("membership", [], "Print which cluster this machine is in, and as what, as JSON.")
     program(
         "before-upgrade",
         ["etcdctl"],
