@@ -11,7 +11,7 @@ esac
 [ "$1" != "$NODE_NAME" ] || fail "run this on another control plane than the one to forget"
 # A member that never started has no name, only its address.
 peer=$(jq -r --arg name "$1" '.control_planes[$name] // "" | "https://\(.):2380"' \
-    /run/kubernetes/cluster.json)
+    /var/lib/kubernetes/membership.json)
 members=$(etcdctl member list)
 echo "$members" | sed 's/, /,/g' | while IFS=, read -r id _ name at _; do
     if [ "$name" = "$1" ] || { [ -z "$name" ] && [ "$at" = "$peer" ]; }; then

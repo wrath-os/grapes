@@ -1,0 +1,11 @@
+[[package]]
+id = "wrath-kube"
+description = "What a Kubernetes node does to get into a cluster, stay in it and leave it"
+scope = "runtime"
+deps = ["rust-bin"]
+sources = [{ url = "tree:@wrath", include = ["Cargo.toml", "Cargo.lock", "crates"] }]
+smoke = ["bin/wrath-kube --help"]
+
+[package.cargo]
+packages = ["wrath-kube"]
+programs = ["wrath-kube"]

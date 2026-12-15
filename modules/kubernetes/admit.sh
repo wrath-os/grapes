@@ -13,7 +13,7 @@ replace=
 [ -e /run/kubernetes/etcdctl.env ] || fail "this machine is in no cluster"
 . /run/kubernetes/etcdctl.env
 [ -e "$JOINED" ] || fail "this control plane is in no cluster to let another machine in"
-run=/run/kubernetes
+run=/run/kubernetes record=/var/lib/kubernetes/membership.json
 export KUBECONFIG=$run/admin.kubeconfig
 kube() { kubectl --request-timeout=15s "$@"; }
 made=$(mktemp -d)
@@ -53,7 +53,7 @@ acts=$(jq -r .runs "$WRATH_INPUT")
 
 # Also while it hasn't joined yet, or is away: its name would be good for what it runs.
 plane="$name is one of the cluster's control planes; \`wrath kube forget $name\` takes it out first"
-! jq -e --arg name "$name" '.control_planes | has($name)' "$run/cluster.json" >/dev/null ||
+! jq -e --arg name "$name" '.control_planes | has($name)' "$record" >/dev/null ||
     fail "$plane"
 nodes=$(kube get nodes -o json) || fail "the cluster's API doesn't answer here"
 # A cluster that was just made has no list for a moment.
@@ -77,7 +77,7 @@ elif [ -n "$known" ] && [ "$known" != "$host" ] && [ -z "$replace" ]; then
     fail "$name was another machine, with another host key; \`--replace\` gives this one its name"
 fi
 other=$(jq -rn --argjson nodes "$nodes" --argjson machines "$machines" \
-    --slurpfile input "$run/cluster.json" --arg name "$name" --arg address "$address" '[
+    --slurpfile input "$record" --arg name "$name" --arg address "$address" '[
         ($nodes.items[] | {name: .metadata.name, at: .status.addresses[]?.address}),
         ($machines.data // {} | to_entries[] | select(.key | startswith("machine."))
             | {name: .key[8:], at: (.value | fromjson | .address)}),
@@ -107,5 +107,5 @@ jq -c --arg name "$name" --arg address "$address" --arg by "${WRATH_CALLER:-root
             select(.key | startswith("machine.")) | .value |= fromjson
             | select(.value.part == "control-plane") | {key: .key[8:], value: .value.address}))),
         by: $by, at: (now | todate), ca: $ca, crt: $crt, keys: $keys
-    }' "$run/cluster.json" | base64 -w0
+    }' "$record" | base64 -w0
 echo

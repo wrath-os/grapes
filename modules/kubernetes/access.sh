@@ -18,16 +18,14 @@ kubectl -n kube-system get configmap wrath-upgrade >/dev/null 2>&1 ||
 kubectl -n kube-system get configmap wrath-machines >/dev/null 2>&1 ||
     kubectl -n kube-system create configmap wrath-machines
 # The one that made the cluster wasn't let in by another.
-assignment=/var/lib/kubernetes/assignment.json
-if [ -e "$assignment" ]; then
+record=/var/lib/kubernetes/membership.json
+if jq -e '.from == "admission"' "$record" >/dev/null 2>&1; then
     kubectl -n kube-system get configmap wrath-machines -o json |
-        jq --slurpfile mine "$assignment" '($mine[0] | "machine." + .name) as $key
+        jq --slurpfile mine "$record" '($mine[0] | "machine." + .name) as $key
             | if .data[$key] then empty
               else .data[$key] = ($mine[0] | {part, address, host, by, at} | tojson) end' |
         if read -r first; then { echo "$first"; cat; } | kubectl replace -f -; fi
 fi
-# Clusters made before nodes' renewals were looked at have this, which approves them all.
-kubectl delete clusterrolebinding wrath:node-renew --ignore-not-found
 until kubectl get node "$NODE_NAME" >/dev/null 2>&1; do
     sleep 2
 done

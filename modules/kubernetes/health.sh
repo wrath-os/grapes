@@ -24,7 +24,7 @@ wrong() {
         | ($members.members[] | select(.ID == $id) | .name) as $name
         | "etcd on \($name) is out of space"'
     for plane in $(jq -r '.control_planes | to_entries[] | "\(.key)=\(.value)"' \
-        /run/kubernetes/cluster.json); do
+        /var/lib/kubernetes/membership.json); do
         name=${plane%%=*} address=${plane#*=}
         state=$(echo "$members" | jq -r --arg name "$name" '[.members[] | select(.name == $name)
             | if .isLearner then "learner" else "member" end][0] // "none"')

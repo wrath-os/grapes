@@ -6,7 +6,10 @@
 set -eu
 fail() { echo "error: $1" >&2; exit 2; }
 state=/var/lib/kubernetes
-[ -e "$state/assignment.json" ] || fail "this machine is in no cluster"
+# Nothing else changes the node meanwhile, such as `kube prepare` writing back what this removes.
+exec 9> /run/kubernetes.lock
+flock 9
+[ -e "$state/membership.json" ] || fail "this machine is in no cluster"
 force= erase=
 case $#/${1:-} in
     0/) ;;
@@ -14,10 +17,10 @@ case $#/${1:-} in
     1/--erase) force=1 erase=1 ;;
     *) fail "it takes \`--force\` or \`--erase\`, and nothing else" ;;
 esac
-cluster=$(jq -r .cluster "$state/assignment.json") name=$(jq -r .name "$state/assignment.json")
+cluster=$(jq -r .cluster "$state/membership.json") name=$(jq -r .name "$state/membership.json")
 export KUBECONFIG=/var/lib/kubelet/kubeconfig
 OTHERS= JOINED=/var/lib/etcd/member/wal
-controls=$(jq -r 'select(.part == "control-plane") | 1' "$state/assignment.json")
+controls=$(jq -r 'select(.part == "control-plane") | 1' "$state/membership.json")
 if [ -n "$controls" ]; then
     [ ! -e /run/kubernetes/etcdctl.env ] || . /run/kubernetes/etcdctl.env
     # etcd knows best which others there are. The list in OTHERS is up to half a minute behind, and
@@ -74,6 +77,6 @@ done
 rm -rf /var/lib/cni /run/flannel /run/kubernetes
 rm -rf /var/lib/kubelet/pki /var/lib/kubelet/kubeconfig /var/lib/kubelet/cpu_manager_state \
     /var/lib/kubelet/memory_manager_state
-rm -f "$state/assignment.json" "$state/control-planes.json" "$state/asked" "$state/bootstrap"
+rm -f "$state/membership.json" "$state/asked" "$state/bootstrap"
 [ -z "$erase" ] || { echo "$name left $cluster, which is gone"; exit 0; }
 echo "$name left $cluster; \`wrath kube forget $name\` on a control plane takes out its name"

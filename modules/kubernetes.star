@@ -26,7 +26,7 @@ CONTAINERD_CONFIG = "/etc/containerd/config.toml"
 
 # What a worker that was let into a cluster joined with. It's there once the machine is in one, and
 # no generation changes it.
-ASSIGNMENT = "/var/lib/kubernetes/assignment.json"
+MEMBERSHIP = "/var/lib/kubernetes/membership.json"
 
 # The kubelet's credentials in the cluster, which what else runs on the node uses too.
 KUBECONFIG = "/var/lib/kubelet/kubeconfig"
@@ -679,10 +679,9 @@ def node(
         restart_on = [KUBELET_CONFIG])
 
     # A control plane uses its own API server: a kubelet can't be newer than the one it asks, and
-    # while control planes upgrade, another's may be older. One that's let in while it runs has them
-    # added by `kube prepare`.
-    planes = {"here": "127.0.0.1"} if controls else cfg["control_planes"]
-    servers = ["    server %s %s:6443" % control for control in sorted(planes.items())]
+    # while control planes upgrade, another's may be older. A worker's are added by `kube prepare`,
+    # from the control planes its node knows of.
+    servers = ["    server here 127.0.0.1:6443"] if controls else []
     ctx.file(BALANCER_CONFIG, lines([
         "defaults",
         "    mode tcp",
@@ -697,7 +696,7 @@ def node(
         "    bind " + BALANCER,
     ] + servers))
     balancer = {"ExecStart": "%shaproxy -Ws -f %s" % (BIN, BALANCER_CONFIG)}
-    if assignable:
+    if not controls:
         balancer = {
             "ExecStart": BIN + "haproxy -Ws -f %d/haproxy.cfg",
             "LoadCredential": from_run(["haproxy.cfg"]),
@@ -815,6 +814,17 @@ def commands(
     """The scripts beside this module, each `kube NAME`. Workers have few of them."""
     tools = ["coreutils", "jq", "openssl", versioned("kubectl", acts_as(cfg)), "sed", "systemd"]
 
+    def program(name: str, uses: list[str], doc: str) -> None:
+        """A command `wrath-kube` has, by the same name."""
+        ctx.command(
+            "kube " + name,
+            run = "kubernetes/kube.sh",
+            uses = tools + ["wrath-kube"] + uses,
+            input = input | {"verb": name},
+            root = True,
+            doc = doc,
+        )
+
     def script(
             name: str,
             uses: list[str],
@@ -832,7 +842,7 @@ def commands(
             doc = doc,
         )
 
-    script(
+    program(
         "prepare",
         ["iproute2"],
         "Write what this node's parts start from, and replace certificates about to end.",
@@ -869,7 +879,7 @@ def commands(
         )
         script(
             "leave",
-            ["crictl", "iproute2"] + (["etcdctl"] if controls else []),
+            ["crictl", "iproute2", "util-linux"] + (["etcdctl"] if controls else []),
             "Take this machine out of its cluster, once its pods moved. `--force` doesn't wait.",
         )
         script(
@@ -1043,7 +1053,7 @@ def render(ctx: Context) -> None:
             "Description": "Get this machine's Kubernetes node ready to start",
             "Wants": "network-online.target",
             "After": "network-online.target",
-        } | ({"ConditionPathExists": ASSIGNMENT} if assignable else {
+        } | ({"ConditionPathExists": MEMBERSHIP} if assignable else {
             # Naming them also starts this again when the cluster's keys change.
             "AssertPathExists": paths,
         }),

@@ -6,8 +6,8 @@ set -eu
 umask 077
 fail() { echo "error: $1" >&2; exit 2; }
 state=/var/lib/kubernetes kubelet=/var/lib/kubelet
-[ ! -e "$state/assignment.json" ] ||
-    fail "this machine is in \`$(jq -r .cluster "$state/assignment.json")\` already"
+[ ! -e "$state/membership.json" ] ||
+    fail "this machine is in \`$(jq -r .cluster "$state/membership.json")\` already"
 created=
 [ "${1:-}" != --created ] || { created=1; shift; }
 [ "$#" -eq 1 ] || fail "it takes what \`wrath kube admit\` printed on a control plane"
@@ -44,10 +44,9 @@ fi
 mkdir -p "$kubelet/pki"
 cat "$made/crt" "$state/node.key" > "$kubelet/pki/kubelet-client-joined.pem"
 ln -sfn kubelet-client-joined.pem "$kubelet/pki/kubelet-client-current.pem"
-jq .peers "$made/answer" > "$state/control-planes.json.new"
-mv "$state/control-planes.json.new" "$state/control-planes.json"
-jq 'del(.crt, .keys)' "$made/answer" > "$state/assignment.json.new"
-mv "$state/assignment.json.new" "$state/assignment.json"
+jq '{cluster, part, name, address, control_planes: .peers, ca, from: "admission", host, by, at}' \
+    "$made/answer" > "$state/membership.json.new"
+mv "$state/membership.json.new" "$state/membership.json"
 rm -f "$state/node.key" "$state/node.age"
 systemctl start kubernetes.service
 [ -z "$created" ] || exit 0

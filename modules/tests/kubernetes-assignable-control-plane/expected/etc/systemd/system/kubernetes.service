@@ -1,6 +1,6 @@
 [Unit]
 After=network-online.target
-ConditionPathExists=/var/lib/kubernetes/assignment.json
+ConditionPathExists=/var/lib/kubernetes/membership.json
 Description=Get this machine's Kubernetes node ready to start
 Wants=network-online.target
 

@@ -6,8 +6,8 @@ set -eu
 umask 077
 fail() { echo "error: $1" >&2; exit 2; }
 state=/var/lib/kubernetes host=/etc/ssh/ssh_host_ed25519_key
-[ ! -e "$state/assignment.json" ] ||
-    fail "this machine is in \`$(jq -r .cluster "$state/assignment.json")\` already"
+[ ! -e "$state/membership.json" ] ||
+    fail "this machine is in \`$(jq -r .cluster "$state/membership.json")\` already"
 # The key says who the machine is, also where SSH doesn't run. Installing one gives it the key
 # its configuration has; one that has none makes it here, once.
 if [ ! -s "$host" ]; then
