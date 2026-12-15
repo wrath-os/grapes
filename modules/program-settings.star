@@ -83,7 +83,7 @@ def render(ctx: Context) -> None:
             for name, f in files.items():
                 if name in own:
                     ctx.file("~/.config/" + f["file"], render_file(f["format"], own[name]),
-                             user = user, setting = True)
+                             user = user, setting = True, reload = f.get("reload"))
                     ctx.package(program, user = user)
 
 module(

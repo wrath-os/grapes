@@ -1,7 +1,8 @@
 # The Ghostty terminal and its settings, as `key = value` lines in
 # `~/.config/ghostty/config.ghostty`, a list repeating its key, as `keybind` does. Ghostty reads no
 # system-wide file, so the system's settings are written for every user, with a user's own over
-# them. It reads the file again on its `reload_config` action, ctrl+shift+comma by default.
+# them. It reads the file again on its `reload_config` action, ctrl+shift+comma by default, or on
+# SIGUSR2, which a switch sends it.
 
 load("lib/merge.star", "merge")
 
@@ -35,7 +36,8 @@ def render(ctx: Context) -> None:
         settings = merge(system, own)
         if settings:
             at = ["users", user, "programs", "ghostty", "settings"]
-            ctx.file(CONFIG, config(ctx, at, settings), user = user, setting = True)
+            ctx.file(CONFIG, config(ctx, at, settings), user = user, setting = True,
+                     reload = {"signal": "USR2", "program": "ghostty"})
 
 SETTINGS = types.record(
     settings = option(

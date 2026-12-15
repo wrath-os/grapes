@@ -5,7 +5,8 @@
 # with a module of its own, such as git, isn't here: the module owns its files.
 #
 # A format is "toml", "json" or "kdl", as `formats` writes them, "ini", or "flags" for a program
-# that reads its command line arguments from a file.
+# that reads its command line arguments from a file. `reload`, when a running program can be told
+# to read its file again, is what `ctx.file` takes for it, for the file in a home.
 
 SETTINGS = {
     "alacritty": {
@@ -34,7 +35,12 @@ SETTINGS = {
         "settings": {"file": "gh/config.yml", "format": "json"},
     },
     "helix": {
-        "settings": {"file": "helix/config.toml", "format": "toml"},
+        # A running helix reads its settings again on SIGUSR1.
+        "settings": {
+            "file": "helix/config.toml",
+            "format": "toml",
+            "reload": {"signal": "USR1", "program": "hx"},
+        },
         "languages": {"file": "helix/languages.toml", "format": "toml"},
     },
     # niri's KDL: `true` is a flag and `false` leaves a node out, so a value zellij wants as

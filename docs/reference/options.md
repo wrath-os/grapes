@@ -137,6 +137,7 @@
 - `users.<name>.files.<name>.group`: a string, optional. The group that owns the file, such as one a service runs as, to let it read it.
 - `users.<name>.files.<name>.mode`: an integer, optional. 0644, or 0400 with secrets in the text.
 - `users.<name>.files.<name>.owner`: a string, optional. Only for text with secrets; root.
+- `users.<name>.files.<name>.reload`: a list of items that are each a string, optional. A command run in your session when the file changes, to tell a program already running to read it again, such as `["makoctl", "reload"]`.
 - `users.<name>.files.<name>.settings`: any value, optional. The file's contents as TOML, written out in `format`.
 - `users.<name>.files.<name>.source`: a file in the configuration, such as `wezterm/wezterm.lua`, optional. The file whose text this is.
 - `users.<name>.files.<name>.text`: a string, optional. The file's text, as it's written.

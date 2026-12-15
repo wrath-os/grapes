@@ -160,10 +160,12 @@ def render(ctx: Context) -> None:
     # secrets and listens where PAM hands it the password.
     ctx.enable("gnome-keyring-daemon.socket", user = True)
     ctx.file("/etc/xdg/xdg-desktop-portal/niri-portals.conf", PORTALS)
-    ctx.file(SYSTEM_CONFIG, config(DEFAULTS, merge({"cursor": CURSOR}, system)), setting = True)
+    ctx.file(SYSTEM_CONFIG, config(DEFAULTS, merge({"cursor": CURSOR}, system)), setting = True,
+             reload = "watched")
     for user, own in users.items():
         if own:
-            ctx.file(USER_CONFIG, config(SYSTEM_CONFIG, own), user = user, setting = True)
+            ctx.file(USER_CONFIG, config(SYSTEM_CONFIG, own), user = user, setting = True,
+                     reload = "watched")
 
 SETTINGS = types.record(
     settings = option(
