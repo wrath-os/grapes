@@ -814,14 +814,20 @@ def commands(
     """The scripts beside this module, each `kube NAME`. Workers have few of them."""
     tools = ["coreutils", "jq", "openssl", versioned("kubectl", acts_as(cfg)), "sed", "systemd"]
 
-    def program(name: str, uses: list[str], doc: str) -> None:
+    def program(
+            name: str,
+            uses: list[str],
+            doc: str,
+            operation: bool = False,
+            extra: dict[str, str] = {}) -> None:
         """A command `wrath-kube` has, by the same name."""
         ctx.command(
             "kube " + name,
             run = "kubernetes/kube.sh",
-            uses = tools + ["wrath-kube"] + uses,
-            input = input | {"verb": name},
+            uses = [versioned("kubectl", acts_as(cfg)), "systemd", "wrath-kube"] + uses,
+            input = input | extra | {"verb": name},
             root = True,
+            operation = operation,
             doc = doc,
         )
 
@@ -872,17 +878,17 @@ def commands(
     )
     sealing = ["age"] if controls else []
     if assignable:
-        script(
+        program(
             "request",
             ["iproute2", "openssh"] + sealing,
             "Print what `kube admit` needs on a control plane, to let this machine in.",
         )
-        script(
+        program(
             "leave",
-            ["crictl", "iproute2", "util-linux"] + (["etcdctl"] if controls else []),
+            ["crictl", "iproute2"] + (["etcdctl"] if controls else []),
             "Take this machine out of its cluster, once its pods moved. `--force` doesn't wait.",
         )
-        script(
+        program(
             "join",
             sealing,
             "Join the cluster whose `kube admit` printed what this is given.",
@@ -891,44 +897,42 @@ def commands(
     if not controls:
         return
     if assignable:
-        script(
+        program(
             "create",
-            sealing,
+            ["iproute2", "openssh"] + sealing,
             "Begin a cluster here, and print its keys encrypted to whom `--keys-for` names.",
         )
-        script("keys", [], "Make a cluster's keys in the directory this runs in, for `create`.")
-        script(
+        program("keys", [], "Make a cluster's keys in the directory this runs in, for `create`.")
+        program(
             "admit-control-plane",
             ["openssh"] + sealing,
             "Let in a control plane, as `kube admit` does a worker. It gets the cluster's keys.",
-            run = "admit",
             extra = {"admits": "control-plane"},
         )
-    script("sign", [], "Sign a node's certificate, for `create` and `admit`.")
-    script(
+    program(
         "admit",
         ["openssh"],
         "Let in the worker whose `kube request` printed what this is given. With `--replace`, " +
         "also when its name was another machine's.",
     )
-    script("approve", [], "Let nodes renew their certificates, but not those taken out.")
+    program("approve", [], "Let nodes renew their certificates, but not those taken out.")
     script(
         "bootstrap",
         ["etcdctl", "etcdutl"],
         "Make a new cluster, starting here, or bring one back with `--from` and a snapshot's name.",
         operation = True,
     )
-    script(
+    program(
         "join-etcd",
         ["etcdctl"],
         "Join the cluster's etcd, as etcd does when it starts with nothing.",
     )
-    script(
+    program(
         "forget",
         ["etcdctl"],
         "Take a machine that's gone for good out of the cluster, by its name.",
     )
-    script("access", [], "Apply the access nodes and admins have, as the API does when it starts.")
+    program("access", [], "Apply the access nodes and admins have, as the API does when it starts.")
     script(
         "health",
         ["etcdctl"],
@@ -1024,9 +1028,9 @@ def render(ctx: Context) -> None:
         ctx.set("secrets", {name: {} for name in made})
         ctx.generate(
             [KEYS, JOIN],
-            run = "kubernetes/keys.sh",
-            uses = ["coreutils", "jq", "openssl"],
-            input = {"cluster": cfg["cluster"]},
+            run = "kubernetes/kube.sh",
+            uses = ["wrath-kube"],
+            input = {"cluster": cfg["cluster"], "verb": "keys"},
         )
 
     ctx.set("kernel.modules", ["br_netfilter", "overlay"])
