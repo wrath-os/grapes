@@ -134,8 +134,9 @@ def build(recipe: Recipe, options: dict[str, typing.Any]) -> dict[str, typing.An
         "--python $(command -v python3) --target %s"
     ) % (isolation, site)
     lines += [
-        "uv export --frozen --offline --no-dev --no-emit-project%s -o /build/requirements.txt" %
-        extras,
+        # Only what the project needs is fetched: no group of dependencies, `dev` or any other.
+        "uv export --frozen --offline --no-default-groups --no-emit-project%s " % extras +
+        "-o /build/requirements.txt",
         install + " --require-hashes -r /build/requirements.txt",
     ]
     if project_built:
