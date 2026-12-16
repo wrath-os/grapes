@@ -5,10 +5,15 @@ description = "Prebuilt Rust compiler and Cargo"
 scope = "runtime"
 # rustc finds its standard library relative to librustc_driver.
 whole = true
-sources = [{ url = "https://static.rust-lang.org/dist/rust-{version}-{triple}.tar.xz" }]
+# The standard library for static programs too, linked against musl, which it brings itself.
+sources = [
+  { url = "https://static.rust-lang.org/dist/rust-{version}-{triple}.tar.xz" },
+  { url = "https://static.rust-lang.org/dist/rust-std-{version}-{arch}-unknown-linux-musl.tar.xz", into = "musl" },
+]
 script = '''
 sh install.sh --prefix=$PREFIX --destdir=$DEST --disable-ldconfig \
     --components=rustc,cargo,rust-std-$WRATH_TRIPLE
+sh musl/install.sh --prefix=$PREFIX --destdir=$DEST --disable-ldconfig
 # These were linked for a system with /lib64, so each is pointed at our loader and libraries.
 loader=$WRATH_LOADER
 find $DEST$PREFIX/bin $DEST$PREFIX/lib -type f | while read -r file; do
@@ -21,6 +26,21 @@ find $DEST$PREFIX/bin $DEST$PREFIX/lib -type f | while read -r file; do
         $WRATH_SEED/bin/patchelf --set-interpreter "$loader" "$file"
     fi
 done
+# Static programs link with Rust's own linker by default: cc would take glibc's libc.a over the
+# musl one Rust brings. A project can still name another.
+mkdir -p $DEST$PREFIX/libexec
+mv $DEST$PREFIX/bin/cargo $DEST$PREFIX/libexec/cargo
+musl=$(echo "$WRATH_ARCH" | tr a-z A-Z)_UNKNOWN_LINUX_MUSL_LINKER
+cat > $DEST$PREFIX/bin/cargo <<EOF
+#!/bin/sh
+: "\${CARGO_TARGET_$musl:=$PREFIX/lib/rustlib/$WRATH_TRIPLE/bin/rust-lld}"
+export CARGO_TARGET_$musl
+exec $PREFIX/libexec/cargo "\$@"
+EOF
+chmod +x $DEST$PREFIX/bin/cargo
 '''
 deps = ["zlib"]
-smoke = ["bin/rustc --version", "bin/cargo --version"]
+smoke = [
+  "bin/rustc --version", "bin/cargo --version",
+  "sh: ls $OUT/lib/rustlib/$(uname -m)-unknown-linux-musl/lib/libstd-*.rlib",
+]
