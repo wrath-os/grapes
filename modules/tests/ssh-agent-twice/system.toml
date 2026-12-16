@@ -1,0 +1,7 @@
+[system]
+hostname = "box"
+
+[users.bo.programs.ssh]
+enable = true
+agent = "openssh"
+agent_socket = "~/.1password/agent.sock"

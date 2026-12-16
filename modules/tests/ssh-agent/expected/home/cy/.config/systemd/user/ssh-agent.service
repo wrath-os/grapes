@@ -1,0 +1,10 @@
+[Unit]
+Description=GnuPG's agent, which keeps SSH keys too
+
+[Service]
+ExecStart=sh -c 'exec gpg-agent --daemon --enable-ssh-support --pinentry-program "$$(command -v pinentry-auto)"'
+ExecStop=gpgconf --kill gpg-agent
+Type=forking
+
+[Install]
+WantedBy=default.target

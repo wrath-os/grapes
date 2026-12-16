@@ -1,0 +1,6 @@
+error: `agent_socket` is for an agent another program runs; with `agent = "openssh"` wrath runs one, so say one or the other
+ --> modules/tests/ssh-agent-twice/system.toml:7:16
+  |
+7 | agent_socket = "~/.1password/agent.sock"
+  |                ^^^^^^^^^^^^^^^^^^^^^^^^^ `users.bo.programs.ssh.agent_socket` is set here
+  = reported by modules/ssh-client.star

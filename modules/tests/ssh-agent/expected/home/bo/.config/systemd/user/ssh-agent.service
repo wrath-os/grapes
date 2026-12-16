@@ -1,0 +1,9 @@
+[Unit]
+Description=OpenSSH's agent
+
+[Service]
+ExecStart=ssh-agent -D -a %t/ssh-agent
+ExecStartPre=rm -f %t/ssh-agent
+
+[Install]
+WantedBy=default.target

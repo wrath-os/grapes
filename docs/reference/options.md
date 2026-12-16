@@ -451,6 +451,8 @@
 
 ### ssh-client
 
+- `users.<name>.programs.ssh.agent`: one of "none", "openssh", "gpg", default "none". The agent that keeps keys unlocked for the session, which `SSH_AUTH_SOCK` points at: OpenSSH's `ssh-agent`, or `gpg-agent`, which also has the keys on an OpenPGP card or YubiKey.
+- `users.<name>.programs.ssh.agent_socket`: a string, optional. The socket of an agent another program runs, such as a password manager's, for `SSH_AUTH_SOCK`.
 - `users.<name>.programs.ssh.enable`: a boolean, default false. Write `~/.ssh/config`.
 - `users.<name>.programs.ssh.hosts`: a table whose values are each any value, default {}. Settings for each `Host` pattern, such as `"*".ServerAliveInterval = 15`, or a `Match` line. `*` comes last, since ssh takes the first value it finds.
 - `users.<name>.programs.ssh.includes`: a list of items that are each a string, default []. Files ssh reads first, such as `~/.ssh/config.d/*.conf`.

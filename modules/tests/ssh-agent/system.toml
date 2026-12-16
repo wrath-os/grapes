@@ -1,0 +1,14 @@
+[system]
+hostname = "box"
+
+[users.bo.programs.ssh]
+enable = true
+agent = "openssh"
+
+[users.cy.programs.ssh]
+enable = true
+agent = "gpg"
+
+[users.di.programs.ssh]
+enable = true
+agent_socket = "~/.1password/agent.sock"
