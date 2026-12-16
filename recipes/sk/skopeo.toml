@@ -1,0 +1,21 @@
+[[package]]
+id = "skopeo"
+version = "1.25.2"
+description = "Inspects, copies and signs container images between registries and storage"
+scope = "runtime"
+sources = [{ url = "https://github.com/containers/skopeo/archive/v{version}/skopeo-{version}.tar.gz" }]
+# A copy reads the policy before the names it's given, so it fails on the name only when the
+# policy was found.
+smoke = [
+  "bin/skopeo --version",
+  "sh: $OUT/bin/skopeo copy nope: nope: 2>&1 | grep -q 'invalid source name'",
+]
+
+[package.go]
+packages = ["./cmd/skopeo"]
+tags = ["exclude_graphdriver_btrfs", "containers_image_openpgp"]
+# The policy it reads when /etc/containers has none: accept anything, as upstream ships it.
+ldflags = "-X go.podman.io/storage/pkg/configfile.systemConfigPath=$PREFIX/share/containers"
+install = '''
+install -Dm644 default-policy.json $DEST$PREFIX/share/containers/policy.json
+'''

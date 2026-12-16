@@ -1,0 +1,9 @@
+[yamllint]
+style = "python"
+record = "e13e3aac5a4e44d74ee024efe6e0ea7cc5415823d9d3238bc854c2867ed4f2ef"
+from = "3fdb770a215c318e2cc5b03c37d7d865e0fbde006c044317c08e23cbc5455dd1"
+deps = ["python3", "uv", "python-build-backends"]
+
+[[yamllint.sources]]
+url = "https://github.com/adrienverge/yamllint/archive/v1.38.0/yamllint-1.38.0.tar.gz"
+hash = "e4a9286d8c2ef5acbc116ab21149a3a19c7eeec232c4f7fee76a06ffc9e6809c"

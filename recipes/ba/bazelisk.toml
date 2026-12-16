@@ -1,0 +1,12 @@
+[[package]]
+id = "bazelisk"
+version = "1.31.0"
+description = "Runs the version of Bazel a project asks for"
+scope = "runtime"
+sources = [{ url = "https://github.com/bazelbuild/bazelisk/archive/v{version}/bazelisk-{version}.tar.gz" }]
+# Bazel would be downloaded first, so the smoke points it at a stand-in.
+smoke = ['''sh: cd $(mktemp -d) && printf '#!/bin/sh\necho 9\n' > bazel && chmod +x bazel
+BAZELISK_HOME=$PWD USE_BAZEL_VERSION=$PWD/bazel $OUT/bin/bazelisk version | grep -q v{version}''']
+
+[package.go]
+ldflags = "-X github.com/bazelbuild/bazelisk/core.BazeliskVersion=v{version}"

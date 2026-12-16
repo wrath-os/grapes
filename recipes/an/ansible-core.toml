@@ -1,0 +1,20 @@
+# Ansible's engine and its commands, `ansible-playbook` among them, without the collections of
+# the `ansible` bundle. The project has no lock, so one made with `uv lock` from its
+# pyproject.toml is kept beside this recipe.
+[[package]]
+id = "ansible-core"
+version = "2.22.1"
+description = "IT automation engine: playbooks, inventories and modules over SSH"
+scope = "runtime"
+sources = [{ url = "https://github.com/ansible/ansible/archive/v{version}/ansible-{version}.tar.gz" }]
+files = ["uv.lock"]
+# Its commands stop without a UTF-8 locale, which a system has and the smoke's sandbox doesn't,
+# so the smoke imports what they run with the python3 they start with.
+smoke = [
+  """sh: py=$(sed -n '1s/^#!//p' $OUT/bin/ansible-playbook); $py -c "import sys; \
+    sys.path.insert(0, '$OUT/lib/ansible-core/site'); import jinja2, yaml, cryptography.fernet; \
+    import ansible.playbook, ansible.release; print(ansible.release.__version__)" \
+    | grep -qx {version}""",
+]
+
+[package.python]

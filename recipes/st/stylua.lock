@@ -1,0 +1,9 @@
+[stylua]
+style = "cargo"
+record = "79ebe7b5bb1c74f897dcfa14f0d9a1df123752e9dab557ceb560d034c377f082"
+from = "a8867db01ed61b012bc96b598a15393991a8d32ff0c7eba19d34daaf9ef0d329"
+deps = ["rust-bin"]
+
+[[stylua.sources]]
+url = "https://github.com/JohnnyMorganz/StyLua/archive/v2.7.0/StyLua-2.7.0.tar.gz"
+hash = "27018cb66367994629a1c223af3ecaec43ca284e0c82bf27f8b8b4c92075e2f0"

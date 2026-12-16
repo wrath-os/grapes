@@ -1,0 +1,15 @@
+[[package]]
+id = "rage"
+version = "0.13.0"
+description = "File encryption tool in Rust that implements the age format"
+scope = "runtime"
+sources = [{ url = "https://github.com/str4d/rage/archive/v{version}/rage-{version}.tar.gz" }]
+smoke = [
+  "bin/rage --version",
+  '''sh: cd $(mktemp -d) && $OUT/bin/rage-keygen -o key 2>/dev/null
+echo hi | $OUT/bin/rage -e -i key | $OUT/bin/rage -d -i key | grep -qx hi''',
+]
+
+[package.cargo]
+packages = ["rage"]
+programs = ["rage", "rage-keygen"]

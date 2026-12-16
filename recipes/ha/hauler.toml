@@ -1,0 +1,13 @@
+[[package]]
+id = "hauler"
+version = "2.1.2"
+description = "Collects container images, charts and files for airgapped clusters"
+scope = "runtime"
+sources = [{ url = "https://github.com/hauler-dev/hauler/archive/v{version}/hauler-{version}.tar.gz" }]
+smoke = ["bin/hauler version", "bin/hauler --help"]
+
+[package.go]
+packages = ["./cmd/hauler"]
+ldflags = """\
+  -X hauler.dev/go/hauler/v2/internal/version.gitVersion=v2.1.2 \
+  -X hauler.dev/go/hauler/v2/internal/version.gitTreeState=clean"""

@@ -1,0 +1,973 @@
+[yaml-language-server]
+style = "npm"
+record = "cbda26ed0e557a8a7c5b6b00f6553d2cdb0f281b3301df8f3e1b4ff3b6b32a6e"
+from = "d8460b82bcf75a3788cb5c8e0f8a8a63629a3521e787c414068c83bf5d3446ef"
+deps = ["node"]
+
+[[yaml-language-server.sources]]
+url = "https://github.com/redhat-developer/yaml-language-server/archive/2.0.0/yaml-language-server-2.0.0.tar.gz"
+hash = "bf4a736ac1819c40e122ebd808c1e04e456ce687c27fb5a37ce0895a39ea4f69"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@bcoe/v8-coverage/-/v8-coverage-1.0.2.tgz"
+hash = "7b7688046f3470b5f681184fe65a7372dc83c89889a2abd91e18cd546f469e8f"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@cacheable/memory/-/memory-2.2.0.tgz"
+hash = "9dffad84622ba74be37dcec88ba7537cc9d168551e349588757add056f5289b9"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@cacheable/utils/-/utils-2.5.0.tgz"
+hash = "243841e7a895205b7984be00bfd162aab703423d878a4837367e617033689a02"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@dual-bundle/import-meta-resolve/-/import-meta-resolve-4.2.1.tgz"
+hash = "49b42379de2656cbe21fa32c6c054686a7d48813be33b981b125731fa6dd9226"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@emnapi/core/-/core-1.10.0.tgz"
+hash = "6834612073231f703a67aae5fa0192cef09748d634ba3701abe478988c28a720"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@emnapi/runtime/-/runtime-1.10.0.tgz"
+hash = "8c2e94821047dea035114ec42d094f8eb32f6e1af754c0a59b6180f7ec0700e8"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@emnapi/wasi-threads/-/wasi-threads-1.2.1.tgz"
+hash = "30e4e3be96d12edba357579ec9924b1e59333db18a18f49efdb63e531cea8bb9"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@eslint-community/eslint-utils/-/eslint-utils-4.10.1.tgz"
+hash = "23bf153cb8d21f3a21e79cbf2654a2b9bfec73d6ce1c5827b53f810d0590e1fc"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@eslint-community/regexpp/-/regexpp-4.12.2.tgz"
+hash = "b5cb22e604ad47f511e96b7aa57910995994f3e48744fbc507018da9efae0f12"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@eslint/config-array/-/config-array-0.23.5.tgz"
+hash = "e94ae1cfacadb9b669cd7e4c862fe9b4f844d32e2c1b783a966617f912a5d0f8"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@eslint/config-helpers/-/config-helpers-0.7.0.tgz"
+hash = "a4186192e9463523090de29e3e5256f6963ccdd126216219c56a17b6ca9f17ca"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@eslint/core/-/core-1.2.1.tgz"
+hash = "77278a566a21ac718a07dbdd54a6138946ec19436359247edf446cbe99f20fe6"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@eslint/eslintrc/-/eslintrc-2.1.4.tgz"
+hash = "39e121a5e2d6a03bb51ffd180639765519146af7e21a70dcf3b9ace1586aa4dc"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@eslint/js/-/js-8.57.1.tgz"
+hash = "367e0e715fbebf008096ac78fdcf29018b807ffd9b8bade45e87955dd5db0b98"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@eslint/object-schema/-/object-schema-3.0.5.tgz"
+hash = "2dc9c1afb534793f6beba1c23b27e5a84a5a0677ae9b300b2b46b8a99a3725d9"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@eslint/plugin-kit/-/plugin-kit-0.7.3.tgz"
+hash = "8bd10d0644bb4e2c62424eb4e213888121affbc644339912f2869858f079a2b5"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@humanfs/core/-/core-0.19.2.tgz"
+hash = "4d87476af7eb8e64fb45afebe22f09babd734122a430e64d40cee064ab8caeae"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@humanfs/node/-/node-0.16.8.tgz"
+hash = "b7beb7c13d7cb80d5cf559973e89e24898414cc5ac2fb699341682e22540c6b6"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@humanfs/types/-/types-0.15.0.tgz"
+hash = "3c2942da7ba321f6ba27255a5faceee76eae502403129d8aa50d2dc8400a94d5"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@humanwhocodes/config-array/-/config-array-0.13.0.tgz"
+hash = "fac03de426349d8696c5a54673163a336521dd832bb06d14d60a735ed00b9452"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@humanwhocodes/module-importer/-/module-importer-1.0.1.tgz"
+hash = "6916df30c976c50fb67af9d9693728b1d93e501f8fb4a46731b4ca3a0d1d0f1a"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@humanwhocodes/object-schema/-/object-schema-2.0.3.tgz"
+hash = "e6b94643d506946c5be8410d7bec1e3cf44a305c07173a4951f433a6b6ae44f8"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@humanwhocodes/retry/-/retry-0.4.3.tgz"
+hash = "7774adde8013a91e5502d550f071ab61b1077ce5cc3c4933fb853bba55a02280"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@istanbuljs/schema/-/schema-0.1.6.tgz"
+hash = "686e2155f59489709b36c324cc01ce179d9616a625349efa8cf1ba8ff4ae2456"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.2.tgz"
+hash = "db52f9f62558baab13353dd39e3200750fc33e6a129a575b46226f493776e230"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.6.0.tgz"
+hash = "f30a35f6af8c347d01b8ff2f8662272f7d986cf21b916704d86c249a90b97e25"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz"
+hash = "c64c71a119630d5abe8246889edf334b2ca9ddad094e20d623332956b1453ccf"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@keyv/bigmap/-/bigmap-1.3.1.tgz"
+hash = "054607db65aa02c4f2d82d81a9a5c4d0d00386e2af77135893ea067a834ffb79"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@keyv/serialize/-/serialize-1.1.1.tgz"
+hash = "5730adf7d1edef7c84a7ce658c3a2915386529b4d795523265c30a2e94f91366"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@microsoft/eslint-formatter-sarif/-/eslint-formatter-sarif-3.1.0.tgz"
+hash = "761bd94bb17f40d036495505a08cd700e955fe8c0f721387a469cfbf9364f922"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@napi-rs/wasm-runtime/-/wasm-runtime-1.2.5.tgz"
+hash = "eefb3eea139738cbc5f0135213982017350a5a287ef7c34c9ee116c4704f58c5"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@nodelib/fs.scandir/-/fs.scandir-2.1.5.tgz"
+hash = "a924bfa317c78e8bdbb0bd361522aba431fffe0878bf3699a8cb35a6e50cf94c"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@nodelib/fs.stat/-/fs.stat-2.0.5.tgz"
+hash = "d8f8533551f21aca87b3fc2d4bc2e2cc7ab221104902c07da3df20baaf52136b"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@nodelib/fs.walk/-/fs.walk-1.2.8.tgz"
+hash = "cbf9621f69b822ce97f71e842fea8e7bf9c7e986f01285689ede282092727d3d"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@pkgr/core/-/core-0.3.6.tgz"
+hash = "e2e38238b7d1fb836f2fb59adb1aae9d82eefdbbd1285d5798d41df7f475e5e3"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@tybys/wasm-util/-/wasm-util-0.10.4.tgz"
+hash = "c6293ce0ae57dbf718723df204f014f6e6285cefc2fee51ea65fe8cac5eef0a0"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@types/chai/-/chai-4.3.20.tgz"
+hash = "c5debd4453d6b17dd647ba95c56523ecd94f922ce382d00668099babacdfc3dc"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@types/esrecurse/-/esrecurse-4.3.1.tgz"
+hash = "cc338c6515fd66a157e553423d0b3d887d06763479fbc6c7fd9db64dc75aa1bf"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@types/estree/-/estree-1.0.9.tgz"
+hash = "ec8f3c0dfb21497db5a3480c45a6cf6f9b18d3b337b2ea4d03e3ef2a9c2bb358"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@types/istanbul-lib-coverage/-/istanbul-lib-coverage-2.0.6.tgz"
+hash = "9ad67574e057dafcd83d75dd9da044905ba67f56708a586f6c7f8868ea053b91"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@types/json-schema/-/json-schema-7.0.15.tgz"
+hash = "12dcb1dcff7099bff0663fc220551ba53fcf23c136a22375e323bb6626d95724"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@types/node/-/node-22.20.5.tgz"
+hash = "1d382e6ea27221dcf02fc1cada5c5d396c4ca499552201323ca43713baa60012"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@types/picomatch/-/picomatch-4.0.3.tgz"
+hash = "f36c5d59dbeb3cb55a1690fef8cf4da182d04a1c25d3771edf2ddb07394c2312"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@typescript-eslint/eslint-plugin/-/eslint-plugin-8.71.2.tgz"
+hash = "cb536013f8ce513197e1b79737af5b13bd8033c94833a039b41cbd0a48a26954"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@typescript-eslint/parser/-/parser-8.71.2.tgz"
+hash = "1725fc7bf8ba3133640f4c1eef3b1856f0680f9a36fce2c617251c812bb4e135"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@typescript-eslint/project-service/-/project-service-8.71.2.tgz"
+hash = "9af112d10a9fa1f53ea89e146b9d9a9b3b901356697841c25f99a19813850657"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@typescript-eslint/scope-manager/-/scope-manager-8.71.2.tgz"
+hash = "ac1957db9a8f1a474c7b8a6483175f8ab4d7b2ee452021862119cc327829b0ac"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@typescript-eslint/tsconfig-utils/-/tsconfig-utils-8.71.2.tgz"
+hash = "a67661ab2f21f4e01d27645e8d9a75b9626c5e8011902c812c7876adfb64a688"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@typescript-eslint/type-utils/-/type-utils-8.71.2.tgz"
+hash = "d6634333353f1b288fde8d49871b40ca3d6f7c6b78eea88c77f096db340c1dd3"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@typescript-eslint/types/-/types-8.71.2.tgz"
+hash = "27d44f44dbc6fc30b0a0129c4572e9ec51f3bffd75935d7804af34d8867b1ec5"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@typescript-eslint/typescript-estree/-/typescript-estree-8.71.2.tgz"
+hash = "15c1d73cc904f0b31b6e818855fbc832bb31eb9e436d82aca29573fe2e3d2909"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@typescript-eslint/utils/-/utils-8.71.2.tgz"
+hash = "7a5178b27e2bbb0e1cb6b956857f14b37751abce784af6eea157c6b5684db2c4"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@typescript-eslint/visitor-keys/-/visitor-keys-8.71.2.tgz"
+hash = "81aa6e6ad9bb5afef89c1c93c5ab23eba708c0bdf08cfc26776687c90e389a3b"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@ungap/structured-clone/-/structured-clone-1.4.0.tgz"
+hash = "f481575dc2f23f404e3eec77eb6726bdf9c7d130f1b43f214291e601acf50996"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@unrs/resolver-binding-linux-x64-gnu/-/resolver-binding-linux-x64-gnu-1.12.2.tgz"
+hash = "672d429bbc0289aa88648784cf3240035b5d85c50edc9e62b3c7d9d5e733d3ba"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@unrs/resolver-binding-linux-x64-musl/-/resolver-binding-linux-x64-musl-1.12.2.tgz"
+hash = "9312b0890507f86e188dee9678094315d5f4371248aac1832a16df2b433e1b17"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/@vscode/l10n/-/l10n-0.0.18.tgz"
+hash = "f1c2dc897488595f6bb42121869f525c6c6a5f7c8dca550754199c3251ed7c5c"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/acorn-jsx/-/acorn-jsx-5.3.2.tgz"
+hash = "d967b05e40c5396a56d70e0d3150477b969cb6cc1058d68bc2b95ab0159158cc"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/acorn/-/acorn-8.19.0.tgz"
+hash = "c6fad21ffa1f2ba20338bf1dde1de911c2093c1aaf7b3af17c477661bd3bfaaf"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/ajv-draft-04/-/ajv-draft-04-1.0.0.tgz"
+hash = "b2328acf9b3a5b1b3a098789770c2dd34ed86b5913c904c056091ec10319c2e7"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/ajv-i18n/-/ajv-i18n-4.2.0.tgz"
+hash = "b84c90f14594a447bf59badc6a9b01e75049400186adec9c85b52e1709867239"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/ajv/-/ajv-6.15.0.tgz"
+hash = "f52192ad895dee468f1d1d5bf8972f7114e2459ff126632a1963e7bd2a38ed0a"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/ajv/-/ajv-8.20.0.tgz"
+hash = "b2f0b3a893bbb8cc5efb6814f08b1499e19e31d5dd73683f5893382f48f6e7b3"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/ansi-regex/-/ansi-regex-5.0.1.tgz"
+hash = "0e0eadcdaada805db5d85b53ad5cdca0760b996ee199ec9658e7b34aa6c8e0d9"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/ansi-regex/-/ansi-regex-6.4.0.tgz"
+hash = "4cc0f907dd4cb056ff929ee28c031f4084c702ee4969973025a418a5e3fffca7"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/ansi-styles/-/ansi-styles-4.3.0.tgz"
+hash = "2c539a46d85ab6033183997434d2d9a5ca2ceefc12b4db9022f564784cd7987f"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/ansi-styles/-/ansi-styles-6.2.3.tgz"
+hash = "e939cf5138d7a5d4e34100acd0153577b2953305931157a1cfe9faa56383911b"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/argparse/-/argparse-2.0.1.tgz"
+hash = "27903847fc8215e6fc5a33e81490f7baba66403f8aade33771b988cca097728c"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/assertion-error/-/assertion-error-1.1.0.tgz"
+hash = "e23e003f80c55c20352da6534d117fa881f72aeb1133cafb3f674caf79d45692"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/balanced-match/-/balanced-match-1.0.2.tgz"
+hash = "d854f7abdd0c7a8120cf381e0ad5f972cbd0255f5d987424bd672c8c4fcebcc1"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/balanced-match/-/balanced-match-4.0.4.tgz"
+hash = "9025508d9125eee531bbc49ce3ae560183975ad595f058c378bd56af4152fb16"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/brace-expansion/-/brace-expansion-1.1.21.tgz"
+hash = "d56cc19743e0521ebe46964412a5a4b247749036de7af3a9f78dd384f58fdb56"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.12.tgz"
+hash = "ef8448ec78f20b692f04fa6d01f39b5ab34c66404bea3429f5a39c6c9e0be8b4"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/c8/-/c8-12.0.0.tgz"
+hash = "77e0dbd7761bef0e52569fc62e387c73f1db08d3edba1c440664ef9d6ccff534"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/cacheable/-/cacheable-2.5.0.tgz"
+hash = "69a2c0e6d81c1a38c601bf34bf0935998823043a219a01401455d23e29377bab"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/callsites/-/callsites-3.1.0.tgz"
+hash = "170242bd32bf6e70c8521caeaa375209ce9585273d346ac6245aecbe84e3c89d"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/chai/-/chai-4.5.0.tgz"
+hash = "985b8f39fc5e17cc7444571b05f3ed88a29adf3cc4550da08f344c75c1fa979f"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/chalk/-/chalk-4.1.2.tgz"
+hash = "e84c643aa53e87ace6c3d368b3cddda24a2d1434a06b6dfbdb628ad2107df90a"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/check-error/-/check-error-1.0.3.tgz"
+hash = "5aaaaddcc1643c82359402fdafcf0ed94ad6f15154a069a6339cc660d11eb96e"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/cliui/-/cliui-9.0.1.tgz"
+hash = "26d72549682051eb3e6ae24514ab8d15d21e2d7a54f3a58b0ecb58fe4c5971cd"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/color-convert/-/color-convert-2.0.1.tgz"
+hash = "920fa43538c019a085dbbf04cb6f72cc337624e5f5217519f0e7b2ef784e7ce1"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/color-name/-/color-name-1.1.4.tgz"
+hash = "507b7c4461e8eb941355af9a59e9a7e02cd0e7c6176b48d1809766344f3f1708"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/comment-parser/-/comment-parser-1.4.9.tgz"
+hash = "d692823c6d69474e1f6927bb99795a89d1e19444e63dce2453b48e3ca4c6d688"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/concat-map/-/concat-map-0.0.1.tgz"
+hash = "35902dd620cf0058c49ea614120f18a889d984269a90381b7622e79c2cfe4261"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/convert-source-map/-/convert-source-map-2.0.0.tgz"
+hash = "17f7253ec7e4e09f68371192fded2b5241a5cf85e610e5059b1d49e878fe1898"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz"
+hash = "188c320cdc413adfec03098fda72af7a9b02152ba13d3a8f87f172d93ced38ea"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/debug/-/debug-4.4.3.tgz"
+hash = "89c1ac9c946ee8905a875837114528e97eeae35e03be3190584b2216af43e4a7"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/deep-eql/-/deep-eql-4.1.4.tgz"
+hash = "c220e05ac42b9df36774aef7aba96c02b5ad0113231c87c09dc2b65f95ba1096"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/deep-is/-/deep-is-0.1.4.tgz"
+hash = "0c03aa83c6bf68e7c2cc2c5b5a2d732c1879e7711b08011b0bc48df10d10bf3c"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/doctrine/-/doctrine-3.0.0.tgz"
+hash = "1004df8845f9c26d6644e4d9bf1076a3d4ff758690c81ee9f485dbf9c8571d20"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/emoji-regex/-/emoji-regex-10.6.0.tgz"
+hash = "9f40e54c0586f30882ece0ee0d22654394b89321e89cb55e8faf12ed8ccff981"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/escalade/-/escalade-3.2.0.tgz"
+hash = "ba2755afc0e6c6705326711fd218ebe107a527eccbd6485155fde98ed000bee7"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/escape-string-regexp/-/escape-string-regexp-4.0.0.tgz"
+hash = "4b44a14da6987a3c0585c2ff16b3800425732ff35cad710c65e72d7f8e33b11b"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/eslint-import-context/-/eslint-import-context-0.1.9.tgz"
+hash = "78f80779aa79965e4b9e4f95627c57b98cf6bcf846ca872b6d13a33a1787fe30"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/eslint-plugin-import-x/-/eslint-plugin-import-x-4.17.1.tgz"
+hash = "5c9c04105af60e52f576df74736b11219485633c4800b6f2231c15f686e41ab3"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/eslint-plugin-prettier/-/eslint-plugin-prettier-5.5.7.tgz"
+hash = "16d04de0088e17946fa2faaf4bbf4e893d15c2bc2d5b6353f026a0b4e2da5855"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/eslint-scope/-/eslint-scope-7.2.2.tgz"
+hash = "cbe7825811e60bd91adc22f27297c19d521894f944ee097f77aa24cbf39ed9d8"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/eslint-scope/-/eslint-scope-9.1.2.tgz"
+hash = "16b004c4e056634c6b96c44821d453c268359d781a5db3652bddb191b3195dc3"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/eslint-visitor-keys/-/eslint-visitor-keys-3.4.3.tgz"
+hash = "30ce592c610e46e141ffc5653545d33f24089e57316c1057e5a68d106841aaea"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/eslint-visitor-keys/-/eslint-visitor-keys-5.0.1.tgz"
+hash = "cc0945290fe3cc73aa7f04b03cdc0704ca7ac8d805ff19f43fa3f9e5e0b6728d"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/eslint/-/eslint-10.12.0.tgz"
+hash = "f70175878e41dcf89205c1fa885202c8cbfdf943210e8494c7d65b115b9d2db1"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/eslint/-/eslint-8.57.1.tgz"
+hash = "d1b7839d38cd5738b2242eab4e00771c212e71cc2580468b97934f0fc2f2de3b"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/espree/-/espree-11.2.0.tgz"
+hash = "149c997f9e5e274feff3217785f0947507dd65d273a5274ea7ff620598bf91fd"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/espree/-/espree-9.6.1.tgz"
+hash = "6cd05eb78c766a8164d1f1f3a651a00b409201500ae2afc324f35cf50956181b"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/esquery/-/esquery-1.7.0.tgz"
+hash = "19136a1e7ef183bc0f9757197de4a9539a380b70b930d1673ab2eb4097ba7aa5"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/esrecurse/-/esrecurse-4.3.0.tgz"
+hash = "3ecf9370d7296b47b570c88a11f70b35bb965af8d536536b259eb55f9b793b61"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/estraverse/-/estraverse-5.3.0.tgz"
+hash = "3e8d45da5b8085a4a8d51368ffead5b551a502c286978962a05d5c8e0d72fda6"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/esutils/-/esutils-2.0.3.tgz"
+hash = "c5adbd730a495a3c635bbae9ee5f693b95c7e13b395f7036efab8232c5f0640f"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz"
+hash = "b019a0980f27638dc3f85836b0e478f188e00d7a6e5852c0819fa86f56e47b8f"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/fast-diff/-/fast-diff-1.3.0.tgz"
+hash = "77f602d83366f68f4dfb5dd9ba636933dc0047502da4d48d914d1d361c517d4a"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/fast-json-stable-stringify/-/fast-json-stable-stringify-2.1.0.tgz"
+hash = "1e2df822c43e0a2b448e5df79bf8e6d3e085c86e30456cd383a2f96215fd1687"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/fast-levenshtein/-/fast-levenshtein-2.0.6.tgz"
+hash = "bb4b50306b8b0f048475efddae11810e245937dca8ae85498ab4a171697bbf3c"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/fast-uri/-/fast-uri-3.1.8.tgz"
+hash = "86be033b406a7737c0521edc8fe3e15c7ac0cb6b5e509478cc9539a2efaa086c"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/fastq/-/fastq-1.20.3.tgz"
+hash = "cdcbf6387484c524461ddc4c338d2acb25276c4072ecea495959178d28367fef"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/fdir/-/fdir-6.5.0.tgz"
+hash = "241ddcd9f31e2a1fca405326017dbb8333ce174198e887f0f96387c29f0d365e"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/file-entry-cache/-/file-entry-cache-11.1.5.tgz"
+hash = "941235c20a7060285e2d85777a03864d194b2f4bbe54b9730c8b026a62e2ace9"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/file-entry-cache/-/file-entry-cache-6.0.1.tgz"
+hash = "18cd8bebce421b87a7edbeb28036aea2938312c76ebfa79a55febb5476b6c185"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/find-up/-/find-up-5.0.0.tgz"
+hash = "f4a64efb583769c09638d81963fd3f7aa883b632f9992a256de3fbe962ca75b4"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/flat-cache/-/flat-cache-3.2.0.tgz"
+hash = "92b9484f345efb07efc6593b368706d07b7a311fbce54f17668f05c1fb415dd2"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/flat-cache/-/flat-cache-6.1.23.tgz"
+hash = "e1abb7dc35422099057cc42348a136336f4ca5ab88b118404d16d39122f77105"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/flatted/-/flatted-3.4.4.tgz"
+hash = "5ddc55129d365193496e8ae1f6e21e4beabe639b6c00f5f67e2e0843b72efa55"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/foreground-child/-/foreground-child-3.3.1.tgz"
+hash = "af9cca5bb050049cadc01bf4a01af51bf0bc09aa209aa6c4458b45cb55c1673e"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/fs.realpath/-/fs.realpath-1.0.0.tgz"
+hash = "9e80cb8713125aa53df81a29626f7b81f26a9be1cd41840b3ccdcae4d52e8f9c"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/get-caller-file/-/get-caller-file-2.0.5.tgz"
+hash = "7b13e1c81949ff4c1baae4ac4e34990492d5e8a86dab7e3b90027b1f5126935f"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/get-east-asian-width/-/get-east-asian-width-1.7.0.tgz"
+hash = "371c7b094731ec5848025a7139eb05facc23cf18bd56ed8f755364e4b90ebd35"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/get-func-name/-/get-func-name-2.0.2.tgz"
+hash = "564a1fcff1224ad00c328e466ac38d96944c5e8446c52864bbe9fe002c51ce2e"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/get-tsconfig/-/get-tsconfig-4.14.3.tgz"
+hash = "6cb95a663ba4c9df1c3c193542795dd4ab290b1fb01c26b1794255d110c30716"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/glob-parent/-/glob-parent-6.0.2.tgz"
+hash = "345bb942f3be1fe234cab09ddc1df2c443cb2e84aaf5743c1862cf2b4e8d5066"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/glob/-/glob-13.0.6.tgz"
+hash = "020f184fa9c4e2905cf33c3d1dbba4b25a58e05f6f785f81cc931394e07b8970"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/glob/-/glob-7.2.3.tgz"
+hash = "f0a38eb1318c06cb55dc28f3f32d2df7379e155cefc6a1e5ecc7a0ddad194381"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/globals/-/globals-13.24.0.tgz"
+hash = "a27d572bd1e225afb90740934d99e5c186176a8e3f426b6c78ea0cff2d0ca032"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/graphemer/-/graphemer-1.4.0.tgz"
+hash = "6799758298737e05d6d6a2ab32d77dd8c1adeea70cc3a8931ffc48e995aed411"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/has-flag/-/has-flag-4.0.0.tgz"
+hash = "77a7eb1411d927bb8a5ca7069dbe168886d63c88f446f0b81500a2cf23ddb5b1"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/hashery/-/hashery-1.5.1.tgz"
+hash = "9a174c770b98d20b26e16a6563b37f79d53d3bcef6dadcf08507dd4993158d0f"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/hookified/-/hookified-1.15.1.tgz"
+hash = "7f96a9aa7ee1230008083deecaf2b512f9d2b9b8c08efe1a3252fccd09edca70"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/hookified/-/hookified-2.2.0.tgz"
+hash = "01aa4e32fec989b18ab2b7a6b593ec968efdd4db287d7fef94813678bc2b1564"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/html-escaper/-/html-escaper-2.0.2.tgz"
+hash = "8ab75514cf8515cf43f7b69fef645b952c6577026554eb306cc4c17b37c6fad7"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/ignore/-/ignore-5.3.2.tgz"
+hash = "8e9652205f5fca36dec78e11650ed998e639f5744600e1dbfc024cd627eed8bd"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/ignore/-/ignore-7.0.12.tgz"
+hash = "c7d39ab0c0a3161b3b199508044d385cc88d2ba4b417a34b8ded50e27f306e2f"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/import-fresh/-/import-fresh-3.3.1.tgz"
+hash = "cd60f450e2b1a585d8f19c14307f0396f7920ecdc9f933b93d7c3473e6f74ff7"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/imurmurhash/-/imurmurhash-0.1.4.tgz"
+hash = "ac23a031966a7371d192e35c7852ab31c772b7d4e468ddd886ad3c014372cb60"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/inflight/-/inflight-1.0.6.tgz"
+hash = "5a9fdcf59874af6ad3b413b6815d5afaaea34939a3bee20e1e50f7830031889b"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/inherits/-/inherits-2.0.4.tgz"
+hash = "d94dbc6c1bb3c5ac0fb12a73ade187108fc60de273a1b754f55044eb5e24afaf"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/is-extglob/-/is-extglob-2.1.1.tgz"
+hash = "8c5d4286146ad62fc1096981700ce1c22a167708926fca01f9ca74f9bb50bc19"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/is-glob/-/is-glob-4.0.3.tgz"
+hash = "3fe453fb193bb58f6f0505dfb1151230935380b5b55e1f9864261c2aafc1bec6"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/is-path-inside/-/is-path-inside-3.0.3.tgz"
+hash = "f691655fe6a20fe969179c7f7929d1bd62f5241c576fff06f97e5d2f80df3736"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/isexe/-/isexe-2.0.0.tgz"
+hash = "47cfe872e088e28c53b736fef305324b57cc1cfc9f72a9b0f769f92731cb8359"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/istanbul-lib-coverage/-/istanbul-lib-coverage-3.2.2.tgz"
+hash = "55807e4747867e8a34d54d0900fab3a5bba7d44230f796fcc7dc62be2efecc8e"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/istanbul-lib-report/-/istanbul-lib-report-3.0.1.tgz"
+hash = "5e76c0ef8344193fddd98a3c0da90f06d4a54b36110466a8b8538f538d470d3d"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/istanbul-reports/-/istanbul-reports-3.2.0.tgz"
+hash = "aa3efaadd88bd55d7bbccdad8751b87deb59ce726039e53008869f944564c957"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/js-yaml/-/js-yaml-4.3.2.tgz"
+hash = "c7b241d2224cf9253ff53854aa4cee87da91bd889c4d0fa3a3ffd1041ecee5b1"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/jschardet/-/jschardet-4.0.0.tgz"
+hash = "461c65855e7e67d7784fdbb41f3722d47006a0d3bef52f9505aadf35314ce36d"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/json-buffer/-/json-buffer-3.0.1.tgz"
+hash = "d1f7464db9713c5f73c919da72de334fce0bcbd76fb08727d36712ef5dfef5a5"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-0.4.1.tgz"
+hash = "f735add93641842e13096c8b3239f54e9b0b10e8ffd8a377400f4d61eabec065"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/json-schema-traverse/-/json-schema-traverse-1.0.0.tgz"
+hash = "023222622df29fc274bde5d3590e47aa1d4a8e3c1d6e2aba029948ed79799b21"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/json-stable-stringify-without-jsonify/-/json-stable-stringify-without-jsonify-1.0.1.tgz"
+hash = "5dbd60ac858b8eb9fb8219cd0dbe89cb866405749cbac90c2f8bc18acc77aeea"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/jsonc-parser/-/jsonc-parser-3.3.1.tgz"
+hash = "4a0315b8671e7463bae7af7c142cdf19e9aa7ba39eb36dc2df383b8648e3cbc9"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/keyv/-/keyv-4.5.4.tgz"
+hash = "eb26f1c561e57af4a4365e6b54f5f3e745e3963747a93845af1f000a747b6098"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/keyv/-/keyv-5.6.0.tgz"
+hash = "db982b7c83daadc135266141d1cb542443f26d42c72f25ee2d45644fc631e7e0"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/levn/-/levn-0.4.1.tgz"
+hash = "1f4457d4df0f93521899c0fdee0263de0f243ecb90ea6bc6d744fadd132067d1"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/locate-path/-/locate-path-6.0.0.tgz"
+hash = "71d20b2743581b997191a760edc54df51dcea7c53b12c613cabc360f636d832a"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/lodash.merge/-/lodash.merge-4.6.2.tgz"
+hash = "a34e27a950d64a15ee31c652ff1f29c29b42eadaace1d203c680ca314959ef96"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/lodash/-/lodash-4.18.1.tgz"
+hash = "696942c2a488c9d7428e9ca5f12ccf03b52de01dcdbfe4d4751d392f0491ae16"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/loupe/-/loupe-2.3.7.tgz"
+hash = "fe9cfb91e0a86921a6571c2d0cd5a3c2972fcaac8e7a15178e0ae8d0def686e6"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/lru-cache/-/lru-cache-11.5.3.tgz"
+hash = "d18739bbd7d0091d30d2cca58e120c8b70ac09a5a21aa4b2b3e9afb2dc4084d8"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/make-dir/-/make-dir-4.0.0.tgz"
+hash = "91497bdb7c98b5c3de4dd26111b1ca4a1bc74670e981ef3637d9c9d71ea6d962"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/minimatch/-/minimatch-10.2.6.tgz"
+hash = "5a3d2c8074a28229665727e47b8a1090941856a7962905efe05d20d3760355f8"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/minimatch/-/minimatch-3.1.5.tgz"
+hash = "d81817ecf72de3c8c5d3724407752d943c9e1a42af5c437d9cb923be8a72c648"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/minipass/-/minipass-7.1.3.tgz"
+hash = "52ac61be743755e3fdc98e560086d0d4a1e2c7fd3643387792db38e322d27d12"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/ms/-/ms-2.1.3.tgz"
+hash = "f6616e15e530ed552f9daa2d3ce71963947c6bc7c98c9b64fd3e673fd02622c6"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/napi-postinstall/-/napi-postinstall-0.3.4.tgz"
+hash = "3f577c1ffc2cf8a3374f6d060fe3486c1480688eba25547f9d1be3fa8796f588"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/natural-compare/-/natural-compare-1.4.0.tgz"
+hash = "5e5569ecd12064f73632a8c18a45b1d1de4a27b699a671864801f1c35ee779ee"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/once/-/once-1.4.0.tgz"
+hash = "cf51460ba370c698f68b976e514d113497339ba018b6003e8e8eb569c6fccfcf"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/optionator/-/optionator-0.9.4.tgz"
+hash = "a772bbe141b4af2c1e65f7530353cd6e978f0349067ea3dc2b0aac2428c2826b"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/p-limit/-/p-limit-3.1.0.tgz"
+hash = "36e6519736cafaa158dc1bca8137683f5bf1bc1c476d40519028b3f3a96bc9e0"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/p-locate/-/p-locate-5.0.0.tgz"
+hash = "2ec11480a90965a753b141be5432d24f4ca98860b844fd1b10cab0a1023423fc"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/package-json-from-dist/-/package-json-from-dist-1.0.1.tgz"
+hash = "135c483e43689d0e17b1c56dd5e2dfea63a4d4afc749dc7ed6b66b97f7bc4e20"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/parent-module/-/parent-module-1.0.1.tgz"
+hash = "607e83127ea471fdf079c501148a17936cb4137ec779ce6ec52f083f149ae407"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/path-exists/-/path-exists-4.0.0.tgz"
+hash = "dbb535c9302ce9b3f777ece3ff055cc8d88890a1e1deddc045340aef76fb775c"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/path-is-absolute/-/path-is-absolute-1.0.1.tgz"
+hash = "6e6d709f1a56942514e4e2c2709b30c7b1ffa46fbed70e714904a3d63b01f75c"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/path-key/-/path-key-3.1.1.tgz"
+hash = "4b8999acb914830edcd3c5b8fec632b32c6bc759ac3edc86336f5a9e08ba7b92"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/path-scurry/-/path-scurry-2.0.2.tgz"
+hash = "dea3e3dab1c00c28fcb5871b1133b02050c7e110dde2dbe31e14067922c23ec1"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/pathval/-/pathval-1.1.1.tgz"
+hash = "5a49ae26a33710abcf45ce00b608e95ff70ab8247565bfe8453688e081c33cb6"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz"
+hash = "697b463be3cdbd9ffc8f4194fd5019a69ddf95875fb703d78b2b115cc9e740a8"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/prelude-ls/-/prelude-ls-1.2.1.tgz"
+hash = "14e8fc397f1f852ffda5bed29d012605add8866feff1790b388ad8f7abb8d291"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/prettier-linter-helpers/-/prettier-linter-helpers-1.0.1.tgz"
+hash = "fd79698bb27357e89f6335aecda86a9fb7b40464fb76c4dac44473c29cf0f2f5"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/prettier/-/prettier-3.9.10.tgz"
+hash = "9dc72045591793dff972432fb78722f7ab91aaa90a7fa8c1261ede55969246b7"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/punycode/-/punycode-2.3.1.tgz"
+hash = "e4ce59f9fbac44349abab87279ab658f6b4614916bec5e088ae3be9323e193bb"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/qified/-/qified-0.10.1.tgz"
+hash = "5acca41a42576ff888cf16cbcf505efbe3b0d4f55232edf3a931298a4b5ca662"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/queue-microtask/-/queue-microtask-1.2.3.tgz"
+hash = "ffaf0a20a201865e143aa27e57a83bf69a75547729a65cd3180bcba4f0f29ecd"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/request-light/-/request-light-0.5.8.tgz"
+hash = "4b6d4b48fa05056435b300a4a5f904bacbe0e6ddfa28bb44b729eb64f24375b9"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz"
+hash = "cb694a4965908f7775a0c757f00cf4e624d193cd71d77988fbcca0f597b88d82"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/resolve-from/-/resolve-from-4.0.0.tgz"
+hash = "244228f4c2bdeb058f2ceaac25e22124897145c400a7267aaa0da37fc10021dc"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/resolve-pkg-maps/-/resolve-pkg-maps-1.0.0.tgz"
+hash = "4a7cbdb7054b1dd6e466067129be9577b495ff69d02064913e1723405db0df76"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/reusify/-/reusify-1.1.0.tgz"
+hash = "2460004412100eea8e96b98f14d3dfb4e22a6628654e5431d14f974c6201ca18"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/rimraf/-/rimraf-3.0.2.tgz"
+hash = "5876c20fd84707b7056ec61ccee1a71e80fec1657650010bd4dac828bb977f52"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/rimraf/-/rimraf-6.1.3.tgz"
+hash = "3e0b33bb2cac954eddbadc3816f72ca7168bb69660fb298f4e5f1c25bf6ea368"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/run-parallel/-/run-parallel-1.2.0.tgz"
+hash = "6ba231f5377e0b18ef7ab0c65ca895708e21f1abff5999b24629436b0ff77ac8"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/semver/-/semver-7.8.5.tgz"
+hash = "d85045d4300d7d57c891336b95df532e73f34c22ffcd222452b6d08b9d127d5d"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/shebang-command/-/shebang-command-2.0.0.tgz"
+hash = "9acba5bd18a51e9cdf5898380e4df63f803e1844def64ae1a46f88cff86d556e"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/shebang-regex/-/shebang-regex-3.0.0.tgz"
+hash = "fedbabaa6db26c6be0183f82777dfa852d59a62f8885de93bd32ebc28758958f"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/signal-exit/-/signal-exit-4.1.0.tgz"
+hash = "9d3b58a811ecf6a641537387289274cd14f5bb912a27e4f1f2a74182bca8b795"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/stable-hash-x/-/stable-hash-x-0.2.0.tgz"
+hash = "8460eeb303f2817ab4be92fb793a642f3c92ae9c67f74f254ec575f06fc5cb84"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/string-width/-/string-width-7.2.0.tgz"
+hash = "3e90901a98cadef6986fe2953e6d181f49730d81c7855776a6337fef93bbf1f3"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/string-width/-/string-width-8.3.0.tgz"
+hash = "b9332abee5a45017221999b9133d77f092b81d0b1d747fc030abe1119a148339"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/strip-ansi/-/strip-ansi-6.0.1.tgz"
+hash = "9bdb75d0bff49f156dd8c3bcb0e06b3fa96c3d88ddd4c342a4345866a40c08ca"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/strip-ansi/-/strip-ansi-7.2.0.tgz"
+hash = "2fa01de86a5022ef32773abbc4e84a53a1c5d31f5a5cbf03ed2575f10408543f"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/strip-json-comments/-/strip-json-comments-3.1.1.tgz"
+hash = "0213fe6b1c1c470cf5c60ffca0d362142117c8e303ffbcabbd9a4c4700b6ceed"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/supports-color/-/supports-color-7.2.0.tgz"
+hash = "f16acafd1634624e60c24a5538004c4e168c82607f10dbe28395e9df3e7d5e4a"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/synckit/-/synckit-0.12.3.tgz"
+hash = "49be708aa258096ab565f1db2ead9fd2fd14bfff351b79dc7f097b53e6e6ab0f"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/test-exclude/-/test-exclude-8.0.0.tgz"
+hash = "d0444550c28a1ea11c831c8a035e70c9c0bc1ecc24b03750aa9ecfa8631796dd"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/text-table/-/text-table-0.2.0.tgz"
+hash = "d883f6704c060373991701894931dd859f73938dd159c66092247a403f88c772"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/tinyglobby/-/tinyglobby-0.2.17.tgz"
+hash = "afb4afae9175f8b873ac13e1d21cea0997a0bcb40c3598613a834490058cb562"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/ts-api-utils/-/ts-api-utils-2.5.0.tgz"
+hash = "9fd0819602af4103a593d6def4a09a26446ec4c644246a511dc1cb3513d87994"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/tslib/-/tslib-2.8.1.tgz"
+hash = "66f635d5eeabae44807534976913a102cf615b9a045368359c9f79ae6ee2119e"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/type-check/-/type-check-0.4.0.tgz"
+hash = "8035d10cc48e2692358ac06cbadfa795279aaf6b3c04f29bd322f6df09513f8e"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/type-detect/-/type-detect-4.1.0.tgz"
+hash = "0870adbfabf21c44e57c37d8c536c282d22cb1bfe8690ac150f3c78bd8869463"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/type-fest/-/type-fest-0.20.2.tgz"
+hash = "b9d5d4fc05287af1445030152284e7def803976beb4b23ae4dc26824e79465a2"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/typescript-eslint/-/typescript-eslint-8.71.2.tgz"
+hash = "88706cf87882d1c388ffcb6b68e0623abbb997c497c09f3f7711315940827ed6"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/typescript/-/typescript-6.0.3.tgz"
+hash = "33cd0ee1beaa8c9e9d15a9da836c62ddea4c34a42d7c2d349dbc80d94165d22a"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/undici-types/-/undici-types-6.21.0.tgz"
+hash = "cfa1a9a5e18988850e548f4f6b629c58da32dc32bebb116e58ea301e516fd16d"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/unrs-resolver/-/unrs-resolver-1.12.2.tgz"
+hash = "22203fe39b7626e2679fa74d6c2e9985e52b5cbf79ed27f8dc0439b3255c9778"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/uri-js/-/uri-js-4.4.1.tgz"
+hash = "5612de52afe83da73e66b519e83aa56aa81151c844b90bcf8e045df5ecec8d2d"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/utf8/-/utf8-3.0.0.tgz"
+hash = "f2fa752830c8f5be36ca0a395b2bc92a8d59fc40a82be4ed85f7dfc02bafed07"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/v8-to-istanbul/-/v8-to-istanbul-9.3.0.tgz"
+hash = "c5dc957adf26e86c0063e3dcc1b41741bc525a2a1b58210b5620fa352ff0d0b5"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/vscode-jsonrpc/-/vscode-jsonrpc-9.0.3.tgz"
+hash = "282d3d574a565ab9bea0af6518eadac91221dfd0cd55cfd308662b816a7920a7"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/vscode-languageserver-protocol/-/vscode-languageserver-protocol-3.18.4.tgz"
+hash = "76ff8f83f7f1bac53e351cd30740ff75610277b65b4043141d359660d88f0dcd"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/vscode-languageserver-textdocument/-/vscode-languageserver-textdocument-1.0.15.tgz"
+hash = "2a133b20d5c5b1ff6d8627c628807c28d771b8741c8c6fca2aef3dd77cac669c"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/vscode-languageserver-types/-/vscode-languageserver-types-3.18.4.tgz"
+hash = "83c119b73d1895194087e9376d0916161b5550c210e9e892b65a3e04a43ea68e"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/vscode-languageserver/-/vscode-languageserver-10.1.2.tgz"
+hash = "991c66235ffb604630599a611bbd888768468f4707a6fb8691a977cf72bb286b"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/vscode-uri/-/vscode-uri-3.2.0.tgz"
+hash = "12fa4a47728ca404c3a679e351eda6c54030c8ed3dd9bc6762ab0be1bf04014b"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/which/-/which-2.0.2.tgz"
+hash = "a13adf5fddeb769655edce551e81fbb11904b9c9be76d95e41da8c4c499d4edc"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/word-wrap/-/word-wrap-1.2.5.tgz"
+hash = "d0d7cc3b19863faa09d3822d1386b6b62ccc4551f7190ffaa25c792bbaf59dec"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/wrap-ansi/-/wrap-ansi-9.0.2.tgz"
+hash = "0a42a5c5cee0936544691a75aa7aef11620971c961988473f99b5a6540f78e7e"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/wrappy/-/wrappy-1.0.2.tgz"
+hash = "aff3730d91b7b1e143822956d14608f563163cf11b9d0ae602df1fe1e430fdfb"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/y18n/-/y18n-5.0.8.tgz"
+hash = "d43743bad3a7cb3af5d3b6bf70fd32fe3923ea86e4148109c6dd0126deada769"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/yaml/-/yaml-2.8.3.tgz"
+hash = "9539805d7447def2bed5c5b4acacc283362c5e80abc5d93472b2f35f0cbf85ad"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/yargs-parser/-/yargs-parser-21.1.1.tgz"
+hash = "342b7d527d4a72265b64f27711517349c3c05ee302ab3b8c7452f0bfbe709151"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/yargs-parser/-/yargs-parser-22.0.0.tgz"
+hash = "2b640247b9ca6f540c708dfea99bafeae59a46db66f491fb5b6d55fce1614d65"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/yargs/-/yargs-18.2.0.tgz"
+hash = "44ddd9d39e41a7d73dd794b6d229f2b92fd655d394ef59e2ca34d31df6181d13"
+
+[[yaml-language-server.sources]]
+url = "https://registry.npmjs.org/yocto-queue/-/yocto-queue-0.1.0.tgz"
+hash = "c772bceca58f20f0ea08ac6121ba385f55db715cd3c2c46b2b38d06d3c6129f1"

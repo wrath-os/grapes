@@ -1,0 +1,13 @@
+[[package]]
+id = "crane"
+version = "0.22.1"
+description = "Tool for inspecting and copying container images and registries"
+scope = "runtime"
+sources = [{ url = "https://github.com/google/go-containerregistry/archive/v{version}/go-containerregistry-{version}.tar.gz" }]
+smoke = ["bin/crane version", "bin/crane --help"]
+
+[package.go]
+packages = ["./cmd/crane"]
+ldflags = """\
+  -X github.com/google/go-containerregistry/cmd/crane/cmd.Version=v0.22.1 \
+  -X github.com/google/go-containerregistry/pkg/v1/remote/transport.Version=v0.22.1"""

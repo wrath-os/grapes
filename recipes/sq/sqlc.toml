@@ -1,0 +1,10 @@
+[[package]]
+id = "sqlc"
+version = "1.31.1"
+description = "Generates type-safe code from SQL"
+scope = "runtime"
+sources = [{ url = "https://github.com/sqlc-dev/sqlc/archive/v{version}/sqlc-{version}.tar.gz" }]
+smoke = ["bin/sqlc version"]
+
+[package.go]
+packages = ["./cmd/sqlc"]

@@ -1,0 +1,9 @@
+[[package]]
+id = "golangci-lint-langserver"
+version = "0.0.12"
+description = "Language server that reports golangci-lint's findings to editors"
+scope = "runtime"
+sources = [{ url = "https://github.com/nametake/golangci-lint-langserver/archive/v{version}/golangci-lint-langserver-{version}.tar.gz" }]
+smoke = ["bin/golangci-lint-langserver -h"]
+
+[package.go]

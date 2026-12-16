@@ -1,0 +1,9 @@
+[mdformat]
+style = "python"
+record = "be11740721bc157b0c379174ae83f2b316ec999d189faa5701bbdcc86c1abd5b"
+from = "f65e62f3885f842b993e1a5f42f770d55ae7b6d5a2947453d74dcc19bb372617"
+deps = ["python3", "uv", "python-build-backends"]
+
+[[mdformat.sources]]
+url = "https://github.com/hukkin/mdformat/archive/1.0.0/mdformat-1.0.0.tar.gz"
+hash = "ddca5bb3cf83a6541a60c4931556b8179d9b5dd5e2aa02973c0cc091b2550f68"

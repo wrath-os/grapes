@@ -1,0 +1,20 @@
+# Prettier as it's published to npm, built and with its dependencies bundled in: the project
+# builds with Yarn, which the npm style doesn't read the lock of.
+[[package]]
+id = "prettier"
+version = "3.10.3"
+description = "Formatter for JavaScript, CSS, Markdown, YAML and more"
+scope = "runtime"
+deps = ["node"]
+sources = [{ url = "https://registry.npmjs.org/prettier/-/prettier-{version}.tgz" }]
+script = '''
+mkdir -p $DEST$PREFIX/lib/prettier $DEST$PREFIX/bin
+cp -r . $DEST$PREFIX/lib/prettier/
+chmod +x $DEST$PREFIX/lib/prettier/bin/prettier.cjs
+ln -s ../lib/prettier/bin/prettier.cjs $DEST$PREFIX/bin/prettier
+'''
+smoke = [
+  "bin/prettier --version",
+  "sh: echo 'a  =  { b:1 }' | $OUT/bin/prettier --stdin-filepath x.js | grep -qx 'a = { b: 1 };'",
+  "sh: printf 'a:   1\\n' | $OUT/bin/prettier --stdin-filepath x.yaml | grep -qx 'a: 1'",
+]

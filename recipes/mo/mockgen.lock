@@ -1,0 +1,89 @@
+[mockgen]
+style = "go"
+record = "745c5d186481d63074ae9b2d29f05e2e28a0859b8e188317690e4e2db53642f0"
+from = "d27122d173fe08534cf67878c5157241c6e3022d40c9c783f343ac87aeaa450a"
+deps = ["go"]
+
+[[mockgen.sources]]
+url = "https://github.com/uber-go/mock/archive/v0.6.0/mock-0.6.0.tar.gz"
+hash = "e315da02f11069f4e9688054cf8dba86535318ea28ab7a2fe144c5e6a859e329"
+
+[[mockgen.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.1.mod"
+hash = "bcb29393251237b79a17b6c19bf29134f43e8f438c3198988fcd461a1cdf05cc"
+
+[[mockgen.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.1.zip"
+hash = "6b44a843951f371b7010c754ecc3cabefe815d5ced1c5b9409fb2d697e8a890d"
+
+[[mockgen.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.6.0.mod"
+hash = "e7c7669d4a1dd589ba3e024ba27f43f293db611fe075ce20d7b884370d63febd"
+
+[[mockgen.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.6.0.zip"
+hash = "4b4e9bf6c48211080651b491dfb48d68b736c66a305bcf94605606e1ba2eaa4a"
+
+[[mockgen.sources]]
+url = "https://proxy.golang.org/github.com/pmezard/go-difflib/@v/v1.0.0.mod"
+hash = "74b2e766eb215377864d587badf57e95521f692d2a7860b3c7759093f9c9bec2"
+
+[[mockgen.sources]]
+url = "https://proxy.golang.org/github.com/pmezard/go-difflib/@v/v1.0.0.zip"
+hash = "de04cecc1a4b8d53e4357051026794bcbc54f2e6a260cfac508ce69d5d6457a0"
+
+[[mockgen.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.9.0.mod"
+hash = "c0a648a037da54a6b02e8a811b1d3917d49dc4e1841cd756f28f0c4f1593933c"
+
+[[mockgen.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.9.0.zip"
+hash = "ee5d4f73cb689b1b5432c6908a189f9fbdb172507c49c32dbdf79b239ea9b8e0"
+
+[[mockgen.sources]]
+url = "https://proxy.golang.org/github.com/yuin/goldmark/@v/v1.4.13.mod"
+hash = "ee7fe4466203a01d3ac19adc134cdec99bc6de71992c28f3dd9a74480bff0603"
+
+[[mockgen.sources]]
+url = "https://proxy.golang.org/github.com/yuin/goldmark/@v/v1.4.13.zip"
+hash = "bb41a602b174345fda392c8ad83fcc93217c285c763699677630be90feb7a5e3"
+
+[[mockgen.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.27.0.mod"
+hash = "b20d6c1f4b46742e6af828327160346aeb3e622ab1780ad51b80e1d67adfe95b"
+
+[[mockgen.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.27.0.zip"
+hash = "19fb241d46e4397d3193b5fa899e2a9d62bb5d1c41f73d09d29c17c3c0d3953c"
+
+[[mockgen.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.16.0.mod"
+hash = "720b98f1bf033d6b64a454ca8c29cdca6e9265ab7d70db3b834dff49560f1587"
+
+[[mockgen.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.16.0.zip"
+hash = "ca43984183eb14f7f50d33da350312fed1c42e106dceac2437bfd5084b497dcd"
+
+[[mockgen.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.36.0.mod"
+hash = "53792e623827ef40be8f1af36dcf12790e82780b3d33b4b0944f56a3584bc429"
+
+[[mockgen.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.36.0.zip"
+hash = "85b486030e995cd5b4d56dea92f247b32bf4e0ae2fe6816b29d4514b5a43fec8"
+
+[[mockgen.sources]]
+url = "https://proxy.golang.org/gopkg.in/check.v1/@v/v0.0.0-20161208181325-20d25e280405.mod"
+hash = "5c306e0d633cd66a11b40e2e5fbbc6da42110db7d72ea3c1524ceb45ee40c33f"
+
+[[mockgen.sources]]
+url = "https://proxy.golang.org/gopkg.in/check.v1/@v/v0.0.0-20161208181325-20d25e280405.zip"
+hash = "4e1817f964ca34e545b81afda0325a5e89cf58de2e413d8207c0afddd0fdc15c"
+
+[[mockgen.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v3/@v/v3.0.1.mod"
+hash = "21579860a20306fcf43b1bd234d1fba319499c77611b71c05f9bf3ba90dab939"
+
+[[mockgen.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v3/@v/v3.0.1.zip"
+hash = "aab8fbc4e6300ea08e6afe1caea18a21c90c79f489f52c53e2f20431f1a9a015"

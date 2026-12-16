@@ -1,0 +1,13 @@
+[[package]]
+id = "cosign"
+version = "3.1.6"
+description = "Signs and verifies container images and other artifacts"
+scope = "runtime"
+sources = [{ url = "https://github.com/sigstore/cosign/archive/v{version}/cosign-{version}.tar.gz" }]
+smoke = ["bin/cosign version", "bin/cosign --help"]
+
+[package.go]
+packages = ["./cmd/cosign"]
+ldflags = """\
+  -X sigs.k8s.io/release-utils/version.gitVersion=v3.1.6 \
+  -X sigs.k8s.io/release-utils/version.gitTreeState=clean"""

@@ -1,0 +1,11 @@
+[[package]]
+id = "yamlfmt"
+version = "0.21.0"
+description = "Formatter for YAML files"
+scope = "runtime"
+sources = [{ url = "https://github.com/google/yamlfmt/archive/v{version}/yamlfmt-{version}.tar.gz" }]
+smoke = ["bin/yamlfmt -version", "sh: printf 'a:   1\\n' | $OUT/bin/yamlfmt - | grep -qx 'a: 1'"]
+
+[package.go]
+packages = ["./cmd/yamlfmt"]
+ldflags = "-X main.version={version}"

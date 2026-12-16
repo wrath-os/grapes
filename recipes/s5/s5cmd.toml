@@ -1,0 +1,13 @@
+[[package]]
+id = "s5cmd"
+version = "2.3.0"
+description = "Fast parallel command-line client for S3 and compatible storage"
+scope = "runtime"
+sources = [{ url = "https://github.com/peak/s5cmd/archive/v{version}/s5cmd-{version}.tar.gz" }]
+smoke = ["bin/s5cmd version", "bin/s5cmd --help"]
+
+# The version it prints ends in the release's commit, or `dev` without one.
+[package.go]
+ldflags = """\
+  -X github.com/peak/s5cmd/v2/version.Version=v2.3.0 \
+  -X github.com/peak/s5cmd/v2/version.GitCommit=991c9fb"""

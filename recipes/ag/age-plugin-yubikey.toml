@@ -1,0 +1,12 @@
+# Its keys are a YubiKey's PIV slots, which it reaches through pcscd.
+[[package]]
+id = "age-plugin-yubikey"
+version = "0.6.0"
+description = "Plugin for age and rage that keeps identities on a YubiKey"
+scope = "runtime"
+deps = ["pcsc-lite", "pkgconf"]
+sources = [{ url = "https://github.com/str4d/age-plugin-yubikey/archive/v{version}/age-plugin-yubikey-{version}.tar.gz" }]
+smoke = ["bin/age-plugin-yubikey --version", "bin/age-plugin-yubikey --help"]
+
+[package.cargo]
+programs = ["age-plugin-yubikey"]

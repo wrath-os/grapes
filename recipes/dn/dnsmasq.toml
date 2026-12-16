@@ -1,0 +1,15 @@
+# A Makefile alone, with the build's options in `config.h` and `COPTS`.
+[[package]]
+id = "dnsmasq"
+version = "2.93"
+description = "Small DNS forwarder and DHCP server"
+scope = "runtime"
+sources = [{ url = "https://thekelleys.org.uk/dnsmasq/dnsmasq-{version}.tar.xz" }]
+script = '''
+make -j$NPROC PREFIX=$PREFIX
+make install PREFIX=$PREFIX BINDIR=$PREFIX/bin DESTDIR=$DEST
+'''
+smoke = [
+  "bin/dnsmasq --version",
+  "sh: printf 'port=5353\\nno-resolv\\n' > /tmp/d.conf && $OUT/bin/dnsmasq --test -C /tmp/d.conf",
+]

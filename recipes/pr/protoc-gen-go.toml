@@ -1,0 +1,10 @@
+[[package]]
+id = "protoc-gen-go"
+version = "1.36.12"
+description = "Protocol Buffers compiler plugin that generates Go code"
+scope = "runtime"
+sources = [{ url = "https://github.com/protocolbuffers/protobuf-go/archive/v{version}/protobuf-go-{version}.tar.gz" }]
+smoke = ["bin/protoc-gen-go --version"]
+
+[package.go]
+packages = ["./cmd/protoc-gen-go"]

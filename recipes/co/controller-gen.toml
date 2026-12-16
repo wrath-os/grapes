@@ -1,0 +1,11 @@
+[[package]]
+id = "controller-gen"
+version = "0.23.0"
+description = "Generates Kubernetes CRDs, RBAC and webhook configuration from Go types"
+scope = "runtime"
+sources = [{ url = "https://github.com/kubernetes-sigs/controller-tools/archive/v{version}/controller-tools-{version}.tar.gz" }]
+smoke = ["bin/controller-gen --version"]
+
+[package.go]
+packages = ["./cmd/controller-gen"]
+ldflags = "-X sigs.k8s.io/controller-tools/pkg/version.version=v{version}"

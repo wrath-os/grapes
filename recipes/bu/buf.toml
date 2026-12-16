@@ -1,0 +1,10 @@
+[[package]]
+id = "buf"
+version = "1.76.0"
+description = "Builds, lints and checks Protocol Buffers for breaking changes"
+scope = "runtime"
+sources = [{ url = "https://github.com/bufbuild/buf/archive/v{version}/buf-{version}.tar.gz" }]
+smoke = ["bin/buf --version"]
+
+[package.go]
+packages = ["./cmd/buf"]

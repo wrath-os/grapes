@@ -1,0 +1,13 @@
+[[package]]
+id = "krew"
+version = "0.5.0"
+description = "Plugin manager for kubectl"
+scope = "runtime"
+sources = [{ url = "https://github.com/kubernetes-sigs/krew/archive/v{version}/krew-{version}.tar.gz" }]
+smoke = ["bin/kubectl-krew version", "bin/kubectl-krew --help"]
+
+[package.go]
+packages = ["./cmd/krew"]
+tags = ["netgo"]
+ldflags = "-X sigs.k8s.io/krew/internal/version.gitTag=v0.5.0"
+install = "mv $DEST$PREFIX/bin/krew $DEST$PREFIX/bin/kubectl-krew"

@@ -1,0 +1,11 @@
+[[package]]
+id = "glab"
+version = "1.140.0"
+description = "Command-line client for GitLab"
+scope = "runtime"
+sources = [{ url = "https://gitlab.com/gitlab-org/cli/-/archive/v{version}/cli-v{version}.tar.gz" }]
+smoke = ["bin/glab --version"]
+
+[package.go]
+packages = ["./cmd/glab"]
+ldflags = "-X main.version=v{version}"

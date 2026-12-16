@@ -1,0 +1,5 @@
+[fennel-ls]
+
+[[fennel-ls.sources]]
+url = "https://git.sr.ht/~xerool/fennel-ls/archive/0.2.4.tar.gz"
+hash = "d50a48e2c65e84c87694cf7fd142ffcfc3a573567a1610a0b1accb97930ee2d5"

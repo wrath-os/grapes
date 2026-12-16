@@ -1,0 +1,15 @@
+[[package]]
+id = "fennel"
+version = "1.0.0"
+description = "Lisp that compiles to Lua"
+scope = "runtime"
+deps = ["lua"]
+sources = [{ url = "https://github.com/bakpakin/Fennel/archive/{version}/fennel-{version}.tar.gz" }]
+script = '''
+make -j$NPROC
+make install PREFIX=$PREFIX MAN_DIR=$PREFIX/share/man/man1 DESTDIR=$DEST
+'''
+smoke = [
+  "bin/fennel --version",
+  "sh: $OUT/bin/fennel -e '(print (+ 1 2))' | grep -qx 3",
+]

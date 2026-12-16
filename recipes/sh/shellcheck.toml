@@ -1,0 +1,15 @@
+# ShellCheck as its project builds it, one static program: it's written in Haskell, and there's
+# no Haskell compiler here.
+[[package]]
+id = "shellcheck"
+version = "0.12.0"
+description = "Static analysis for shell scripts"
+scope = "runtime"
+sources = [{ url = "https://github.com/koalaman/shellcheck/releases/download/v{version}/shellcheck-v{version}.linux.{arch}.tar.xz" }]
+script = '''
+install -Dm755 shellcheck $DEST$PREFIX/bin/shellcheck
+'''
+smoke = [
+  "bin/shellcheck --version",
+  "sh: printf '#!/bin/sh\\necho $1\\n' | $OUT/bin/shellcheck - | grep -q SC2086",
+]

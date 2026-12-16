@@ -1,0 +1,9 @@
+[cargo-zigbuild]
+style = "cargo"
+record = "c10fac9a045d9bba8a476b0cd3fda4070aae9440b860921cd305bb5193ed7544"
+from = "bcfbb237f44a5edbe379ff75e9203528b028f03311e45cecc086ed64014be874"
+deps = ["rust-bin"]
+
+[[cargo-zigbuild.sources]]
+url = "https://github.com/rust-cross/cargo-zigbuild/archive/v0.25.0/cargo-zigbuild-0.25.0.tar.gz"
+hash = "b77bc4ba86a8029a1a876c707e3bb1caeacf0e2670d0c96d8ac09f404a30dcad"

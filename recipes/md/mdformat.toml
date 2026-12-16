@@ -1,0 +1,15 @@
+# The project has no lock, so one made with `uv lock` from its pyproject.toml is kept beside
+# this recipe.
+[[package]]
+id = "mdformat"
+version = "1.0.0"
+description = "Formatter for CommonMark Markdown"
+scope = "runtime"
+sources = [{ url = "https://github.com/hukkin/mdformat/archive/{version}/mdformat-{version}.tar.gz" }]
+files = ["uv.lock"]
+smoke = [
+  "bin/mdformat --version",
+  "sh: printf '* a\\n* b\\n' | $OUT/bin/mdformat - | grep -qx -- '- a'",
+]
+
+[package.python]

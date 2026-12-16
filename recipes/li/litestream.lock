@@ -1,0 +1,1909 @@
+[litestream]
+style = "go"
+record = "1ee1d408b38090fc13a44a24a16cad677df7027c1ed5bf5a909b4a0e506c96d2"
+from = "fda1862470f2beef43b5c1b2757622e76f402cac7d377fd4148b5519a917efd7"
+deps = ["go"]
+
+[[litestream.sources]]
+url = "https://github.com/benbjohnson/litestream/archive/v0.5.21/litestream-0.5.21.tar.gz"
+hash = "59239da1da61cab5572fbaf901dcf99ba34e36baa10aabf322865cc568e8da2f"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cel.dev/expr/@v/v0.25.2.mod"
+hash = "67452750d57eccae2633b174e66468b72632ede744addb4de2c0b26ddd38a8e1"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cel.dev/expr/@v/v0.25.2.zip"
+hash = "c39e70b056124141413ba8c80cfca8a5f6becd0c870a4c48788cd15d625db975"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/@v/v0.121.6.mod"
+hash = "73dd1713082ebc27fea02d0bc08701766f907a22575d9113a5fc67ad86b8066f"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/@v/v0.121.6.zip"
+hash = "ceebcec0b2c967fa3081f01d155cfb5c38b9e0f650d3173736b6fdb919f3daf3"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/@v/v0.26.0.mod"
+hash = "2218a34f20b971bc195216d4195f57520a2acbd85de7fc31acfc440266704c11"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/auth/@v/v0.18.2.mod"
+hash = "cc36d6c7bd8fad94933d8b67b808759d2fc177c1f936873ba511fe3909272b45"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/auth/@v/v0.18.2.zip"
+hash = "34b85ed8bd9a295eafb429ff3f9eeb7af7102edfe9dc1e3dc60455d7113fd5d3"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/auth/oauth2adapt/@v/v0.2.8.mod"
+hash = "17738c6a081204b38fee07bd815473d8d536a703ea78afa01ff63f0973c359d4"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/auth/oauth2adapt/@v/v0.2.8.zip"
+hash = "4cd64264bafc4dd05f645452d6e1485adf92309130bd82b4c595db10cd534963"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/compute/metadata/@v/v0.9.0.mod"
+hash = "80aefcb99e7ffca922974c5ebae6cc480e6be8845b9f4b28e7a1d3055525df08"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/compute/metadata/@v/v0.9.0.zip"
+hash = "f97e35d1c96239b8574054a77e312c95d2c82a89c21daf46ffeaea6d5fc59eca"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/iam/@v/v1.5.3.mod"
+hash = "19791a60bba6f282f15a046507fa0809f021430f45f69f465c98043293c584df"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/iam/@v/v1.5.3.zip"
+hash = "f153dabeb45cbb3fed0f840da4394f21818451421cbfb2e28740d7efe87123d1"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/kms/@v/v1.25.0.mod"
+hash = "bfc977284e07ee64b21ea13b944f185d45f754c229386abbb41d31813f21ad8b"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/kms/@v/v1.25.0.zip"
+hash = "50e00139135ba5cd080eedbee57acbb46de90a8a72bd0877cd2e73de33d80120"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/logging/@v/v1.13.1.mod"
+hash = "47011b828971ed7c735a6c15c5c24a2baca86e34681ed9eba194d43d9008afd6"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/logging/@v/v1.13.1.zip"
+hash = "e5ed8bac1e9b3e23670207571dea6ed9ca4437ffa8d975a8baea131203c2be43"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/longrunning/@v/v0.8.0.mod"
+hash = "70f86b20bff0101f42965f8724d2826df7ed4d1995f4644ad7cc25824488607d"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/longrunning/@v/v0.8.0.zip"
+hash = "3f7c0501f17f58d774611e588d007121c42707dd76b2ffd9577cd870daf44f71"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/monitoring/@v/v1.24.3.mod"
+hash = "43ab60989ca4aa6dcc5bd14199c08454af9eb241b06427c6c11441330d806c9b"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/monitoring/@v/v1.24.3.zip"
+hash = "e28a4ca46eef2ade6df229ee71065993a56673584e5f69a2ecf7d90e0e72fa8a"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/pubsub/@v/v1.50.1.mod"
+hash = "368b85c10289a12553fb9aa56cf9ecc1a1af702cee8c9beab172c501753ab81c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/pubsub/@v/v1.50.1.zip"
+hash = "7d47255c16c72bff9390533c989236c6837a83b6f055bb380b139eec06042339"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/pubsub/v2/@v/v2.0.0.mod"
+hash = "b9fe44de4c7442a06dbd21742196b5320daebb04813c289484126dc3f4e24f24"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/pubsub/v2/@v/v2.0.0.zip"
+hash = "81fc912a2765279f6af6fb10402149534ef322be4d583bd145a78a1df14d1eff"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/storage/@v/v1.56.0.mod"
+hash = "16a669da84797376458fe5a2061299b45dcee17ec1ca78520e749ae8caea0c6d"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/storage/@v/v1.56.0.zip"
+hash = "180a4041c86e7733a7e31285315e08c163463ec0848a74eb9f669bb060df125a"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/trace/@v/v1.11.7.mod"
+hash = "521910f7c8c14e9867aaecd8303421eab290f9aa8b473d29a9dfa0b02eb1ff72"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/trace/@v/v1.11.7.zip"
+hash = "4710da5f63faeac32a905634fb4c48b604b58c32d9db1fcc2fd948cf8d923d44"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!azure!a!d/microsoft-authentication-extensions-for-go/cache/@v/v0.1.1.mod"
+hash = "25f47cf39d4b7808d4860451a48f37eba322268cc2ef7fd95d46c9bd8c0cd22f"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!azure!a!d/microsoft-authentication-extensions-for-go/cache/@v/v0.1.1.zip"
+hash = "de8edfcf96b8879307ea318c939dd4a07d666137e1bdf87733072a6c160e9e1a"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!azure!a!d/microsoft-authentication-library-for-go/@v/v1.4.2.mod"
+hash = "ed0860df73f981d685dee0b2c784f7d613d9f207ea713b0d2f1728898989b86d"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!azure!a!d/microsoft-authentication-library-for-go/@v/v1.4.2.zip"
+hash = "fac45e46444a67927badf5747e1a761561d1f08f6bcd3f97e6609062769bc295"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/azcore/@v/v1.18.2.mod"
+hash = "af42226b627497a15bb887972574bc2810dd32df3940484ec603070c97fbf042"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/azcore/@v/v1.18.2.zip"
+hash = "32ef7f9d0f751ef90c8d95d46271dd4925a9bb8729002440f9a4fa7bc6151b4b"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/azidentity/@v/v1.11.0.mod"
+hash = "d2bda4815ceb850fcb9e2c0e2a6898ea0b4f6aea033091bf74f8cc4bd7e427c6"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/azidentity/@v/v1.11.0.zip"
+hash = "31cd0ed0a36c70b3ceaf994978eaf10df34e2e875affbb655d357e828172a5b9"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/azidentity/cache/@v/v0.3.2.mod"
+hash = "583e3c02b36ac1a5e938afe435b6e20fea81652a916e9ebc7169938517564461"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/azidentity/cache/@v/v0.3.2.zip"
+hash = "2d53d97ebc77305dbaf22c38bf09025e8f83a7c2517067e885a03b6f607629a5"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/internal/@v/v1.11.2.mod"
+hash = "8ac0b12f1f9bdd7a0c63bad74050608ba305ca13c0c06a2c36b0d965254168ad"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/internal/@v/v1.11.2.zip"
+hash = "88c28c7f95f1ab392d5bf5e98569b30b834721978e2d7d4dc2eed1bc08f6f4e8"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/resourcemanager/storage/armstorage/@v/v1.8.1.mod"
+hash = "f996b652f8ed2da6784515e0937a1cebf7d5832aecb015117c72e70bc869499e"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/resourcemanager/storage/armstorage/@v/v1.8.1.zip"
+hash = "e2e4a3536aaef9a113c9bd88e1a0c254b6efe510e432e76bd67020d0fa15628d"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/storage/azblob/@v/v1.6.2.mod"
+hash = "0011659c5d508510cbd79c6c5ff6993f73522b462bee90905ca9e9c4c5be322f"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/storage/azblob/@v/v1.6.2.zip"
+hash = "9dc726e4570ec9e1390cd86752fe1eeac1ca7e8aa81edc31be43e5ce7e5701c1"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!burnt!sushi/toml/@v/v0.3.1.mod"
+hash = "28021b4180a59c3993607a95b18e230dd0bc6bea5242ffe8ea8bbfb4f4f7b4d7"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!google!cloud!platform/opentelemetry-operations-go/detectors/gcp/@v/v1.33.0.mod"
+hash = "ad4ae93e27e351152492d6660bb2a25822773979de564fb6a3f01abdd59902e2"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!google!cloud!platform/opentelemetry-operations-go/detectors/gcp/@v/v1.33.0.zip"
+hash = "ace6d62b201e1894e1effea4a5b213a5c96d9945ff6658b0c1ee1e13b251cbcb"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!google!cloud!platform/opentelemetry-operations-go/exporter/metric/@v/v0.53.0.mod"
+hash = "cebd77fdc073a727d38d8e7113b0d19461aa5ca0618e72bea644bd476099beb9"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!google!cloud!platform/opentelemetry-operations-go/exporter/metric/@v/v0.53.0.zip"
+hash = "9369e086fa6b716be788eab847c20a0f0294ca805526acce34076fc16830164e"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!google!cloud!platform/opentelemetry-operations-go/internal/cloudmock/@v/v0.53.0.mod"
+hash = "f28b20e81ade2d09a321435d913f344c36a46e167829a4e37a569b28a6917951"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!google!cloud!platform/opentelemetry-operations-go/internal/cloudmock/@v/v0.53.0.zip"
+hash = "f54a3f82f8c067d20967459d84c9cd4ba5fc08a45294fd3e354301f3a32cda57"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!google!cloud!platform/opentelemetry-operations-go/internal/resourcemapping/@v/v0.53.0.mod"
+hash = "5255cc83db30635db04ad14dba6fa897b766585f50dab278d50a4c7d6ab296fb"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!google!cloud!platform/opentelemetry-operations-go/internal/resourcemapping/@v/v0.53.0.zip"
+hash = "721f444365acda4d14443e39993b95f56843872be153a5884f943a8a45edb9c9"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!mad!app!gang/httplog/@v/v1.3.0.mod"
+hash = "ad1c81150d64d0e087ed7ef11942f644b1861ad7180d8e0d0684f89003a7bcf9"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!mad!app!gang/httplog/@v/v1.3.0.zip"
+hash = "a937b733f028d63bb4797887488dfefe79264e62ea68cd23de538d60713eaa60"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!tyler!brock/colorjson/@v/v0.0.0-20200706003622-8a50f05110d2.mod"
+hash = "77904a863fa0cd2235e590198316186bb9c64b0a88001b5f8a32167a170ea410"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/!tyler!brock/colorjson/@v/v0.0.0-20200706003622-8a50f05110d2.zip"
+hash = "1a62ac63a7c51f11aba9b0a5722a5ca15beb7e531abb32dcef7c645d59698a33"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aliyun/alibabacloud-oss-go-sdk-v2/@v/v1.3.0.mod"
+hash = "6a44773157f4dabe6050bb93c99054aef15b50008eeb8ac7955c4943c5672d73"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aliyun/alibabacloud-oss-go-sdk-v2/@v/v1.3.0.zip"
+hash = "590c572cef64ca2799cbb3a97157e3e134793dce3450af59248c94e8ad390e9b"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/@v/v1.41.5.mod"
+hash = "fe0d0245a7d2ad8d8b3b5f2653e9b938cb12799a2a533f7fda2effa7a56c3b58"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/@v/v1.41.5.zip"
+hash = "22b9ff3e315bbe36a1661152091c4849118b9b92b5f9dcdc4e180d27dbb72508"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream/@v/v1.7.8.mod"
+hash = "fe6a3844d4e24d5a02330045d9f572433c753bc260015cfd361b7fa963d55790"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/aws/protocol/eventstream/@v/v1.7.8.zip"
+hash = "7a64a43ec12976b292c20179ecc1ec7318aabc2c33ccab13a3cc927969b6c8bd"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/config/@v/v1.32.6.mod"
+hash = "bfebcb6de2a2d6400cee1a80d6545f9587c38d23d01a37276bd3553a34699f88"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/config/@v/v1.32.6.zip"
+hash = "0015292149c20a62a0d6f418f09ef51dd682262c27e7fb9aa35bd34279ebd69c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/credentials/@v/v1.19.6.mod"
+hash = "f1eeb0ae665db1d24079530837b0e186dab884564b846b9988867be19eb6af13"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/credentials/@v/v1.19.6.zip"
+hash = "29f8375652b9f06a924efdf00da6c4afcc0d339fd4d83809ba9b944f4361aefe"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/feature/ec2/imds/@v/v1.18.16.mod"
+hash = "7bb522adddeba59ccf3e91c35b192743627da5115f2abd8b480c374eac4ae7ed"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/feature/ec2/imds/@v/v1.18.16.zip"
+hash = "405cc8a3d6feee13b562b0254f43e2c36532200574bf06dcd7c6472da575bd29"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/feature/s3/manager/@v/v1.20.18.mod"
+hash = "d1fe81535b76677a01ac8af66f42657b8244fd2fc3685a080cf47fc284254f69"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/feature/s3/manager/@v/v1.20.18.zip"
+hash = "addbc4a6c8519e613a9dc1b80666c120abeed7820a31fafe8781963b0a962c03"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/internal/configsources/@v/v1.4.21.mod"
+hash = "92d73056dcadef717e3001c3b4c1ae80dbcc92d7f10b9c7685962f2557481524"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/internal/configsources/@v/v1.4.21.zip"
+hash = "e322e8240d136642caf5644b41a2689aa35b34b8918f1f4611b0a04a21bdc492"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/internal/endpoints/v2/@v/v2.7.21.mod"
+hash = "bd73f2020587f44fe75607112b9c7a116000eca0074bb9ce457dc3c7c107530b"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/internal/endpoints/v2/@v/v2.7.21.zip"
+hash = "551146eb72605fb130bcc451673d445ef4877de69cdbf3a8c452acb07e1c448d"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/internal/ini/@v/v1.8.4.mod"
+hash = "c4755857ba1122699b32be399ad14bdebc5857e51c90f6bc339def5b21e94974"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/internal/ini/@v/v1.8.4.zip"
+hash = "f34dd5f3521bdb07f657b88348bbafbb68f41d134bcb615356122e56c1117600"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/internal/v4a/@v/v1.4.22.mod"
+hash = "0cdc9e114ce6850e689f06df6093e0ff5feac040d20ec88cfd258e2cff63d127"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/internal/v4a/@v/v1.4.22.zip"
+hash = "f7950c2de01ba6f6ec220182ef0abe76672ff41a61778a29f12ce9fba8dd335e"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding/@v/v1.13.7.mod"
+hash = "47454b2b3644f363fcaec95fc1fd8949ca0663e7e6825b0f1bd2d03014aa8d5e"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding/@v/v1.13.7.zip"
+hash = "558754d94ba1c0cafd668d578e619e7bc4d1c5e70244ea467fbd7f9050c0adda"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/internal/checksum/@v/v1.9.13.mod"
+hash = "ee096155bfb28401a491e2fa260eba44049c6a5fac5c2ff1b8ed0edab50fddb1"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/internal/checksum/@v/v1.9.13.zip"
+hash = "6090625431bf8e9e0df9f4504a7ad32ca3a600602fc49e0e63a8c4d786c0165e"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/internal/presigned-url/@v/v1.13.21.mod"
+hash = "7a619bec0365779904497dbbadd111ed8bc7389cc49d55eb3065144d649a8c0b"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/internal/presigned-url/@v/v1.13.21.zip"
+hash = "471a97f2ade56621e23b625760bb1a6bc1195624270e6bb7e9f25a8e21520832"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/internal/s3shared/@v/v1.19.21.mod"
+hash = "64b3d28cc783d9f3f3b8941b823146e8d5c88c586ffd18b2f86c775bdbd743f3"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/internal/s3shared/@v/v1.19.21.zip"
+hash = "2dae9c3770ae9ee204e3c875796791e5a4083bc975fb517b34fb9bc2398a9b4c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/s3/@v/v1.97.3.mod"
+hash = "2c5234f29dbd312457fe08ebd56e7e406f80b62af542d71776f1cd1db97541d7"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/s3/@v/v1.97.3.zip"
+hash = "f76abc6b0310f47bfe986e0ed6eaa31c7ab67b2e19ef260e761fbbf4e0f8dfeb"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/signin/@v/v1.0.4.mod"
+hash = "8cec1f659ccc78a808148078027c75944993f1113fb666baf641a73a244fceea"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/signin/@v/v1.0.4.zip"
+hash = "a3730a2e05ed21f54d6f27e12ef74a82eb37c6641eb54e85c896ab4b65d7142f"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/sso/@v/v1.30.8.mod"
+hash = "9c3b5579f016e08ee4acac77ac8de1e4d18d53a0e87cfe0cd11a0ca0e5d634e5"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/sso/@v/v1.30.8.zip"
+hash = "e2180f017d98a6e83cb45728821e18d3f1b779082132982b2357428911090231"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/ssooidc/@v/v1.35.12.mod"
+hash = "baedac8bf5dc92471a52f656f7422cf6c19271640f8362abc2f9da16a3bd7410"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/ssooidc/@v/v1.35.12.zip"
+hash = "dfe479a4976f9feb6b3db5a6689fa98195d1cdaba9458e9bb12ddfeac422fafd"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/sts/@v/v1.41.5.mod"
+hash = "cb2e97340c84a359053e9866762f314d3dfe0b0de50dcb14e5689512292042ae"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/sts/@v/v1.41.5.zip"
+hash = "de6f3748c40c13e10b790a7c02023aa559b153c251856e3b3940ee47cc0bc007"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/smithy-go/@v/v1.24.2.mod"
+hash = "77bb1f126ec520dade5c97d14a05deb9696fc29a853520b943aecd3849219e81"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/aws/smithy-go/@v/v1.24.2.zip"
+hash = "24861720feaa5169b5d3d2e1911386255b991ac6dca8972205f0d824edb8a51c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/beorn7/perks/@v/v1.0.1.mod"
+hash = "c870b3fe50b6944fab095b06208d9c8898763e9173cb1eed3258c3d58309ba66"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/beorn7/perks/@v/v1.0.1.zip"
+hash = "25bd9e2d94aca770e6dbc1f53725f84f6af4432f631d35dd2c46f96ef0512f1a"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/census-instrumentation/opencensus-proto/@v/v0.2.1.mod"
+hash = "dae64639296402235b55587d14d2640615eb3736fa840e4327d3c15db63cc345"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/cespare/xxhash/v2/@v/v2.3.0.mod"
+hash = "a090f8eaaf59cc2adf163299ebefe797e1dca3f6add2c8e88a6a3b90ba538b02"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/cespare/xxhash/v2/@v/v2.3.0.zip"
+hash = "145a26cdc7c49db566017b807c4989ee7f7ddeb569423e9cb99f995fac3621d3"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/client9/misspell/@v/v0.3.4.mod"
+hash = "d1bc362dddd96fb3a43ed4b92aaab70aa6c7ef5a500d7f09564e3eb24abcf0b8"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/cncf/udpa/go/@v/v0.0.0-20191209042840-269d4d468f6f.mod"
+hash = "05f5d4a77a84be45dedc80ebac5a38ef2fd1c6ff3faedad9c00eb31231181218"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/cncf/xds/go/@v/v0.0.0-20260202195803-dba9d589def2.mod"
+hash = "6ca3a45f07732c4a65537a01eee4f8907d951bd7506401c693fca5eadb709e1b"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/cncf/xds/go/@v/v0.0.0-20260202195803-dba9d589def2.zip"
+hash = "6f1b8ceaaa6e773dba2595bfe7b75f54d98f901c8f1340d420138095b36778fa"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.0.mod"
+hash = "bcb29393251237b79a17b6c19bf29134f43e8f438c3198988fcd461a1cdf05cc"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.1.mod"
+hash = "bcb29393251237b79a17b6c19bf29134f43e8f438c3198988fcd461a1cdf05cc"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.2-0.20180830191138-d8f796af33cc.mod"
+hash = "bcb29393251237b79a17b6c19bf29134f43e8f438c3198988fcd461a1cdf05cc"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.2-0.20180830191138-d8f796af33cc.zip"
+hash = "b4d0923b169b194f0016ec46f3df1ab0c68e27999743e43fe2de59ecb2484128"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/dustin/go-humanize/@v/v1.0.1.mod"
+hash = "4325999d0a6841031258a2561c22879d9fbdf77abc6b32a17b1cb6edf0810fb2"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/dustin/go-humanize/@v/v1.0.1.zip"
+hash = "319404ea84c8a4e2d3d83f30988b006e7dd04976de3e1a1a90484ad94679fa46"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/envoyproxy/go-control-plane/@v/v0.14.0.mod"
+hash = "d8a4b948f183dbf5c98a8e589a6e6bc164b09514674538e1dbe3d64869f43a90"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/envoyproxy/go-control-plane/@v/v0.14.0.zip"
+hash = "79424a75c005ee0981601e44449347c62a3f35b3b2ea57af79a89c1f31d80906"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/envoyproxy/go-control-plane/@v/v0.9.0.mod"
+hash = "2e0f3c5940c6930bce03f0c8cd1724dd93d4d30c6b1c5ae2ee4e3039f0215c07"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/envoyproxy/go-control-plane/@v/v0.9.1-0.20191026205805-5f8ba28d4473.mod"
+hash = "2e0f3c5940c6930bce03f0c8cd1724dd93d4d30c6b1c5ae2ee4e3039f0215c07"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/envoyproxy/go-control-plane/@v/v0.9.4.mod"
+hash = "6309f752f7d45b74c97e3f8e0e54fc47e604d965b528e60fa68a46317ecb44dc"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/envoyproxy/go-control-plane/envoy/@v/v1.37.0.mod"
+hash = "ff5016c87ec3a93b80826deecc7b71c216e97fa4a946525fd938c6b2fb1f5cac"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/envoyproxy/go-control-plane/envoy/@v/v1.37.0.zip"
+hash = "dea96dd46aa4480f6f5dad6b52b9059d088d06a090968557dafa8cd633f629a2"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/envoyproxy/go-control-plane/ratelimit/@v/v0.1.0.mod"
+hash = "c64805e312c68210f504ec5c4ba69be9af8dc99d9d31a0be8c1d1fd7f0902dbb"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/envoyproxy/go-control-plane/ratelimit/@v/v0.1.0.zip"
+hash = "1165c3cf1efb096a04a3d65b345f3780adce78f126583f7b98465c413a440766"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/envoyproxy/protoc-gen-validate/@v/v0.1.0.mod"
+hash = "c8e2e1bf931ad31ab4a5a32673eff764398fbf9cbc6c31bbf005c7c904fc69aa"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/envoyproxy/protoc-gen-validate/@v/v1.3.3.mod"
+hash = "a6d1c9cd0c0384f119901637ace30d175f6c0a59b99035494f23ebef1ac0d03a"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/envoyproxy/protoc-gen-validate/@v/v1.3.3.zip"
+hash = "83a909ec95b94609da1f610a866e0553dd4ac3a7b485f7dc5c734692fa326754"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/fatih/color/@v/v1.13.0.mod"
+hash = "f0ac49fdf878d4b36897025bfb18639e2fe67d884cea8e324e5c1915697f8b1c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/fatih/color/@v/v1.13.0.zip"
+hash = "8f22a92816d9461b2ff967754d30e9bc8279d045af1b755854ebe765e84cab20"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/felixge/httpsnoop/@v/v1.0.1.mod"
+hash = "3d0a6d397b775e49388eb75e7903691058d7a8cb7ce4f11637a876f387115bb9"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/felixge/httpsnoop/@v/v1.0.4.mod"
+hash = "3d0a6d397b775e49388eb75e7903691058d7a8cb7ce4f11637a876f387115bb9"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/felixge/httpsnoop/@v/v1.0.4.zip"
+hash = "75aa471311265e9860df0e523400b4650ed0c1a33262786a421f07226792e494"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/fsnotify/fsnotify/@v/v1.7.0.mod"
+hash = "308e39dafa2959e33378c6536e818dc6ea2c03db2c210a18dcb9b01b72a60f5f"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/fsnotify/fsnotify/@v/v1.7.0.zip"
+hash = "f98f08a95224f2c7a77b62aa4840cefe4970f0ff00e0a027d7e457c3df752bb2"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/fsouza/fake-gcs-server/@v/v1.47.3.mod"
+hash = "68342298847d1757dcd08fdacc6c9cd07df5abc2364e61b1583cd8330fdc0f55"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/fsouza/fake-gcs-server/@v/v1.47.3.zip"
+hash = "4e8a22585d3adc2f9b55b9abea20e3968600862b340919ce517b32ccb611ac39"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/go-jose/go-jose/v4/@v/v4.1.4.mod"
+hash = "e069e6002d29495b8c2dc6cf0d3b56a075ec5be7abb6c2eb1a1c0845cb66b8b3"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/go-jose/go-jose/v4/@v/v4.1.4.zip"
+hash = "06a37b6668012a2dd109a5f71f6ae15387dc808b35d3cf73f5e406e78a17b027"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/logr/@v/v1.2.2.mod"
+hash = "519b1d6da5eeef675b4a1857d628f05f110a2b8cb3c423b715fea80d0975a518"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/logr/@v/v1.4.4.mod"
+hash = "c496f30d700f02b49a1b50bc2486a27c2f74df3dce75d9db6d2d43975b381727"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/logr/@v/v1.4.4.zip"
+hash = "3ab107c1d280ce798eaa744efd595982fa709d4023f3f38d24189827483c1710"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/stdr/@v/v1.2.2.mod"
+hash = "0812160f77474d8dbf692b7caaee7fd5508448c705d9b54b5a3496ac44468c2c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/stdr/@v/v1.2.2.zip"
+hash = "9dd6893bf700198485ae699640b49bc1efbc6c73b37cb5792a0476e1fd8f7fef"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/golang-jwt/jwt/v5/@v/v5.3.1.mod"
+hash = "ce98fa479154259db056ded8254a6ae9c66f2b42e613e76ba0f026699b5e542f"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/golang-jwt/jwt/v5/@v/v5.3.1.zip"
+hash = "5c9a74494e2bc746cee56558b5473252af5767f7ea4044caa9ea0fa2a056fec7"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/golang/glog/@v/v0.0.0-20160126235308-23def4e6c14b.mod"
+hash = "9c9bafc0f52905afaa7164858b3a01a0cc3dc07da23030177ce487f727438958"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/golang/groupcache/@v/v0.0.0-20200121045136-8c9f03a8e57e.mod"
+hash = "5117e2bb86f1cc7cc7489f9f2580fa17b2ef1e3a0a346bf64ed8063ca7b87663"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/golang/groupcache/@v/v0.0.0-20210331224755-41bb18bfe9da.mod"
+hash = "5117e2bb86f1cc7cc7489f9f2580fa17b2ef1e3a0a346bf64ed8063ca7b87663"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/golang/groupcache/@v/v0.0.0-20210331224755-41bb18bfe9da.zip"
+hash = "b27034e8fc013627543e1ad098cfc65329f2896df3da5cf3266cc9166f93f3a5"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/golang/mock/@v/v1.1.1.mod"
+hash = "5c47c4f981ac63d37f1308647a20d75a148eb2a8f9cc0e7531f030afd0b229e0"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.2.0.mod"
+hash = "c0a2031bf277087749d8ccc432449f6b1375787eac8641dd2f930074231aafb4"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.3.2.mod"
+hash = "c0a2031bf277087749d8ccc432449f6b1375787eac8641dd2f930074231aafb4"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.4.0-rc.1.0.20200221234624-67d41d38c208.mod"
+hash = "78c95913aee9dfebd1e84f8b862e98bb1848d1d3e9f22aaf909c4ef4f7e7293d"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.4.0-rc.1.mod"
+hash = "eb386ed18bb8d6092974524bd0cda610ad87bee1a4485c9f01bccb713e7dab1e"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.4.0-rc.2.mod"
+hash = "e2622048b96cd87173bd9aeb801a1010807a412e89529509e9a5099f1fc69ab4"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.4.0-rc.4.0.20200313231945-b860323f09d0.mod"
+hash = "1edf9512236391b88764083bde0391fc49864738432acfdcdd3229572dc71be1"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.4.0.mod"
+hash = "0d092f7aa2877feb9e55aee2668286ebbf7e3d0711b1702d84c9225e4cca73f8"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.4.1.mod"
+hash = "b7ebbef0f2166a73c7ab79ec37a01b25206b6327e684e3898ba7cb75ecd6ec00"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.4.3.mod"
+hash = "4bf5885d1ebdc6d270958379a741cd3b4f7aca016e874d8e8b1059110dfe9e15"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.5.4.mod"
+hash = "c5f873c621cfaaf563f8b66a0501a5be14390cb0859e5187ce616d0312a6c8f8"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.5.4.zip"
+hash = "9a2f43d3eac8ceda506ebbeb4f229254b87235ce90346692a0e233614182190b"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.2.0.mod"
+hash = "9c2736ea2c03fb1d94b2a1d496aa1a51726c764f158b9f6cde1d7465fc90f412"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.3.0.mod"
+hash = "81df7917c225a9da7604b230d952fa278c60a8832c10d799385d134b05d5b087"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.3.1.mod"
+hash = "81df7917c225a9da7604b230d952fa278c60a8832c10d799385d134b05d5b087"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.4.0.mod"
+hash = "4036ab5636aa42bd313296cd3bfcb4c88912760c56a9e6655ae422d8767c80da"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.5.0.mod"
+hash = "4036ab5636aa42bd313296cd3bfcb4c88912760c56a9e6655ae422d8767c80da"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.5.3.mod"
+hash = "4036ab5636aa42bd313296cd3bfcb4c88912760c56a9e6655ae422d8767c80da"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.5.6.mod"
+hash = "4036ab5636aa42bd313296cd3bfcb4c88912760c56a9e6655ae422d8767c80da"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.7.0.mod"
+hash = "31c874a1d2a18e62b0550f823ce7a575c8dec7f8fd9d4fa1959bb12d7f7c0f14"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.7.0.zip"
+hash = "64a9ce046f2c320e3783fba0d1f4a15f8a18f0b009b67bf27f7630919db3f539"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/jsonschema-go/@v/v0.4.3.mod"
+hash = "086d9173533b956699bab1acfe572713bb2f4e88b060e1c1daef5c20dd68cb85"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/jsonschema-go/@v/v0.4.3.zip"
+hash = "9359ac98ff69ed2f3c51e3b2c9e3ab4cc16ca7d54dfe310fa5d258bd5decdfb5"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/martian/v3/@v/v3.3.3.mod"
+hash = "4bd33b1ecb29aa09dfc0b5de32892e8f645682725f81b22ac0815775939c9d53"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/martian/v3/@v/v3.3.3.zip"
+hash = "86fde455cfd8d04425d845d9a3c766069f3f1ab892c983be03ed9545c0889485"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/pprof/@v/v0.0.0-20250317173921-a4b03ec1a45e.mod"
+hash = "3ff283dafc0c438033caee63bf323a84a1b18f9fd082c9577646aa012b4bfa4c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/pprof/@v/v0.0.0-20250317173921-a4b03ec1a45e.zip"
+hash = "2d0380b1c63361352277152b8766c0af5d68c781c7b38395e5b31707453c9559"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/renameio/v2/@v/v2.0.0.mod"
+hash = "76a862df52e2bf2e1f58df37dc28114a4f07c0eadfe2e5866947751d8d7f4b4c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/renameio/v2/@v/v2.0.0.zip"
+hash = "6e2b3ddcedd6bb5ff669b8e294befc9a35c01ede30fd00a183fc637ce7c9fd8e"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/s2a-go/@v/v0.1.9.mod"
+hash = "47d4257200a74c3210f4bf07264f3a27eb39817ff01e24d92cc069dfb421325b"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/s2a-go/@v/v0.1.9.zip"
+hash = "bf8f4b159d3fc201477822ed2514e4f05f58c764b78ffed73ec0accce5fb7f07"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/uuid/@v/v1.1.2.mod"
+hash = "73da47b6338b00a082fd451aa35a3273d3adc09b8e9bba98dab01091e402af6e"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/uuid/@v/v1.6.0.mod"
+hash = "73da47b6338b00a082fd451aa35a3273d3adc09b8e9bba98dab01091e402af6e"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/google/uuid/@v/v1.6.0.zip"
+hash = "d0f02f377217f42702e259684e06441edbf5140dddcc34ba9bea56038b38a6ed"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/googleapis/enterprise-certificate-proxy/@v/v0.3.11.mod"
+hash = "bb1395cc9d6c94cad6984b0b7032e46b0f55390692a990038503051d56801146"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/googleapis/enterprise-certificate-proxy/@v/v0.3.11.zip"
+hash = "a6348ef7de77bfaad0fb26520bcfae2d86435ac49c561913c7a8e4a6ba815b6b"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/googleapis/gax-go/v2/@v/v2.17.0.mod"
+hash = "c4dffa6ff3783ba8f506068db73818e12504fd810660cec1362945fb34b7a7d2"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/googleapis/gax-go/v2/@v/v2.17.0.zip"
+hash = "7621672828461256b38091fefcf55056940c910188d51240874fd7e6f8432e93"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/gorilla/handlers/@v/v1.5.1.mod"
+hash = "d906cc4b3535189489ea0aad4b4963975989a994df969f0f877fe06a551cdc99"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/gorilla/handlers/@v/v1.5.1.zip"
+hash = "700cb5572cef0b4c251fc63550d3a656d53b91cec845f19b6a16bdbc6795beec"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/gorilla/mux/@v/v1.8.0.mod"
+hash = "47f94f3829136dccbbaa7f3c4110f740db37ff90dde79e6b336c732e1fda8d9c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/gorilla/mux/@v/v1.8.0.zip"
+hash = "7641911e00af9c91f089868333067c9cb9a58702d2c9ea821ee374940091c385"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/hablullah/go-hijri/@v/v1.0.2.mod"
+hash = "86b2959ece7e3797cbd448a3db043b1ab1e5916048681470d2b9c96881c5f6cf"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/hablullah/go-hijri/@v/v1.0.2.zip"
+hash = "ccc30944729469964149240caff5b271a560cf4d24be8ba66aecc7b6fec234fb"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/hablullah/go-juliandays/@v/v1.0.0.mod"
+hash = "40829bf5e758a1eb6773ad8cd261e9d919a97988e081246eb4a534276d9131b5"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/hablullah/go-juliandays/@v/v1.0.0.zip"
+hash = "785f920700997754c7874a7b40fcaed45450205f264026c86539ca969576e1de"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/golang-lru/v2/@v/v2.0.7.mod"
+hash = "c6b886c0242ffeac92b6b6aecf1123bc63c86faee81b16fff3a13273e50f6824"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/golang-lru/v2/@v/v2.0.7.zip"
+hash = "2eb92ff13970bccd460efae14255bfc03bb51474da0137e477a60f95561acc30"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/hokaccha/go-prettyjson/@v/v0.0.0-20211117102719-0474bc63780f.mod"
+hash = "0563fdc0f65528ec677e65f813e3c51575378dce934978a2ce4a13b1c8bad4e9"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/hokaccha/go-prettyjson/@v/v0.0.0-20211117102719-0474bc63780f.zip"
+hash = "47d5bdef96a28332127ea1b1471a1031273ed869270a5e94d7341a89a51329a8"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/jalaali/go-jalaali/@v/v0.0.0-20210801064154-80525e88d958.mod"
+hash = "2e19ad4e106471f320e97b0f518dce4a4c5b35e2c2b64d336b1853c96d018028"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/jalaali/go-jalaali/@v/v0.0.0-20210801064154-80525e88d958.zip"
+hash = "7529d8967f23fe9a2ad59d745df60e2dc97b6be2714d670ad9d6fba6a277b5e1"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/json-iterator/go/@v/v1.1.12.mod"
+hash = "518e57c22d1781c59ab33788c9a9fc2edc43583ef7c9fc8892a3490c12d61226"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/json-iterator/go/@v/v1.1.12.zip"
+hash = "d001ea57081afd0e378467c8f4a9b6a51259996bb8bb763f78107eaf12f99501"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/keybase/go-keychain/@v/v0.0.1.mod"
+hash = "edf93d90bd575dcf3935df71f8f647c0f76e7c762e65e4746407e1b70ea31a92"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/keybase/go-keychain/@v/v0.0.1.zip"
+hash = "9514a68da08d39d60a47640bef049e44c829aab5dbbddd03d272e9252039a5c7"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/klauspost/compress/@v/v1.20.2.mod"
+hash = "0d4e90d99acbc19eea5706e7390f8c925b26b1f5861385bb4f1321d454a1d48c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/klauspost/compress/@v/v1.20.2.zip"
+hash = "f85b4729a966a3d0313310482a11b585f0be445a20b2ea0c967937fe14c17acc"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/klauspost/cpuid/v2/@v/v2.2.5.mod"
+hash = "7c804f82322ccf9927e850e8f7ba8e32f558f35b746d8023133ad8771faa8877"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/klauspost/cpuid/v2/@v/v2.2.5.zip"
+hash = "47d1be8934e0df4b670694305fba671729f79670487f80b8dce00622db66d85d"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/kr/fs/@v/v0.1.0.mod"
+hash = "b5bced587ede9949a28f1a460313c49b08f5715b9880dbb57978327f8582efc0"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/kr/fs/@v/v0.1.0.zip"
+hash = "d376bd98e81aea34585fc3b04bab76363e9e87cde69383964e57e9779f2af81e"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/kr/pretty/@v/v0.3.1.mod"
+hash = "84f3e40803b1ebd4a802e55794b9997df0b173c4809e8572ff9042ec558ca1bc"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/kr/pretty/@v/v0.3.1.zip"
+hash = "ecf5a4af24826c3ad758ce06410ca08e2d58e4d95053be3b9dde2e14852c0cdc"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/kr/text/@v/v0.2.0.mod"
+hash = "f63879b204f6ce895cea53594b814f5ac0af08486b33b1ca79c657384efbc726"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/kr/text/@v/v0.2.0.zip"
+hash = "368eb318f91a5b67be905c47032ab5c31a1d49a97848b1011a0d0a2122b30ba4"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/kylelemons/godebug/@v/v1.1.0.mod"
+hash = "1605871e895331a39f5952559ebbc91228d86b8100354f857b562866eca5bb13"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/kylelemons/godebug/@v/v1.1.0.zip"
+hash = "dbbd0ce8c2f4932bb03704d73026b21af12bd68d5b8f4798dbf10a487a2b6d13"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/lmittmann/tint/@v/v1.1.3.mod"
+hash = "2cd86126612516c8c6384ae671b813ebbf14d74a95624703b573b958490994ce"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/lmittmann/tint/@v/v1.1.3.zip"
+hash = "8ba208c51aff5a675bf05e0ad3cdce4ce2a780f1873d1ad13c8d20f5b53b5f49"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/magefile/mage/@v/v1.14.0.mod"
+hash = "c179221303b82802269c361abc52cfa144bc1a1bd36319a4fe77ab2145782a8b"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/magefile/mage/@v/v1.14.0.zip"
+hash = "0eae7df6ff7a25a69e0b78c8a8caa302e97ee5d604c65fcadaf55d29bbdec212"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/markusmobius/go-dateparser/@v/v1.2.4.mod"
+hash = "ef5dc185d816fc6d1a6a403a6e4755be32f6594d2b67cd2093c37cc9de6b222c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/markusmobius/go-dateparser/@v/v1.2.4.zip"
+hash = "a0a12c0699ca2ffe5091f7eb04309283244f23ffd3bc6b721fd66120e087fbfe"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-colorable/@v/v0.1.13.mod"
+hash = "d6743ae2eae65716122f12b42c9f3f83a805c0ae32bd3c553d4a6f1bcb9243a5"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-colorable/@v/v0.1.13.zip"
+hash = "08be322dcc584a9fcfde5caf0cf878b4e11cd98f252e32bc704e92c5a4ba9d15"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-colorable/@v/v0.1.9.mod"
+hash = "adff3e24384bcd2ecf0c6d6a1a9e4e31065401e9b5d29ce6a120255ab3c02313"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-isatty/@v/v0.0.12.mod"
+hash = "1a062e56c0266d004bea51115acf8c2b597d1407ca55ad56cce01e97ada3da4b"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-isatty/@v/v0.0.14.mod"
+hash = "e9299133cd7243ec2667aa25a04b2dac6009234ae4c1cda4edb45749970dae9f"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-isatty/@v/v0.0.16.mod"
+hash = "714766ec82d67db895ade8af6b8054ad430c3cea5e15b3a888f23ed2f3e1b863"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-isatty/@v/v0.0.20.mod"
+hash = "1eeabef1b4d98db73c6c2073289163649bc9a044552aca86b9d592fe84eaa1c8"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-isatty/@v/v0.0.20.zip"
+hash = "f2d5f89ca451577e17464b9bb596dc0d0ecececb5eaa63622c41b57cd0b7b8cc"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-shellwords/@v/v1.0.12.mod"
+hash = "29bfff16ff57b7dada64e6a74806d931549acce61cb70c458a389d099c2d0ec2"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-shellwords/@v/v1.0.12.zip"
+hash = "6d35c3edc92e47a06988788d683c1ad389719b55ef19d5a7f239ab4708b6da11"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-sqlite3/@v/v1.14.19.mod"
+hash = "b66b48600d7836c619d0024fe1ffb3599610d9f7d66a12d5c7e9828e4e180473"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-sqlite3/@v/v1.14.19.zip"
+hash = "237fde700866c17938ab584b539ca3519a024616e592c2fac7dec3dc7f24f8df"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-sqlite3/@v/v1.14.8.mod"
+hash = "a1d03c369bdbbde0dbd46cf0b8f027fb65e4545c6ba788ee142e83799845fbdc"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/matttproud/golang_protobuf_extensions/v2/@v/v2.0.0.mod"
+hash = "821bbcd9d0cdf2e9220621eef7697ecb8f38d66c3a107668e82745a3424b9f13"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/matttproud/golang_protobuf_extensions/v2/@v/v2.0.0.zip"
+hash = "999b014a892da09d7cdd84e4f7117ff034075d74658b162b35eb61bebf29a14f"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/minio/md5-simd/@v/v1.1.2.mod"
+hash = "7665f075b83ccb81c66de980da5f23e54e1479472aadd4166dfc26f8148a2fa3"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/minio/md5-simd/@v/v1.1.2.zip"
+hash = "f829d35a6e6897db415af8888c4b074d1a253aee0e8fb7054b4d95477a81c3d6"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/minio/minio-go/v7/@v/v7.0.61.mod"
+hash = "b2a338360444ed1d82c7c8d4aa6cad0ec966f47753908fcabd35655cda418b6c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/minio/minio-go/v7/@v/v7.0.61.zip"
+hash = "16ea08c80971ce4426449d58b1c62c86856e8be243feaa2e87cb6c159f88e46b"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/minio/sha256-simd/@v/v1.0.1.mod"
+hash = "7bb7339d5a04437070f7a1212b9baf904b4654b65eb0e30e0945236a0e21e574"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/minio/sha256-simd/@v/v1.0.1.zip"
+hash = "e8805d8f0438b7fa0286c0cb160180ad8fc726e06bca1eabcd59c142523c625c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/modelcontextprotocol/go-sdk/@v/v1.9.1.mod"
+hash = "8679c6a4a8447d6d2d7e3ac99e922161ba1a0eaa881d7666d503cc473cdbc8a3"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/modelcontextprotocol/go-sdk/@v/v1.9.1.zip"
+hash = "3c5281ca6c411c6fb20de8784f5fbe22005f5c8372f5c1f5b9983c00e0a7a972"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/concurrent/@v/v0.0.0-20180306012644-bacd9c7ef1dd.mod"
+hash = "27a5e9f05c71089b6fd5e119fc1c8ce81f0c16da4ec3357157b1d85e2ba85ae2"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/concurrent/@v/v0.0.0-20180306012644-bacd9c7ef1dd.zip"
+hash = "91ef49599bec459869d94ff3dec128871ab66bd2dfa61041f1e1169f9b4a8073"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/reflect2/@v/v1.0.2.mod"
+hash = "099ee58ec210155280692f9e2360f523272e525f06272754be7a2a44dbfa0623"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/reflect2/@v/v1.0.2.zip"
+hash = "f46f41409c2e74293f82cfe6c70b5d582bff8ada0106a7d3ff5706520c50c21c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/nats-io/nats.go/@v/v1.44.0.mod"
+hash = "cc22b98c5d983a0d4d3d3db17f460fe6acb57d985ba841a9bf53fee62e6c1df1"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/nats-io/nats.go/@v/v1.44.0.zip"
+hash = "03ff3084a3ee576228815aa16078b97054957bcedfbfd61fc3b229272f67c9c7"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/nats-io/nkeys/@v/v0.4.11.mod"
+hash = "c5bc95872c0119878a9fff109eb804471dd324fd21ebad71dddcee1aeb0a457f"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/nats-io/nkeys/@v/v0.4.11.zip"
+hash = "e4995029fc7859a685d5dd87532de27e259ca00ec077a0a55a185c983b02589d"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/nats-io/nuid/@v/v1.0.1.mod"
+hash = "378731d5cd58fb77d06d08e2fb908405ce3ae82176b7c52a7214c132803fdfb5"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/nats-io/nuid/@v/v1.0.1.zip"
+hash = "809d144fbd16f91651a433e28d2008d339e19dafc450c5995e2ed92f1c17c1f3"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/ncruces/go-strftime/@v/v1.0.0.mod"
+hash = "e5864a1dd9ac62bd778e7444e02e1e4130fa7c00d88eaea271c34f934e724f73"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/ncruces/go-strftime/@v/v1.0.0.zip"
+hash = "c1a7e718dbf5f779e9fc98b7354ed4d98de2949b83b65837c429b4b2c8c27686"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/pierrec/lz4/v4/@v/v4.1.23.mod"
+hash = "d32329505d5af04449fe6ba227a97d170e0c98a99c123bf7908ac4ff44ae0f4b"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/pierrec/lz4/v4/@v/v4.1.23.zip"
+hash = "e482fb32e161d24b1ebece4c001701f4dc7510bc088206208b68b3bd57aa3c78"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/pkg/browser/@v/v0.0.0-20240102092130-5ac0b6a4141c.mod"
+hash = "6600c2386895b44c985cb3cfcabe72f09b259674995cf4b51628ca461575a1b2"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/pkg/browser/@v/v0.0.0-20240102092130-5ac0b6a4141c.zip"
+hash = "8524ae36d809564d1f218978593b5c565cf3ee8dccd035d66b336ad0c56e60d1"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/pkg/sftp/@v/v1.13.13.mod"
+hash = "638fc2abaa296b06fe82bf11f9d71db7969b649dc9803fe8306790248e7c3b72"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/pkg/sftp/@v/v1.13.13.zip"
+hash = "83005cc2156ae435f0ba5b8a4125868467f6f0eab78c53e15b3ab5ee084c7fe5"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/pkg/xattr/@v/v0.4.9.mod"
+hash = "bdc3ea23d708aade2f035ef5244b8f460c82682c1e163a05461611b89990e251"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/pkg/xattr/@v/v0.4.9.zip"
+hash = "03aa1ce578e02548201e7099bd53bd18a56d8cd7ae44bb7d8ab9457a5fb34b06"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/planetscale/vtprotobuf/@v/v0.6.1-0.20240319094008-0393e58bdf10.mod"
+hash = "e94bb181f3ef78dec16609d3c2d276c75c5668694bdc97b72bac22c84528debb"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/planetscale/vtprotobuf/@v/v0.6.1-0.20240319094008-0393e58bdf10.zip"
+hash = "6fdbac53c6ace58d732be8ec29c1aae928639eb12960cc4c52a9f7a25395ca05"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/pmezard/go-difflib/@v/v1.0.0.mod"
+hash = "74b2e766eb215377864d587badf57e95521f692d2a7860b3c7759093f9c9bec2"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/client_golang/@v/v1.17.0.mod"
+hash = "34a10e31bdae544555fd48956513b27707901c20e9817078e5b30db5d619ce5f"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/client_golang/@v/v1.17.0.zip"
+hash = "db3c3279e5f3377cc21bf7f353ba67a7472321fad5562990cd55adc2127538f9"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/client_model/@v/v0.0.0-20190812154241-14fe0d1b01d4.mod"
+hash = "8ae247f8b1ced742fbc4aa7ebc6b6c935172eaafa61a2be52ba0bd41286db031"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/client_model/@v/v0.6.2.mod"
+hash = "8a9728c4147247a572808ef22e997265fe9a7c5464a60d4eda48dc35f9dc2626"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/client_model/@v/v0.6.2.zip"
+hash = "67017b19f220c6ab91ecfdd10a93824e2a8b09fcb6390054dbdc49df3354a9ca"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/common/@v/v0.45.0.mod"
+hash = "a9f9acdb07315c688be19e3f0ad62ae0901cc67aeb75da76b4f30e3bc98fac07"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/common/@v/v0.45.0.zip"
+hash = "982e3d15cacb3f0c4ac95f80610ffd9b20945cff04cc25e65efce0038a264473"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/procfs/@v/v0.12.0.mod"
+hash = "d53dc4a7038416052bd6735bba2009b21a0a981b0b366ee03624fa1be890e15e"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/procfs/@v/v0.12.0.zip"
+hash = "7f23eba0928dc2eb4d052180eb0a0c014153d728141931d2aac2daf9380dfff5"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/psanford/sqlite3vfs/@v/v0.0.0-20260519004904-f9180fa2acc9.mod"
+hash = "4f9dce9fd40a3baf7eaeb4190a87f5bf55d4a69230d4634f155c39746bf17b15"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/psanford/sqlite3vfs/@v/v0.0.0-20260519004904-f9180fa2acc9.zip"
+hash = "744e104094c71bddd0c5baa2bb6e03a40e5ac21051eaab40924c2cf35faf8fa0"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/remyoudompheng/bigfft/@v/v0.0.0-20230129092748-24d4a6f8daec.mod"
+hash = "6401dabced8e037796108d28559bffc06d135305cd6222c3cea153767ea95680"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/remyoudompheng/bigfft/@v/v0.0.0-20230129092748-24d4a6f8daec.zip"
+hash = "9be16c32c384d55d0f7bd7b03f1ff1e9a4e4b91b000f0aa87a567a01b9b82398"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/rogpeppe/go-internal/@v/v1.14.1.mod"
+hash = "5146850223a460d7bfb5e3e4caf323337f745903e829c96083bd2c9a722caf8d"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/rogpeppe/go-internal/@v/v1.14.1.zip"
+hash = "ab3d18283cef2f46ddfd489b6b14b970eb7dbbb642786f025ee1ac5291dc4e70"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/rs/xid/@v/v1.5.0.mod"
+hash = "8da6998423f9c11e7856195b1e049181690a4535d1adb2b98c5a5cb9cfaf545c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/rs/xid/@v/v1.5.0.zip"
+hash = "331935097e01208709dd2c7425eee34d7f7ba75a6f2d65dce38319cb4a5707c2"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/segmentio/asm/@v/v1.1.3.mod"
+hash = "913866e305035a6bec5aed111010f20380f0bd4a790b9bff41f33ead446d7c64"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/segmentio/asm/@v/v1.1.3.zip"
+hash = "1911909b67b0f86c04fb895434c4072602d7b7523350ab45cb1549425b3a3b1b"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/segmentio/encoding/@v/v0.5.4.mod"
+hash = "a0a3b5a6e232bf6781e7977a7165d6ccc82e18b3359048e7fb5e808abf1b7d4d"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/segmentio/encoding/@v/v0.5.4.zip"
+hash = "2189639875fe1153571445dc9b5dcaf221554143fe6701426fba69aa77780681"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/sirupsen/logrus/@v/v1.9.3.mod"
+hash = "01e82122d547d1228151a623fe6cacc4d7a9cb318a0f668ce08bb6b67fdb28b1"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/sirupsen/logrus/@v/v1.9.3.zip"
+hash = "4501f4e6b858bfdd997671fcdd2f647a3178b29b6b4d1344caa7c07517121dd0"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/spiffe/go-spiffe/v2/@v/v2.7.0.mod"
+hash = "f37ce8ffb796dae0df025ad6ad6f1bf6e36e6c202aaeccd6b040c865f80c4cd0"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/spiffe/go-spiffe/v2/@v/v2.7.0.zip"
+hash = "b203c6cee1fb1d324460e6da38e22e5d43c5f1a619f207d9f2751bdbe7da02f6"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/objx/@v/v0.1.0.mod"
+hash = "1350354d52d2287a62336ecc0d56232d4c47699af9bba49c67c2b48254da98f1"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/objx/@v/v0.4.0.mod"
+hash = "31b2fdcdee870f0f61bffafafb96220967e5bca08a76a920d574216fc1f91355"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/objx/@v/v0.5.0.mod"
+hash = "cb326540efcb1274a6e4e970d7fc9de2e8062f08a058fc296d859025e62e807a"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.12.1.mod"
+hash = "a6aa921ea6dedc1cbb384d3c1b79c58b6e5d6ce26d13b786ec60a99809ae1daa"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.12.1.zip"
+hash = "6874ed1c4b0b7e9feb27989b16c179b36590020633436ae260cefc5f5565589f"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.7.0.mod"
+hash = "fff8168d98e6a07156c454a1b6e925509f3177e96c155516d7f96b4079cca3bf"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.7.1.mod"
+hash = "fff8168d98e6a07156c454a1b6e925509f3177e96c155516d7f96b4079cca3bf"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.8.0.mod"
+hash = "e076074c1560ad1dda98b8b00fea6308c4b6ccd06ddd088d22db4626ed68f738"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.8.1.mod"
+hash = "af1a5dcb331ace7a3f9fc1b5d7eee9c0bc82b4a2a182fe4cec2add217e2853d6"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/studio-b12/gowebdav/@v/v0.11.0.mod"
+hash = "2f5467d381bad1ee48a0559f67f64eeda2892fbfe79eac5496b13ec900cb7fab"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/studio-b12/gowebdav/@v/v0.11.0.zip"
+hash = "c190a9b4e0c3f8726409313f8c13d902ab06b4003afd35b07aea64ed2c7dbd86"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/superfly/ltx/@v/v0.5.3.mod"
+hash = "735e6b61adea88f6d9134bd846e1c18508bd667bda89a4e0842e261bea89e79f"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/superfly/ltx/@v/v0.5.3.zip"
+hash = "386b7e131a549d71f5bf28962a7c59b1fd6b6385149a4f7637fb4b25f95dbd87"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/tetratelabs/wazero/@v/v1.2.1.mod"
+hash = "0d5ce399ea71894e70d0da70b394891afc0a20e2e6a387427c33064a34a93eff"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/tetratelabs/wazero/@v/v1.2.1.zip"
+hash = "7f0d187ffd7e2e5fe15a984c4ff809feb801b122bb0d74eff8d0205264595382"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/wasilibs/go-re2/@v/v1.3.0.mod"
+hash = "1c2541885895113b74775a9e25c986ba51599b0bd1f5a923cc95ab81b2f040d3"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/wasilibs/go-re2/@v/v1.3.0.zip"
+hash = "41164e0aa6643e256486a11c13c08c00d6bb22bf9eeb516097991b8c2dfe413a"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/wasilibs/nottinygc/@v/v0.4.0.mod"
+hash = "9567d33bb78d009b39d423fd050f2cfea83e41cbdb894d0fd392f600e927fd0b"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/wasilibs/nottinygc/@v/v0.4.0.zip"
+hash = "bfef77e6b0c8dca8956f892bc855a2e36afdf9fdf83441c111f04414358edc63"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/yosida95/uritemplate/v3/@v/v3.0.2.mod"
+hash = "69ed795569c71e422d2d21ca310bce1ebe181effe139fdc8a134fa3acd6c478a"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/github.com/yosida95/uritemplate/v3/@v/v3.0.2.zip"
+hash = "65a29b6ab759cd30a1ed496a8a77b144a5683b89d505cfde51f907cb7ab9b8bd"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.einride.tech/aip/@v/v0.73.0.mod"
+hash = "be4d283366d36cf5615c3267bde8161ff2b13d4df8f44abeadfdb34ad21cbc4f"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.einride.tech/aip/@v/v0.73.0.zip"
+hash = "b353c8b9be8b0251f5c6da3952042dfd89765a8f014d80666708e2f2841d83ce"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opencensus.io/@v/v0.24.0.mod"
+hash = "0dc9ccc660ad21cebaffd548f2cc6efa27891c68b4fbc1f8a3893b00f1acec96"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opencensus.io/@v/v0.24.0.zip"
+hash = "203a767d7f8e7c1ebe5588220ad168d1e15b14ae70a636de7ca9a4a88a7e0d0c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/auto/sdk/@v/v1.2.1.mod"
+hash = "6c4d2df014d59fd6555897fd4e5bbc0316e8df4c737fbfdde5cd119fdefeeea9"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/auto/sdk/@v/v1.2.1.zip"
+hash = "a08a16fc0a7041cdb875f47a260a56000632212c85f65a302a043c76380c8335"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/contrib/detectors/gcp/@v/v1.44.0.mod"
+hash = "e2ac99000466308cb9b22cd0c177caabdaf363366e2428d5fb3ac50aeac6d5aa"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/contrib/detectors/gcp/@v/v1.44.0.zip"
+hash = "5d071282c30ae2ba273984315615de34bf670216d2adac37137b346f52ac2cb2"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc/@v/v0.61.0.mod"
+hash = "32f5eb32d140df1cb37042486b0534f2e85fedf1533d863a338fcdcf164c8e58"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc/@v/v0.61.0.zip"
+hash = "9812bf570350cd1377bf458b71ea5d9fffe44733fc2dccbcfd1f5c564a6b27b7"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp/@v/v0.61.0.mod"
+hash = "8f6904a1667e00d48f8aeb0b58b45d2bd564755bef469f50d9ffd06fb3fa96a3"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp/@v/v0.61.0.zip"
+hash = "0009120ed94c4279573eea0f01841f7c9ff51cafd1c9559fc09820c9f870f399"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/@v/v1.47.0.mod"
+hash = "11a2e49dee71689b665e29148de1ad870d35a9c5e39c490f61ff98e9988ed616"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/@v/v1.47.0.zip"
+hash = "275ce19c11b3f26830a4b3d884e6a59f3e4ef51e519ef3fc3bcbcc5e71f9b37d"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/exporters/stdout/stdoutmetric/@v/v1.36.0.mod"
+hash = "8aba28b1a0c310e8468a81fdcc2fdd6ed24f82b1beb599dd008b131c24e63ade"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/exporters/stdout/stdoutmetric/@v/v1.36.0.zip"
+hash = "46b125adc5741e3d1f796b0fbffd3c7776e84a69e311cba18ec75822f64377a6"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/log/@v/v1.47.0.mod"
+hash = "5b5184d8361c106394eff6abc967f4933721f040867a2a07c406788ca391d724"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/log/@v/v1.47.0.zip"
+hash = "6f99ff1e779241c778d62872f651ea7bafce80246b5cfac321aa133f196ad811"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/metric/@v/v1.47.0.mod"
+hash = "95052b27898fbc50440e3fdf2a60a822063b396ddf65f6c12af4e8c3979d7280"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/metric/@v/v1.47.0.zip"
+hash = "cfa35ad1f540114d39a381cf8773ba7d2aab47f0fa42040d409e86dee9ab27f6"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/metric/x/@v/v0.69.0.mod"
+hash = "daf01492b98cefda70a79bd867919a3285b85b4823557ae5c4748e2a71e45a08"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/metric/x/@v/v0.69.0.zip"
+hash = "d2dc7a7fad22048cf68da510296251841e5f4e34dc97ffa5c502cd270fde541a"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/@v/v1.47.0.mod"
+hash = "bb66e8bdb0dbddb4a97c8a46224c2c8a9e74db74b2a2a4731b47aeb672494ab6"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/@v/v1.47.0.zip"
+hash = "c01b323e4173c1700ee0352533bdc26816d1e4fa33fb15a0c24b35f9978c4918"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/metric/@v/v1.47.0.mod"
+hash = "94e81cb346847b1acad47dcecb54795c736d69e69f09346574ab4e7154c98ce6"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/metric/@v/v1.47.0.zip"
+hash = "0d63b5fa4f373296a54137ed76e74dfc0b267bb5e579f313d1e76eb1bd919c37"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/trace/@v/v1.47.0.mod"
+hash = "ca9d8fff9fcde94b0a83aed11ddc87632ab4fcc75d2d5faca0178c286933d6cd"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/trace/@v/v1.47.0.zip"
+hash = "dfffa6cb848954b5d3413007b6553ad3e508a9fc992a81ab4bd9026c236229be"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v3/@v/v3.0.5.mod"
+hash = "4bf9de8891d4d71507d92568022f8241fb828d8d0a6c9204c130bf030f3e3b2f"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v3/@v/v3.0.5.zip"
+hash = "f2d70caa35f66283aec58b889af8c5f07c374c5934be27a738c1215263e19205"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.0.0-20190308221718-c2843e01d9a2.mod"
+hash = "33ed070a5a66e0960685ac5386440e1b59899e74d8a38a1180685e72a2195ded"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.0.0-20200622213623-75b288015ac9.mod"
+hash = "b2b12d09f81915fbcf4226009e50f9efda8bd3757d2055d8ec07977e65bc6618"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.60.0.mod"
+hash = "25c02ae7b3768133bc5e104ad669c3413f6b0362bd659925ec2586361a1e947f"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.60.0.zip"
+hash = "9e6c799df7d9d95a47ca1773ba0d141ca6068059c9169bc79c18fe0e5b5e27a1"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/x509roots/fallback/@v/v0.0.0-20260209214922-2f26647a795e.mod"
+hash = "7fe1016321ca8f954230f1fa3f2327aa68498b368977e176906ed9c8a41eaf71"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/x509roots/fallback/@v/v0.0.0-20260209214922-2f26647a795e.zip"
+hash = "153987a6eac38939594bced2d6c0ec106713765d7456849c6bd3001d3081a552"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/exp/@v/v0.0.0-20190121172915-509febef88a4.mod"
+hash = "9ff1d07ca8c09458450eb5f4076aa0390ef5c7db0c7a942150e88258a78b5383"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/lint/@v/v0.0.0-20181026193005-c67002cb31c3.mod"
+hash = "169b05225c8e2729727e0679ae3911918dfe1c4b18bed5ee0fae29f9ed77b207"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/lint/@v/v0.0.0-20190227174305-5b3e6a55c961.mod"
+hash = "8e86b5869db58a7659e485b07dbce3beb1170a153631579e50f4cbf544bb1342"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/lint/@v/v0.0.0-20190313153728-d0100b6bd8b3.mod"
+hash = "79df4350b922a8d193782e5600f88280a2b9d41781bfb3760c09bf52ad3023bf"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.42.0.mod"
+hash = "92defdc3237bf4f850e9e5c7d7ad6d06b9ef6a10caa12c2c8e54150a4c370270"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.42.0.zip"
+hash = "2770e372e42c30dd498d63bb094fe257edfad6882c611f8e0d82925feac159f3"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20180724234803-3673e40ba225.mod"
+hash = "3e08f487ddda1851b891df5b1d04bb1a01b84d6d702aa82d9efbccde0aa7df81"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20180826012351-8a410e7b638d.mod"
+hash = "3e08f487ddda1851b891df5b1d04bb1a01b84d6d702aa82d9efbccde0aa7df81"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20190213061140-3a22650c66bd.mod"
+hash = "3e08f487ddda1851b891df5b1d04bb1a01b84d6d702aa82d9efbccde0aa7df81"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20190311183353-d8887717615a.mod"
+hash = "f7046769daac02beb57cbcc481280df59fb403c96fe8262282aba858c7f7fa4d"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20190404232315-eb5bcb51f2a3.mod"
+hash = "f7046769daac02beb57cbcc481280df59fb403c96fe8262282aba858c7f7fa4d"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20201110031124-69a78807bb2b.mod"
+hash = "66fc44a0644a506da780f7a22a5d73dd025d44a6e58740b62d27f74d7c3a4948"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.64.0.mod"
+hash = "c329a2874153bc269518b12a50b7c9deca0630f1cdd1cc97de3723fcf307cf7b"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.64.0.zip"
+hash = "d6118fb0b4e314f520d73c7e3eed71f5442cdeeb49e6ef141b8826f95d5080d7"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/oauth2/@v/v0.0.0-20180821212333-d2e6202438be.mod"
+hash = "cbbb618da87d4f943b54bfd4f4d3a2fff3610298f04fbeeb3db388cb075f351a"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/oauth2/@v/v0.36.0.mod"
+hash = "90ff0f4a036bc1c24e6c006fe18d97d6d11683431f8f197b7ad48a341da72682"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/oauth2/@v/v0.36.0.zip"
+hash = "15bf65ff103e5dafc809d78cd037a1d1e88ccb8451824e851156002a13304504"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.0.0-20180314180146-1d60e4601c6f.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.0.0-20181108010431-42b317875d0f.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.0.0-20190423024810-112230192c58.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.25.0.mod"
+hash = "febf4fed5dc12c0de24528f7065bf071cc74a2424070194aaf24617b91066cda"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.25.0.zip"
+hash = "c27da17d7e217dec0c2f8c715e5ce2b92815fa76fc08da13c41a73dd6a67dfe0"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20180830151530-49385e6e1522.mod"
+hash = "8969115e4a39108848324e79a1bd8a8445230e6e3aaccbe9f8057fb50fffc8c1"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20190215142949-d0b11bdaac8a.mod"
+hash = "8969115e4a39108848324e79a1bd8a8445230e6e3aaccbe9f8057fb50fffc8c1"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20190412213103-97732733099d.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20200116001909-b77594299b42.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20200223170610-d5e6a3e2c0ae.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20200930185726-fdedc70b468f.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20210630005230-0f9fa26af87c.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20220408201424-a24fb2fb8a0f.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20220715151400-c0bba94af5f8.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20220811171246-fbc7d0a398ab.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.1.0.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.50.0.mod"
+hash = "9522f4c9806d1c26586ea80fa56292929bd295865e71981927f52996c6b1c831"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.50.0.zip"
+hash = "b115e8a144a7c9d1df3ffb8af20b283e162844b5b624a97ee342955cca69b9e6"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.6.0.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.48.0.mod"
+hash = "318f24e4b41f082587d444e6b2053bd9ec2a6149f9b19772c3256d037123da6e"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.48.0.zip"
+hash = "3f6dfe1b6031005d556ad54027c191636299aa4496fd631d1b1dcd23ada8bec7"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.3.0.mod"
+hash = "36879d586fd8001e84da8787190a11e4f78749e2a81dfe8b9b6931899fff31cf"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.3.3.mod"
+hash = "fbb7a88ed140515e790eca7a10ffd319c9786b11c6a6c7e59f80f7fb37bb4542"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.44.0.mod"
+hash = "3ca6d2dce274503d9a474a63448b0afac858be1cac8e6ea5dfdb1d0c38bb64da"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.44.0.zip"
+hash = "e51c60a7d121a493048b1638023983ce183bd5d70df1db495423ce1415663202"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/time/@v/v0.15.0.mod"
+hash = "6149b2491c92f67545fc5da0083a791e369b3f99670d30f52bde0604c48c9e69"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/time/@v/v0.15.0.zip"
+hash = "8cfb20e915fa5d6c3fd264304233f8d71a3385e48a37819239c532ad9da27f84"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20180917221912-90fa682c2a6e.mod"
+hash = "a0e02f0678fe62dc3c4b4bc77fa912c9b70de10fa9f7cf2f7aad0337392b52af"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20190114222345-bf090417da8b.mod"
+hash = "a0e02f0678fe62dc3c4b4bc77fa912c9b70de10fa9f7cf2f7aad0337392b52af"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20190226205152-f727befe758c.mod"
+hash = "2503823869125550d3f88bdef72820024fe27b141f44b81fc3b4f59ef78370eb"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20190311212946-11955173bddd.mod"
+hash = "029638674bdf4fce7437ebc25cda0c8172674ec534b1d2edeb0b474c7d618f00"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20190524140312-2c0ae7006135.mod"
+hash = "135189df02315d75d62e27551d1accad1db5bd3c1a2a8756f63a69f73b1b5217"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.52.0.mod"
+hash = "b4272bcb2c99901b1878e04a56c8a584ac1dce9d5844a3c1cc68a627546fe6fe"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.52.0.zip"
+hash = "90b2a941aa5f2fe87564b8e38c3f03796de2e3597b7f4c52a9a6a53201b32c48"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/golang.org/x/xerrors/@v/v0.0.0-20191204190536-9bdfabe68543.mod"
+hash = "aa5e3ec9bb7b9f681609efac019d9de1a7ba7719248ff1eaa27e78882db3d7f5"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/gonum.org/v1/gonum/@v/v0.17.0.mod"
+hash = "8a17681ea0d86cd2de00b2a87745287f5a8d7a0ad55ec0c26c5b52f3552d30e7"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/gonum.org/v1/gonum/@v/v0.17.0.zip"
+hash = "dadeb3d260548de27375f7188bdfd5a175110120fd8ee8085a63b0dff2cae501"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/api/@v/v0.264.0.mod"
+hash = "343ed161f235bdb06c9c6ccef5ec8e9f90eb4d530b9e59b6896c92affcb8600d"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/api/@v/v0.264.0.zip"
+hash = "ad2698edeb9ff0ee39338140650b10834415ccb6949973a83afd02883bc95efd"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/appengine/@v/v1.1.0.mod"
+hash = "d0fb3f328a95259ddeeb7ef934f2abae0327c6a052ff1ab05a2b882178a953b8"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/appengine/@v/v1.4.0.mod"
+hash = "f95b808fed2c6febb23a8d11e92743583b37861584d302349ada5ae02a3874dd"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/@v/v0.0.0-20180817151627-c66870c02cf8.mod"
+hash = "4379a64312660353b2dadb20fd55d9968674bbc2bbcf09d50c0aba80111a64b2"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/@v/v0.0.0-20190819201941-24fa4b261c55.mod"
+hash = "4b8edb9554439c665a29e584eda81870cbb699092227d97ba8fa9641538d541d"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/@v/v0.0.0-20200526211855-cb27e3aa2013.mod"
+hash = "4ec394d3eca73687d111a3e0e88808b100687302b463b17869bcd026016748bd"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/@v/v0.0.0-20260128011058-8636f8732409.mod"
+hash = "414daba6f5a96147e499c7584f876d68b853d8c524ba4b514a17f56f974c05b2"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/@v/v0.0.0-20260128011058-8636f8732409.zip"
+hash = "88202f77c2801a95607cfa545c68454acdd06a0ec4e5e3269a75baa67d1b82ad"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/googleapis/api/@v/v0.0.0-20260526163538-3dc84a4a5aaa.mod"
+hash = "38b62d3d945082dc65f684d35c9ae3f2670a8b62ec920f6de0d09d16d4260deb"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/googleapis/api/@v/v0.0.0-20260526163538-3dc84a4a5aaa.zip"
+hash = "358fa722934401c762695c29893bb0f35e5e90545f6a1d6208df3207d63c11fd"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/googleapis/rpc/@v/v0.0.0-20260526163538-3dc84a4a5aaa.mod"
+hash = "67711b6f9adde7cd2d23ba3512bf371ddc628709a4b7ff598794e638607e9987"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/googleapis/rpc/@v/v0.0.0-20260526163538-3dc84a4a5aaa.zip"
+hash = "55f932b106d6f4f8cb76ae869e44f5d6d8400965fa441ee3532d09c96d64aac1"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.19.0.mod"
+hash = "71de2597fd082e882ef08965ba0c3ee19d38f2df25920733cd434cf80a27ac35"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.23.0.mod"
+hash = "587c9b854d7f5f0181487c854a24fc4c01982e5641d302ce1d0f3d041951cb8b"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.25.1.mod"
+hash = "3c4690179945744ec5b01279df99be86153fd386d6fa6b8ef9888ace428cb182"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.27.0.mod"
+hash = "8ad8b97a2a43c2c76572c43a01c469a6e8ec3b049e739a8d3353c9c2ee4cd3d6"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.33.2.mod"
+hash = "74c09c930b5587527ec7bedb25986cce9589e76f0676096abad1a03565b3cff2"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.83.2.mod"
+hash = "60f5c004181e7c03fe84131876418d157be7eb4ebea3c598fc5e37b816436780"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.83.2.zip"
+hash = "84292905a694e17862d15abc123a6f7f7efa9e1e3a77e80120982ff95b2605ea"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v0.0.0-20200109180630-ec00e32a8dfd.mod"
+hash = "a23990efb67ee10bb16d1d1936109cefa4e4262ae3da8d0748efb691614dbb78"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v0.0.0-20200221191635-4d8936d0db64.mod"
+hash = "a6d950dd2a7eb82e51cf459d3f61f614b09d730adb9e8094d5bf96b043f38174"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v0.0.0-20200228230310-ab0ca4ff8a60.mod"
+hash = "3b808d19947fb29e4db24ed5cb88941afc1927f538d80ad6f880ae4664a5d016"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.20.1-0.20200309200217-e05f789c0967.mod"
+hash = "420ec9fba7793b96dff1c5ae9983656e72e1c0bd1d14dda2398aec1b294780ff"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.21.0.mod"
+hash = "a532d488ff1097b330ff2e2929f39ecff8c2fa09dc7650b66ca5430c2d8303fb"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.22.0.mod"
+hash = "394a49462cbf6dca4dd86f3cf0e8ddcbb9adc9397f73e82fecae54c79e9e4d53"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.23.0.mod"
+hash = "394a49462cbf6dca4dd86f3cf0e8ddcbb9adc9397f73e82fecae54c79e9e4d53"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.23.1-0.20200526195155-81db48ad09cc.mod"
+hash = "394a49462cbf6dca4dd86f3cf0e8ddcbb9adc9397f73e82fecae54c79e9e4d53"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.25.0.mod"
+hash = "6dea80873d2758a81de6d16bcf6a7f45a27f2ad4c047b7b4da1e88481a974903"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.11.mod"
+hash = "a75c105a852fbd8da8d8cfac09c2eab9a206cfd27ed37c973737e23f632ca96e"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.11.zip"
+hash = "14983d36c56a814ed91b6d652f2b8f895baba1b84eb43b28a0b132c8637cd274"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/gopkg.in/check.v1/@v/v0.0.0-20161208181325-20d25e280405.mod"
+hash = "5c306e0d633cd66a11b40e2e5fbbc6da42110db7d72ea3c1524ceb45ee40c33f"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/gopkg.in/check.v1/@v/v1.0.0-20201130134442-10cb98267c6c.mod"
+hash = "6e6e2fca40eb8fe1455e6a08cd39833c7c2e9a2341a81fb181b89d0b1c725f48"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/gopkg.in/check.v1/@v/v1.0.0-20201130134442-10cb98267c6c.zip"
+hash = "f555684e5c5dacc2850dddb345fef1b8f93f546b72685589789da6d2b062710e"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/gopkg.in/ini.v1/@v/v1.67.0.mod"
+hash = "13aedd85db8e555104108e0e613bb7e4d1242af7f27c15423dd9ab63b60b72a1"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/gopkg.in/ini.v1/@v/v1.67.0.zip"
+hash = "bd845dfc762a87a56e5a32a07770dc83e86976db7705d7f89c5dbafdc60b06c6"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v2/@v/v2.4.0.mod"
+hash = "c3b11ba9a0775ff9bc6f11dbb58a1e48cc1e68bac378a8cdc620becc661d4c33"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v2/@v/v2.4.0.zip"
+hash = "ede49e27c4cca6cdd2ec719aed8ea4d363710cceb3d411e7a786fbdec0d391fd"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v3/@v/v3.0.0-20200313102051-9f266ea9e77c.mod"
+hash = "21579860a20306fcf43b1bd234d1fba319499c77611b71c05f9bf3ba90dab939"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v3/@v/v3.0.1.mod"
+hash = "21579860a20306fcf43b1bd234d1fba319499c77611b71c05f9bf3ba90dab939"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/honnef.co/go/tools/@v/v0.0.0-20190102054323-c2f93a96b099.mod"
+hash = "b1c60837ea61335f14df64f3194c3cd92e0f628f6064806718950f0d7a1dbe9e"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/honnef.co/go/tools/@v/v0.0.0-20190523083050-ea95bdfd59fc.mod"
+hash = "b1c60837ea61335f14df64f3194c3cd92e0f628f6064806718950f0d7a1dbe9e"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/cc/v4/@v/v4.27.3.mod"
+hash = "94d4b1eccbe88409c56cdcc40818553e8f6489dd21279c3326e09067583956aa"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/cc/v4/@v/v4.27.3.zip"
+hash = "9a205c9e2399b0ec1fbd9138a02aa2251399285ab244fd8f4b65b1a80b0f6065"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/ccgo/v4/@v/v4.32.4.mod"
+hash = "f275982c424a795542cf5c04e51e9a051009ef1ed6d190aeff1bc4590221bfaf"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/ccgo/v4/@v/v4.32.4.zip"
+hash = "192b582df000ef43e35e9d068cf894f2629141b1e591fc15579cc28a8aa3967b"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/fileutil/@v/v1.4.0.mod"
+hash = "6ef732867ea97f4cd80792f8b97675b2e3f4ec72fe05b179b9d90e7f734e027a"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/fileutil/@v/v1.4.0.zip"
+hash = "521c4c8778420b7cf8e72cc3e7dea296989bf651fde511e6919939af8424b6c3"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/gc/v2/@v/v2.6.5.mod"
+hash = "857e68c70d2ad2e55ce2226a54180f0bbfb299d08b4d4bef7dabf4a14879a2dc"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/gc/v2/@v/v2.6.5.zip"
+hash = "81acefe8212e783eaca4d33554acce0ee60b3ce060071f96047b922e1214e2f5"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/gc/v3/@v/v3.1.2.mod"
+hash = "9d69e5e459810daf7124a45cdc9d3d4516a0eb60b4f5002d24f34ee478847ed5"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/gc/v3/@v/v3.1.2.zip"
+hash = "a7127995cf97a71ada73821b6aa2259d567dfcf14809d0251f905c1ca90808eb"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/goabi0/@v/v0.2.0.mod"
+hash = "b2d18d6a900923c55c9bb8dcbb327ea9dab29fa1b356ccccf0cd398462e87725"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/goabi0/@v/v0.2.0.zip"
+hash = "b6f4bb78a21d826d1c4933a3ea4c8b9939a61391c289aeb45f5f53929ab9827a"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/libc/@v/v1.72.0.mod"
+hash = "c0bb22c259d6d6f663b96866e76c7422ba3d4d20117514ffc11f0ee6381feb89"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/libc/@v/v1.72.0.zip"
+hash = "dfef4296f4904c217132c8c7ad8b03b28656a5980843f5a350ba66f0a73d7528"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/mathutil/@v/v1.7.1.mod"
+hash = "68683385203fe0204d853bae60003c336716d2526e7149bf58f51815a2479fd8"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/mathutil/@v/v1.7.1.zip"
+hash = "5be0da18eb557a1198bfe370e37022f2dbdb9cdc5d63130fc8e8330ab240bd2e"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/memory/@v/v1.11.0.mod"
+hash = "e9890d3b9794d40a3703aa9809edc4e131cbb55a2831b602314076e91c5ace97"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/memory/@v/v1.11.0.zip"
+hash = "4930b81d10818a6d11497204fe06b2edc359136a7881586363caa694c8607d0c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/opt/@v/v0.1.4.mod"
+hash = "69f60162693ccdfa5b89a85451a85f3721ac5162e9fb00e4f2f2af5631ed39a6"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/opt/@v/v0.1.4.zip"
+hash = "77e45cde4d74d161746bcb2681e7144bfa103423ef55f3e61b81f277bdf6ff4a"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/sortutil/@v/v1.2.1.mod"
+hash = "652b6c4908a8d7b6babf529daa7b0691112124fa2cf59604b7860391d38d8e26"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/sortutil/@v/v1.2.1.zip"
+hash = "9e1de659d552156ce018f31eb88ff879d82c406fd4746b9a1131e0f89c6d1ee1"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/sqlite/@v/v1.49.1.mod"
+hash = "b29ba3214749faeb2dda2e2f214dd10d50477bfff26fc098e177b845c3c0b1fc"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/sqlite/@v/v1.49.1.zip"
+hash = "d252fbadaff537a2ad669bc4e05ede119015440fb14454dbb49d160fc7c3147c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/strutil/@v/v1.2.1.mod"
+hash = "85771745c7851d4ea16a41bf69eea1551cec1928af079735468ff9b59ba92c28"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/strutil/@v/v1.2.1.zip"
+hash = "5b8fa61ca4141c5fd82183fad4bc7a45af8237b6fb1dfca65ce7960a03c483c4"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/token/@v/v1.1.0.mod"
+hash = "7af3b35ced52ead4b0ed0e22101d95bc0061d20e13dd0d9aa0716164a8f5db1c"
+
+[[litestream.sources]]
+url = "https://proxy.golang.org/modernc.org/token/@v/v1.1.0.zip"
+hash = "3efaa49e9fb10569da9e09e785fa230cd5c0f50fcf605f3b5439dfcd61577c58"

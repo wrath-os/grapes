@@ -1,0 +1,145 @@
+[vscode-langservers-extracted]
+style = "npm"
+record = "0fa9fd69f581a6bb0bdf7cc274ce6567528e13721c9ea73f8c17f921d409a661"
+from = "63ad2e80b38a654425661813892884f7a169cfae8c121e034c409b8085b06bb8"
+deps = ["node"]
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/@vscode/l10n/-/l10n-0.0.10.tgz"
+hash = "717d552ca5166f63be90f0617d2f37cabb3301f235bb2be865f40f80c6ba2952"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/@vscode/l10n/-/l10n-0.0.18.tgz"
+hash = "f1c2dc897488595f6bb42121869f525c6c6a5f7c8dca550754199c3251ed7c5c"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/boolbase/-/boolbase-1.0.0.tgz"
+hash = "69628ff8092c5ff940ea4a0f29da98d520615bae138755c9e059033606c6caa8"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/core-js/-/core-js-3.20.1.tgz"
+hash = "aa47833976887a22bbbef36ead82d1d77131aafabd46226efa296bcc77ecfbde"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/css-select/-/css-select-5.1.0.tgz"
+hash = "9ea328ea35f9062201497dbe10284d34e967fbe6f4ad5dac5b6c535e59bbaf75"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/css-what/-/css-what-6.1.0.tgz"
+hash = "804de9b8da30b3f1cf5c6e91c9cfd0a850459afdea2da058c9812c422ae7d7bf"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/dom-serializer/-/dom-serializer-2.0.0.tgz"
+hash = "e34511f144fc6b34ce536bd60fb1ed27dd965f07a7c317407e79dd6be9e8f399"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/domelementtype/-/domelementtype-2.3.0.tgz"
+hash = "c67164b4a994eaeaecbd968c2e5e5415407ae6fb4486bbb470594154e25feb45"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/domhandler/-/domhandler-5.0.3.tgz"
+hash = "f3952abb7e2635d8e942822d68cfb1fdaba61148d17a1a5692bdd163d6ca4784"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/domutils/-/domutils-3.1.0.tgz"
+hash = "3ea1229a26313a1618856ddb6289b79dcd3d383051f4a30c301b5ac2eff2b00f"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/entities/-/entities-4.5.0.tgz"
+hash = "6b0c60f7351a0b65bb1fc8dbb9299f09e7ecf6d89103d0651bf369e6f463a632"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/he/-/he-1.2.0.tgz"
+hash = "777a7c030c1b6c0bbe8638136dcc5cedbb36b1082f821b06648de5d7d11c1b68"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/jsonc-parser/-/jsonc-parser-3.2.1.tgz"
+hash = "8f0c4760b9e7a8f39d1cd8748349e6e4122c8bb312803b4ce675d531ee4a8460"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/node-html-parser/-/node-html-parser-6.1.10.tgz"
+hash = "f5165393408689685f7f26869b8de82ca40adee0cbc44695e7a10240e6d229e3"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/nth-check/-/nth-check-2.1.1.tgz"
+hash = "45dc0a2bc34205656c0fbe8374c725c04b71b40e739b74c9fc763480c8063642"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/picomatch/-/picomatch-2.3.1.tgz"
+hash = "1b14ee9ec867c090d7b52c77193d83e77910553b3d18b2f86dd2b7b55e82c11f"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/regenerator-runtime/-/regenerator-runtime-0.13.9.tgz"
+hash = "1a6b5437215dc6558817acfd9f8300f5519475ddc8f9f55bec243c622fd099b8"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/request-light/-/request-light-0.7.0.tgz"
+hash = "15d60d0da12c1e9eff0bc8f0f00417e760b672165fe9a77b64639de29285ace5"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/semver/-/semver-7.6.1.tgz"
+hash = "4239963f6b5ad6ec8c2bf5afd8c20504095db50d79f8f4e3a51c96d263c74f48"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/typescript/-/typescript-4.0.5.tgz"
+hash = "52bbbcc4f16cd5ea797d30b9daaf0650ee6d7b024189d00b2e193142cd79d00e"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/vscode-css-languageservice/-/vscode-css-languageservice-6.2.14.tgz"
+hash = "79dcce0113be1a6307391b98e0258b7356f72598119ae80c6447c25f206538c5"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/vscode-html-languageservice/-/vscode-html-languageservice-5.2.0.tgz"
+hash = "7f7ccba4226985fe935203966587d59443d3c14587ec3b8ab7d10f600d2ff93f"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/vscode-json-languageservice/-/vscode-json-languageservice-5.3.11.tgz"
+hash = "36cf18aee222c63553ecab63d5dd5e1f1c388f9ebbfd14cc6d57232810103c61"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/vscode-jsonrpc/-/vscode-jsonrpc-8.2.0.tgz"
+hash = "3da44531c398f1545074cb728e359a822f35b9f8ac7171c847f42f0728b9c7cb"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/vscode-jsonrpc/-/vscode-jsonrpc-9.0.0-next.2.tgz"
+hash = "b20e92081ce0ad3ffbf3d14514ce21940b6757f1460d34f80e9a2873dd832241"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/vscode-langservers-extracted/-/vscode-langservers-extracted-4.10.0.tgz"
+hash = "d6e2d090d09c4b91daa74e9e7462a3d3f244efb96aa5111004cfffa49d6dc9ef"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/vscode-languageserver-protocol/-/vscode-languageserver-protocol-3.17.5.tgz"
+hash = "7473eb2d2163f3f8bea09644f9d803789a195e596b65d3946c4157e583e3ccc8"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/vscode-languageserver-protocol/-/vscode-languageserver-protocol-3.17.6-next.4.tgz"
+hash = "e4b0894c5e00c19610659b8a92f7bc2e879d750d744ebc902e01e5cb95f86510"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/vscode-languageserver-textdocument/-/vscode-languageserver-textdocument-1.0.11.tgz"
+hash = "b1923f0ca4233c016febcb2b7728541d25eac4353a8fb21d18aa23ec9d70858c"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/vscode-languageserver-types/-/vscode-languageserver-types-3.17.5.tgz"
+hash = "d673f9e7f8bbe51351be51c58f32d4dcfa97a670ebb86bc633368394c609cac0"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/vscode-languageserver-types/-/vscode-languageserver-types-3.17.6-next.3.tgz"
+hash = "b7ae50ca215b6ca5fdec21dec87297312213cb98ae87b3a85f503ef51589e438"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/vscode-languageserver/-/vscode-languageserver-10.0.0-next.3.tgz"
+hash = "c75a764054cac5c7806d06d14c14f969703f8194814cca2e32e481f4c2be7262"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/vscode-markdown-languageservice/-/vscode-markdown-languageservice-0.5.0-alpha.6.tgz"
+hash = "7648cd8779ff1408454c1cab5751d8b37479081eac4bce52089c1254bc5df930"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/vscode-nls/-/vscode-nls-5.2.0.tgz"
+hash = "441f95396ae52a4eff2f69770219a522ed13dc0ba69deb982ac9456eda9ca779"
+
+[[vscode-langservers-extracted.sources]]
+url = "https://registry.npmjs.org/vscode-uri/-/vscode-uri-3.0.8.tgz"
+hash = "a716d2fb0b5ba69c557df007f83dee43117a20faee0adc9400de03be10f475f3"

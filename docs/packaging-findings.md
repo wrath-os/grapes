@@ -1449,3 +1449,62 @@ style (Starlark), the builder (Rust), or the recipe.
   and a list from upstream to check against, such as Cilium's of the options it needs.
 - **Belongs in:** the kernel's recipe.
 - **Status:** fixed; `native-cilium` runs Cilium's own tests.
+
+### A program with its files packed after its end
+- **Seen in:** marksman 2026-02-08, a .NET single-file program: the runtime and the program's
+  assemblies are appended to the ELF file.
+- **What happened:** the build's `strip --strip-debug` of every ELF file dropped what follows the
+  last section, 22 MB down to 12, and the program stopped with "Failure processing application
+  bundle". `wrath build` reported success; only `--check`, which runs the smoke commands, showed it.
+- **What would prevent it:** a recipe option to leave files unstripped, or a strip that skips an
+  ELF file with data past its sections.
+- **Belongs in:** the builder.
+- **Status:** open; marksman left out.
+
+### A smoke without a UTF-8 locale
+- **Seen in:** ansible-core 2.22.1, whose every command stops with "Ansible requires the locale
+  encoding to be UTF-8" unless `setlocale` finds one.
+- **What happened:** smoke commands run with the package's closure and the seed, which has no
+  compiled locales and no `localedef`, so `LC_ALL=C.UTF-8` fails too.
+- **What we did:** the smoke imports the modules the commands run, with the python3 they start
+  with, and checks the version.
+- **What would prevent it:** a `C.UTF-8` locale in the smoke's sandbox, as every system has one.
+- **Belongs in:** the builder's smoke runner.
+- **Status:** open.
+
+### A project whose default groups are all of them
+- **Seen in:** ansible-lint 26.11.1, whose pyproject.toml has `default-groups = "all"` under
+  `[tool.uv]`, with docs, lint, test and packaging groups beside `dev`.
+- **What happened:** the python style fetches only what the project needs, but its
+  `uv export --no-dev` drops only `dev`, so the export asked for argcomplete and the other groups'
+  packages, which weren't fetched: "argcomplete was not found in the provided package locations".
+- **What would prevent it:** the style exporting with `--no-default-groups`, which matches what
+  it fetches.
+- **Belongs in:** the python style.
+- **Status:** the style exports with `--no-default-groups` now, and ansible-lint builds. It's still
+  left out: it runs `ansible` from the `PATH`, and its lock pins ansible-core 2.16 where grapes has
+  2.22, so it needs a decision on which ansible-core it checks against.
+
+### A version smoke that passed on `(devel)`
+- **Seen in:** golangci-lint, which reads its version from the build information unless its date
+  is set too, so `version` said `(devel)` despite `-X main.version`. The smoke passed. swag says
+  1.16.4 as 1.16.6, upstream's own slip.
+- **What we did:** the recipe sets the date as well, and its smoke greps for `{version}`.
+- **What would prevent it:** wrath warning when a `--version` or `version` smoke prints no
+  `{version}`.
+- **Belongs in:** wrath.
+- **Status:** fixed in the recipe.
+
+### Node, Python 3.15, fennel, mdbook and zola built twice come out different
+- **Seen in:** `wrath dev repro` of node 22.24.0 and 24.24.0, built from source, where `bin/node`
+  differs in most of its bytes, and of python3 3.15.3, where six `.pyc` files differ in size
+  (`webbrowser` and a profiler test). go 1.26 and python3 3.12 and 3.14 reproduce. Of the 60
+  tools added the same night, 57 reproduce: fennel, mdbook and zola don't.
+- **What happened:** not looked into yet. For node the V8 snapshot that `mksnapshot` writes at
+  build time is the first suspect; for Python 3.15, how `compileall` marshals those two modules.
+  fennel compiles itself, and the order of the checks it writes follows Lua's table order,
+  which Lua seeds from the clock. mdbook and zola differ in much of their programs, perhaps
+  assets embedded in an order that changes.
+- **What would prevent it:** the ratchet, which builds changed recipes twice before they land.
+- **Belongs in:** those recipes; for fennel, maybe a fixed seed for Lua while it builds.
+- **Status:** open; all of them are in grapes and work, but don't reproduce yet.

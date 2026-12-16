@@ -1,0 +1,9 @@
+[zola]
+style = "cargo"
+record = "bbb95e8600b8cd8554620968efc870bd43fa9ed6bf2418773b61fb603da6b144"
+from = "84ad17887541f05f6b0a88e8e1a09bdbbf96b0f90ceec1221b919185150242e7"
+deps = ["rust-bin"]
+
+[[zola.sources]]
+url = "https://github.com/getzola/zola/archive/v0.23.6/zola-0.23.6.tar.gz"
+hash = "193db594222cd9c1097387ce17272cbbe672c3a894c263f6f4c436a7fedb379f"

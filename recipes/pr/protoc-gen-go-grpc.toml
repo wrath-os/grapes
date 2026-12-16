@@ -1,0 +1,10 @@
+[[package]]
+id = "protoc-gen-go-grpc"
+version = "1.6.2"
+description = "Protocol Buffers compiler plugin that generates Go code for gRPC services"
+scope = "runtime"
+sources = [{ url = "https://github.com/grpc/grpc-go/archive/refs/tags/cmd/protoc-gen-go-grpc/v{version}.tar.gz" }]
+smoke = ["bin/protoc-gen-go-grpc --version"]
+
+[package.go]
+dir = "cmd/protoc-gen-go-grpc"

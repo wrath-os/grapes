@@ -1,0 +1,19 @@
+# The JSON, HTML, CSS, ESLint and Markdown language servers from VS Code, as published to npm:
+# the project's own build copies them out of a checkout of VS Code. The package has no lock, so
+# the project's, without what only its build needs, is kept beside this recipe.
+[[package]]
+id = "vscode-langservers-extracted"
+version = "4.10.0"
+description = "JSON, HTML, CSS, ESLint and Markdown language servers from VS Code"
+scope = "runtime"
+sources = [{ url = "https://registry.npmjs.org/vscode-langservers-extracted/-/vscode-langservers-extracted-{version}.tgz" }]
+files = ["package-lock.json"]
+smoke = [
+  """sh: m='{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"capabilities":{}}}'; \
+    for server in css eslint html json markdown; do \
+      (printf 'Content-Length: %d\\r\\n\\r\\n%s' ${#m} "$m"; sleep 3) \
+      | timeout 15 $OUT/bin/vscode-$server-language-server --stdio | grep -q '"id":1' || exit 1; \
+    done""",
+]
+
+[package.npm]

@@ -1,0 +1,10 @@
+[[package]]
+id = "kubectl-neat"
+version = "2.0.4"
+description = "kubectl plugin that removes clutter from Kubernetes manifests"
+scope = "runtime"
+sources = [{ url = "https://github.com/itaysk/kubectl-neat/archive/v{version}/kubectl-neat-{version}.tar.gz" }]
+smoke = ["bin/kubectl-neat version", "bin/kubectl-neat --help"]
+
+[package.go]
+ldflags = "-X github.com/itaysk/kubectl-neat/cmd.Version=v2.0.4"

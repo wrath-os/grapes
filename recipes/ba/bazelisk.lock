@@ -1,0 +1,97 @@
+[bazelisk]
+style = "go"
+record = "44a9221e65ed566809a39d5316a89590e9ac83d489883263ba25e873fe53b707"
+from = "196fea336f3e7c081147cd860f012f057a0ce1c8bb192ac70c3ee69d18479a0f"
+deps = ["go"]
+
+[[bazelisk.sources]]
+url = "https://github.com/bazelbuild/bazelisk/archive/v1.31.0/bazelisk-1.31.0.tar.gz"
+hash = "7aff92f74b73f1560bd1425ca853e6b5f78babef11f4ab10582165fa82a63ad4"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/github.com/bgentry/go-netrc/@v/v0.0.0-20140422174119-9fd32a8b3d3d.mod"
+hash = "b13873ae7b76696e5d0ae101be9475154da4b394114a5b992daedfa34204b8b9"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/github.com/bgentry/go-netrc/@v/v0.0.0-20140422174119-9fd32a8b3d3d.zip"
+hash = "59fbb1e8e307ccd7052f77186990d744284b186e8b1c5ebdfb12405ae8d7f935"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.1.mod"
+hash = "bcb29393251237b79a17b6c19bf29134f43e8f438c3198988fcd461a1cdf05cc"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.1.zip"
+hash = "6b44a843951f371b7010c754ecc3cabefe815d5ced1c5b9409fb2d697e8a890d"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/github.com/gofrs/flock/@v/v0.13.0.mod"
+hash = "401e19149e554efaff3c749f134756bdfef89998d09cf5f0efabdc44974c5df1"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/github.com/gofrs/flock/@v/v0.13.0.zip"
+hash = "171560e83110e199cc9f4f8959d442c563c8ab6b26c100dd67b7a2fe265339ce"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-version/@v/v1.9.0.mod"
+hash = "eaae97e899a62e9c8e02ac5d173c3ab6834385fc18ef89b6dcbdf6986bab3ed1"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-version/@v/v1.9.0.zip"
+hash = "b6c05489bf11a28c81cf38119782284c859d6c2d193b811d3f0117592eb31fcb"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/github.com/mitchellh/go-homedir/@v/v1.1.0.mod"
+hash = "ec2c40e2ac86bdd92d64a25589ddeef65227789a8f428bede86bdc42064f60f1"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/github.com/mitchellh/go-homedir/@v/v1.1.0.zip"
+hash = "fffec361fc7e776bb71433560c285ee2982d2c140b8f5bfba0db6033c0ade184"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/github.com/pmezard/go-difflib/@v/v1.0.0.mod"
+hash = "74b2e766eb215377864d587badf57e95521f692d2a7860b3c7759093f9c9bec2"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/github.com/pmezard/go-difflib/@v/v1.0.0.zip"
+hash = "de04cecc1a4b8d53e4357051026794bcbc54f2e6a260cfac508ce69d5d6457a0"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.11.1.mod"
+hash = "5846af204043f29df285026109bf32db6519c3d7e1d5c3a65fefb174f9d81d33"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.11.1.zip"
+hash = "b7325b561ead5304b72b9f32aebc871ff49b3823667d530a49fd6c8f3adfc96e"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.47.0.mod"
+hash = "ffb813d99e738cc6b0cc29e90a3c58ef0dcfe6490d36c2153b973d41c5fb7d99"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.47.0.zip"
+hash = "8745746a80c1ebff91e1d773b6c28c4aa4f074d6aa938b7a51330d52ed22a0c0"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.49.0.mod"
+hash = "9522f4c9806d1c26586ea80fa56292929bd295865e71981927f52996c6b1c831"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.49.0.zip"
+hash = "e73a06591ca0d7016ce3ccb45c36a8ed7128468aecc1a357f94d815c760c6b31"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.47.0.mod"
+hash = "cfc437810b8822bf57ca3ea4e39ebd418dd5671d72f2b110ce5a3164fa541b0b"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.47.0.zip"
+hash = "d990d5ab94dfa41ba980645b721bba7490064337a01bb03e6cacace70e8df0bf"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v3/@v/v3.0.1.mod"
+hash = "21579860a20306fcf43b1bd234d1fba319499c77611b71c05f9bf3ba90dab939"
+
+[[bazelisk.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v3/@v/v3.0.1.zip"
+hash = "aab8fbc4e6300ea08e6afe1caea18a21c90c79f489f52c53e2f20431f1a9a015"

@@ -1,0 +1,33 @@
+[golangci-lint-langserver]
+style = "go"
+record = "172656c0c069b452ce02f55e329c1892293652304417f463a198db5c857ba5d7"
+from = "9e0fab31febe057bf0bb7c01ca6a7148f1979bf4249c1c0fd2b0fa8e5051817c"
+deps = ["go"]
+
+[[golangci-lint-langserver.sources]]
+url = "https://github.com/nametake/golangci-lint-langserver/archive/v0.0.12/golangci-lint-langserver-0.0.12.tar.gz"
+hash = "bdda9b1138f0a6cbfec0b2a93ef64111410bf16a82583c659e1b57f11ed93936"
+
+[[golangci-lint-langserver.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.6.0.mod"
+hash = "e7c7669d4a1dd589ba3e024ba27f43f293db611fe075ce20d7b884370d63febd"
+
+[[golangci-lint-langserver.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.6.0.zip"
+hash = "4b4e9bf6c48211080651b491dfb48d68b736c66a305bcf94605606e1ba2eaa4a"
+
+[[golangci-lint-langserver.sources]]
+url = "https://proxy.golang.org/github.com/gorilla/websocket/@v/v1.4.1.mod"
+hash = "09dc8a9227a54c1069ea065d610a5f2ca195f1f5fba6e7dbb2d7eb0fd6e01df6"
+
+[[golangci-lint-langserver.sources]]
+url = "https://proxy.golang.org/github.com/gorilla/websocket/@v/v1.4.1.zip"
+hash = "86eb427567de9e2dc84da52ee4f4315496c5ffc2152928df0e3ac4ce8a359ff7"
+
+[[golangci-lint-langserver.sources]]
+url = "https://proxy.golang.org/github.com/sourcegraph/jsonrpc2/@v/v0.2.0.mod"
+hash = "ed8eb7b30af5a65bea452f06cd79b3965bae7e65c315bf7c7ce9be743b779e1d"
+
+[[golangci-lint-langserver.sources]]
+url = "https://proxy.golang.org/github.com/sourcegraph/jsonrpc2/@v/v0.2.0.zip"
+hash = "30b12242d5d84976221ebb5c46ec2760fc8305c49b6f4817dc5df634da73dc57"

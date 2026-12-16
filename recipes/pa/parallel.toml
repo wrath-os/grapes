@@ -1,0 +1,17 @@
+[[package]]
+id = "parallel"
+version = "20261122"
+description = "Runs shell commands in parallel, on this machine or others over SSH"
+homepage = "https://www.gnu.org/software/parallel/"
+scope = "runtime"
+deps = ["perl"]
+# It starts each job through `perl` found by name.
+runtime_deps = ["perl"]
+runs = ["perl"]
+sources = [{ url = "https://ftp.gnu.org/gnu/parallel/parallel-{version}.tar.bz2" }]
+smoke = [
+  "bin/parallel --version",
+  "sh: HOME=$(mktemp -d) $OUT/bin/parallel -k echo ::: a b c | tr -d '\\n' | grep -qx abc",
+]
+
+[package.autotools]

@@ -1,0 +1,5 @@
+[lua-language-server]
+
+[[lua-language-server.sources]]
+url = "https://github.com/LuaLS/lua-language-server/releases/download/3.19.4/lua-language-server-3.19.4-submodules.zip"
+hash = "108f1560f93cedc8350bd8f204d9fa85b25fd6f5f734257d117c7e2e19a1f6a2"

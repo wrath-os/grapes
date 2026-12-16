@@ -1,0 +1,13 @@
+[[package]]
+id = "stylua"
+version = "2.7.0"
+description = "Formatter for Lua and Luau code"
+scope = "runtime"
+sources = [{ url = "https://github.com/JohnnyMorganz/StyLua/archive/v{version}/StyLua-{version}.tar.gz" }]
+smoke = [
+  "bin/stylua --version",
+  "sh: echo 'local  x=1' | $OUT/bin/stylua - | grep -qx 'local x = 1'",
+]
+
+[package.cargo]
+programs = ["stylua"]

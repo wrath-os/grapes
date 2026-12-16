@@ -1,0 +1,15 @@
+# The project has no lock, so one made with `uv lock` from its pyproject.toml is kept beside
+# this recipe.
+[[package]]
+id = "yamllint"
+version = "1.38.0"
+description = "Linter for YAML files"
+scope = "runtime"
+sources = [{ url = "https://github.com/adrienverge/yamllint/archive/v{version}/yamllint-{version}.tar.gz" }]
+files = ["uv.lock"]
+smoke = [
+  "bin/yamllint --version",
+  "sh: printf 'a: 1\\na: 2\\n' | $OUT/bin/yamllint - | grep -q duplication",
+]
+
+[package.python]

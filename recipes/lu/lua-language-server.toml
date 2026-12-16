@@ -1,0 +1,31 @@
+# Built with luamake, its own build tool, which is built with ninja first; the release's
+# archive with its submodules has them both. The server runs its own Lua and scripts, and writes
+# its logs and generated definitions where `--logpath` and `--metapath` say, in the user's cache.
+[[package]]
+id = "lua-language-server"
+version = "3.19.4"
+description = "Language server for Lua"
+scope = "runtime"
+deps = ["ninja"]
+sources = [{ url = "https://github.com/LuaLS/lua-language-server/releases/download/{version}/lua-language-server-{version}-submodules.zip" }]
+script = '''
+(cd 3rd/luamake && ./compile/build.sh)
+3rd/luamake/luamake
+app=$DEST$PREFIX/lib/lua-language-server
+mkdir -p $app $DEST$PREFIX/bin
+cp -r bin main.lua debugger.lua locale meta script $app/
+cat > $DEST$PREFIX/bin/lua-language-server <<WRAPPER
+#!/bin/sh
+cache=\${XDG_CACHE_HOME:-\$HOME/.cache}/lua-language-server
+exec $PREFIX/lib/lua-language-server/bin/lua-language-server \
+  --logpath="\$cache/log" --metapath="\$cache/meta" "\$@"
+WRAPPER
+chmod +x $DEST$PREFIX/bin/lua-language-server
+'''
+smoke = [
+  "sh: HOME=$(mktemp -d) $OUT/bin/lua-language-server --version",
+  """sh: export HOME=$(mktemp -d); \
+    m='{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"capabilities":{}}}'; \
+    (printf 'Content-Length: %d\\r\\n\\r\\n%s' ${#m} "$m"; sleep 5) \
+    | timeout 30 $OUT/bin/lua-language-server | grep -q '"id":1'""",
+]

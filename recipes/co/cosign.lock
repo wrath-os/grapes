@@ -1,0 +1,4001 @@
+[cosign]
+style = "go"
+record = "56921d454c62841991bb49aef4580f70dd391d9d6d6243a7722e818595a4d7ec"
+from = "56874de042f86fb1f39ba0845ada991d4a8a2df44921f25df2a175d8d62b2877"
+deps = ["go"]
+
+[[cosign.sources]]
+url = "https://github.com/sigstore/cosign/archive/v3.1.6/cosign-3.1.6.tar.gz"
+hash = "ca0b3030158ab97ba6927c75f0586c3d2449651e95015890351174f6753da88d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go/@v/v1.36.11-20260709200747-435963d16310.1.mod"
+hash = "6cae6b508fca879e8b54e02b5b575a0a286f4e849c3b194041e6999a675eb0d6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/buf.build/gen/go/bufbuild/protovalidate/protocolbuffers/go/@v/v1.36.11-20260709200747-435963d16310.1.zip"
+hash = "7d3f740646193cc6f3b191223817fad3d0fe636b203163b4425da90bfb47a99e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/@v/v0.123.0.mod"
+hash = "d0db7eaf5641f2724ec47b9880cf1920de0e1dd56014ddbf794845d960c53dba"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/@v/v0.123.0.zip"
+hash = "e9c9509cf75beb9516795eeb113d01a20e2a71496a66ed736b6ed2a516878d52"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/@v/v0.26.0.mod"
+hash = "2218a34f20b971bc195216d4195f57520a2acbd85de7fc31acfc440266704c11"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/auth/@v/v0.24.1.mod"
+hash = "ecb6d2dbc519c650991056cf3170c9f3521b6de653fe47a0cdb48afa5b5c9447"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/auth/@v/v0.24.1.zip"
+hash = "a04d4683890bf0ee87412052fbf3714f269ec32610e2af10e3c2d8613966aec6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/auth/oauth2adapt/@v/v0.3.0.mod"
+hash = "0d7fa049e0faa1b6ab31df3fa11ce546a41b24535e8113be926be8834c94279b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/auth/oauth2adapt/@v/v0.3.0.zip"
+hash = "4c991104cea02fe9f2aba1d177a691b57f5988ecf63aee4aefa05b77b0fd405a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/compute/metadata/@v/v0.10.0.mod"
+hash = "a4e1953e2b08fc8d7cce69fad7eea90f0e38fc35b7c2f56c193500db2db87a9a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/compute/metadata/@v/v0.10.0.zip"
+hash = "5814f9cc62d49d73e213091485cf977037ec4c219d1d831422c24f2f40735346"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/iam/@v/v1.15.0.mod"
+hash = "9244f5c8aedc72400359fc2c21f67953c4fa42e81eb65aa49244193cfa93fd2f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/iam/@v/v1.15.0.zip"
+hash = "e3c255014bd33d75ecfececce90230010f60b65caff54c367417517db4e6a096"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/kms/@v/v1.36.0.mod"
+hash = "41e6e70665235e94e973364dc5a79a38e9c989a96876d017b6540b307ecb5b2b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/kms/@v/v1.36.0.zip"
+hash = "eac07f67a337e3b9c50bf6579d29dd4885a6f0307f7479cdafa578431d9d87b7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/longrunning/@v/v1.2.0.mod"
+hash = "f9ea668eed32a4fc5b497d23e63a09ee2b87ad67ec1bb929a1f5d7e676c23e2d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/cloud.google.com/go/longrunning/@v/v1.2.0.zip"
+hash = "fd66688ea2a5828626a3efa71614d9cf0d16be6011adc2bf3de7da1c29a547ba"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/connectrpc.com/connect/@v/v1.20.0.mod"
+hash = "a0507617673e47935b4d22e98b4258f9139055684edc26f29cc7fbf41c82466e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/connectrpc.com/connect/@v/v1.20.0.zip"
+hash = "d121fb0e6210c5667ac01ed6564aad584d261dc83e8f5c136e35f82c87c63e86"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/cuelabs.dev/go/oci/ociregistry/@v/v0.0.0-20260601085548-328ff8e2c943.mod"
+hash = "98e48f0dd959b81e880133678d3f88a872b7d3facecb57534d95a00ca2d52593"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/cuelabs.dev/go/oci/ociregistry/@v/v0.0.0-20260601085548-328ff8e2c943.zip"
+hash = "8484816b1166006af6337971b4d7b7539349921da640c37e5dda05c8de554f11"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/cuelang.org/go/@v/v0.17.1.mod"
+hash = "b3495d2c8825c5e1890c4736c4e25f096c9506466e8205442e0af34b24797187"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/cuelang.org/go/@v/v0.17.1.zip"
+hash = "8a259e7c9c7aec06cd1391a3976fafe573042745fe5bb0f0e1da5cadc6c2a0ec"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/filippo.io/edwards25519/@v/v1.2.0.mod"
+hash = "7492c767dc361b86e96933ca1790d492c2f7c368c3ec0e00e1050eddad7baa7d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/filippo.io/edwards25519/@v/v1.2.0.zip"
+hash = "98f2d3ca9b88daa031b0fb2fb521b7ea386af1fed61b6f445a20bef7fa381c17"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/filippo.io/mldsa/@v/v0.0.0-20260215214346-43d0283efc3e.mod"
+hash = "1970a1c7286aff1270d0c6dcd806244578dc193e24e0381208b96e467c907d52"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/filippo.io/mldsa/@v/v0.0.0-20260215214346-43d0283efc3e.zip"
+hash = "c9e5675b68b2276cf10331d651a1b182a5ad7753906b1ac7dc314684b29e9902"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!adam!korcz/go-fuzz-headers-1/@v/v0.0.0-20230919221257-8b5d3ce2d11d.mod"
+hash = "cbb4256bc3164cdca7871c696841d977c3c5b67e9206be85d29d05731b13af6d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!adam!korcz/go-fuzz-headers-1/@v/v0.0.0-20230919221257-8b5d3ce2d11d.zip"
+hash = "c5e2177eb7378b44d0a94e48ef95f3157050ecfdfaf839eb4fc496c25e8386cc"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!aliyun!container!service/ack-ram-tool/pkg/credentials/provider/@v/v0.18.1.mod"
+hash = "abb453fecdd98dc8f985524a91dfb09113e26cdea73fe2a0c28145bce87499c7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!aliyun!container!service/ack-ram-tool/pkg/credentials/provider/@v/v0.18.1.zip"
+hash = "a3cde58bda49be23af5a21b956007647e805247d19f839c03978e6759517e5e3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!aliyun!container!service/ack-ram-tool/pkg/ecsmetadata/@v/v0.0.7.mod"
+hash = "cc4c0ddd180ded0e5f1d783fd5b2926a5192d42ea0f001066988c31bc4495626"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!aliyun!container!service/ack-ram-tool/pkg/ecsmetadata/@v/v0.0.9.mod"
+hash = "cc4c0ddd180ded0e5f1d783fd5b2926a5192d42ea0f001066988c31bc4495626"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!aliyun!container!service/ack-ram-tool/pkg/ecsmetadata/@v/v0.0.9.zip"
+hash = "e06512bd1fc18a9f1f28237a1a9b0b8cce6b3831331bc0c98a95cd0653a2e7e6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure!a!d/microsoft-authentication-extensions-for-go/cache/@v/v0.1.1.mod"
+hash = "25f47cf39d4b7808d4860451a48f37eba322268cc2ef7fd95d46c9bd8c0cd22f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure!a!d/microsoft-authentication-extensions-for-go/cache/@v/v0.1.1.zip"
+hash = "de8edfcf96b8879307ea318c939dd4a07d666137e1bdf87733072a6c160e9e1a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure!a!d/microsoft-authentication-library-for-go/@v/v1.10.1.mod"
+hash = "1e649668e3f2fca9fcd26cb8bba22ff301c0f2431150da6670f902c83e9458a8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure!a!d/microsoft-authentication-library-for-go/@v/v1.10.1.zip"
+hash = "adc8dd050c3f5b194f49b40ff9c9138da3e67b112f76c1fb77d8ce650def4e41"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/@v/v68.0.0+incompatible.mod"
+hash = "a78d7cbf692d1dae9991790e02028dc4986614ed9927eb33143f402786b8a1d3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/@v/v68.0.0+incompatible.zip"
+hash = "c40d67ce49f8e2bbf4ca4091cbfc05bd3d50117f21d789e32cfa19bdb11ec50c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/azcore/@v/v1.23.3.mod"
+hash = "faecaeb70f7ee1def23f08db3554156cbf515f7e5c6deeb8ae71912e968298ba"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/azcore/@v/v1.23.3.zip"
+hash = "47732460ab9b5cfb89763342002059dad4ef59d333caf1405e0eda737a235697"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/azidentity/@v/v1.15.0.mod"
+hash = "9948bef442eb868379cd93046c6ae1122820fd907d34c8e98fc84ee0bbb97fc7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/azidentity/@v/v1.15.0.zip"
+hash = "818f833ae8f19c24b0f5f8c34f31ef910c5d4280802dda1f43a8a60cc07a6ae4"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/azidentity/cache/@v/v0.4.0.mod"
+hash = "0344cb0c2225d657af7fb823275e6099288de4f2f6da5730d4e131b61e5ff818"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/azidentity/cache/@v/v0.4.0.zip"
+hash = "29a59f8fb8be3065e081a3bd8ec67658e97d396204f3a9f84a4724d89f13c150"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/internal/@v/v1.13.0.mod"
+hash = "45895e884464961f1237191af2daedfd89ab387023d916ba0552284327afb814"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/internal/@v/v1.13.0.zip"
+hash = "206818577e4ffcc34cbd55da36e52194226dc3a561817b4df422f42870506113"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/security/keyvault/azkeys/@v/v1.5.0.mod"
+hash = "ea116b2c8f7d6776fe35636ed9a787a1f760bc3b8e3238bf114584d73484a7c8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/security/keyvault/azkeys/@v/v1.5.0.zip"
+hash = "957dd5a34b39bacf0503b17a3ecfd77d77ce3f90cce3da443e14daeb863ee7bf"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/security/keyvault/internal/@v/v1.2.0.mod"
+hash = "d9a642e52d99731a2685b5ff6f41d8f2c84f84a3c22cd7d0ec5d91a7086baf21"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/azure-sdk-for-go/sdk/security/keyvault/internal/@v/v1.2.0.zip"
+hash = "fea8b9a6517633da1b023698f9be20868fa21ef5886847bc9a939fbac89c7dee"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-ansiterm/@v/v0.0.0-20250102033503-faa5f7b0171c.mod"
+hash = "0ce13cb83d6febc5cbd2d7e715138a1e0dbb4e084539c476f0d5a38c5f2ecd80"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-ansiterm/@v/v0.0.0-20250102033503-faa5f7b0171c.zip"
+hash = "53babc36db77d2d8af41cf86bddcf6203747335054c26b44165a6725c5455c34"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/@v/v14.2.0+incompatible.mod"
+hash = "1ce32de4dbd8462af10fcef093fa0b331c4a0c96be0113dc4a71714f61353bc4"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/@v/v14.2.0+incompatible.zip"
+hash = "89ac786da5b108e594bb1fbbf8f39a822fc1d994be1ff7cc6e860e8b45f3d80c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/autorest/@v/v0.11.24.mod"
+hash = "50ae0454218f8dc09c88f6d5274445ba1f1275d294bacf45692fab740299b3cb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/autorest/@v/v0.11.29.mod"
+hash = "23045afae86aaf6441b3d5eb1524db67af9bcde37d8e0d8e0363ec6e62123153"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/autorest/@v/v0.11.29.zip"
+hash = "f3e965c991c8205cd97a4616ade8dd0d179f4b849a56420e0dd2bcd8e0d74cec"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/autorest/adal/@v/v0.9.18.mod"
+hash = "14bb23ac213ca40a7c6c1f94131a900f210b705e68fd40ebbef0298d6e0732ab"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/autorest/adal/@v/v0.9.22.mod"
+hash = "ffc5696530fcafac8a76cf9fbba85b14497c40d7afdc2312727350e4bccecbb6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/autorest/adal/@v/v0.9.23.mod"
+hash = "824c0d316eeb5cd6d41302905e89980c084de7bc12f8ae6fb3dd34098bfc8ac3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/autorest/adal/@v/v0.9.23.zip"
+hash = "f65e30aa3f755d9c6ce990c9600ddf5094b45659eb57afc4d9750ddf00a553f0"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/autorest/azure/auth/@v/v0.5.12.mod"
+hash = "fe47c148eb16cb4d41d1e25004803183776c394b63b5f9d26eadcfaaa3c919fc"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/autorest/azure/auth/@v/v0.5.12.zip"
+hash = "c626f2bd8952bbe98d79080441ec856a2440c7405465da6d7ae6b8ff7ccc2c12"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/autorest/azure/cli/@v/v0.4.5.mod"
+hash = "668a7fd5a211105db38a7ca80c3291e794daed94d038f773b522516968e57e2b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/autorest/azure/cli/@v/v0.4.6.mod"
+hash = "6497201f18a743c54ba8dc8fb15c70bb07b52b3e65ed1544f3a5316a13490137"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/autorest/azure/cli/@v/v0.4.6.zip"
+hash = "cdc19569bc0dd13c3e52dc9babb064a50d0cf15bf5806357b31ba27b6e52a6be"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/autorest/date/@v/v0.3.0.mod"
+hash = "3bf91cd5a8f2e6f074d43d2b26b799ad7dcb251d34e7a393a5632795b2ac94eb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/autorest/date/@v/v0.3.0.zip"
+hash = "7b59c0421eaf8549f20d17aab7e3e4621e1798de1119dac65a04c110d110d64d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/autorest/mocks/@v/v0.4.1.mod"
+hash = "19e52fd2684426be0415a23429a469508aa2d7abce7fdd8e650cec270e6d2151"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/autorest/mocks/@v/v0.4.2.mod"
+hash = "cb3ba2f5688240db048671cbeb516ec0a35655e2375114bc166457a21552a7b1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/autorest/mocks/@v/v0.4.2.zip"
+hash = "d5baa29298c10ef714a41f8d2b9741a7a0bba8caf163efeb0471296b9af1b516"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/logger/@v/v0.2.1.mod"
+hash = "c49f717e7786fc97fb1e88ab651e726da535eeedaff7fef117c487bd89b63f24"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/logger/@v/v0.2.1.zip"
+hash = "90c84e126b503027f69d232f4ce5758ae01d08ea729c71539ebff851f2477b49"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/tracing/@v/v0.6.0.mod"
+hash = "74ce7a89ba647c4131495ea92705536f2ba4877416f56132f2450bd6a1516ec0"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!azure/go-autorest/tracing/@v/v0.6.0.zip"
+hash = "b7296ba64ecae67c83ae1c89da47c6f65c2ff0807027e301daccab32673914b3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!burnt!sushi/toml/@v/v0.3.1.mod"
+hash = "28021b4180a59c3993607a95b18e230dd0bc6bea5242ffe8ea8bbfb4f4f7b4d7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!microsoft/go-winio/@v/v0.6.2.mod"
+hash = "47fb19990ebb31954f3aa784ff45f4c93a9e86ac3e1297d7ca87c614aeffe2cb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!microsoft/go-winio/@v/v0.6.2.zip"
+hash = "cd007bdb877a578efde2780bf5dd2f57dd557b5b08c3614597b820d0369ebb0f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!proton!mail/go-crypto/@v/v1.5.2.mod"
+hash = "ed1f85c71a923884ce7d473567633be6029daa68cc80f277ff15278756943635"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/!proton!mail/go-crypto/@v/v1.5.2.zip"
+hash = "6ce5df4da97350b69637df5918fa1431816180ca1ab3a9850b3f69c14575a7e8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/agnivade/levenshtein/@v/v1.2.1.mod"
+hash = "906aeda3683a94012746e557441b778a4c35c9742565fb63979cbbeef1c252b8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/agnivade/levenshtein/@v/v1.2.1.zip"
+hash = "26bdb12f38a5ca1c45a666e8dea1c409189a383443fa14f4ff04f75af7022534"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/alibabacloud-gateway-spi/@v/v0.0.2.mod"
+hash = "14b06eb0ec0e1b5f8fc95d67f36e36bc5068df599826c89a2075b6ff2919df3e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/alibabacloud-gateway-spi/@v/v0.0.4.mod"
+hash = "14b06eb0ec0e1b5f8fc95d67f36e36bc5068df599826c89a2075b6ff2919df3e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/alibabacloud-gateway-spi/@v/v0.0.4.zip"
+hash = "07fec6942fd2a40ecd197fba04920a7893b6313899950f9f06c2254f12c39268"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/cr-20160607/@v/v1.0.1.mod"
+hash = "b5828811ef5ef6f9dfd6caf5fdd81162d2b1ec90b35aebfdddc751b60b1779b9"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/cr-20160607/@v/v1.0.1.zip"
+hash = "218d719db6ddf2d88c0258883c251f708cb8a4696d071a25061f6c646c6d8273"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/cr-20181201/@v/v1.0.10.mod"
+hash = "0da97faa79ccb6d32d98a03b06b60bd42c4d08e1efddab067eca89d394f5acf8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/cr-20181201/@v/v1.0.10.zip"
+hash = "e895c3c0877d704c37c6c5392d3e9986339850f1ee0373c6bc881e48b298f59d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/darabonba-openapi/@v/v0.1.12.mod"
+hash = "7dd6e420ba2b2595ccbb1823fbf0bddcda5f41a2d38035f660505fcad017b816"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/darabonba-openapi/@v/v0.1.14.mod"
+hash = "7dec8b1aed0ec52113f8ebd88ea3f96e1cb07c78cd0a9aafdf3d5fb7f2ee7178"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/darabonba-openapi/@v/v0.2.1.mod"
+hash = "8a4deb09099052b7d40bd02c6fbb0b2faad6725335445a4f50baa51749553716"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/darabonba-openapi/@v/v0.2.1.zip"
+hash = "d39d097d12a30c4a6e7bd4ed640d9c9f81e7722cbf487742c0204efa53506e9a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/darabonba-string/@v/v1.0.0.mod"
+hash = "4fb7b040bdf665ff28a1117ec3b4b4024089643587a9e7515438793ba92c17cf"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/debug/@v/v0.0.0-20190504072949-9472017b5c68.mod"
+hash = "0dceebc10fe37d5ffa6da8c9fe0822bfef03dbc3ce884cd13f5af339db4d405c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/debug/@v/v1.0.0.mod"
+hash = "98183b6785a226cbce6ad96c7ef15f2b22a5f4ade59a0abd54b5d99696efba5d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/debug/@v/v1.0.1.mod"
+hash = "98183b6785a226cbce6ad96c7ef15f2b22a5f4ade59a0abd54b5d99696efba5d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/debug/@v/v1.0.1.zip"
+hash = "7d6ebb77ce35399654eceb82eccbc544861f0ab8e7a6e22a792b738d630bc140"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/endpoint-util/@v/v1.1.0.mod"
+hash = "379e36486d34c0534ace16f962a65dddeb827bddd7c3ccace1362c9d83a22ce4"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/endpoint-util/@v/v1.1.1.mod"
+hash = "379e36486d34c0534ace16f962a65dddeb827bddd7c3ccace1362c9d83a22ce4"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/endpoint-util/@v/v1.1.1.zip"
+hash = "0711665f45c66ad2051ee9c08eb0cc59a9c77baacafeea8b791b8eb782c7fa6f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/openapi-util/@v/v0.0.10.mod"
+hash = "cff284d9f74b2e5ecfac50aaf98bfd9342bbc7a92cd9eba2800c4e55f1ba6e5f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/openapi-util/@v/v0.0.11.mod"
+hash = "cff284d9f74b2e5ecfac50aaf98bfd9342bbc7a92cd9eba2800c4e55f1ba6e5f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/openapi-util/@v/v0.0.9.mod"
+hash = "cff284d9f74b2e5ecfac50aaf98bfd9342bbc7a92cd9eba2800c4e55f1ba6e5f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/openapi-util/@v/v0.1.0.mod"
+hash = "cff284d9f74b2e5ecfac50aaf98bfd9342bbc7a92cd9eba2800c4e55f1ba6e5f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/openapi-util/@v/v0.1.0.zip"
+hash = "117c207e8e301207ab029cc33fc60e7724ed988ff959935510ee45b1ccf7ee62"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/tea-utils/@v/v1.3.1.mod"
+hash = "8babe37c00e66f61be743cdaf9e60c55b0a7db94ca4c2de58d0142d24a21176c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/tea-utils/@v/v1.3.9.mod"
+hash = "8babe37c00e66f61be743cdaf9e60c55b0a7db94ca4c2de58d0142d24a21176c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/tea-utils/@v/v1.4.3.mod"
+hash = "1349c2f2c4fb7eb78a895b31a20dc16ae21b55baffae73512acd937f0535cde6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/tea-utils/@v/v1.4.5.mod"
+hash = "1349c2f2c4fb7eb78a895b31a20dc16ae21b55baffae73512acd937f0535cde6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/tea-utils/@v/v1.4.5.zip"
+hash = "1390da07d391ce5e34ce7d01b32e44283cd82c52c30cc8e3a694b0e2f3d08ddb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/tea-utils/v2/@v/v2.0.7.mod"
+hash = "b29a58dbb96ea4dcd9ca13d80bbab9ffdce0ade65d059ae9a41a84fccac45503"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/tea-xml/@v/v1.1.2.mod"
+hash = "fea1af21a83d7be180607fadfd0bcc6851b84a9760c7b8738e4380f98ef4678b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/tea-xml/@v/v1.1.3.mod"
+hash = "fea1af21a83d7be180607fadfd0bcc6851b84a9760c7b8738e4380f98ef4678b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/tea-xml/@v/v1.1.3.zip"
+hash = "41202fed6a5acef24b413d86ff4977c18008876cfd82d7aa81ee4f4d1334c2ae"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/tea/@v/v1.1.0.mod"
+hash = "04b799dc41e97dced7538ea6aa8a573abe37fac0391e6526444e35bc7674952f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/tea/@v/v1.1.11.mod"
+hash = "e98b85ba726ff80e2ddfb9a29fd74026af773faf8598017a59cad571c257236c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/tea/@v/v1.1.17.mod"
+hash = "5ba1d0f2ecd767da0a98d9bec217788bc43fde1aa7d7d2c35ac9730357692b6a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/tea/@v/v1.1.19.mod"
+hash = "5ba1d0f2ecd767da0a98d9bec217788bc43fde1aa7d7d2c35ac9730357692b6a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/tea/@v/v1.1.7.mod"
+hash = "e98b85ba726ff80e2ddfb9a29fd74026af773faf8598017a59cad571c257236c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/tea/@v/v1.1.8.mod"
+hash = "e98b85ba726ff80e2ddfb9a29fd74026af773faf8598017a59cad571c257236c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/tea/@v/v1.2.2.mod"
+hash = "42bf1f9838b6d1cfd313b37c02e4c7e26d4eec6c788546643a643f9091ea79f9"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/tea/@v/v1.3.12.mod"
+hash = "7a0a1807794276d4468f811bd5c512d35c2fdca82f99f830b0dfdfb3376f7b87"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/alibabacloud-go/tea/@v/v1.3.12.zip"
+hash = "a5da0d48be8b8f1456b74f9e2fa8389821a62d354dd0ce15bc16f921bd137fe9"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aliyun/credentials-go/@v/v1.1.2.mod"
+hash = "fd1a78cb0f7731a742ea679a854dc9ff911d27f7b42800e71b612db29dfef3cd"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aliyun/credentials-go/@v/v1.4.5.mod"
+hash = "1c5ef93f1db5e852d4262defbc8dc84e9782dfe3a158332cefd3a76334356905"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aliyun/credentials-go/@v/v1.4.7.mod"
+hash = "1c5ef93f1db5e852d4262defbc8dc84e9782dfe3a158332cefd3a76334356905"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aliyun/credentials-go/@v/v1.4.7.zip"
+hash = "bec81fe48df750ce22586f02c27e1ea7c637fb7b134a4cf1371f90604e097586"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/arbovm/levenshtein/@v/v0.0.0-20160628152529-48b4e1c0c4d0.mod"
+hash = "427fcdbc7c24f1bafdd27edea5d4615cb2c42d0116343538d0f914c1f981dbe5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/arbovm/levenshtein/@v/v0.0.0-20160628152529-48b4e1c0c4d0.zip"
+hash = "6541e823caaa51234899a38aa0a80180968741fc7d8f31b2561a29d9232e3612"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/asaskevich/govalidator/@v/v0.0.0-20230301143203-a9d515a09cc2.mod"
+hash = "0da541b84b29a09818d3806ff85c782caca88f0d814e7ee79c7c63f35c4c43b8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/asaskevich/govalidator/@v/v0.0.0-20230301143203-a9d515a09cc2.zip"
+hash = "0f8ec67bbc585d29ec115c0885cef6f2431a422cc1cc10008e466ebe8be5dc37"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/@v/v1.47.5.mod"
+hash = "954302387dddf2332119adb82b2df9ab7802848a0d6a90f3cc6abb3b4f650b19"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/@v/v1.47.5.zip"
+hash = "586beecd9a9546e74afae343991ceec70be412bf8333bd20d265a95d0a65bc3b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/config/@v/v1.33.12.mod"
+hash = "7924535e3fd939c27027d0e77922bcf3b52209733a42e28da1c00bf358e1a47e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/config/@v/v1.33.12.zip"
+hash = "16ce0953209837da7d604d77b3df23b0fabec39d7175bc2a90ae51c50b85ae5a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/credentials/@v/v1.20.12.mod"
+hash = "a143bf83b3aab69f61a54c30ac95ef81bb98fe6360e00f3934a3ab57497a0771"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/credentials/@v/v1.20.12.zip"
+hash = "2e2b750195af348094b09262c12ebc08d815d7bc294587890cb47c78ce043349"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/feature/ec2/imds/@v/v1.20.5.mod"
+hash = "f2a331ceeb8639a7785fcd5d3e7b7860d8497c6c08a1821750c4b3803a85cb9e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/feature/ec2/imds/@v/v1.20.5.zip"
+hash = "c3c0d2e16219530b33d1d507d8f73d83a843d351c61607f0a988c1c1f56c5407"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/internal/configsources/@v/v1.5.8.mod"
+hash = "ffba25f09daf9aedb791052941ec25fdb5d0133c6d90795757e1b88296c91386"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/internal/configsources/@v/v1.5.8.zip"
+hash = "545852f29780df3bc0bb366adb6303921c6801cd5348c847e196ef71460644bb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/internal/endpoints/v2/@v/v2.8.8.mod"
+hash = "ee4a31b686161a4e6a86d36069000997379d066cad6b9dce9c22cf98b8c67134"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/internal/endpoints/v2/@v/v2.8.8.zip"
+hash = "a95d0b86a52687b0db638e7595ed6b399f06664f16cbef78956dce5be3210b7f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/internal/v4a/@v/v1.5.8.mod"
+hash = "e22ea68e494304dea6e3dc1a5b9e5cd3fb6baf433d817022a2f8790712db5b8b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/internal/v4a/@v/v1.5.8.zip"
+hash = "e2a5c526808b8afa7e0973cfb0dbe0716726fdd1d337bca49f1839aea0947c20"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/ecr/@v/v1.55.3.mod"
+hash = "d764c511ed578ca5f84eb7a6a916256f1402b8b3529f14a29a6af59e6c74749a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/ecr/@v/v1.55.3.zip"
+hash = "1080996028df7bb2e17ce1c1511b5587e8e6522ec4ad73e1e431abe558009d25"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/ecrpublic/@v/v1.38.10.mod"
+hash = "49e30c9b656efe5e607e9c5351d6e94bcdc01b2504e2502a110615e0a7b55dda"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/ecrpublic/@v/v1.38.10.zip"
+hash = "07284fd1309ae2351c22bbe7153ef7f24a128d6197d11b5d747d3ce9c441fd78"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding/@v/v1.13.23.mod"
+hash = "ad9d4fb65bc8ea8e18f6c282668a22139275ebcf70d416fd8828ec789462fd6a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding/@v/v1.13.23.zip"
+hash = "40bc2073cff29fda941d9b9f5dfb0179987ff1aaef33351258bff85eb38fb665"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/internal/presigned-url/@v/v1.14.8.mod"
+hash = "ec4648140a20096f100b00da0db6181f44f6d2766f40c097f8eecf9ddc66054f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/internal/presigned-url/@v/v1.14.8.zip"
+hash = "7c8fd7fa87c8d2c7e5b837f079a4e80f8ca4746d7625e49d0a4ce85e2efa842f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/kms/@v/v1.62.2.mod"
+hash = "9b5eadd6b94943f6394e81b5ee936cc075bd0c602c71a9e5837c1639d3780635"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/kms/@v/v1.62.2.zip"
+hash = "04ecded339206361ce9361f859b6effb940dff519f8c0a9ac3521098e8b22444"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/signin/@v/v1.12.0.mod"
+hash = "f012814d7baa384ff22b9b68c1541d21686e0fab64f8c414fa327545827bf3b1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/signin/@v/v1.12.0.zip"
+hash = "f4a74883cf226819fd980bed0e8dc1572109bd33f64f47e4b1f4cbb604be5663"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/sso/@v/v1.39.0.mod"
+hash = "4597da4ed7050908b9e7f45b828049a781cdea7fe1513e265e0270e999752ace"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/sso/@v/v1.39.0.zip"
+hash = "efa45b245eb40aeffd5b3f975c5da3ceeb97ce7fa3d31350c9b4f7417ee5ab4d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/ssooidc/@v/v1.44.0.mod"
+hash = "b0aaa9bd417d7d55c46328e57beb58d78b38b27a5ec115c49e4c542e0c5ecfce"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/ssooidc/@v/v1.44.0.zip"
+hash = "53dad17f6eec9e165387a29d250c8382a76eed577852e6fca6810084b2dd6773"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/sts/@v/v1.51.6.mod"
+hash = "984917d0874d510e4626ab35ba127e2a06e6ee78416bfc63948bb9efe6602bb7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/aws-sdk-go-v2/service/sts/@v/v1.51.6.zip"
+hash = "66cfdb68e115c695a130a8c13cdc07a98eb5783188394dabb7e038d029c99b59"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/smithy-go/@v/v1.28.7.mod"
+hash = "77bb1f126ec520dade5c97d14a05deb9696fc29a853520b943aecd3849219e81"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/aws/smithy-go/@v/v1.28.7.zip"
+hash = "04df02bb1d501c45e403f552bebc94cb0c20057cbc9af9cd0de060ed164c27c2"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/awslabs/amazon-ecr-credential-helper/ecr-login/@v/v0.12.0.mod"
+hash = "2111f78318cc0e910702bf178de1135cdf7e5c4df3523327f0dd34da29aa7e03"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/awslabs/amazon-ecr-credential-helper/ecr-login/@v/v0.12.0.zip"
+hash = "4502354101353d12ef87a27db3afc568865eb10d43c4c5b36b5e172ffb75829a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/beorn7/perks/@v/v1.0.1.mod"
+hash = "c870b3fe50b6944fab095b06208d9c8898763e9173cb1eed3258c3d58309ba66"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/beorn7/perks/@v/v1.0.1.zip"
+hash = "25bd9e2d94aca770e6dbc1f53725f84f6af4432f631d35dd2c46f96ef0512f1a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/buildkite/agent/v3/@v/v3.130.0.mod"
+hash = "438deac1a2dbfe10c5212d1e49876cdfd6b974f7aefbf7d2d3baaad1b77fe322"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/buildkite/agent/v3/@v/v3.130.0.zip"
+hash = "12aca9064c2c06084e59d7df2985cfc91255c3c1871fd033e4d80d95500ef09f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/buildkite/go-pipeline/@v/v0.17.1.mod"
+hash = "040d192dd6cfc515ad40032878d45f8d8685e42e180ecc82e811094d1c0990e8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/buildkite/go-pipeline/@v/v0.17.1.zip"
+hash = "063e93e7ddc33c466ef033350ff22caefd601acddaf7c386857f3e39e9c49d7a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/buildkite/interpolate/@v/v0.1.5.mod"
+hash = "52956ed2637e7b0fd290de5b53cfe7a30d0a478356599de67a95eb2f0f42cb6a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/buildkite/interpolate/@v/v0.1.5.zip"
+hash = "f7f46fd8fa141675b86e663841f649242422e61f29c86ce8831bdf53ecbd3683"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/buildkite/roko/@v/v1.4.0.mod"
+hash = "25f8360814760e30215ae3a0456ebb0485269efe3a2734a9e807215cc55eb8b5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/buildkite/roko/@v/v1.4.0.zip"
+hash = "e875911054813654014a84a90317927a5e6a248f3fd2b0d56a6c3b815c610e0a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/c2sp/wycheproof/@v/v0.0.0-20260105152342-fca0d3ba9f12.mod"
+hash = "233a238aa46665ea6bfada634b4f9b6a1847cdc1ae46b00a0f34e2cf8791db2f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/c2sp/wycheproof/@v/v0.0.0-20260105152342-fca0d3ba9f12.zip"
+hash = "a7f6eaa29b2705080930a7d96b867bd5ed6fe31e1531bc4b6d526a6b3bf4a149"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/cenkalti/backoff/v4/@v/v4.3.0.mod"
+hash = "83d4122d49127f13cda95fb79397cfe516c23cdd7fc07a2886ad764dd1422be3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/cenkalti/backoff/v4/@v/v4.3.0.zip"
+hash = "ef220b1ebf3bff4c46bbad5b2e123030e812b722b9e9dc88bc35956f9c622c2a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/cenkalti/backoff/v5/@v/v5.0.3.mod"
+hash = "43ecf1255f004bf9e5e18749c275507326aa1f26b2b504185dd6db07efbbffc7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/cenkalti/backoff/v5/@v/v5.0.3.zip"
+hash = "58e4d9014277bc1c5c7ab64539137923964cc3920303a4f771d02a532939bedb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/census-instrumentation/opencensus-proto/@v/v0.2.1.mod"
+hash = "dae64639296402235b55587d14d2640615eb3736fa840e4327d3c15db63cc345"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/cespare/xxhash/v2/@v/v2.3.0.mod"
+hash = "a090f8eaaf59cc2adf163299ebefe797e1dca3f6add2c8e88a6a3b90ba538b02"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/cespare/xxhash/v2/@v/v2.3.0.zip"
+hash = "145a26cdc7c49db566017b807c4989ee7f7ddeb569423e9cb99f995fac3621d3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/chrismellard/docker-credential-acr-env/@v/v0.0.0-20230304212654-82a0ddb27589.mod"
+hash = "c4da363cc9ae2c209dc807584d87aa0ac630a1044f6f5ce9bcfd4710b067677e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/chrismellard/docker-credential-acr-env/@v/v0.0.0-20230304212654-82a0ddb27589.zip"
+hash = "50a1e7708257a9014d9463fb5ae1401da96859a84a3e91ed861b3cc5830d2329"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/chzyer/logex/@v/v1.1.10.mod"
+hash = "f7d3104eac4c5674dc4847cf5b1193c2e03bd24fe521243a34d72c709ad83a3a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/chzyer/logex/@v/v1.2.1.mod"
+hash = "c9133edf3ffc200bdfeb056da30903c2c065e4c3f18c6ed2e03de657d6bf0812"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/chzyer/logex/@v/v1.2.1.zip"
+hash = "8bc36e064d4f53348c25a5745bd3a9030e3710c7083407da632905114d878bae"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/chzyer/readline/@v/v0.0.0-20180603132655-2972be24d48e.mod"
+hash = "900b797c531f2df182e431a895ecd3109aacfedfdddab23a48f7c0a9d5a75659"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/chzyer/readline/@v/v1.5.1.mod"
+hash = "40b07659685e93f0e52ca42a8096117f81a3799f71e989c92d0108fa1c2ed90e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/chzyer/readline/@v/v1.5.1.zip"
+hash = "ce25854a8beae5c20bdde840d5142e6fbd1f86f0e58442705b8fb21dfce48501"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/chzyer/test/@v/v0.0.0-20180213035817-a1ea475d72b1.mod"
+hash = "d075c4e4b6624ea6f8031883c8d66ff430abc2ffe1fb4e89c3b9115699f29c3b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/chzyer/test/@v/v1.0.0.mod"
+hash = "7b0e1c7b009a0cb18d7e45ca3ca615014bf14e96c3bbdff5f47fffda51bd1a2c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/chzyer/test/@v/v1.0.0.zip"
+hash = "4025a598a01e950ee44ba078b493e61e527dad8171b6ba10b7ae30371dbc630a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/clbanning/mxj/v2/@v/v2.5.5.mod"
+hash = "11691959e04e2bf1aa20cd71e0d477e576ced1fb548dfe78c3a7b4a0f9595c0e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/clbanning/mxj/v2/@v/v2.7.0.mod"
+hash = "11691959e04e2bf1aa20cd71e0d477e576ced1fb548dfe78c3a7b4a0f9595c0e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/clbanning/mxj/v2/@v/v2.7.0.zip"
+hash = "4451f64589cac692c9caa68be16551d6391949379a5bceae5455070198dd0918"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/client9/misspell/@v/v0.3.4.mod"
+hash = "d1bc362dddd96fb3a43ed4b92aaab70aa6c7ef5a500d7f09564e3eb24abcf0b8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/cloudflare/circl/@v/v1.6.3.mod"
+hash = "2eeb15c166c5960d63e47e44432e12b93f1ab5ec997d6d61a0deb73d989ab5e5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/cloudflare/circl/@v/v1.6.3.zip"
+hash = "9aed6385d52ccd66e0a3b8cc093b5f0e7744640485405dd08c8ef89ef6bbeb06"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/cncf/udpa/go/@v/v0.0.0-20191209042840-269d4d468f6f.mod"
+hash = "05f5d4a77a84be45dedc80ebac5a38ef2fd1c6ff3faedad9c00eb31231181218"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/cncf/xds/go/@v/v0.0.0-20260202195803-dba9d589def2.mod"
+hash = "6ca3a45f07732c4a65537a01eee4f8907d951bd7506401c693fca5eadb709e1b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/cncf/xds/go/@v/v0.0.0-20260202195803-dba9d589def2.zip"
+hash = "6f1b8ceaaa6e773dba2595bfe7b75f54d98f901c8f1340d420138095b36778fa"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/cockroachdb/apd/v3/@v/v3.2.3.mod"
+hash = "8fb8ab1137b84a07905bc6dab753b6e640a6ac0131a9f47d74831e680504b0db"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/cockroachdb/apd/v3/@v/v3.2.3.zip"
+hash = "b71d9ca85316db743c8c2e9547f25bbb9c04cdff16871a36161e57ad87fb232d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/codahale/rfc6979/@v/v0.0.0-20141003034818-6a90f24967eb.mod"
+hash = "c7fcfda9cba63820ee2ffbcd3e1250dc444146b201f3a39b0cae86968f3fbc26"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/codahale/rfc6979/@v/v0.0.0-20141003034818-6a90f24967eb.zip"
+hash = "b15238554e2e66e045df44125055b8cf57fad45a0321b25b47c9fca48ecc8e32"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/common-nighthawk/go-figure/@v/v0.0.0-20210622060536-734e95fb86be.mod"
+hash = "89526ad327515659feb7209c7b2ae7809cf95511fadb257c8ad192278c071120"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/common-nighthawk/go-figure/@v/v0.0.0-20210622060536-734e95fb86be.zip"
+hash = "d0e1080f421d295735e6084ca0879bcf00b059d2af2246679be96a230b71c456"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/coreos/go-oidc/v3/@v/v3.21.0.mod"
+hash = "e3284f45197ed5f111a7ca3e090f344b6471ee20fe58f1b15299b75be77bc032"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/coreos/go-oidc/v3/@v/v3.21.0.zip"
+hash = "cb2ec6d0b1e492fe1090e181bac867dfb3ad32a9b8e51add807c1d29d42bbc16"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/cpuguy83/go-md2man/v2/@v/v2.0.6.mod"
+hash = "bb81a9e2d14d9a586f0591853bdaad230d8cdf0d8d6ffa71dddae249ad573cc9"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/cpuguy83/go-md2man/v2/@v/v2.0.7.mod"
+hash = "bb81a9e2d14d9a586f0591853bdaad230d8cdf0d8d6ffa71dddae249ad573cc9"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/cpuguy83/go-md2man/v2/@v/v2.0.7.zip"
+hash = "9ad5f2cbc644c0bb648a9b182d6b70f92e7ac4dfab5cf0ef746bbeef944fda59"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/creack/pty/@v/v1.1.24.mod"
+hash = "a3979fd32c00f35d17eb3b97d0b3cc6f4efb057bf78271361fa773531e601531"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/creack/pty/@v/v1.1.24.zip"
+hash = "754e25253e76a5583b80d57d3add3afe68fc4d9f2a490968a9d1eda8c8fd8815"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/cyberphone/json-canonicalization/@v/v0.0.0-20241213102144-19d51d7fe467.mod"
+hash = "55f88f79a57c1fbdbc11ad2f170fc5435288fb889a5b19cea79f3bd566518534"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/cyberphone/json-canonicalization/@v/v0.0.0-20241213102144-19d51d7fe467.zip"
+hash = "9492fa89d9f2543890346672d239c494ccba4073be51f338b50e8f749792e25a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/danieljoos/wincred/@v/v1.2.3.mod"
+hash = "ad34e5960e261cb0e08e931baf7450b8faa942b14bd52f09a213a396238e55d6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/danieljoos/wincred/@v/v1.2.3.zip"
+hash = "a24ece3a299344e6c6cb45da1b5c147e6b14d074a8cfedd7d66488a63ca9dbd5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.0.mod"
+hash = "bcb29393251237b79a17b6c19bf29134f43e8f438c3198988fcd461a1cdf05cc"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.1.mod"
+hash = "bcb29393251237b79a17b6c19bf29134f43e8f438c3198988fcd461a1cdf05cc"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.2-0.20180830191138-d8f796af33cc.mod"
+hash = "bcb29393251237b79a17b6c19bf29134f43e8f438c3198988fcd461a1cdf05cc"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.2-0.20180830191138-d8f796af33cc.zip"
+hash = "b4d0923b169b194f0016ec46f3df1ab0c68e27999743e43fe2de59ecb2484128"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/decred/dcrd/dcrec/secp256k1/v4/@v/v4.4.1.mod"
+hash = "2b9c7ed2ce57cd2adb4c10902e10d17554dcccc9929ee3a6533c6d83ebd9f3d1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/decred/dcrd/dcrec/secp256k1/v4/@v/v4.4.1.zip"
+hash = "00ff35756d77aff4be22487a4b35819ff235371745b30475264ea8dcb04c37ca"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/depcheck-test/depcheck-test/@v/v0.0.0-20220607135614-199033aaa936.mod"
+hash = "051bc7f781eeb5ad4a1873944508076d578830ce4124c00531e6dc21600bb4e6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/depcheck-test/depcheck-test/@v/v0.0.0-20220607135614-199033aaa936.zip"
+hash = "1bda3cad623715c5a138efec52c0388b1fb33b7b5c61a9440b4287b4151ff3fe"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/dgraph-io/badger/v4/@v/v4.9.6.mod"
+hash = "ed25db129cec4375c55e625abe3178c3fe188a285f11012ce68e6fd8cee9f178"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/dgraph-io/badger/v4/@v/v4.9.6.zip"
+hash = "f1b41e7c0114195c44ac816fba9d17dcbaf20a0587c1216e0d7ebe499a647bce"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/dgraph-io/ristretto/v2/@v/v2.2.0.mod"
+hash = "9ef13ccbe232b22bcd0a724fa6659c4b6a1f40f4deaea530f990bff64a38d2e5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/dgraph-io/ristretto/v2/@v/v2.2.0.zip"
+hash = "a556ffc80401dfaad3ae2420e6bd9e2ecc36dc28cd50717bf74c7caa4ada1af0"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/dgryski/trifles/@v/v0.0.0-20230903005119-f50d829f2e54.mod"
+hash = "f9d4b9cb90328daa02dadaaf652f6481e30b4f734ccf7dd02023f93997965201"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/dgryski/trifles/@v/v0.0.0-20230903005119-f50d829f2e54.zip"
+hash = "685448e350e2d0dbb88b7087a32edbba3645134ec257bb57f33ea96c98b9067c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/digitorus/pkcs7/@v/v0.0.0-20230713084857-e76b763bdc49.mod"
+hash = "a5b46095924ba4dd321cbe99606f8dbe0bfa1a8de7a0a6bd11e6a2166bd21c63"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/digitorus/pkcs7/@v/v0.0.0-20260821105541-05f79448fa77.mod"
+hash = "809d588560956c93c24571087248b86351aa2740f66c7e1cb101b24b555b7826"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/digitorus/pkcs7/@v/v0.0.0-20260821105541-05f79448fa77.zip"
+hash = "8f613831b9cb8fd21a01a941e6cacf01177f84e0a9e12e1556d9507898e30a1e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/digitorus/timestamp/@v/v0.0.0-20231217203849-220c5c2851b7.mod"
+hash = "e3757f9764a2a8cef24777cd2bbc1be95d98260364551b91843d9c59cfdeb08f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/digitorus/timestamp/@v/v0.0.0-20231217203849-220c5c2851b7.zip"
+hash = "0e79eb53bb9d500f26e33a58bb0cced31d72f91b3205c7685e6126cce267c683"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/dimchansky/utfbom/@v/v1.1.1.mod"
+hash = "a34a2d63f18472cff12bb0a6d29d758c75a29053e766c949412534eafba31bd5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/dimchansky/utfbom/@v/v1.1.1.zip"
+hash = "0c1a11101602d5f57ac3e790c0b72e09ff87d8d535535f43fbee9e6a42327350"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/docker/cli/@v/v29.7.2+incompatible.mod"
+hash = "c43f3501c5704f110a12749dbcfb94f7c7a5b0d5fd5facb978626d31ce0cb821"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/docker/cli/@v/v29.7.2+incompatible.zip"
+hash = "d532f44e62ee4d1f43ef4bdd27ccaf2a22a22044151df61908169c7baa4abdd5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/docker/docker-credential-helpers/@v/v0.9.5.mod"
+hash = "9a66da241d94521eb8d3c2dc67c2afd337324fb4e2e25568867fb1ab4c920c24"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/docker/docker-credential-helpers/@v/v0.9.5.zip"
+hash = "2a01551502cf37b523c7137d92ec8fbc99aaa5a4b83b2b8f27fb0b47a394b3c5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/docker/go-units/@v/v0.5.0.mod"
+hash = "ed45577dfb3562bc693dced91b172f710f1a9089c40808529f447348754e0c58"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/docker/go-units/@v/v0.5.0.zip"
+hash = "039d53ebe64af1aefa0be94ce42c621a17a3052c58ad15e5b3f357529beeaff6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/dustin/go-humanize/@v/v1.0.1.mod"
+hash = "4325999d0a6841031258a2561c22879d9fbdf77abc6b32a17b1cb6edf0810fb2"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/dustin/go-humanize/@v/v1.0.1.zip"
+hash = "319404ea84c8a4e2d3d83f30988b006e7dd04976de3e1a1a90484ad94679fa46"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/eclipse-keypont/crypto11/@v/v1.6.8.mod"
+hash = "e22c8b0d59dca67a1fbf042e1e28994d47ee055925dce62068ac080017ff2780"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/eclipse-keypont/crypto11/@v/v1.6.8.zip"
+hash = "8ae404acd6a9ccd4d0b41015a7a7dda5569e783710b3dc9947f7ae8480c239aa"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/emicklei/go-restful/v3/@v/v3.13.0.mod"
+hash = "de61515c41eaf0be524b2c8aa7a3f321b339f19788129ac44449af7e1278fd5e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/emicklei/go-restful/v3/@v/v3.13.0.zip"
+hash = "06bd60484b324de0b8e4366d4ed326db2e1dc730459b46e19a5306a108439c77"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/emicklei/proto/@v/v1.14.3.mod"
+hash = "788e2b2f6b33bb0d90dd8cb0461d4f9b060dc2c025173b1a838f2ad6a477d930"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/emicklei/proto/@v/v1.14.3.zip"
+hash = "bb06405e5df4c1b41a7f962866e9d50866f9f9bd6b7e2282938b3b57bcaf556e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/envoyproxy/go-control-plane/@v/v0.14.0.zip"
+hash = "79424a75c005ee0981601e44449347c62a3f35b3b2ea57af79a89c1f31d80906"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/envoyproxy/go-control-plane/@v/v0.9.0.mod"
+hash = "2e0f3c5940c6930bce03f0c8cd1724dd93d4d30c6b1c5ae2ee4e3039f0215c07"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/envoyproxy/go-control-plane/@v/v0.9.4.mod"
+hash = "6309f752f7d45b74c97e3f8e0e54fc47e604d965b528e60fa68a46317ecb44dc"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/envoyproxy/go-control-plane/envoy/@v/v1.39.1-0.20260819172001-e6e3fd93e4be.mod"
+hash = "47277ae18527e2aef36da0dcf38c9bc4b1cb28ed87db72bff65ab59f3bd4b94e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/envoyproxy/go-control-plane/envoy/@v/v1.39.1-0.20260819172001-e6e3fd93e4be.zip"
+hash = "04f56d99c45c2e94c4e9ad77bc39d1e0258859ce344df463bdd5443f02e778e2"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/envoyproxy/protoc-gen-validate/@v/v0.1.0.mod"
+hash = "c8e2e1bf931ad31ab4a5a32673eff764398fbf9cbc6c31bbf005c7c904fc69aa"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/envoyproxy/protoc-gen-validate/@v/v1.3.3.mod"
+hash = "a6d1c9cd0c0384f119901637ace30d175f6c0a59b99035494f23ebef1ac0d03a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/envoyproxy/protoc-gen-validate/@v/v1.3.3.zip"
+hash = "83a909ec95b94609da1f610a866e0553dd4ac3a7b485f7dc5c734692fa326754"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/fatih/color/@v/v1.18.0.mod"
+hash = "8732da74f45ec4c0ea5a7a3072c4d458aafb6102af75155d459dcb70afce6ae6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/fatih/color/@v/v1.18.0.zip"
+hash = "4dc6907b7f6807b37c21ad527d966437d398f03472115f471eaa8fe5875363d3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/felixge/httpsnoop/@v/v1.1.0.mod"
+hash = "e6c8e044418c809ceea7acbc002c297bd433ea635e0ac9e4fc2019c9bf895b6e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/felixge/httpsnoop/@v/v1.1.0.zip"
+hash = "e3405a361843f8e69f64e41b523512925cd50fd5ea108b7912534922c31b00e7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/fortytw2/leaktest/@v/v1.3.0.mod"
+hash = "4be424841273cc84145a8f158dd5a7a9fde3cbe6960222f881bb608edd906b89"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/fortytw2/leaktest/@v/v1.3.0.zip"
+hash = "867e6d131510751ba6055c51e7746b0056a6b3dcb1a1b2dfdc694251cd7eb8b3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/foxcpp/go-mockdns/@v/v1.2.0.mod"
+hash = "d9d05c7c3d7976d541a5dd51c37b8cfcc3bc41cb5f4bcfebeca926385b3bc37a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/foxcpp/go-mockdns/@v/v1.2.0.zip"
+hash = "9079d831c848f584af90b17609501ba9228a5b8e5c99a8103a80f431e70f0f46"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/frankban/quicktest/@v/v1.14.6.mod"
+hash = "68b2ad84a2273d23bac4a5741775a3fa594a07d2a71f80e847a7d63c53a5bd9f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/frankban/quicktest/@v/v1.14.6.zip"
+hash = "8c7377023523780b2a6508f3c06bd3bbefd3dda064533ad6ff6724986234988d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/fsnotify/fsnotify/@v/v1.10.1.mod"
+hash = "7f66141649a948423ba88d648bf44b111bdf72f556cd55d01dea8a50fcbe287f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/fsnotify/fsnotify/@v/v1.10.1.zip"
+hash = "b2c6a334e0d518da2e046066bdd9da34cb26bad6df9f17701802d3de522ab016"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/fsnotify/fsnotify/@v/v1.4.7.mod"
+hash = "ea2d0a6a0e84f5d39d0c05711a55dafb1d56a974a1a9187fb24e8657196c5454"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/fsnotify/fsnotify/@v/v1.4.9.mod"
+hash = "0dab08a9d390fa423979b281c8a30adf6368579945519dffa568ebe6f754a036"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/fsnotify/fsnotify/@v/v1.5.4.mod"
+hash = "a2df4bd34fb60e6ed2f4b53f8e5fe31e45fbbbced2e502c9dcba8b34fc76f9e7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/fxamacker/cbor/v2/@v/v2.9.1.mod"
+hash = "d7bbc7167a38275831838773356370c370d2ce3ed28c60486f52cdd5a799c92b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/fxamacker/cbor/v2/@v/v2.9.1.zip"
+hash = "e1e319f75e5565aab662a6afd7ddc1565ab415bd46ee82ff4958fde909da20eb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-chi/chi/v5/@v/v5.5.0.mod"
+hash = "7eb620f0fce870d93eaba87bf6f8c36284db786108030ca229a5016461797090"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-chi/chi/v5/@v/v5.5.0.zip"
+hash = "39f8416f36d5b177b0ce5d48cf21b3f460df9260feafab1fb8c1410fde0901dc"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-jose/go-jose/v4/@v/v4.1.9.mod"
+hash = "e069e6002d29495b8c2dc6cf0d3b56a075ec5be7abb6c2eb1a1c0845cb66b8b3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-jose/go-jose/v4/@v/v4.1.9.zip"
+hash = "75f13f1140b91aba36857582c12b72292de849cddc7ae326eb70a055946e3810"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/logr/@v/v1.2.2.mod"
+hash = "519b1d6da5eeef675b4a1857d628f05f110a2b8cb3c423b715fea80d0975a518"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/logr/@v/v1.4.4.mod"
+hash = "c496f30d700f02b49a1b50bc2486a27c2f74df3dce75d9db6d2d43975b381727"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/logr/@v/v1.4.4.zip"
+hash = "3ab107c1d280ce798eaa744efd595982fa709d4023f3f38d24189827483c1710"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/stdr/@v/v1.2.2.mod"
+hash = "0812160f77474d8dbf692b7caaee7fd5508448c705d9b54b5a3496ac44468c2c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/stdr/@v/v1.2.2.zip"
+hash = "9dd6893bf700198485ae699640b49bc1efbc6c73b37cb5792a0476e1fd8f7fef"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/analysis/@v/v1.0.1.mod"
+hash = "ae10af17f536b32177bd6bc665969a7081f94874e778bbee7deeeb17c924c14d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/analysis/@v/v1.0.1.zip"
+hash = "21bfff84474eac2116e6cf50aab288c4dbb9755787bd6bb8603b88fd47228328"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/errors/@v/v0.22.9.mod"
+hash = "6684241d3b507d67ae745d733b6587896f59ecdaa2473ffc876a8570604a8b48"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/errors/@v/v0.22.9.zip"
+hash = "051d8685c61791cb57083da18eff3639f0a00dc4357c28b1598b675cf29bcc59"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/jsonpointer/@v/v1.0.2.mod"
+hash = "2fa0666bf732818bd61b810c2476488cb8d96ba083dc58c0a912988801f5dd69"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/jsonpointer/@v/v1.0.2.zip"
+hash = "17f1ac86597f72014e1f6d4757b9c05163f7ad5eed211a1144704662e1ea5dd4"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/jsonreference/@v/v1.0.3.mod"
+hash = "36c5a09bfb210d249b9f22f9a0f4881b38cbac714fb0fa43c29994d769a7f531"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/jsonreference/@v/v1.0.3.zip"
+hash = "1adc237e7a6db50c84463be19e172add5b9a89228c3a2af946ff53520e647cf1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/loads/@v/v0.25.3.mod"
+hash = "aab2801dad69ec9f4eaebe8e34808465b60b65f0cc014bd702aa937d3ffc5447"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/loads/@v/v0.25.3.zip"
+hash = "0fd6f6fb6c7368fdbd9a90dab3186ac034a666f55c85d75eaa98869014d69fd4"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/runtime/@v/v0.33.4.mod"
+hash = "42de2efdbb83c46e6c3622d907223f7e33280bc8babe32f8b2c8bf65b1e51a13"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/runtime/@v/v0.33.4.zip"
+hash = "c18d4b38499d6fa3d96577ef67933f1015ff1248d230d018aec40d742b70e60e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/runtime/server-middleware/@v/v0.33.4.mod"
+hash = "dca4d6c5fc08e6c509edd1178589e6be601b01068bf3eb119b70aa15d3f1d1c7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/runtime/server-middleware/@v/v0.33.4.zip"
+hash = "90d8c019e389dcc9d352dbd182836e5ac61ffbfbe3487fb8b1892da4309faeab"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/spec/@v/v1.0.1.mod"
+hash = "52eb50e6ed197ca7eaf12739333f759d1ff0f173bf81b6f276736f498dec4e0f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/spec/@v/v1.0.1.zip"
+hash = "ca3c4cbdb2db4b86609e3ce26d7c52e64eb5b871c545936e9a133531a0251b86"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/strfmt/@v/v0.27.4.mod"
+hash = "004299117527e971126cd956c945318ef276b43a4883843b91c97cfbfca90eeb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/strfmt/@v/v0.27.4.zip"
+hash = "cf7554bea11e3dc0d276d20cf6b040656e4e327a0041880517d538990128f58c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/@v/v0.29.2.mod"
+hash = "dbfbc2b3c65e9022fab22824df0371a69c2b816883310216f06e069188db3bfb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/@v/v0.29.2.zip"
+hash = "7eb932c6e8d2c65399cb0ce05ac07ed6890e8be8f89f0e14c3633c13b9e6b5c1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/cmdutils/@v/v0.29.2.mod"
+hash = "5afa8cd344e451cfbe78528add1cc2910747c9a975dc0e39b3fda83115e47ace"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/cmdutils/@v/v0.29.2.zip"
+hash = "9d3718108fe466f6939a02798e77610850bd3972b26bb4be767277b80a74491a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/conv/@v/v0.29.2.mod"
+hash = "a17cc84663606a3a30102a53d52896e4918facedcc26b5703c9c38dbb621378f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/conv/@v/v0.29.2.zip"
+hash = "40f074336f5332566d1e591fef0213e1f5b66a056c529f23a742f00c48e9a98b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/fileutils/@v/v0.29.2.mod"
+hash = "47817bc69b061d23cdf3fe8bced47ccde0170dd59e1a4d5407edaca3318eee3a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/fileutils/@v/v0.29.2.zip"
+hash = "0df6e2bf0df5203870aefb951288b75edae2982c5ce7c74847e3f4ecfbe288b2"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/jsonutils/@v/v0.29.2.mod"
+hash = "71c6db4b0aafacc42dddeba4a93702304a0c55248aa6479430de4906106a2fd5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/jsonutils/@v/v0.29.2.zip"
+hash = "9501519560dd16e45329d8347494818cfaabae577a12a465a15a97690b870429"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/jsonutils/fixtures_test/@v/v0.29.2.mod"
+hash = "8980c8bd7533300b8105245c7d9457764c67583808d83f7d7a0ab940ccb1ef29"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/jsonutils/fixtures_test/@v/v0.29.2.zip"
+hash = "7fc9d8bd9e8945a401cd2ba9f7a59560a77db2ba2ca08faf735265089cd08161"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/loading/@v/v0.29.2.mod"
+hash = "68445b16ec312d0222f49cbf91e0ec4201d4834df9785c857f4cf362185432f2"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/loading/@v/v0.29.2.zip"
+hash = "cda07b9e0b9a53015118fac77ca11c733bac26e7bbb3b89089cef24f1e3c5271"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/mangling/@v/v0.29.2.mod"
+hash = "7b039a7004cb29b8e26f0bb70b0736c25d61277f170155ea9006ac20a074d101"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/mangling/@v/v0.29.2.zip"
+hash = "ac4e040b22930aec1a70d099192a6fbbf68c9c7b624d50ab8f6faf08fb8859b8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/netutils/@v/v0.29.2.mod"
+hash = "f328395310d80c5eb5fb629a7bead318f46611d8a65c28b7ed9f62c6dcf502c2"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/netutils/@v/v0.29.2.zip"
+hash = "e5cfc45406c88b20b54481afd011685bb2419a74ed7032348f9fea15d034e3bd"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/pools/@v/v0.29.2.mod"
+hash = "4bf28b320c6946bdeda1751b0488754272bcb98457d8d2d3d6db7fea819d33f6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/pools/@v/v0.29.2.zip"
+hash = "896d9fd8b6d08753fcadd1f6f3e064068c8a5c0d7a9af58d4ecdbdfbf07afa0c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/stringutils/@v/v0.29.2.mod"
+hash = "9f9d1b8ae6b05d555a0a8509aa55bd3620aeaa57b5a756fb67e0247f8ea6025f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/stringutils/@v/v0.29.2.zip"
+hash = "f48ab90eedafb4059e96fcb9bb63c9bf47b6a7a03f2c191dcf9d5698e2c9700e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/typeutils/@v/v0.29.2.mod"
+hash = "01d92c9ddb4be93d2a00268fb2f3596cecdd66fdc9a029f2e840566b4932f70a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/typeutils/@v/v0.29.2.zip"
+hash = "3029ba8a7894271a67db1bb24ebfb8e4945b960234167f0fa9c2fcd3fb13ac8d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/yamlutils/@v/v0.29.2.mod"
+hash = "fe4bfa8fd17ddd968429612763ca6f5ccdb200999f02cfd86679b55b7aa7e20c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/swag/yamlutils/@v/v0.29.2.zip"
+hash = "d2dd896648b99f6bd5c09e95c15002da7cedc36339cd53875e8ff1f70429109c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/testify/enable/yaml/v2/@v/v2.8.0.mod"
+hash = "fd371ea68a8f52b3dc663aa52836537d3e05bb7a6f8cf854ffad27729cb36cd4"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/testify/enable/yaml/v2/@v/v2.8.0.zip"
+hash = "a5e70a4189c68268a07460828ef8c74be4b133a8ee5aa25b00ea7c9bf5abf8c4"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/testify/v2/@v/v2.8.0.mod"
+hash = "076a5c97e9e8062c3d6b8661773a47bf09050d1f2467dff12531d4992c7ad6a7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/testify/v2/@v/v2.8.0.zip"
+hash = "5e0a75713f4998ca45ba997bfeefe3ca2f27e2ca9e754aca33e16beabf131c4f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/validate/@v/v1.0.1.mod"
+hash = "700e32576e9053ebf5d831b458e81fbe551644953f625371ab8d5e3039b92dab"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-openapi/validate/@v/v1.0.1.zip"
+hash = "846c4f6680e5448f284c3a1cae73f0d6b6a111250abd36ff7ff3dac50b5563e0"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-piv/piv-go/v2/@v/v2.6.0.mod"
+hash = "3a392753ec7599a298bc3b28985a0d53f533810ef1326f929db56ef33e83b5b8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-piv/piv-go/v2/@v/v2.6.0.zip"
+hash = "31f852e91d6c35be18d7d282f6555e74e3aac2ba6077992455baf281fc0d293c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-quicktest/qt/@v/v1.102.0.mod"
+hash = "2f9fe3cadcc7baeeee7068510a4ae02486bd3807b222113e8711e81b14a5ad65"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-quicktest/qt/@v/v1.102.0.zip"
+hash = "cbcd567d482081f6379d844c6a75137f2bf9a89defd06046659951ca03a44134"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-rod/rod/@v/v0.116.2.mod"
+hash = "ced55a6de8d3bde7ba8993e68322c24f45c66ee880f1ff6e1dae8d3e9861d5c7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-rod/rod/@v/v0.116.2.zip"
+hash = "985245a8535cc24da8bb91cff4f10ece3daa7b4a25eb5df1800f04287c3e64de"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-task/slim-sprig/@v/v0.0.0-20210107165309-348f09dbbbc0.mod"
+hash = "875203669c50efd369628daa4876f494a1829fbe7f388b566d6d77c4df1228a1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-test/deep/@v/v1.1.2.mod"
+hash = "311037719d404cfba918be41fc9ca4b337b0610447ce5712e2187490ccaf6c7f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-test/deep/@v/v1.1.2.zip"
+hash = "7c9734656e0e0d74dd86df45037c6b2b71e2a58ad067649f0229c8612677bf16"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-viper/mapstructure/v2/@v/v2.5.0.mod"
+hash = "5393fe364f1a200c6a84ee2c7bf727f02c9e0b1f844ca13b188ca925f4718b08"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/go-viper/mapstructure/v2/@v/v2.5.0.zip"
+hash = "326f8e00f648af4ae8e6e18c606325e4206a92d6ed42f486dc2f4da8e1897547"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/gobwas/glob/@v/v0.2.3.mod"
+hash = "b5c6b172adc1878cd8e690ba9123b0a65753bacb38d87e6d683aca136d435578"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/gobwas/glob/@v/v0.2.3.zip"
+hash = "0cfe486cd63d45ed4cb5863ff1cbd14b15e4b9380dcbf80ff26991b4049f4fdf"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/goccy/go-json/@v/v0.10.6.mod"
+hash = "9027c83efc1eb1e1f4dfdc0ecd03d6de89dcb68ecae41d442485028f366fa98b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/goccy/go-json/@v/v0.10.6.zip"
+hash = "2296e77cc44facf3596ddd7a5866578a8450b59ad1583cbb70bfbfa77fe0dadc"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/godbus/dbus/v5/@v/v5.2.2.mod"
+hash = "d008ac84f404c6fbc7a1f378099dd21794843d10d6cdc129cfc403d39656f5a6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/godbus/dbus/v5/@v/v5.2.2.zip"
+hash = "5c6f37c725a481fb0f1e7866ae273429525d8cc6a6cace87da28e53370f5596a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang-jwt/jwt/v4/@v/v4.0.0.mod"
+hash = "885fa9e7e2976337502c9036b1e23a613a48cd8f1af387866321ded24124d1c9"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang-jwt/jwt/v4/@v/v4.2.0.mod"
+hash = "885fa9e7e2976337502c9036b1e23a613a48cd8f1af387866321ded24124d1c9"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang-jwt/jwt/v4/@v/v4.5.0.mod"
+hash = "0f8e678e6495b652c5c8aec1879c8171cd6ff1cf435fb47fe536362f88994299"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang-jwt/jwt/v4/@v/v4.5.2.mod"
+hash = "0f8e678e6495b652c5c8aec1879c8171cd6ff1cf435fb47fe536362f88994299"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang-jwt/jwt/v4/@v/v4.5.2.zip"
+hash = "ec5ee69a31fd478fc197fddce7c06dad1abe7543095a55c4ee6546ae79d99a0f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang-jwt/jwt/v5/@v/v5.3.1.mod"
+hash = "ce98fa479154259db056ded8254a6ae9c66f2b42e613e76ba0f026699b5e542f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang-jwt/jwt/v5/@v/v5.3.1.zip"
+hash = "5c9a74494e2bc746cee56558b5473252af5767f7ea4044caa9ea0fa2a056fec7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang/glog/@v/v0.0.0-20160126235308-23def4e6c14b.mod"
+hash = "9c9bafc0f52905afaa7164858b3a01a0cc3dc07da23030177ce487f727438958"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang/mock/@v/v1.1.1.mod"
+hash = "5c47c4f981ac63d37f1308647a20d75a148eb2a8f9cc0e7531f030afd0b229e0"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.2.0.mod"
+hash = "c0a2031bf277087749d8ccc432449f6b1375787eac8641dd2f930074231aafb4"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.3.2.mod"
+hash = "c0a2031bf277087749d8ccc432449f6b1375787eac8641dd2f930074231aafb4"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.3.3.mod"
+hash = "d52e12ad0b2848aeb7ab2522c3ef6d7e5762180f556216843612d2618e94f281"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.4.0-rc.1.0.20200221234624-67d41d38c208.mod"
+hash = "78c95913aee9dfebd1e84f8b862e98bb1848d1d3e9f22aaf909c4ef4f7e7293d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.4.0-rc.1.mod"
+hash = "eb386ed18bb8d6092974524bd0cda610ad87bee1a4485c9f01bccb713e7dab1e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.4.0-rc.2.mod"
+hash = "e2622048b96cd87173bd9aeb801a1010807a412e89529509e9a5099f1fc69ab4"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.4.0-rc.4.0.20200313231945-b860323f09d0.mod"
+hash = "1edf9512236391b88764083bde0391fc49864738432acfdcdd3229572dc71be1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.4.0.mod"
+hash = "0d092f7aa2877feb9e55aee2668286ebbf7e3d0711b1702d84c9225e4cca73f8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.4.2.mod"
+hash = "4bf5885d1ebdc6d270958379a741cd3b4f7aca016e874d8e8b1059110dfe9e15"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.5.0.mod"
+hash = "738cbb1de96b67a6238ac3b8081cd8b1bfb0daebcf6c9bbe8cbdb6d73baecd19"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.5.2.mod"
+hash = "7c8e7610527afd7724c7e8b7e843f132b0db61e8c9dd49dc589d430e8929bcc4"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.5.4.mod"
+hash = "c5f873c621cfaaf563f8b66a0501a5be14390cb0859e5187ce616d0312a6c8f8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.5.4.zip"
+hash = "9a2f43d3eac8ceda506ebbeb4f229254b87235ce90346692a0e233614182190b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang/snappy/@v/v0.0.4.mod"
+hash = "f56debc9765b8492979fefa31209b67c9627d90e2469c6159c940daf6d249905"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang/snappy/@v/v1.0.0.mod"
+hash = "f56debc9765b8492979fefa31209b67c9627d90e2469c6159c940daf6d249905"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/golang/snappy/@v/v1.0.0.zip"
+hash = "d712fef567e361d17e879f80ea53ebfdf529185a6bc74a2aa1996133ddd0a930"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/certificate-transparency-go/@v/v1.4.0.mod"
+hash = "d4ddb23f858ffd931b680519844a3db4860f5d6177580073a31ace1c6a91fcee"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/certificate-transparency-go/@v/v1.4.0.zip"
+hash = "43ea6cccbab18a9e08881ffac8b86a1d5631b1ad8b57ee3fd2e5d301f4973726"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/flatbuffers/@v/v25.2.10+incompatible.mod"
+hash = "cb44ac2050197d88d818288a3ef022582e356e63eceed9d4d8f5eacba729ead6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/flatbuffers/@v/v25.2.10+incompatible.zip"
+hash = "5f740234a99d0975da38a3c3647c51a5cc8a1991041d6e807f34046331671de6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/gnostic-models/@v/v0.7.0.mod"
+hash = "d7c113d94383eb3acf6dece22054fa47b8101ffaeca6e351d0c82ddfe3e8b953"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/gnostic-models/@v/v0.7.0.zip"
+hash = "797a05cd73a30624ece79633c4db4631676adc1f30f07a0a7051ab39beca96c8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.2.0.mod"
+hash = "9c2736ea2c03fb1d94b2a1d496aa1a51726c764f158b9f6cde1d7465fc90f412"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.3.0.mod"
+hash = "81df7917c225a9da7604b230d952fa278c60a8832c10d799385d134b05d5b087"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.3.1.mod"
+hash = "81df7917c225a9da7604b230d952fa278c60a8832c10d799385d134b05d5b087"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.4.0.mod"
+hash = "4036ab5636aa42bd313296cd3bfcb4c88912760c56a9e6655ae422d8767c80da"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.5.5.mod"
+hash = "4036ab5636aa42bd313296cd3bfcb4c88912760c56a9e6655ae422d8767c80da"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.6.0.mod"
+hash = "e7c7669d4a1dd589ba3e024ba27f43f293db611fe075ce20d7b884370d63febd"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.7.0.mod"
+hash = "31c874a1d2a18e62b0550f823ce7a575c8dec7f8fd9d4fa1959bb12d7f7c0f14"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.7.0.zip"
+hash = "64a9ce046f2c320e3783fba0d1f4a15f8a18f0b009b67bf27f7630919db3f539"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/go-containerregistry/@v/v0.22.1.mod"
+hash = "d1e80d9033113b5877b0b48d02db0fcee02f15d13d7ad61eff1c0cda93eea367"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/go-containerregistry/@v/v0.22.1.zip"
+hash = "74b381e8f3ea910c74bc20ec2524978fbb2cf5b4115bc58b12767eea55dec73b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/go-github/v88/@v/v88.0.0.mod"
+hash = "f8079c5a7ee41cde505eacbd3c4eacfb956a913bdef58dd079d4460643c00f17"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/go-github/v88/@v/v88.0.0.zip"
+hash = "ef4fd211dcff617c1406bc6bc9893745d7879c6d5f5a44e8aea90b8754d04b74"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/go-querystring/@v/v1.2.0.mod"
+hash = "13dacd2a2f20dc65fbf9f795ce21fb1d09ccb68920034dd99ba6f72f9e3e77d7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/go-querystring/@v/v1.2.0.zip"
+hash = "57b7ce2b82b33c68f59a224c6dd1305753e5ee3eecbefd09d43423a14f541e31"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/gofuzz/@v/v1.0.0.mod"
+hash = "fb009c01ee165bbaa85c85e8a3a794ea8e83f80714d4183465dc81d811b54427"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/gofuzz/@v/v1.2.0.mod"
+hash = "fb009c01ee165bbaa85c85e8a3a794ea8e83f80714d4183465dc81d811b54427"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/gofuzz/@v/v1.2.0.zip"
+hash = "5948f40af1923d8f98dc1d4191311030e40e0057fb255df19ebc0360f2faac16"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/pprof/@v/v0.0.0-20210407192527-94a9f03dee38.mod"
+hash = "d52f1eee332ede263bc47ded7403ada7fcbdc79a12bb827e982763b4700276a8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/s2a-go/@v/v0.1.11.mod"
+hash = "8f63c79c2bb08a10f9be339434cc0794c211c14a88f166d5754a07d68175239a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/s2a-go/@v/v0.1.11.zip"
+hash = "ee48fb249912b3e655080ad30d938d6b8f9864e1d16242879a69f51519745f86"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/trillian/@v/v1.8.0.mod"
+hash = "b185bd560ade55df767ac04dd8a88e135db87902b69e1f2213d9aac6dbe06328"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/trillian/@v/v1.8.0.zip"
+hash = "d8d77fd29d1cb84322590e725348550f4ca7690ec8a6ce7e3b39c2ad95b365a9"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/uuid/@v/v1.0.0.mod"
+hash = "73da47b6338b00a082fd451aa35a3273d3adc09b8e9bba98dab01091e402af6e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/uuid/@v/v1.6.0.mod"
+hash = "73da47b6338b00a082fd451aa35a3273d3adc09b8e9bba98dab01091e402af6e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/google/uuid/@v/v1.6.0.zip"
+hash = "d0f02f377217f42702e259684e06441edbf5140dddcc34ba9bea56038b38a6ed"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/googleapis/enterprise-certificate-proxy/@v/v0.3.23.mod"
+hash = "95f731ae68ff4a1e7716faa4dcbdd6402fa83806c50883525d6b494698cdef53"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/googleapis/enterprise-certificate-proxy/@v/v0.3.23.zip"
+hash = "32ff02358b87b237ed6eb6edb7e76aa6b1ade05fbd3c6cd88426323ea72a23a6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/googleapis/gax-go/v2/@v/v2.26.2.mod"
+hash = "8326d38c33db41c6042cbea13b740e793322e037e9d17248097c37a324ee4602"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/googleapis/gax-go/v2/@v/v2.26.2.zip"
+hash = "97c16d0f59fa00739d6ec77c6e21337f25c93162fc3e232b50173476579c8d0d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/gopherjs/gopherjs/@v/v0.0.0-20181017120253-0766667cb4d1.mod"
+hash = "944fb138bc57ae4e8ca52c34753248fdd2efbe060ed1e09862c59d59fb0b4feb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/gopherjs/gopherjs/@v/v0.0.0-20200217142428-fce0ec30dd00.mod"
+hash = "944fb138bc57ae4e8ca52c34753248fdd2efbe060ed1e09862c59d59fb0b4feb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/grpc-ecosystem/go-grpc-middleware/@v/v1.4.0.zip"
+hash = "e4e1845280f93ea81648d0e48d3c17e6610c7916a49171f73c150fbde8fa9bc0"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/grpc-ecosystem/go-grpc-middleware/v2/@v/v2.3.4.mod"
+hash = "4dfb27bf6ab163aa8baaf21bb7f303d86511f1def3d2bd7d7c3e3a5cf9b8dac1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/grpc-ecosystem/go-grpc-middleware/v2/@v/v2.3.4.zip"
+hash = "10ffaa39d2c571c4b279b303a37e78c1f297a8f090c7e1de15d64054c2ec7ef0"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/grpc-ecosystem/grpc-gateway/v2/@v/v2.33.0.mod"
+hash = "9f056c1e7d81456a8eefea65ed9c04a3a8d21983a1b5c533aa2ecaba4f354acf"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/grpc-ecosystem/grpc-gateway/v2/@v/v2.33.0.zip"
+hash = "37dcc2ca4d3be63b766803ac1c077d4acf7ea6591ec7997070f9df4481066a1d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/errwrap/@v/v1.0.0.mod"
+hash = "93985e11af40e6301f25d7f83cc4032d2d6d22f338aee277471a89364c700b29"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/errwrap/@v/v1.1.0.mod"
+hash = "93985e11af40e6301f25d7f83cc4032d2d6d22f338aee277471a89364c700b29"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/errwrap/@v/v1.1.0.zip"
+hash = "209ae99bc039443e28e4d6bb66517d1756d9468b7578d31f1b63a28103d8e18c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-cleanhttp/@v/v0.5.2.mod"
+hash = "5f02d28672d1bc0c8ea1fc95699582c7595495b4f8606bd551591cebe3daa011"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-cleanhttp/@v/v0.5.2.zip"
+hash = "e9f3dcfcb33172ba499b4f8e888169252d7f1e072082182124a6e2053523f7df"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-hclog/@v/v1.6.3.mod"
+hash = "ad842f365a0834bf8aabb8ce10985deb7991daf45cc6c5ac0705f4b0eae4fb05"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-hclog/@v/v1.6.3.zip"
+hash = "ebab3136e5327ad17606485f633c2d033c61eadb843b2f3629b6d65d6fbb1400"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-multierror/@v/v1.1.1.mod"
+hash = "6b44c7b8cf8c5ec59df682c5e882d5daf4d4a2f036a98f9e5add13919bc22d0d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-multierror/@v/v1.1.1.zip"
+hash = "972cd841ee51fdeac69c5a301e57f8ea27aebf15fddd7f621d5c240f28c3000c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-retryablehttp/@v/v0.7.8.mod"
+hash = "099ff2b88e2ed64f7222f84a8d7cbf7e727261d4d181338a68184fe9f60dc49c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-retryablehttp/@v/v0.7.8.zip"
+hash = "9e2c175e4af37cdfeba28ed89250ad1fd691eda0fab167fafa9928222646b71e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-rootcerts/@v/v1.0.2.mod"
+hash = "35a1cf75e24cb06f2b6013c16fdfbb13b740a8dd289fc33214b0c03b29976513"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-rootcerts/@v/v1.0.2.zip"
+hash = "864a48e642e87a273fb5ef60bb3575bd74a7090510f93143163fa6700be31948"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-secure-stdlib/parseutil/@v/v0.2.0.mod"
+hash = "ff8dfe492601be6c96e6423ac0682b04c7019bfe758b213cdb8c5ed7216b3d5a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-secure-stdlib/parseutil/@v/v0.2.0.zip"
+hash = "715aecec5d925467704774d3ab4bd3c4eead5ddb525a4bceb06c6f1e697ddba8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-secure-stdlib/strutil/@v/v0.1.2.mod"
+hash = "d917c78e26192161a179c7ea4f1fc407602586c660a677b4a0d256746b294698"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-secure-stdlib/strutil/@v/v0.1.2.zip"
+hash = "8070c67bc97e15488b99b172ddb6631412dca0fcb8cea90e37fe55d95e1af00a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-sockaddr/@v/v1.0.7.mod"
+hash = "4211f73ac7f74479a5250c373e08ec93a5bdbf5b7565ef78379fdb997f9a3e83"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/go-sockaddr/@v/v1.0.7.zip"
+hash = "53ea8d77b68056fe7f40a53338aa73ed6ddca9558fe1156804070a060f1a930f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/hcl/@v/v1.0.1-vault-7.mod"
+hash = "2dfdfe886be6165b7de82e00dc3514e171615612e578d1aa19105755eadce2e0"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/hcl/@v/v1.0.1-vault-7.zip"
+hash = "84fea514e70253c65e3caf90a8d9f366808bdfb4099914d1e6ab0d1fdba976b7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/vault/api/@v/v1.23.0.mod"
+hash = "4eae17cd71523cd1321fc184d88ef4ae434faa1c4a7e3821ff91a957b0f4c319"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hashicorp/vault/api/@v/v1.23.0.zip"
+hash = "475fa3034ee78afd44ea82a1098424b172672bba26b10a3d8dd636cdefaa077b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/howeyc/gopass/@v/v0.0.0-20210920133722-c8aef6fb66ef.mod"
+hash = "862e88b0c85fffcd9051230d2bb958753f873e5d8e98f67f0b60eb8f1c388888"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/howeyc/gopass/@v/v0.0.0-20210920133722-c8aef6fb66ef.zip"
+hash = "00098a455d6323b0124492626ce50bfa4552d3fcccffb5b85232f795d76eb8cf"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/hpcloud/tail/@v/v1.0.0.mod"
+hash = "0005c9955199580a5b950e2a03416555cc0dd8d362ed9a919b4a266b837e209a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/ianlancetaylor/demangle/@v/v0.0.0-20200824232613-28f6c0f3b639.mod"
+hash = "1d0a9d9779b87484af4fdb9b596e6632989c828a027a16cebaa4d21c9bdb3dea"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/in-toto/attestation/@v/v1.2.0.mod"
+hash = "f8bf99c7a6382e48e384c2b62ffc0495080744b51427cad94d5b768a559fbef1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/in-toto/attestation/@v/v1.2.0.zip"
+hash = "755f95c2361aed959041c47cb145c3e98130c7b038506c2c9206a72f6f0a1f6a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/in-toto/in-toto-golang/@v/v0.11.0.mod"
+hash = "edd4381968c99e594857146ef464c723159170023024740c09642189d3cde076"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/in-toto/in-toto-golang/@v/v0.11.0.zip"
+hash = "eb4aa5358ed3ffc9ce44e82bb04fe03d1d8af6ae8e441b82c2b8bf64be78b2aa"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/inconshreveable/mousetrap/@v/v1.1.0.mod"
+hash = "1c1b15911aa8a0bd5cd0f6670ec23d1086496f3615fdf53306aff2b476ce9be1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/inconshreveable/mousetrap/@v/v1.1.0.zip"
+hash = "526674de624d7db108cfe7653ef110ccdfd97bc85026254224815567928ed243"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/jedisct1/go-minisign/@v/v0.0.0-20230811132847-661be99b8267.mod"
+hash = "f8d729ade6e80db1681f56bd1c81ee15ea9bbd6f40eff509596d5cb0ebcd8175"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/jedisct1/go-minisign/@v/v0.0.0-20230811132847-661be99b8267.zip"
+hash = "5c8c88dd60cd9c2214a38f5ce42d39c05aafb58a92909c2bc1f49e430d59b1d5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/jellydator/ttlcache/v3/@v/v3.4.1.mod"
+hash = "dea170d4748bb32baa460d8f38aff6bb3d7ce02fbc6d102b091da2fe0c7591ca"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/jellydator/ttlcache/v3/@v/v3.4.1.zip"
+hash = "486223b9991aa002512e87b68f2db74fad86aff9002bf2ee04b19f19446ce31b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/json-iterator/go/@v/v1.1.10.mod"
+hash = "45bc9de2a05f3378f7a9de50b23b0f40683ec10ce9e5eb93336f357edaad7a32"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/json-iterator/go/@v/v1.1.12.mod"
+hash = "518e57c22d1781c59ab33788c9a9fc2edc43583ef7c9fc8892a3490c12d61226"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/json-iterator/go/@v/v1.1.12.zip"
+hash = "d001ea57081afd0e378467c8f4a9b6a51259996bb8bb763f78107eaf12f99501"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/jtolds/gls/@v/v4.20.0+incompatible.mod"
+hash = "36d5a8f7e885fc4a9afc85264f4601186c26ba2396777d523524457ace9f0936"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/kelseyhightower/envconfig/@v/v1.4.0.mod"
+hash = "f988022f353716a67f6946b6cd3c8a6e820307b612e32bb3c1633de5e9fed5b3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/kelseyhightower/envconfig/@v/v1.4.0.zip"
+hash = "af674112c38290862e5f59fc2867b81f7b0e623ec2fd1465cd3812e538b351d3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/keybase/go-keychain/@v/v0.0.1.mod"
+hash = "edf93d90bd575dcf3935df71f8f647c0f76e7c762e65e4746407e1b70ea31a92"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/keybase/go-keychain/@v/v0.0.1.zip"
+hash = "9514a68da08d39d60a47640bef049e44c829aab5dbbddd03d272e9252039a5c7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/klauspost/compress/@v/v1.20.1.mod"
+hash = "0d4e90d99acbc19eea5706e7390f8c925b26b1f5861385bb4f1321d454a1d48c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/klauspost/compress/@v/v1.20.1.zip"
+hash = "eedb58d7e4a65669f9a290536646cbfe4188112368424b56a8c75cfdadb27dea"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/kr/pretty/@v/v0.3.1.mod"
+hash = "84f3e40803b1ebd4a802e55794b9997df0b173c4809e8572ff9042ec558ca1bc"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/kr/pretty/@v/v0.3.1.zip"
+hash = "ecf5a4af24826c3ad758ce06410ca08e2d58e4d95053be3b9dde2e14852c0cdc"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/kr/pty/@v/v1.1.1.mod"
+hash = "6da4c9c7364446894e5ef877e19f985cd51d671ce6e8f4ca87862b449f6dd7f6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/kr/text/@v/v0.1.0.mod"
+hash = "2fba9529e5c13dde62f371ef7383baf04d7132501dac6aa08e910f9ec0bf85c5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/kr/text/@v/v0.2.0.mod"
+hash = "f63879b204f6ce895cea53594b814f5ac0af08486b33b1ca79c657384efbc726"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/kr/text/@v/v0.2.0.zip"
+hash = "368eb318f91a5b67be905c47032ab5c31a1d49a97848b1011a0d0a2122b30ba4"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/kylelemons/godebug/@v/v1.1.0.mod"
+hash = "1605871e895331a39f5952559ebbc91228d86b8100354f857b562866eca5bb13"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/kylelemons/godebug/@v/v1.1.0.zip"
+hash = "dbbd0ce8c2f4932bb03704d73026b21af12bd68d5b8f4798dbf10a487a2b6d13"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/lestrrat-go/blackmagic/@v/v1.0.4.mod"
+hash = "4cc3855e370302f1e517b0d437c83c28943a306c6122b4d5bc931de7c94c4491"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/lestrrat-go/blackmagic/@v/v1.0.4.zip"
+hash = "4775ca8eab443a882cc1772c25716810a889d478746c6a405f559750de42dce6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/lestrrat-go/dsig-secp256k1/@v/v1.0.0.mod"
+hash = "7a848ba3ac36e75cffdcb1667f9fdc1353f08cffc44bf3076d7a79fb47e811d9"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/lestrrat-go/dsig-secp256k1/@v/v1.0.0.zip"
+hash = "1d1dbde8d45f731b491fe1de12eeb18ceea0b3bb32592c29f2f545f81cdcf364"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/lestrrat-go/dsig/@v/v1.3.0.mod"
+hash = "210fbd4e7070476134db12d4ad17d3455235289d3caf51f71e1faa9d042db762"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/lestrrat-go/dsig/@v/v1.3.0.zip"
+hash = "0e3dd5d07c780d25eb4cc8159d85f46b15ca8a162b6a8db2e95d4b669e85d289"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/lestrrat-go/httpcc/@v/v1.0.1.mod"
+hash = "5f132614c722a45b16753efc3667f8dbe24587e9808f3fd772991752ba3b083b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/lestrrat-go/httpcc/@v/v1.0.1.zip"
+hash = "d75132f805ea5cf6275d9af02a5ff3c116ad92ac7fc28e2a22b8fd2e029a3f4c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/lestrrat-go/httprc/v3/@v/v3.0.6.mod"
+hash = "ea0569d803f304f024f0b819a69a24ab59803d359680273c1a72bf3e10f0cf33"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/lestrrat-go/httprc/v3/@v/v3.0.6.zip"
+hash = "e9c724825002e7c25c54fbd1d7379d653dff4a7425cf0bf08814d864795ec664"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/lestrrat-go/jwx/v3/@v/v3.2.0.mod"
+hash = "8aed0290e0af06470ce78759612028c44c601c9c00231c9f63381f8ca0a0b5ac"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/lestrrat-go/jwx/v3/@v/v3.2.0.zip"
+hash = "65edf4e87a6515a4b6348e0e600ea8790d8209a66f23bea56eb6c325ce890eff"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/lestrrat-go/option/v2/@v/v2.0.0.mod"
+hash = "95f2b0c560ecdd9427c136250cb54bd69ec41936593603310037ea8daeb24d8b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/lestrrat-go/option/v2/@v/v2.0.0.zip"
+hash = "3456bd01638c67da62570123f3d12f5996d0a01ed521959c2fc85aa83d3ee94a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/lib/pq/@v/v1.12.0.mod"
+hash = "95aa0cfe3f3fa5821805cccfd885595eb862e91a3beb802da86dc15714c1d229"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/lib/pq/@v/v1.12.0.zip"
+hash = "9f73a63fe5708c2339a0102d11a6783ab15cd4acc9edc415ea54922e51de9e89"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/manifoldco/promptui/@v/v0.9.0.mod"
+hash = "ff58e97fff42ff41cf56baa203ab199079be085099e88de996419634d7b644af"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/manifoldco/promptui/@v/v0.9.0.zip"
+hash = "f8cb9d2dee31b12b2e25aad0b427aae602f608f840856667756f9531faa373b8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-colorable/@v/v0.1.14.mod"
+hash = "c199aee551968c8290b917524e0b232a862790a4831b0ed4cb43687e8c08aa18"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-colorable/@v/v0.1.14.zip"
+hash = "5e0e7925a070bb5bd11b4097e1a7b608167f0217ee83901b44c135f6e5e85c78"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-isatty/@v/v0.0.20.mod"
+hash = "1eeabef1b4d98db73c6c2073289163649bc9a044552aca86b9d592fe84eaa1c8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-isatty/@v/v0.0.20.zip"
+hash = "f2d5f89ca451577e17464b9bb596dc0d0ecececb5eaa63622c41b57cd0b7b8cc"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/miekg/dns/@v/v1.1.62.mod"
+hash = "ace3eb4e78bd5054707b24ac1eae7f7bed7a27b03a6ecc0260b2de9bae903dc2"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/miekg/dns/@v/v1.1.62.zip"
+hash = "468b7ffd2c69396ba98f1266d43f75251aaf8c6371b059c345611d63f4c5cd62"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/miekg/pkcs11/@v/v1.1.2.mod"
+hash = "f9b578b3c613be787edd33660fb21f0745565bbf3732f3dcce15cc9151f8e30c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/miekg/pkcs11/@v/v1.1.2.zip"
+hash = "fdd9780e272879ab80ce306d31c0bea3b72c5c39167b788ac93ee32d4842ce46"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/mitchellh/go-homedir/@v/v1.1.0.mod"
+hash = "ec2c40e2ac86bdd92d64a25589ddeef65227789a8f428bede86bdc42064f60f1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/mitchellh/go-homedir/@v/v1.1.0.zip"
+hash = "fffec361fc7e776bb71433560c285ee2982d2c140b8f5bfba0db6033c0ade184"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/mitchellh/go-wordwrap/@v/v1.0.1.mod"
+hash = "4f2239514c1de72e2f5b0f544b61d8c404eb2f04057d6ba1441875d7ac8311f0"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/mitchellh/go-wordwrap/@v/v1.0.1.zip"
+hash = "5f96426c4b3b3e90a9b7471568cb1d61d6a306744f5d4765a30fa8a61e1c0b47"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/mitchellh/mapstructure/@v/v1.5.1-0.20231216201459-8508981c8b6c.mod"
+hash = "d12bdf0950c494088fd93604ade1596974054ba165729d6ba133633c27daffe3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/mitchellh/mapstructure/@v/v1.5.1-0.20231216201459-8508981c8b6c.zip"
+hash = "1cc37cf0bb7849d0fb29daabe5597450c565e334564ed28eabf3f0602259733b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/moby/term/@v/v0.5.2.mod"
+hash = "69828447959873f9c825fb8d1ac4a6d068d668a2d48c8dfee673e9bec95bb22c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/moby/term/@v/v0.5.2.zip"
+hash = "f8d6e5c53992c640512ee45a9b6147a765bebe3d8d50e3bfe1e4ec3e052cd688"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/concurrent/@v/v0.0.0-20180228061459-e0a39a4cb421.mod"
+hash = "27a5e9f05c71089b6fd5e119fc1c8ce81f0c16da4ec3357157b1d85e2ba85ae2"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/concurrent/@v/v0.0.0-20180306012644-bacd9c7ef1dd.mod"
+hash = "27a5e9f05c71089b6fd5e119fc1c8ce81f0c16da4ec3357157b1d85e2ba85ae2"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/concurrent/@v/v0.0.0-20180306012644-bacd9c7ef1dd.zip"
+hash = "91ef49599bec459869d94ff3dec128871ab66bd2dfa61041f1e1169f9b4a8073"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/reflect2/@v/v0.0.0-20180701023420-4b7aa43c6742.mod"
+hash = "b455521ad42d16fab08ef1d7488c22ef240c94a86847360ad3a16719a087132b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/reflect2/@v/v1.0.1.mod"
+hash = "b455521ad42d16fab08ef1d7488c22ef240c94a86847360ad3a16719a087132b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/reflect2/@v/v1.0.2.mod"
+hash = "099ee58ec210155280692f9e2360f523272e525f06272754be7a2a44dbfa0623"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/reflect2/@v/v1.0.3-0.20250322232337-35a7c28c31ee.mod"
+hash = "099ee58ec210155280692f9e2360f523272e525f06272754be7a2a44dbfa0623"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/reflect2/@v/v1.0.3-0.20250322232337-35a7c28c31ee.zip"
+hash = "49f3fb0f76b1b98b52b5e6e8eab2a48454eab33904b937625941c28138a7fea4"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/mozillazg/docker-credential-acr-helper/@v/v0.4.1.mod"
+hash = "66a4550c2f0184bb619509baaf44db73487290992d5bf242ff6f40ed0fbda2c4"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/mozillazg/docker-credential-acr-helper/@v/v0.4.1.zip"
+hash = "1ed9c2a7fe334a9ef719b23b46f637a4339ecf9ddf37e33e56a90e3cc8760bbf"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/mozillazg/docker-credential-acr-helper/pkg/acr/@v/v0.2.2.mod"
+hash = "0a6a26aa310b87eec23b1f32bde84d5e1bc57f4b9ec9bd3d304417dbd122df87"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/mozillazg/docker-credential-acr-helper/pkg/acr/@v/v0.2.2.zip"
+hash = "766735251adbae1984eb7d3a4b9e676857960d2705df315331c0921303403e4b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/munnerz/goautoneg/@v/v0.0.0-20191010083416-a7dc8b61c822.mod"
+hash = "90d8fdca000e05d751cfafb1546f4a1440a5696ab06c8c91c365cf9bbbc8bcef"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/munnerz/goautoneg/@v/v0.0.0-20191010083416-a7dc8b61c822.zip"
+hash = "3d7ce17916779890be02ea6b3dd6345c3c30c1df502ad9d8b5b9b310e636afd9"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/natefinch/atomic/@v/v1.0.1.mod"
+hash = "82155770b97f7d0d213410b2d68311fbe698fad4992ca0cff8855248eb389bd5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/natefinch/atomic/@v/v1.0.1.zip"
+hash = "25df4a9727bd8750557a848d9066503c2e0b1788821be4db87377fd202254ed4"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/niemeyer/pretty/@v/v0.0.0-20200227124842-a10e7caefd8e.mod"
+hash = "8f1401890801165bbd3da1758c6c96438f12aa3248666ac1581c18a864244d47"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/nozzle/throttler/@v/v0.0.0-20180817012639-2ea982251481.mod"
+hash = "da1f4849348484f78feb068ed9105c0c2d133249c606d5e4510f98e18df20de7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/nozzle/throttler/@v/v0.0.0-20180817012639-2ea982251481.zip"
+hash = "660c8605727fc99ef3c71706592138b59cc6cd4d63be978b2371887626499b75"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/nxadm/tail/@v/v1.4.11.mod"
+hash = "8597efbd4c800b7f411d80a74a1106cbb6c634fefd7288998a23a9220c29250c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/nxadm/tail/@v/v1.4.11.zip"
+hash = "c42a7b1a10a9b31f61806742e7be99e524a2885c9180f18403be48a703b5667a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/nxadm/tail/@v/v1.4.4.mod"
+hash = "1532073a05144c8d5fa18410f9aa0d8315341bdf73c17cc26ccdee168a7a3249"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/nxadm/tail/@v/v1.4.8.mod"
+hash = "a65f8a958855bf707d326b76b72f9c428bd226304ab8cc317a67315333b4e4c7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/oklog/ulid/v2/@v/v2.1.2.mod"
+hash = "a176a95d55cd290fe90d0e69f23a91851fd305b7fd115a51999ce74a62125786"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/oklog/ulid/v2/@v/v2.1.2.zip"
+hash = "0af1a4847c9dcf0084230afbe6d9265f433d9f45e2507ce155e3dbbd312aa7c3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/oleiade/reflections/@v/v1.1.0.mod"
+hash = "80b58adb3402effd2d9526a2202d1ab6ecd4f6294043915c7e41d9f9f979449e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/oleiade/reflections/@v/v1.1.0.zip"
+hash = "f8e70604f64ac56c843f2b5f7d97546d23a94db198f031c0d23962c4d2b8bce5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/onsi/ginkgo/@v/v1.12.1.mod"
+hash = "fb18b454a04c8755624038635e1738f8341417dc865def8cfa5f86a49b63b9b7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/onsi/ginkgo/@v/v1.16.4.mod"
+hash = "7ff4a5bf0ac96fbba28b49665eb05c3773ae0090d54e22dea50c875bc26ff8a2"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/onsi/ginkgo/@v/v1.16.5.mod"
+hash = "25631b029f86dc1d5bc8aeae5e0450955c05e4abfaa70df298e6cb1f7ac54097"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/onsi/ginkgo/@v/v1.16.5.zip"
+hash = "e23fc33b0affa73a4f4c63410af931bf1f8d5b9db266b3461177036d725eacc5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/onsi/ginkgo/@v/v1.6.0.mod"
+hash = "edfaa65a8835fd58b75c994930a210417b77add7c697c906fbf591cc22fe1ee6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/onsi/ginkgo/v2/@v/v2.1.3.mod"
+hash = "d16b33e3028494bc816b5ad0183363562a7040947df94245c1ea609ce4b2209f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/onsi/gomega/@v/v1.10.1.mod"
+hash = "146ef256f42914392998641b2c4e382703cea0566d00e3f6835350a8b08f5746"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/onsi/gomega/@v/v1.17.0.mod"
+hash = "ce583e41b985b0b33a4eefbe143df21e426790af9a236f95dcc2cef82062b526"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/onsi/gomega/@v/v1.19.0.mod"
+hash = "84c901db483f4a020fe80902323ce0250155c484a3d9ab9ff0b4a673d87ea367"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/onsi/gomega/@v/v1.19.0.zip"
+hash = "7bf1156d06ae5e5a98e354be53980029bb19f27d84f1a7046ef9be036b96aa38"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/onsi/gomega/@v/v1.7.1.mod"
+hash = "d875dc4a1daced467a45dbe909ca6be439d130e8cb36e0c2e6d9542a42ffd2a3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/open-policy-agent/opa/@v/v1.20.2.mod"
+hash = "ba1d75dcf65e7d2c1ca58fedaf2d5bca8a7cbf8c536ac8be80b7a7f852e733e6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/open-policy-agent/opa/@v/v1.20.2.zip"
+hash = "d8cb5f5a1a59bffa3d473b21800f6a25d62999c301fe86c884b756c187ecee10"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/go-digest/@v/v1.0.0.mod"
+hash = "8de0250a4ba6811f7703fbb499ed889672597699f335b12f47d788d1df087b4a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/go-digest/@v/v1.0.0.zip"
+hash = "615efb31ff6cd71035b8aa38c3659d8b4da46f3cd92ac807cb50449adfe37c86"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/image-spec/@v/v1.1.1.mod"
+hash = "1905f5f90061e422d1a23a8b3becf2b8847c4ae00704d44de2bb7f585fa0fed6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/opencontainers/image-spec/@v/v1.1.1.zip"
+hash = "3a32eeb459719172947c20be78b5b7293c6ea84f4039184e846f6b676bc19574"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/pborman/getopt/@v/v0.0.0-20170112200414-7148bc3a4c30.mod"
+hash = "35411c4b33e0d9eb3a694855ac64f9889d85c957f86a4984ed7dcc123952ec9f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/pborman/uuid/@v/v1.2.1.mod"
+hash = "8b838ab393bb3cd2150fe8b0fbcb4b4dc5f0b8f5e7b7e356365f5099c3bf697c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/pborman/uuid/@v/v1.2.1.zip"
+hash = "3699aef3b9e0a97863a4a90bf26254d1a6ba03a2b1d4f4d2a5061c4d29d9dd7f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/pelletier/go-toml/v2/@v/v2.4.3.mod"
+hash = "72b2ddd20583039d110a50147c63fd1e419a5c4acc1ba8f28881f1df4486abae"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/pelletier/go-toml/v2/@v/v2.4.3.zip"
+hash = "bc0de16d4942df8503be13bde0447e0b7ce1694f3bb1b840f485ce839f8974cf"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/phuslu/lru/@v/v1.0.18.mod"
+hash = "7c14446b5b89f8fda495be33d97ef47b5ffb037f95ad5f36c74b8bb64361e69f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/phuslu/lru/@v/v1.0.18.zip"
+hash = "adaae1ac7b8117d1642d46c6209973e5ddf03e7293210bf766c59b862167288b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/pkg/browser/@v/v0.0.0-20240102092130-5ac0b6a4141c.mod"
+hash = "6600c2386895b44c985cb3cfcabe72f09b259674995cf4b51628ca461575a1b2"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/pkg/browser/@v/v0.0.0-20240102092130-5ac0b6a4141c.zip"
+hash = "8524ae36d809564d1f218978593b5c565cf3ee8dccd035d66b336ad0c56e60d1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/pkg/errors/@v/v0.9.1.mod"
+hash = "df28c6a823f181d76179697177c0c5943c6ffb38f3c10b2dc53be360ee7d4589"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/pkg/errors/@v/v0.9.1.zip"
+hash = "d4c36b8bcd0616290a3913215e0f53b931bd6e00670596f2960df1b44af2bd07"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/planetscale/vtprotobuf/@v/v0.6.1-0.20240319094008-0393e58bdf10.mod"
+hash = "e94bb181f3ef78dec16609d3c2d276c75c5668694bdc97b72bac22c84528debb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/planetscale/vtprotobuf/@v/v0.6.1-0.20240319094008-0393e58bdf10.zip"
+hash = "6fdbac53c6ace58d732be8ec29c1aae928639eb12960cc4c52a9f7a25395ca05"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/pmezard/go-difflib/@v/v1.0.0.mod"
+hash = "74b2e766eb215377864d587badf57e95521f692d2a7860b3c7759093f9c9bec2"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/pmezard/go-difflib/@v/v1.0.1-0.20181226105442-5d4384ee4fb2.mod"
+hash = "74b2e766eb215377864d587badf57e95521f692d2a7860b3c7759093f9c9bec2"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/pmezard/go-difflib/@v/v1.0.1-0.20181226105442-5d4384ee4fb2.zip"
+hash = "24ff45e356f638a53bd0c89fff961fbeaecfdb0dc5e482ceed0a2230e0e5f3b7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/client_golang/@v/v1.25.0.mod"
+hash = "8ba732695f1aeefc88359d5fbf74b91abe989f7ba8ac4c5de2727e7ff96e46fd"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/client_golang/@v/v1.25.0.zip"
+hash = "677986b15218e6e5f740fd0801a6024726e71bf909ca1a504417eae281df4519"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/client_model/@v/v0.0.0-20190812154241-14fe0d1b01d4.mod"
+hash = "8ae247f8b1ced742fbc4aa7ebc6b6c935172eaafa61a2be52ba0bd41286db031"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/client_model/@v/v0.6.3.mod"
+hash = "c04d4e46b836c84588f8f619881d135653a157e233d3a87475940e15068b70a3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/client_model/@v/v0.6.3.zip"
+hash = "92f5d9a39b75bdc3f6733563934438148a3c3661420a8f742fea8cbf40d39abe"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/common/@v/v0.72.1.mod"
+hash = "62f233238957f54574e2d9a32c75ec9a5b8fdf1a6b1930fa33f45ee4fb6926d7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/common/@v/v0.72.1.zip"
+hash = "4bc895838ac3416153ab67a1459400ca32dfaf8d19220c1bda6133481bcecefd"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/procfs/@v/v0.22.0.mod"
+hash = "8bed7b850b4253f90160954ac0d277a02ebbbf3ab9c7c9fb5fc21562d964e73b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/prometheus/procfs/@v/v0.22.0.zip"
+hash = "e13d43da4a9773cecdfa8b86e745bbd8efda07b005402c673a1e882b6dbb6804"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/protocolbuffers/txtpbfmt/@v/v0.0.0-20260420112717-c39628bde8b5.mod"
+hash = "b622117380d418f18054ae2701c8e781d93cff4de6aaaa4f99e7052668bb144c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/protocolbuffers/txtpbfmt/@v/v0.0.0-20260420112717-c39628bde8b5.zip"
+hash = "46a4b9ab576d8ffb0c209638c6254b3a98fc94b76c56afd7a8c2a33002bdb66d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/rcrowley/go-metrics/@v/v0.0.0-20250401214520-65e299d6c5c9.mod"
+hash = "e65376fbfb93110d799cc1e2d1d06f606f423434e9aaf65c8e13591ecd935483"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/rcrowley/go-metrics/@v/v0.0.0-20250401214520-65e299d6c5c9.zip"
+hash = "a8c9e9792ad16f31ef8c32232de6243cc02147175661c9f64bc7b292f1c4d0cc"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/rogpeppe/go-internal/@v/v1.16.0.mod"
+hash = "1ffa3f3c1d2ad9d40513af6610c21d52ae2839628679854df421212f6a29ec27"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/rogpeppe/go-internal/@v/v1.16.0.zip"
+hash = "02048d8a3aee2ad0f9bcde5ae6659a19b68c24483d2358cb2a5f0f41d42db5c6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/rs/cors/@v/v1.11.1.mod"
+hash = "9c6e5531b6328ae4a4d86ca6a9258aa44c64878934f0d080d68224d90d4ac8fd"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/rs/cors/@v/v1.11.1.zip"
+hash = "0555d9d0c18079e1d472d83044bf9fb2517626f1027d3d9d527c7a4294978500"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/russross/blackfriday/v2/@v/v2.1.0.mod"
+hash = "c39547cce6e866e8cfa395d2937bce30801cd07f0b901c2133248f1fba12f58d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/russross/blackfriday/v2/@v/v2.1.0.zip"
+hash = "7852750d58a053ce38b01f2c203208817564f552ebf371b2b630081d7004c6ae"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/ryanuber/go-glob/@v/v1.0.0.mod"
+hash = "8cb3cb5ed08de825290e18af213d9c40935f25f8a9fb48b47c726755d7c9a7e4"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/ryanuber/go-glob/@v/v1.0.0.zip"
+hash = "2084f36ead38a505489fdb46329502fb627f568224dcc22ef11ec173b61fc2cf"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sagikazarmark/locafero/@v/v0.11.0.mod"
+hash = "61f9956a081c0abc80468039819c9bc5c1d51236b48f864bce6540cf0e5cbfa4"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sagikazarmark/locafero/@v/v0.11.0.zip"
+hash = "6c2a9bdf9567f63caebf47694d94acd4350b1d4d69f13c3188f4e7e82939f6a5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sassoftware/relic/v8/@v/v8.2.0.mod"
+hash = "ec2eb2f192d1b65c6a26e6b3cf6ee73f7b13a624ebbe01d8da8ac0a584a585eb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sassoftware/relic/v8/@v/v8.2.0.zip"
+hash = "7da98c9a58c012aff44c136a6f7fadd89f20a55fcf00ac63995bce88d7f29fb1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/secure-systems-lab/go-securesystemslib/@v/v0.11.1.mod"
+hash = "62c2e3c67f333fba19b3ac4ac8e684567ef73ffa56b7f05bc1a5e5b747e13e54"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/secure-systems-lab/go-securesystemslib/@v/v0.11.1.zip"
+hash = "d7329cfb01e5957fd7d3703b8ef584bb69b01095a0f78f62a3dc9ffa410e1b9b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/segmentio/asm/@v/v1.2.1.mod"
+hash = "5e264ef0fc0925322b3ef8bcdb634c9a3b08090f907f50ce6dfc648fa9e83f2c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/segmentio/asm/@v/v1.2.1.zip"
+hash = "04ee03ed0972329c3c8fa1cd57a30397be37b82f3e2ba2251d56ba9c6fbc1d99"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sergi/go-diff/@v/v1.4.0.mod"
+hash = "1eb393c3f9006362fe3044798890e578af6ae6d69270aaf3eb9bfe819ce654db"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sergi/go-diff/@v/v1.4.0.zip"
+hash = "63aef1860b251af1421ba0a014a6bb08a60833f13f948f3d88d66754bb484f53"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/shibumi/go-pathspec/@v/v1.3.0.mod"
+hash = "a25850578697d51ce99c35f846dd62d62c8395097932dd142efada52ef7aef95"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/shibumi/go-pathspec/@v/v1.3.0.zip"
+hash = "1ac9091ebe9ff4154ddc39b2b3436c5b6b268d5cdc1e8462c9790485cd76a58f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/protobuf-specs/@v/v0.5.3-0.20261112181914-a84bc5ff572a.mod"
+hash = "20c47c69bd4ae4ad28b45af7dbae769c52ece3458b22b32ea50f3b3d2c7132ff"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/protobuf-specs/@v/v0.5.3-0.20261112181914-a84bc5ff572a.zip"
+hash = "3b169ab149c8628767b5cb7575d2f4bed50571698eba36a60ec05de8e958cbb5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/rekor-tiles/v2/@v/v2.4.2.mod"
+hash = "1fcf3bdcc6fdd27f62644509bb510d6225df5ca2a0b1aa710427633487d167f0"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/rekor-tiles/v2/@v/v2.4.2.zip"
+hash = "7c19a7dc421f9d501cd0623cb0fc15fd319ade20044af6df5ea842719448ca36"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/rekor/@v/v1.6.1.mod"
+hash = "0fef75585adcd21a9af0ad2476ddbb748c8d64cce4619763f6c9938796bac1e5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/rekor/@v/v1.6.1.zip"
+hash = "b8d02c4513542d315d4b73ae53f1c724a1db4f5f29229b68f1f04f07ce43ba27"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/sigstore-go/@v/v1.4.1.mod"
+hash = "8fded9ae989690fad9bb77cbaa350bd6adf14892dbc222a2fb2446223191c001"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/sigstore-go/@v/v1.4.1.zip"
+hash = "87127c44df5e1884ce8ceda0530924242151659321f69f9c9beabf503936b38d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/sigstore/@v/v1.11.4.mod"
+hash = "8fc0ca9dce894e54616e0d12e81aa36ce2796b729fccf20971414493aacc5dcb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/sigstore/@v/v1.11.4.zip"
+hash = "8e739f80a5d5ec92d930988692e9e67e2a8c14cf52cddcd6ef9877414a2a2eed"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/sigstore/pkg/signature/kms/aws/@v/v1.11.3.mod"
+hash = "9e5b3a12fc859770cca2ef497cf4c0a8d95cc52da3dc1b1c7013a11aec0e49b6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/sigstore/pkg/signature/kms/aws/@v/v1.11.3.zip"
+hash = "2f0b0a3ddd5f7d14a49245276ac8edad9132f043930ff0582ded53fdf0ac72f2"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/sigstore/pkg/signature/kms/azure/@v/v1.11.3.mod"
+hash = "ca4b95d3694d3af664097ef8c8abf6dde336bc51c82217064188e42839be6b3c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/sigstore/pkg/signature/kms/azure/@v/v1.11.3.zip"
+hash = "d4b5740f767fdf7ea37ce8801b6fe5f378cae9df4ad1e23e64bcc85a3d9837c3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/sigstore/pkg/signature/kms/gcp/@v/v1.11.2.mod"
+hash = "bc831dcd887eb4bd6dbcfb77b93d32ec1268994d29e1edcffdd39bc72a3a694f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/sigstore/pkg/signature/kms/gcp/@v/v1.11.2.zip"
+hash = "160de6122c8016a219745fd5cbe7b93ac150007c2d77ae460f5633fdc1bd4a54"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/sigstore/pkg/signature/kms/hashivault/@v/v1.11.3.mod"
+hash = "f4fdd7411112a26e959da67218e27200586ae11f52a4ecf01db547b09f1f41d2"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/sigstore/pkg/signature/kms/hashivault/@v/v1.11.3.zip"
+hash = "852019475241b45c351dc2b51ef9e07d80fa81a333acac587dd8cbbb17d5f804"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/timestamp-authority/v2/@v/v2.2.0.mod"
+hash = "14cb84653bbffa9535130940fb73696052225a9933cdec92e5d48bdf0bc5b34c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sigstore/timestamp-authority/v2/@v/v2.2.0.zip"
+hash = "b82dce922319c53ead8460030a6ad5b1ef27d41e4ef9d45cbd473ee315cc35aa"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sirupsen/logrus/@v/v1.10.2.mod"
+hash = "0ae1e8f2e690807fd54e3c2e3cb8326815baa54dbb2b0bf7798c73f3ec061c48"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sirupsen/logrus/@v/v1.10.2.zip"
+hash = "73a40737da86682dd536ec2c87dff0f589eeeed81873362b08ed009818747b52"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/smartystreets/assertions/@v/v0.0.0-20180927180507-b2de0cb4f26d.mod"
+hash = "75ccd8771f23a04379e7631044c4fb70b49b27a09650299752ee712f08a6add7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/smartystreets/assertions/@v/v1.1.0.mod"
+hash = "8e8e7c881710dfa90b6a4f55a2893ca8a20972ab64357d2f9b0068087c1c1dbf"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/smartystreets/goconvey/@v/v1.6.4.mod"
+hash = "37e964c8dc1be33116055227dc75838037c5b5cbbe1b7923d6c6270d0eeafd05"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sourcegraph/conc/@v/v0.3.1-0.20240121214520-5f936abd7ae8.mod"
+hash = "1a03e9553a071b4371a6e72483b440fda7b591693403531d090286da73c7d1fc"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/sourcegraph/conc/@v/v0.3.1-0.20240121214520-5f936abd7ae8.zip"
+hash = "6db56fe285f78ba994a77d676d790b1db85a47cc8948a42d4c2f6ca6200b9413"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/spf13/afero/@v/v1.15.0.mod"
+hash = "b9ecbcbeeccb9da252f2b75a7f05a10c21f874a448a5e1294f115e47ba893e22"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/spf13/afero/@v/v1.15.0.zip"
+hash = "d03a0bbce87eeaa1c23f0c0276707bb2d59f46efee875d7d7f1d570201be6e1f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/spf13/cast/@v/v1.10.0.mod"
+hash = "fef5e4baa2ea6235860469e13b663f5fb26a7047983e05fdb3bf60ea843530f1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/spf13/cast/@v/v1.10.0.zip"
+hash = "7c7ba27f9979ada980c2a69f6b2fdf7b4ce1f2b766e245c0a4716f546ad7ddce"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/spf13/cobra/@v/v1.10.2.mod"
+hash = "cc6098fd1118fb3bb349c72bcd6e9c665d3a1b2a516ea9807ee24521ad2ddf8c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/spf13/cobra/@v/v1.10.2.zip"
+hash = "a00aae6fcd631e0fde52c98604452ff70e1b73c3b8a560d68db15aff5e26872d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/spf13/pflag/@v/v1.0.9.mod"
+hash = "16c6dfc0eb58eb3c9113ce197d460c6725c647e4688ac26d31c8ed69f1ebbc68"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/spf13/pflag/@v/v1.1.0.mod"
+hash = "16c6dfc0eb58eb3c9113ce197d460c6725c647e4688ac26d31c8ed69f1ebbc68"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/spf13/pflag/@v/v1.1.0.zip"
+hash = "041f4b3813dc90681ef0d976b607a6f40a360acdd00e5dfe4111fd85f82bae46"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/spf13/viper/@v/v1.21.0.mod"
+hash = "671ff6030ff3b0300240c833789512a5b8819cee89a819db7bb20a6a44906b29"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/spf13/viper/@v/v1.21.0.zip"
+hash = "4096e4ccdbb74027c49f0dfede6d67193053b0d1c1ecce57543cf3dacc7b249e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/spiffe/go-spiffe/v2/@v/v2.8.2.mod"
+hash = "dbc6158ea31e6950ba175ebc355419a38fed8a9bf157d279ad67dd09bffcc2ee"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/spiffe/go-spiffe/v2/@v/v2.8.2.zip"
+hash = "b91f6698ecef995efdb6fe38e941fa627588d668ae82a4be5f0f3889cb289141"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/objx/@v/v0.1.0.mod"
+hash = "1350354d52d2287a62336ecc0d56232d4c47699af9bba49c67c2b48254da98f1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/objx/@v/v0.2.0.mod"
+hash = "27e3901c232f819e8d6e0b322c166732b8140b3977c0665925b5566138e87fec"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/objx/@v/v0.4.0.mod"
+hash = "31b2fdcdee870f0f61bffafafb96220967e5bca08a76a920d574216fc1f91355"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/objx/@v/v0.5.0.mod"
+hash = "cb326540efcb1274a6e4e970d7fc9de2e8062f08a058fc296d859025e62e807a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/objx/@v/v0.5.2.mod"
+hash = "58eca54d26728427806f40908828e8762d352cc3b0a0b0b60dc60ce61767fff6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/objx/@v/v0.5.3.mod"
+hash = "6791b5edf7bd0ad12f53a046718d24b3a395191419167aa0bda604e866892cc5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/objx/@v/v0.5.3.zip"
+hash = "cdc804051b06efceea75ee9b0b6349d2f92f17cd46c6193c4a8dfb0f51465a44"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.11.1.mod"
+hash = "5846af204043f29df285026109bf32db6519c3d7e1d5c3a65fefb174f9d81d33"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.12.1.mod"
+hash = "a6aa921ea6dedc1cbb384d3c1b79c58b6e5d6ce26d13b786ec60a99809ae1daa"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.12.1.zip"
+hash = "6874ed1c4b0b7e9feb27989b16c179b36590020633436ae260cefc5f5565589f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.3.0.mod"
+hash = "ab063d5154a8e8730bced4c52698e5770eb50bfae347bebc35eca488b8e3f6e3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.5.1.mod"
+hash = "e3a11c2a6c5fe06f8a221e7289684917ac49ad01233f81b51c8360773707e700"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.7.1.mod"
+hash = "fff8168d98e6a07156c454a1b6e925509f3177e96c155516d7f96b4079cca3bf"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.7.2.mod"
+hash = "1606b50c960da56308912c2d6e261885c36978894ff407b0e20ee8799182b402"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.8.0.mod"
+hash = "e076074c1560ad1dda98b8b00fea6308c4b6ccd06ddd088d22db4626ed68f738"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.8.2.mod"
+hash = "af1a5dcb331ace7a3f9fc1b5d7eee9c0bc82b4a2a182fe4cec2add217e2853d6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.8.4.mod"
+hash = "05e26cd069285a33cf2af46fdacdef569d5ae185e7963a76c0178328f68e97f9"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/subosito/gotenv/@v/v1.6.0.mod"
+hash = "8b2d8bc78b5def106360867a82ad82c5a4e9de93542f0a207087bb38384f55bf"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/subosito/gotenv/@v/v1.6.0.zip"
+hash = "142db3dd2328e744c157e85cf3291d027013b79f92a45984f860fe38bc0f1f8d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/syndtr/goleveldb/@v/v1.0.1-0.20220721030215-126854af5e6d.mod"
+hash = "bf32e384f25beb4cb20ba53b3bd9a1b24da2e371091300a6aa0d14ee383d8980"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/syndtr/goleveldb/@v/v1.0.1-0.20220721030215-126854af5e6d.zip"
+hash = "68a0e0b2969ac85b591fa083b202852bf0eb8a60b303581a4bd68bc0b69d77d8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/tchap/go-patricia/v2/@v/v2.3.3.mod"
+hash = "4a5f3bb03ee367eb95cad29fdd51f02deb9c2da8acf59ca73976166907a10c50"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/tchap/go-patricia/v2/@v/v2.3.3.zip"
+hash = "37591393b0ea113849eacbc292886ea6978798a596164510c5834c2edc374067"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/tetratelabs/wazero/@v/v1.12.0.mod"
+hash = "b3f66757e2f84bfc66ad7d5132c620a2392bd9c39c9d5401e253ff52895ceedc"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/tetratelabs/wazero/@v/v1.12.0.zip"
+hash = "dcee360162e809d1273c685d20f6faf6df7ae0d925a73bf8f1af1a4756bfe587"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/thales-e-security/pool/@v/v0.0.2.mod"
+hash = "8320395b369a662da586344e2ab1ff6cda6ff3484a7832d27e80dcd2b0fb3eac"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/thales-e-security/pool/@v/v0.0.2.zip"
+hash = "f6e219a784150ac94a6eca8740d42ceae68428ce8f6367361ca9498bffcde41b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/theupdateframework/go-tuf/@v/v0.7.0.mod"
+hash = "979416249560ffcde99d4b8494a0ac23c2e5376bfc53d6b6b151c3b1f13bca39"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/theupdateframework/go-tuf/@v/v0.7.0.zip"
+hash = "5c2c631a720e3c4225cfff085bd080acabd4308d0e4e6244e4cc180e019b8eaa"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/theupdateframework/go-tuf/v2/@v/v2.4.2.mod"
+hash = "d0e895542701e1bb30a3a4bbcbaddc889777968ee8d4b49bd971152d04c9e947"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/theupdateframework/go-tuf/v2/@v/v2.4.2.zip"
+hash = "2dbb43998311a484bac172503b6c62df8bb7c7e5a6333c7b63356ca3aadf0a8d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/tink-crypto/tink-go-awskms/v3/@v/v3.0.0.mod"
+hash = "2452addadc911f46694896f8236a3a66e2a68b8f4843fd81336f6314916e5ed9"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/tink-crypto/tink-go-awskms/v3/@v/v3.0.0.zip"
+hash = "01478890990389f90caecdf0f45fe1b78b017579e023f7a3db6893c463cf1cd6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/tink-crypto/tink-go-gcpkms/v2/@v/v2.4.0.mod"
+hash = "8c606569c74508c12db5aa2804d8b9276bfc92f0c9ee5e4ad6a20fa908498cd3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/tink-crypto/tink-go-gcpkms/v2/@v/v2.4.0.zip"
+hash = "f0d148ed9889ba654a7e260adbfb61dd620015f9a4c4af20482ec5fb4ff7612d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/tink-crypto/tink-go-hcvault/v2/@v/v2.5.0.mod"
+hash = "08742105ffe084787f5b05e786cc98e4be8cc5b65eff1fedbe3e4afc7e7062fb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/tink-crypto/tink-go-hcvault/v2/@v/v2.5.0.zip"
+hash = "a77e7e748f391e7b35ac37663bf80332eb6d06f6d8830d3c9215ab8d167bf60c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/tink-crypto/tink-go/v2/@v/v2.9.0.mod"
+hash = "68bd69b740e4fd3a57d494ed6611f3f5ff35f551833b6c95de9db153437b52b9"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/tink-crypto/tink-go/v2/@v/v2.9.0.zip"
+hash = "3667c89a2ba66b865233b791d8f093adaf441dedd37e528ff2207a07b322f25c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/tjfoc/gmsm/@v/v1.3.2.mod"
+hash = "8c44a3f9661d902cb9645f7a59236209b364ae9e7291def16e4f9cedf8d965e5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/tjfoc/gmsm/@v/v1.4.1.mod"
+hash = "b319fbb61091a5581939ece45de36f41545dd77478cfaffc5d49061796f5f69e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/tjfoc/gmsm/@v/v1.4.1.zip"
+hash = "ba1f3ccf698a62bcb28c594d995f21587021ad759e777aa64367c8a7332cc10b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/transparency-dev/formats/@v/v0.1.1.mod"
+hash = "f14cea8c39a9ccc9a305a30ef0f289106133786da014812972029eaad79ac2ec"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/transparency-dev/formats/@v/v0.1.1.zip"
+hash = "badaeecbae532b3e8f23bc07b4b4e40b1a80951b62f69e0ac0523aab0da4a5ec"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/transparency-dev/merkle/@v/v0.0.2.mod"
+hash = "632f77736d1cae2ff57f820a3f3b60d8bf91d83fcddd2dca3f00b7e7515a1fef"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/transparency-dev/merkle/@v/v0.0.2.zip"
+hash = "bff8072eb052d166df4f8f3d144451ca83b98f1c0382995167008c44abc383fd"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/urfave/negroni/@v/v1.0.0.mod"
+hash = "814aa5bd9225aa8de639de7bdf8fbe58fcb19f1c6cf87780bab8b75310f851de"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/urfave/negroni/@v/v1.0.0.zip"
+hash = "7b50615961d34d748866565b8885edd7013e33812acdbaed47502d7cc73a4bbd"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/valyala/fastjson/@v/v1.6.10.mod"
+hash = "27c663358080ff7cc9a0f212d1d567141828a88e60860d67a51a671842f49a79"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/valyala/fastjson/@v/v1.6.10.zip"
+hash = "9b4ec65a79a668f4948baf45f53d127f6c36cd37f78c1f5cfee672bd377afce7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/vektah/gqlparser/v2/@v/v2.5.36.mod"
+hash = "d736fb6ecb1a491417e05cc6638608c45926345da42a794aa26cb5eb81eb098c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/vektah/gqlparser/v2/@v/v2.5.36.zip"
+hash = "25c8b59d3da59a5ba59fcc8f128eef1d1e2a3199c7fec425d8e13234b80db482"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/withfig/autocomplete-tools/integrations/cobra/@v/v1.2.1.mod"
+hash = "d599a1b0a11c49943b9477a95d013bac913271bd7ce075852d9ddc2f4e6c556f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/withfig/autocomplete-tools/integrations/cobra/@v/v1.2.1.zip"
+hash = "b2a47ab2313e49e37073c93dec8d010dc9a44a846a08d87133e574cb9fad10f6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/x448/float16/@v/v0.8.4.mod"
+hash = "f8a8238aa734c1d2463d48f8808e35124546bd5222b13e4c097746ded5a57e1e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/x448/float16/@v/v0.8.4.zip"
+hash = "73b24a41037ea999ab66851e3798a0973dbb1f214925915b01f0820f7b2f1500"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/xeipuuv/gojsonpointer/@v/v0.0.0-20190905194746-02993c407bfb.mod"
+hash = "a97ded77d2029dcadd1f696ba09a2eda15f129a1bea5194274bcb61aee75b5d9"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/xeipuuv/gojsonpointer/@v/v0.0.0-20190905194746-02993c407bfb.zip"
+hash = "11b54f0bc358b09261075c3e15cd14d57102f3ab1ba88c345c53eab6aaf228de"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/xeipuuv/gojsonreference/@v/v0.0.0-20180127040603-bd5ef7bd5415.mod"
+hash = "2970656211ecb91988833502dbe64c5f375f31b2f8bb6daa6fc71ee5c0855044"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/xeipuuv/gojsonreference/@v/v0.0.0-20180127040603-bd5ef7bd5415.zip"
+hash = "7ec98f4df894413f4dc58c8df330ca8b24ff425b05a8e1074c3028c99f7e45e7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/yashtewari/glob-intersection/@v/v0.2.0.mod"
+hash = "915db43501d153053b4292be4b3788ba0fc070996f29110e8bbb290b14172e15"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/yashtewari/glob-intersection/@v/v0.2.0.zip"
+hash = "bc999bc9a3bcce0ed7c06180320d2236a5c32aa61def5a7c79963faa6bcf2fd0"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/youmark/pkcs8/@v/v0.0.0-20240726163527-a2c0da244d78.mod"
+hash = "ac53991d6663f30fd358884c3bfa4fd0651f042a56ac3632c56b3f9824205abc"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/youmark/pkcs8/@v/v0.0.0-20240726163527-a2c0da244d78.zip"
+hash = "cdcf5e96850f9f60bc96ab512e4bd06ee19dd2dbe855260c3589c6c79a1bcfb5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/ysmood/fetchup/@v/v0.3.0.mod"
+hash = "71fda23eb3fed0a561ca2fbc3b64ca79b85a78efc7a5067e325af6a414d0e6cf"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/ysmood/fetchup/@v/v0.3.0.zip"
+hash = "1238932028c075abe54449668dd00bc9adb3cf8490bc90cb0b3a4ed1d2c99ea2"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/ysmood/goob/@v/v0.4.0.mod"
+hash = "b81cc8172b326b9eb049baf48c958c20ec017e42a63d1962aa299eb21685d04c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/ysmood/goob/@v/v0.4.0.zip"
+hash = "451f378a78f5b4b7bc2f5684bbb74a3d25483d38b4a4370cd1da8f9d35213d8d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/ysmood/got/@v/v0.42.0.mod"
+hash = "8111c55f23f389e7ba54cc95b8cd97957c51f5a9642fed4863cf89536e68f5b9"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/ysmood/got/@v/v0.42.0.zip"
+hash = "62cd5e55cd211ffec0016d36cd2c1f502a88271f3b6fcff9bab6246c55269574"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/ysmood/gson/@v/v0.7.3.mod"
+hash = "1c377fa0ad3e52295b066a3d0846c37e79f15dee6b32fdf9ba0f368c965383b6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/ysmood/gson/@v/v0.7.3.zip"
+hash = "5d7373d14cc7df141722b031a16983e78964995462120c05a83d811fcd3b1b0a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/ysmood/leakless/@v/v0.9.0.mod"
+hash = "d5b4974ee0cccfadd494f568219696dba6da06674536e1644254adb1f118ba9c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/ysmood/leakless/@v/v0.9.0.zip"
+hash = "2c1d73d95434697af7c7997a89cb23d1b5161db401b88b006c3f843d0cabcf42"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/yuin/goldmark/@v/v1.1.27.mod"
+hash = "e2c763f861ada05c6150c32f804bca31c96a18b944320e0ee9bbf0d6c6075ad7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/yuin/goldmark/@v/v1.1.30.mod"
+hash = "e2c763f861ada05c6150c32f804bca31c96a18b944320e0ee9bbf0d6c6075ad7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/yuin/goldmark/@v/v1.2.1.mod"
+hash = "e2c763f861ada05c6150c32f804bca31c96a18b944320e0ee9bbf0d6c6075ad7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/yuin/goldmark/@v/v1.4.13.mod"
+hash = "ee7fe4466203a01d3ac19adc134cdec99bc6de71992c28f3dd9a74480bff0603"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/zalando/go-keyring/@v/v0.2.8.mod"
+hash = "582f27ac41f2bd0c05436116ff91436aa36d4687c1dad243d4d74e780f3feb87"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/github.com/zalando/go-keyring/@v/v0.2.8.zip"
+hash = "af9d1310d6e1eaadb6c975f2f9b1c22c8a2d1ea2497645f5ee62eac26472c97a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gitlab.com/gitlab-org/api/client-go/v3/@v/v3.13.0.mod"
+hash = "05d4e7363dcbfad86347e32032ceb8116f2a559d1dce11d502b4edbd827af477"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gitlab.com/gitlab-org/api/client-go/v3/@v/v3.13.0.zip"
+hash = "63d6bdc82d4ea14624c50d082f2d11c561cccff6449cf30df3cac9fd94e53f8e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/auto/sdk/@v/v1.2.1.mod"
+hash = "6c4d2df014d59fd6555897fd4e5bbc0316e8df4c737fbfdde5cd119fdefeeea9"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/auto/sdk/@v/v1.2.1.zip"
+hash = "a08a16fc0a7041cdb875f47a260a56000632212c85f65a302a043c76380c8335"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc/@v/v0.72.0.mod"
+hash = "9340b8539547543a593f0d2ba7d818f2fc07a6c912412139f46330a8c31b00c0"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc/@v/v0.72.0.zip"
+hash = "4a714fcf1be92ca6233ec6a719e2565f43ec6960fedbdb1195cb7cd112f1ca28"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp/@v/v0.72.0.mod"
+hash = "a2406bfc02fee29894dd0187bdfe0cfc47c8320eb02afecc3d1ca32d61afe7c3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp/@v/v0.72.0.zip"
+hash = "e9e9f34bc563d5114bc6c2760cf2b3d15ae82b0bbd635cd534ae3ccce2ac3300"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/@v/v1.47.0.mod"
+hash = "11a2e49dee71689b665e29148de1ad870d35a9c5e39c490f61ff98e9988ed616"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/@v/v1.47.0.zip"
+hash = "275ce19c11b3f26830a4b3d884e6a59f3e4ef51e519ef3fc3bcbcc5e71f9b37d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/log/@v/v1.47.0.mod"
+hash = "5b5184d8361c106394eff6abc967f4933721f040867a2a07c406788ca391d724"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/log/@v/v1.47.0.zip"
+hash = "6f99ff1e779241c778d62872f651ea7bafce80246b5cfac321aa133f196ad811"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/metric/@v/v1.47.0.mod"
+hash = "95052b27898fbc50440e3fdf2a60a822063b396ddf65f6c12af4e8c3979d7280"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/metric/@v/v1.47.0.zip"
+hash = "cfa35ad1f540114d39a381cf8773ba7d2aab47f0fa42040d409e86dee9ab27f6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/@v/v1.47.0.mod"
+hash = "bb66e8bdb0dbddb4a97c8a46224c2c8a9e74db74b2a2a4731b47aeb672494ab6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/@v/v1.47.0.zip"
+hash = "c01b323e4173c1700ee0352533bdc26816d1e4fa33fb15a0c24b35f9978c4918"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/metric/@v/v1.47.0.mod"
+hash = "94e81cb346847b1acad47dcecb54795c736d69e69f09346574ab4e7154c98ce6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/metric/@v/v1.47.0.zip"
+hash = "0d63b5fa4f373296a54137ed76e74dfc0b267bb5e579f313d1e76eb1bd919c37"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/trace/@v/v1.47.0.mod"
+hash = "ca9d8fff9fcde94b0a83aed11ddc87632ab4fcc75d2d5faca0178c286933d6cd"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/trace/@v/v1.47.0.zip"
+hash = "dfffa6cb848954b5d3413007b6553ad3e508a9fc992a81ab4bd9026c236229be"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.step.sm/crypto/@v/v0.91.1.mod"
+hash = "8cf1560197d65d341352fbaad4be90e67379d83d7d1bfbf366c0500c046ee292"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.step.sm/crypto/@v/v0.91.1.zip"
+hash = "eedf7022da6d9bfad48212ea25ae5df811dad811e5c58378415d19adf9a6d44a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.uber.org/goleak/@v/v1.3.0.mod"
+hash = "3f15dc6354aae8fe42d3cbd130230731d5c6aae6aa651ca6a73f4c646cda8fec"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.uber.org/goleak/@v/v1.3.0.zip"
+hash = "70edef0ce7d830d992f024e527fd3452069b884f94a27787a718bd68dd620702"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.uber.org/multierr/@v/v1.11.0.mod"
+hash = "58a30dde730aba57576715d90841774f6344a879fec5633a2c66b37ec30c11f0"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.uber.org/multierr/@v/v1.11.0.zip"
+hash = "2249b5d2fdce61f6ee661a679d8552599af084a761cbbc871da77641bddce0c3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.uber.org/zap/@v/v1.28.0.mod"
+hash = "19c87bf7cc2c86609e42258a6b08dbb28da81b9fbc33e2af40c6e785573d5d17"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.uber.org/zap/@v/v1.28.0.zip"
+hash = "49d6287497537480c2e9330e3dee9c38ac793fbf9fd2257dbc4fa5697818919c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v2/@v/v2.4.4.mod"
+hash = "4bba343588a8a81f5cc4884d3d7ac7f5dd612b21af59d3f2ebea37ec476079bb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v2/@v/v2.4.4.zip"
+hash = "1b98a6a498cf255c5f2982d32c74633bc7969770957e98103ac1e14345aa4576"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v3/@v/v3.0.4.mod"
+hash = "2989f8b800605890ad40cf49109b0b6a972bda79d92df236d40ddb798093127e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v3/@v/v3.0.5.mod"
+hash = "4bf9de8891d4d71507d92568022f8241fb828d8d0a6c9204c130bf030f3e3b2f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v3/@v/v3.0.5.zip"
+hash = "f2d70caa35f66283aec58b889af8c5f07c374c5934be27a738c1215263e19205"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.0.0-20190308221718-c2843e01d9a2.mod"
+hash = "33ed070a5a66e0960685ac5386440e1b59899e74d8a38a1180685e72a2195ded"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.0.0-20191011191535-87dc89f01550.mod"
+hash = "3ab9f01f4610fe7b39bd85d68e8d97825351e7e282c39cda41457c2a276f3be3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.0.0-20191219195013-becbf705a915.mod"
+hash = "b2b12d09f81915fbcf4226009e50f9efda8bd3757d2055d8ec07977e65bc6618"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.0.0-20200510223506-06a226fb4e37.mod"
+hash = "b2b12d09f81915fbcf4226009e50f9efda8bd3757d2055d8ec07977e65bc6618"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.0.0-20200622213623-75b288015ac9.mod"
+hash = "b2b12d09f81915fbcf4226009e50f9efda8bd3757d2055d8ec07977e65bc6618"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.0.0-20201012173705-84dcc777aaee.mod"
+hash = "b2b12d09f81915fbcf4226009e50f9efda8bd3757d2055d8ec07977e65bc6618"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.0.0-20210921155107-089bfa567519.mod"
+hash = "cd6311612a2aa4d0d7e03c41b3aa1fbc2d5f895ab3f61089fab80bfe9f8f5485"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.0.0-20211215153901-e495a2d5b3d3.mod"
+hash = "af2c88eebff03e3a2afecb1b03669fc54e9d122c88f7b2ecfed051ec5dbc8bbb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.0.0-20220722155217-630584e8d5aa.mod"
+hash = "af2c88eebff03e3a2afecb1b03669fc54e9d122c88f7b2ecfed051ec5dbc8bbb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.13.0.mod"
+hash = "e7f36ee9caaaade76b7565fc68622dcc8fdaf6d05ddee3e7d5ccae49688d9f4d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.18.0.mod"
+hash = "359533b68f76c4fd69f761a14c2b3657eb93065efb99e0aef3bb33622e2e1a76"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.19.0.mod"
+hash = "f8b595e5c961093c6877b96af679f43322254a53087b11fd2645642e693befd5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.23.0.mod"
+hash = "8bbec6d5cc172af24a4924d0566557a2a65cb4accacc119bdebef2b62e481825"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.24.0.mod"
+hash = "4dfb00e33c392cb4239d2fc5b65069a91defb3b6190bb8b97726267ee2e745fb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.59.0.mod"
+hash = "56b5c7e9254d137bc34876aa0d910f78fb0620f7302baa3ca278465a074ca94e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.59.0.zip"
+hash = "b5cff645013a39d6b3348dce3c53eb452de71309f9a6831c5b12b3f8d6caf1d2"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.6.0.mod"
+hash = "1b6a683455a3b882b6ac53f22752960e87bd91040a94d6f2c5cb61261e2389d8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/exp/@v/v0.0.0-20190121172915-509febef88a4.mod"
+hash = "9ff1d07ca8c09458450eb5f4076aa0390ef5c7db0c7a942150e88258a78b5383"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/lint/@v/v0.0.0-20181026193005-c67002cb31c3.mod"
+hash = "169b05225c8e2729727e0679ae3911918dfe1c4b18bed5ee0fae29f9ed77b207"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/lint/@v/v0.0.0-20190227174305-5b3e6a55c961.mod"
+hash = "8e86b5869db58a7659e485b07dbce3beb1170a153631579e50f4cbf544bb1342"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/lint/@v/v0.0.0-20190313153728-d0100b6bd8b3.mod"
+hash = "79df4350b922a8d193782e5600f88280a2b9d41781bfb3760c09bf52ad3023bf"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.12.0.mod"
+hash = "624567459c6e9947ac4abde0b7034ee61dcbb6a9373f5970094c0bb3e8121964"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.15.0.mod"
+hash = "5c4ac0310a25330757039ccf3a98e75fefdbcb7d444ddd049230003a44945bde"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.17.0.mod"
+hash = "5c4ac0310a25330757039ccf3a98e75fefdbcb7d444ddd049230003a44945bde"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.2.0.mod"
+hash = "b288f088fd851885a6d348339e2f588e58a94e6c76e5e634ae1d67c2749eb413"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.3.0.mod"
+hash = "b288f088fd851885a6d348339e2f588e58a94e6c76e5e634ae1d67c2749eb413"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.43.0.mod"
+hash = "5d7532210906b985f7a3eb81f3f1ee248aa7e7cf1e179fdd8c2b7715671e522c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.43.0.zip"
+hash = "11b3093d75f4fccd371a6f87f8739eb61671b293ad1e8fa1f33ba5d9206fb717"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.6.0-dev.0.20220419223038-86c51ed26bb4.mod"
+hash = "42d19023ff8f2eae700bc5495f371ecd998a22d19ba985d0af5f69900b254083"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.8.0.mod"
+hash = "624567459c6e9947ac4abde0b7034ee61dcbb6a9373f5970094c0bb3e8121964"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20180724234803-3673e40ba225.mod"
+hash = "3e08f487ddda1851b891df5b1d04bb1a01b84d6d702aa82d9efbccde0aa7df81"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20180826012351-8a410e7b638d.mod"
+hash = "3e08f487ddda1851b891df5b1d04bb1a01b84d6d702aa82d9efbccde0aa7df81"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20180906233101-161cd47e91fd.mod"
+hash = "3e08f487ddda1851b891df5b1d04bb1a01b84d6d702aa82d9efbccde0aa7df81"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20190213061140-3a22650c66bd.mod"
+hash = "3e08f487ddda1851b891df5b1d04bb1a01b84d6d702aa82d9efbccde0aa7df81"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20190311183353-d8887717615a.mod"
+hash = "f7046769daac02beb57cbcc481280df59fb403c96fe8262282aba858c7f7fa4d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20190404232315-eb5bcb51f2a3.mod"
+hash = "f7046769daac02beb57cbcc481280df59fb403c96fe8262282aba858c7f7fa4d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20190620200207-3b0461eec859.mod"
+hash = "e6efdaf78a29503f080cf6d2615e289cfb1d9e3ab7d570f53668eca2b4ab41da"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20200226121028-0de0cce0169b.mod"
+hash = "e6efdaf78a29503f080cf6d2615e289cfb1d9e3ab7d570f53668eca2b4ab41da"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20200506145744-7e3656a0809f.mod"
+hash = "8b201486a1108f485943bf9bb67c78cde9aff4dcba53323bd3e28f2885041e09"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20200520004742-59133d7f0dd7.mod"
+hash = "8b201486a1108f485943bf9bb67c78cde9aff4dcba53323bd3e28f2885041e09"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20201010224723-4f7140c49acb.mod"
+hash = "66fc44a0644a506da780f7a22a5d73dd025d44a6e58740b62d27f74d7c3a4948"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20201021035429-f5854403a974.mod"
+hash = "66fc44a0644a506da780f7a22a5d73dd025d44a6e58740b62d27f74d7c3a4948"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20210226172049-e18ecbb05110.mod"
+hash = "fef5896d103a0bce5055fdb5e96e830944334792437865347718edceb633348a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20210428140749-89ef3d95e781.mod"
+hash = "1e74cee537e968696b8c92df8f79a5a7d984cf3e37af4e2132b18b09484ea1be"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20211112202133-69e39bad7dc2.mod"
+hash = "fa915f5d022cfb0cb865aa2ee37d3a7741b406f84eb4a837862e29cc69ab4ef4"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20220225172249-27dd8689420f.mod"
+hash = "ab9f210e04d1ff7ed7bc31d5ea09f4c577cd5edcfd81840ab8a578a082434b74"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20220607020251-c690dde0001d.mod"
+hash = "b315c52647d2da2f76e5cdb9d367e1d6727784236a9bffb612192b19b10a128d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20220722155237-a158d28d115b.mod"
+hash = "b315c52647d2da2f76e5cdb9d367e1d6727784236a9bffb612192b19b10a128d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.10.0.mod"
+hash = "d3b7e236ff09e6322be489170216e018d3221862f1a053dcb63e53eab8533c17"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.15.0.mod"
+hash = "3d10646d6f08d8e8a856d6f22f2cd706c3e2be0112eb777263cfd1392c76e4b4"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.20.0.mod"
+hash = "9dec2eaf373ee3fea5f91119cf1cb36f7f27e9d4681407ded5f6522381c0c20e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.21.0.mod"
+hash = "0eef3e9fe7f668be5b4d24c8f1251c6c502d1168953c8081ac9dc3f399c64f06"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.25.0.mod"
+hash = "137ee52b54c10b479ebe6b887a0206fb4f54581f54ba293b7f4bb682cf529f67"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.26.0.mod"
+hash = "f369a3e384860f290f8701a5859b76093ae87fa25d587c8c9c816a2c2e34a79c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.6.0.mod"
+hash = "41ec76ea2172f3ee3031e38f9a535939a584d6bb35ef480854fdcb8c2026701b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.62.0.mod"
+hash = "7bbcec6b6af859939ec01bbe5234e556c867bf80e171abc23ad16c2c8e3951fe"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.62.0.zip"
+hash = "50e869800f4921e910eb6550369f937c7187d130a7f7f78a26ef9b589a7071a6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/oauth2/@v/v0.0.0-20180821212333-d2e6202438be.mod"
+hash = "cbbb618da87d4f943b54bfd4f4d3a2fff3610298f04fbeeb3db388cb075f351a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/oauth2/@v/v0.37.0.mod"
+hash = "90facdcd7c6602d3a28dbaa32354a0398d22bbaea3b48ca94aa2235fb427358b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/oauth2/@v/v0.37.0.zip"
+hash = "82b0472ff31d57867bfb95e28c2906acd54764949a215b6a01bda40f4ae4c3bd"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.0.0-20180314180146-1d60e4601c6f.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.0.0-20181108010431-42b317875d0f.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.0.0-20190423024810-112230192c58.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.0.0-20190911185100-cd5d95a43a6e.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.0.0-20200317015054-43a5402ce75a.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.0.0-20201020160332-67f06af15bc9.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.0.0-20220722155255-886fb9371eb4.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.1.0.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.25.0.mod"
+hash = "febf4fed5dc12c0de24528f7065bf071cc74a2424070194aaf24617b91066cda"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.25.0.zip"
+hash = "c27da17d7e217dec0c2f8c715e5ce2b92815fa76fc08da13c41a73dd6a67dfe0"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.3.0.mod"
+hash = "ed0ff0c5081a754cfcbe768cbcf60c63975b35d76e7d7b99c5ac9bfa6d982851"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.6.0.mod"
+hash = "700e5db00dd26aa19a17dce5fc552436d60f68c5606c85b821f24c3d6072a151"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.7.0.mod"
+hash = "700e5db00dd26aa19a17dce5fc552436d60f68c5606c85b821f24c3d6072a151"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20180830151530-49385e6e1522.mod"
+hash = "8969115e4a39108848324e79a1bd8a8445230e6e3aaccbe9f8057fb50fffc8c1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20180909124046-d0be0721c37e.mod"
+hash = "8969115e4a39108848324e79a1bd8a8445230e6e3aaccbe9f8057fb50fffc8c1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20181122145206-62eef0e2fa9b.mod"
+hash = "8969115e4a39108848324e79a1bd8a8445230e6e3aaccbe9f8057fb50fffc8c1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20190215142949-d0b11bdaac8a.mod"
+hash = "8969115e4a39108848324e79a1bd8a8445230e6e3aaccbe9f8057fb50fffc8c1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20190412213103-97732733099d.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20190904154756-749cb33beabd.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20191005200804-aed5e4c7ecf9.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20191120155948-bd437916bb0e.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20191204072324-ce4227a45e2e.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20200323222414-85ca7c5b95cd.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20200509044756-6aff5f38e54f.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20200930185726-fdedc70b468f.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20201119102817-f84b799fce68.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20210112080510-489259a85091.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20210423082822-04245dca01da.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20210615035016-665e8c7367d1.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20210616094352-59db8d763f22.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20211216021012-1d35b9e2eb4e.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20220310020820-b874c991c1a5.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20220412211240-33da011f77ad.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20220520151302-bc2c85ada10a.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20220722155257-8c9f86f7a55f.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.1.0.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.12.0.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.16.0.mod"
+hash = "d227b325f621f4ebe28d39ba773ea99b870f393b7c09c34592c365b16dd560de"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.17.0.mod"
+hash = "d227b325f621f4ebe28d39ba773ea99b870f393b7c09c34592c365b16dd560de"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.20.0.mod"
+hash = "d227b325f621f4ebe28d39ba773ea99b870f393b7c09c34592c365b16dd560de"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.21.0.mod"
+hash = "d227b325f621f4ebe28d39ba773ea99b870f393b7c09c34592c365b16dd560de"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.5.0.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.50.0.mod"
+hash = "9522f4c9806d1c26586ea80fa56292929bd295865e71981927f52996c6b1c831"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.50.0.zip"
+hash = "b115e8a144a7c9d1df3ffb8af20b283e162844b5b624a97ee342955cca69b9e6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.8.0.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/telemetry/@v/v0.0.0-20240228155512-f48c80bd79b2.mod"
+hash = "804303f8b1c302436bc448c6517cf3f32216611f1c7ffd72b52df2a69565a5c6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.0.0-20201126162022-7de9c90e9dd1.mod"
+hash = "4cbab14f7706771b271d995a1b3cc131fe5a246aadc7ee6d1ba6f0bd894781fa"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.0.0-20210927222741-03fcf44c2211.mod"
+hash = "740794e2914f5cc87e25656c5843222b2c65665821205f45632a0477c8d3f79b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.12.0.mod"
+hash = "c2920658974c99c805278f9acc84436266f0f75d35713a088c1f340e2645335d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.16.0.mod"
+hash = "a099a3f0019b2727c8940da7ef072ee8011e6b40c179324fb8537a50636046b7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.17.0.mod"
+hash = "dbea02254aac2cf3fd0f72c7c602e543c5fbad2d00dafc2f819c28a935258199"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.20.0.mod"
+hash = "a68a6fd2ea79a03b216a92093e043a027bef46e275f4ce0ca4d221ddfd244f01"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.21.0.mod"
+hash = "96beefecd24b09802a722e602014c2d79c4f7a4c328cc75212beb402dc903397"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.48.0.mod"
+hash = "318f24e4b41f082587d444e6b2053bd9ec2a6149f9b19772c3256d037123da6e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.48.0.zip"
+hash = "3f6dfe1b6031005d556ad54027c191636299aa4496fd631d1b1dcd23ada8bec7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.5.0.mod"
+hash = "0d6f58228aadc1a6528e6755da018516566e3ae5c5201f7ade1773f56fa8d934"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/term/@v/v0.8.0.mod"
+hash = "5d362d6a83453f7024725e824c05c5949624ef8f4cb13f5d7e3d4b7f1ca0b327"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.13.0.mod"
+hash = "151e6a1839491c4b50dfe9c33451f06328d5518bd8ee4a0061de02b7ad332fb2"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.14.0.mod"
+hash = "971579f17e9abc5926ab76214f533bd517cf4925c885243ac4755a1a0a7c69ef"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.15.0.mod"
+hash = "971579f17e9abc5926ab76214f533bd517cf4925c885243ac4755a1a0a7c69ef"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.16.0.mod"
+hash = "0a189c76f887fe702c1f1919b432dc21e8e231b5c323a37a0b3f72301e9066c5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.3.0.mod"
+hash = "36879d586fd8001e84da8787190a11e4f78749e2a81dfe8b9b6931899fff31cf"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.3.2.mod"
+hash = "6c3c7adf2b0ad7143d913f4698d1908422369a5e6f198620f97f3e52f9a1b8dd"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.3.3.mod"
+hash = "fbb7a88ed140515e790eca7a10ffd319c9786b11c6a6c7e59f80f7fb37bb4542"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.3.6.mod"
+hash = "fbb7a88ed140515e790eca7a10ffd319c9786b11c6a6c7e59f80f7fb37bb4542"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.3.7.mod"
+hash = "c45d669089427bc4635d07b185f9b9680332d1c48c75b3c49cb715b81a04a5b0"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.44.0.mod"
+hash = "3ca6d2dce274503d9a474a63448b0afac858be1cac8e6ea5dfdb1d0c38bb64da"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.44.0.zip"
+hash = "e51c60a7d121a493048b1638023983ce183bd5d70df1db495423ce1415663202"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.7.0.mod"
+hash = "15929e76fce04aea4c92a354426bb43370684645a4ee03f2e75d0c2eb1466304"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.9.0.mod"
+hash = "436f592e77b593b02fbea374e23ad3369c8623ff0d29c91de7de1e6672db9a41"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/time/@v/v0.16.0.mod"
+hash = "da66f925904a97b705fe18dde79496d718dca9af2a755bd31da151a9b1a0eaaa"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/time/@v/v0.16.0.zip"
+hash = "ac27777be8088859ba3b1bea3648064dc95ff8bac3023b1b059d1ab126dc729e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20180917221912-90fa682c2a6e.mod"
+hash = "a0e02f0678fe62dc3c4b4bc77fa912c9b70de10fa9f7cf2f7aad0337392b52af"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20190114222345-bf090417da8b.mod"
+hash = "a0e02f0678fe62dc3c4b4bc77fa912c9b70de10fa9f7cf2f7aad0337392b52af"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20190226205152-f727befe758c.mod"
+hash = "2503823869125550d3f88bdef72820024fe27b141f44b81fc3b4f59ef78370eb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20190311212946-11955173bddd.mod"
+hash = "029638674bdf4fce7437ebc25cda0c8172674ec534b1d2edeb0b474c7d618f00"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20190328211700-ab21143f2384.mod"
+hash = "029638674bdf4fce7437ebc25cda0c8172674ec534b1d2edeb0b474c7d618f00"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20190524140312-2c0ae7006135.mod"
+hash = "135189df02315d75d62e27551d1accad1db5bd3c1a2a8756f63a69f73b1b5217"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20191119224855-298f0cb1881e.mod"
+hash = "88d479265f886f5e598d76c003d0f257b42dbf1b895d820a12b5ab0b3501aca1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20200509030707-2212a7e161a5.mod"
+hash = "ef6e2f94244214971780f9ba31d90806928ad410c82b04d8888f815341f7a667"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20201224043029-2b0845dc783e.mod"
+hash = "25d72c03e7aa571136087ebafc9e83d004d0bd8cd3864d78c2f5813e122aba81"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.1.12.mod"
+hash = "2a8b9365898f0822face65ba089a1353e68a65d342f300ca317cceccde6421f3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.13.0.mod"
+hash = "142b3416b00e8213b409e279a434b97a6ce09531c914c1b4717878157d579a3f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.21.1-0.20240508182429-e35e4ccd0d2d.mod"
+hash = "4525dad4f5723d1e409f6a398c1ae7fd5e2c637d43a5caeb49844077b91c9eeb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.52.0.mod"
+hash = "b4272bcb2c99901b1878e04a56c8a584ac1dce9d5844a3c1cc68a627546fe6fe"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.52.0.zip"
+hash = "90b2a941aa5f2fe87564b8e38c3f03796de2e3597b7f4c52a9a6a53201b32c48"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.6.0.mod"
+hash = "830ed78dcd3e9927c412e2641230308447749d513d31024d276e2443b2016609"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/xerrors/@v/v0.0.0-20190717185122-a985d3407aa7.mod"
+hash = "aa5e3ec9bb7b9f681609efac019d9de1a7ba7719248ff1eaa27e78882db3d7f5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/xerrors/@v/v0.0.0-20191011141410-1b5146add898.mod"
+hash = "aa5e3ec9bb7b9f681609efac019d9de1a7ba7719248ff1eaa27e78882db3d7f5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/xerrors/@v/v0.0.0-20191204190536-9bdfabe68543.mod"
+hash = "aa5e3ec9bb7b9f681609efac019d9de1a7ba7719248ff1eaa27e78882db3d7f5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/xerrors/@v/v0.0.0-20200804184101-5ec99f83aff1.mod"
+hash = "aa5e3ec9bb7b9f681609efac019d9de1a7ba7719248ff1eaa27e78882db3d7f5"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/golang.org/x/xerrors/@v/v0.0.0-20220517211312-f3a8303e98df.mod"
+hash = "c9c44fd53e6ff639e8b06585b3f3d5fee1c27b75f43f85a0ad2b182c3c68db7d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gonum.org/v1/gonum/@v/v0.17.0.mod"
+hash = "8a17681ea0d86cd2de00b2a87745287f5a8d7a0ad55ec0c26c5b52f3552d30e7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gonum.org/v1/gonum/@v/v0.17.0.zip"
+hash = "dadeb3d260548de27375f7188bdfd5a175110120fd8ee8085a63b0dff2cae501"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/api/@v/v0.308.0.mod"
+hash = "54fda34c1aff413c45e297e3787f5621f2060e2a98bc7dc0c4091f2c9e38c4cc"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/api/@v/v0.308.0.zip"
+hash = "9b93d50b7b06522fc5133979554646f247bae90002b6e996740a1615814be2a7"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/appengine/@v/v1.1.0.mod"
+hash = "d0fb3f328a95259ddeeb7ef934f2abae0327c6a052ff1ab05a2b882178a953b8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/appengine/@v/v1.4.0.mod"
+hash = "f95b808fed2c6febb23a8d11e92743583b37861584d302349ada5ae02a3874dd"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/@v/v0.0.0-20180817151627-c66870c02cf8.mod"
+hash = "4379a64312660353b2dadb20fd55d9968674bbc2bbcf09d50c0aba80111a64b2"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/@v/v0.0.0-20190819201941-24fa4b261c55.mod"
+hash = "4b8edb9554439c665a29e584eda81870cbb699092227d97ba8fa9641538d541d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/@v/v0.0.0-20260715232425-e75dac1f907d.mod"
+hash = "394f9c308860a3277fcff9d64caa57729ca24ed412e94bb4a71b94fdc9ecd463"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/@v/v0.0.0-20260715232425-e75dac1f907d.zip"
+hash = "2bb3944dd73d398fb40cf3e7cbc3ccfaec83e9e37ec2e4fa5e516989ee74d0a0"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/googleapis/api/@v/v0.0.0-20261026165753-2ffab32bce7e.mod"
+hash = "2391b74f3879216f004c61f32754997a602313d23cfcd39273fc36c74208597f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/googleapis/api/@v/v0.0.0-20261026165753-2ffab32bce7e.zip"
+hash = "6d872eef1873405e3684d392ba85bda1a928f30626989860d902643ab3224033"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/googleapis/rpc/@v/v0.0.0-20261019180522-ce908d29299b.mod"
+hash = "cc87a436b5812cd113ef688ec9252354ecd570f2f58095ad3d1d45e0a4a15f1a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/googleapis/rpc/@v/v0.0.0-20261019180522-ce908d29299b.zip"
+hash = "ebb3873bd63f34cf4d2af26f50bb671546c8ea2aff6ced0f4661c2d7e50c2719"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.19.0.mod"
+hash = "71de2597fd082e882ef08965ba0c3ee19d38f2df25920733cd434cf80a27ac35"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.23.0.mod"
+hash = "587c9b854d7f5f0181487c854a24fc4c01982e5641d302ce1d0f3d041951cb8b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.25.1.mod"
+hash = "3c4690179945744ec5b01279df99be86153fd386d6fa6b8ef9888ace428cb182"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.31.0.mod"
+hash = "59353f055364ca1c7829f2f67bd761d52a12a85baddaaf7af1406886bb2819d8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.85.0.mod"
+hash = "cefeec472544b4affa46dcf08a02af961f421f57d4514373713a2d7fd54dcaed"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.85.0.zip"
+hash = "bd1ce651075f55e5bad492f9e1ee7cc013f1b96770981556d2a9cb5ee2c31e1e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v0.0.0-20200109180630-ec00e32a8dfd.mod"
+hash = "a23990efb67ee10bb16d1d1936109cefa4e4262ae3da8d0748efb691614dbb78"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v0.0.0-20200221191635-4d8936d0db64.mod"
+hash = "a6d950dd2a7eb82e51cf459d3f61f614b09d730adb9e8094d5bf96b043f38174"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v0.0.0-20200228230310-ab0ca4ff8a60.mod"
+hash = "3b808d19947fb29e4db24ed5cb88941afc1927f538d80ad6f880ae4664a5d016"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.20.1-0.20200309200217-e05f789c0967.mod"
+hash = "420ec9fba7793b96dff1c5ae9983656e72e1c0bd1d14dda2398aec1b294780ff"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.21.0.mod"
+hash = "a532d488ff1097b330ff2e2929f39ecff8c2fa09dc7650b66ca5430c2d8303fb"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.23.0.mod"
+hash = "394a49462cbf6dca4dd86f3cf0e8ddcbb9adc9397f73e82fecae54c79e9e4d53"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.26.0-rc.1.mod"
+hash = "b2c4fe1a66ff5be6eb7c0c5388f080d08821c327ac5cf975dee51d8b0fb49e9f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.26.0.mod"
+hash = "08ec2e20f38efcb651462800069ece4891e252a261007fa9d5a1b157f516ee5f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.mod"
+hash = "a75c105a852fbd8da8d8cfac09c2eab9a206cfd27ed37c973737e23f632ca96e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.12.zip"
+hash = "68f8a3174aff42950fd9bd02c11b45c6986eb8060508d124d1c3dd6bf86b9be6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/check.v1/@v/v0.0.0-20161208181325-20d25e280405.mod"
+hash = "5c306e0d633cd66a11b40e2e5fbbc6da42110db7d72ea3c1524ceb45ee40c33f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/check.v1/@v/v1.0.0-20200227125254-8fa46927fb4f.mod"
+hash = "5c306e0d633cd66a11b40e2e5fbbc6da42110db7d72ea3c1524ceb45ee40c33f"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/check.v1/@v/v1.0.0-20201130134442-10cb98267c6c.mod"
+hash = "6e6e2fca40eb8fe1455e6a08cd39833c7c2e9a2341a81fb181b89d0b1c725f48"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/check.v1/@v/v1.0.0-20201130134442-10cb98267c6c.zip"
+hash = "f555684e5c5dacc2850dddb345fef1b8f93f546b72685589789da6d2b062710e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/evanphx/json-patch.v4/@v/v4.13.0.mod"
+hash = "6b47b9be0c3be256798bae96456194f96ef8c286797ae901eff42da94f1efc31"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/evanphx/json-patch.v4/@v/v4.13.0.zip"
+hash = "de94747c5023a2c83909845c76acc6b4bfe28b44994207394b5e057f3085625a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/fsnotify.v1/@v/v1.4.7.mod"
+hash = "25e8db5f993b882b3c6ef286c481937ea5d527df3a92051fd9e4b29b716dbfbc"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/inf.v0/@v/v0.9.1.mod"
+hash = "ff919638534d3e5b7df9a4283eeb633040e6d206b200a18a47f9c7ff3c4bfabe"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/inf.v0/@v/v0.9.1.zip"
+hash = "08abac18c95cc43b725d4925f63309398d618beab68b4669659b61255e5374a0"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/ini.v1/@v/v1.56.0.mod"
+hash = "13aedd85db8e555104108e0e613bb7e4d1242af7f27c15423dd9ab63b60b72a1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/ini.v1/@v/v1.67.0.mod"
+hash = "13aedd85db8e555104108e0e613bb7e4d1242af7f27c15423dd9ab63b60b72a1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/ini.v1/@v/v1.67.3.mod"
+hash = "bbaaff022cbbee98f0c099e7217d0bde01261a518980d118423ed656406a5abf"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/ini.v1/@v/v1.67.3.zip"
+hash = "20ab7e3150a9d0a098b5f642cc2a1ba1886da48ae0ec4080240bf33f7a7086c2"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/tomb.v1/@v/v1.0.0-20141024135613-dd632973f1e7.mod"
+hash = "3663081d0d18fd2eccbdbe45e90193d3194d587441f7afafb33674d68702e0aa"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/tomb.v1/@v/v1.0.0-20141024135613-dd632973f1e7.zip"
+hash = "34898dc0e38ba7a792ab74a3e0fa113116313fd9142ffb444b011fd392762186"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v2/@v/v2.2.2.mod"
+hash = "88d979d2f093d2397f756bc86efa2ca03f73a60d668ceb391b3510029f3f7cfc"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v2/@v/v2.2.4.mod"
+hash = "88d979d2f093d2397f756bc86efa2ca03f73a60d668ceb391b3510029f3f7cfc"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v2/@v/v2.2.8.mod"
+hash = "88d979d2f093d2397f756bc86efa2ca03f73a60d668ceb391b3510029f3f7cfc"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v2/@v/v2.3.0.mod"
+hash = "88d979d2f093d2397f756bc86efa2ca03f73a60d668ceb391b3510029f3f7cfc"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v2/@v/v2.4.0.mod"
+hash = "c3b11ba9a0775ff9bc6f11dbb58a1e48cc1e68bac378a8cdc620becc661d4c33"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v2/@v/v2.4.0.zip"
+hash = "ede49e27c4cca6cdd2ec719aed8ea4d363710cceb3d411e7a786fbdec0d391fd"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v3/@v/v3.0.0-20200313102051-9f266ea9e77c.mod"
+hash = "21579860a20306fcf43b1bd234d1fba319499c77611b71c05f9bf3ba90dab939"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v3/@v/v3.0.1.mod"
+hash = "21579860a20306fcf43b1bd234d1fba319499c77611b71c05f9bf3ba90dab939"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v3/@v/v3.0.1.zip"
+hash = "aab8fbc4e6300ea08e6afe1caea18a21c90c79f489f52c53e2f20431f1a9a015"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gotest.tools/v3/@v/v3.5.2.mod"
+hash = "e9353cd880d398afaacb0ba54e12575213b975f3cd7991d7b42aa3bfe5f6f9d6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/gotest.tools/v3/@v/v3.5.2.zip"
+hash = "d7c40ae135e4a34dee9ca4847ad18208f138847721e693647b897259287a1d4b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/honnef.co/go/tools/@v/v0.0.0-20190102054323-c2f93a96b099.mod"
+hash = "b1c60837ea61335f14df64f3194c3cd92e0f628f6064806718950f0d7a1dbe9e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/honnef.co/go/tools/@v/v0.0.0-20190523083050-ea95bdfd59fc.mod"
+hash = "b1c60837ea61335f14df64f3194c3cd92e0f628f6064806718950f0d7a1dbe9e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/k8s.io/api/@v/v0.36.2.mod"
+hash = "895c5b4785cc1b59eda0cafd4640344613465d3e7c7282e348e0a154074f7ea8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/k8s.io/api/@v/v0.36.2.zip"
+hash = "01f9a84ea0d238247e45e31616a9d096e7cd318009f0389941782d0b201b6c29"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/k8s.io/apimachinery/@v/v0.36.2.mod"
+hash = "8620064bac3c9bf4b073de0ec05081821569af5240995fcc422665247e2bdf01"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/k8s.io/apimachinery/@v/v0.36.2.zip"
+hash = "b4059904d3279b6dca85d539670ba65c124ae6190bd03d51e99ab28334777c04"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/k8s.io/client-go/@v/v0.36.2.mod"
+hash = "f5b11e9c10343a37ae5d7deb0a3d6ccd1cc398873c8a4f09a8360c1c95abb2f8"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/k8s.io/client-go/@v/v0.36.2.zip"
+hash = "2e475055702fcdf2fc71c661d37215c1b729e03d50e30f3f0181f854041633c6"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/k8s.io/klog/v2/@v/v2.140.0.mod"
+hash = "382f54dfc864c3225b05d4bbb07e804e43f8d055cda2aa179944a1506257faa0"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/k8s.io/klog/v2/@v/v2.140.0.zip"
+hash = "46fab8686139b04c42f1b44e84c5a162667fbf22628216d5061d95206625a886"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/k8s.io/kube-openapi/@v/v0.0.0-20260317180543-43fb72c5454a.mod"
+hash = "3adcb60195245da83059b42f4eb0ff8a9937594658db50ed4624d4c6e3e730e1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/k8s.io/kube-openapi/@v/v0.0.0-20260317180543-43fb72c5454a.zip"
+hash = "49a6e8055e90d55f798310e57a8163422d0b5694c44e4eb61e1d24397d8b1ca4"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/k8s.io/utils/@v/v0.0.0-20260210185600-b8788abfbbc2.mod"
+hash = "11807797ae8f35c92a6ffef040b68e96bce6c30af949a595fe72fc7b35d12bc0"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/k8s.io/utils/@v/v0.0.0-20260210185600-b8788abfbbc2.zip"
+hash = "4a6e86eb266821be9840c95c0ef3a00441a436c1406d6d48dcc5ca928e7e37e3"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/json/@v/v0.0.0-20250730193827-2d320260d730.mod"
+hash = "d584b68f8fa7ec7dbd71381e619036bbc64bfea3cc71c244e31f9ff429511620"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/json/@v/v0.0.0-20250730193827-2d320260d730.zip"
+hash = "7cec6eae3e4e4c9c1e0a009eef200740990fafbcb9cab081eb18ce32f6e7a7b9"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/randfill/@v/v1.0.0.mod"
+hash = "1e6a13decd1d66ad37abfe7e3f7ede5732c6ca6e81eacd2cc7739650652d0e4a"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/randfill/@v/v1.0.0.zip"
+hash = "31dbbfc44ce12f78f1b68d6bbeed8526aa73c53243353d44d50b2532c828f5f1"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/release-utils/@v/v0.12.5.mod"
+hash = "900d1fa23d80e457b74352e30ea311be0db5f7858afa5645001cdcf3f3567540"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/release-utils/@v/v0.12.5.zip"
+hash = "2da512a585f56c0c1de00486ee846eb9210064f45820434ea6ab1ca58daaa17b"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/structured-merge-diff/v6/@v/v6.3.2.mod"
+hash = "7a7ab164fd592cdd515af7f0e556d2a5e9277652506943ba98e3d6ee035abe2c"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/structured-merge-diff/v6/@v/v6.3.2.zip"
+hash = "535b0fb3212d548fcaff4b475251658ec7b621e3918031dec63c275f043f8d3d"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/yaml/@v/v1.6.0.mod"
+hash = "4e3c3c1d49a6652440ff70fb475e54ae46be2cab63cc46721b3c02fd9cca985e"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/yaml/@v/v1.6.0.zip"
+hash = "cf88648a471581817b00a42ee8d24fd73eb0e3503998cf46d8e63787e11e5052"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/software.sslmate.com/src/go-pkcs12/@v/v0.5.0.mod"
+hash = "fbf55b69a87d5a391082fd9bae5e4c7581041fe09b8bb93b0fe16cddfe85ce95"
+
+[[cosign.sources]]
+url = "https://proxy.golang.org/software.sslmate.com/src/go-pkcs12/@v/v0.5.0.zip"
+hash = "3ced9a081e6da4c5910288f24c99df10cfb2e1baec1b5b60327301179896ad00"

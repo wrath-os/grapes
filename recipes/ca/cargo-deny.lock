@@ -1,0 +1,9 @@
+[cargo-deny]
+style = "cargo"
+record = "466b0e1255db30b630e6ee8c28f692a3d998393a920073e949e1ab97af83d3bc"
+from = "b4222ca556da89077c9bdbf8d7205829e4a013e80ad17800907b2f0b7ae8276d"
+deps = ["rust-bin"]
+
+[[cargo-deny.sources]]
+url = "https://github.com/EmbarkStudios/cargo-deny/archive/0.22.3/cargo-deny-0.22.3.tar.gz"
+hash = "74d762e76b79d1d09250ae21f85a0461c2904c0de9558e13400c55dc843c9276"

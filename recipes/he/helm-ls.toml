@@ -1,0 +1,14 @@
+[[package]]
+id = "helm-ls"
+version = "0.5.5"
+description = "Language server for Helm charts"
+scope = "runtime"
+sources = [{ url = "https://github.com/mrjosh/helm-ls/archive/v{version}/helm-ls-{version}.tar.gz" }]
+smoke = ["bin/helm_ls version"]
+
+[package.go]
+# Its template parser is tree-sitter, in C.
+env = { CGO_ENABLED = "1" }
+ldflags = "-X main.Version=v{version}"
+# Editors look for it by the name its project builds it as.
+install = "mv $DEST$PREFIX/bin/helm-ls $DEST$PREFIX/bin/helm_ls\n"

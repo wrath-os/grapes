@@ -1,0 +1,473 @@
+[gum]
+style = "go"
+record = "6919f4678900b5ccc83bd7d1bc745cd04ed23791d3651b64002660252ef5a08e"
+from = "166bd9e5347547cb0bbd5cb6433918a6b10f669cb41c0cc22bcd038c9e2015e7"
+deps = ["go"]
+
+[[gum.sources]]
+url = "https://github.com/charmbracelet/gum/archive/v2.0.2/gum-2.0.2.tar.gz"
+hash = "06403707671e9b2af386640d8b9f6079efc0aadf77e8f6b091bd191fe16c1264"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/charm.land/bubbles/v2/@v/v2.1.1.mod"
+hash = "135ab3850dde855313d5b91e21e39ccb6c5a607f184d4834c93d01b4c2e1e8ac"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/charm.land/bubbles/v2/@v/v2.1.1.zip"
+hash = "24579b6f253484f6ce0f7a7619dde3e08f7f086c7c4d6030a2a3b13032129bc1"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/charm.land/bubbletea/v2/@v/v2.0.10.mod"
+hash = "4fde70c2fe4bdef944ca89d1fa84447f9ca0a6773792c6118ba256e28ef3b6d9"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/charm.land/bubbletea/v2/@v/v2.0.10.zip"
+hash = "a6f3e3ec997b59bda0efbd9139cf3e5e6ec0f561e6b17fae31e35791ba869d64"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/charm.land/glamour/v2/@v/v2.0.1.mod"
+hash = "cb09f8f6d6472cdda8d60c2d92c8fa2db712ffaa01b5460a31c3ebf4ee619518"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/charm.land/glamour/v2/@v/v2.0.1.zip"
+hash = "c4a98f4e576cce274b8724ff6a8e71d8b2c022a1bc4b468e82725063d8f1c039"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/charm.land/lipgloss/v2/@v/v2.0.5.mod"
+hash = "1e90d3a8d816db1728e9cd1d3346416795c5f05699d6a0abbc0305c830ec99e5"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/charm.land/lipgloss/v2/@v/v2.0.5.zip"
+hash = "be756b9a383edc6a7ab6bd70686400309601f809630c058a147dcba561854f97"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/charm.land/log/v2/@v/v2.0.0.mod"
+hash = "dc7be2ea3973433d3fa8ba3d2c3ae781126fd8e3c7f45df071a7b0d31de46575"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/charm.land/log/v2/@v/v2.0.0.zip"
+hash = "adebd1b7aa60b29c042742b0f81c840e6c2028dd077a313eaa97cdb39e0aa323"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/!make!now!just/heredoc/@v/v1.0.0.mod"
+hash = "dc1d84bb336e71e8696b999eeca5c0bd5cd6b40870a4cdc71ad118873e01014a"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/!make!now!just/heredoc/@v/v1.0.0.zip"
+hash = "062afe6e11aa3c3ac0035d08907b80d5e5b7563905603391ee774bda440abf16"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/!masterminds/semver/v3/@v/v3.5.0.mod"
+hash = "7462a48cd90958d6fc79f674abb7ec89fa477a1cf4f292994ecb72a043c57d03"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/!masterminds/semver/v3/@v/v3.5.0.zip"
+hash = "2cda916821eedb0e1d7ac45d80b6cb78320b035f0f77272ff18d082b7cd90713"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/alecthomas/assert/v2/@v/v2.11.0.mod"
+hash = "affdd4e877804b0c227bfac5db50af91ef501e7b6d4befad53f90978d8635e1c"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/alecthomas/assert/v2/@v/v2.11.0.zip"
+hash = "87ddcb6a9c42228ba1b3b61c581bf2ff358f014078bd274b8ff5b47f7a4759eb"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/alecthomas/chroma/v2/@v/v2.20.0.mod"
+hash = "3e25e9a58e4e22d7e30e9086f9ad52a17a2c640a2c3f2b17f193d7ca41d755c2"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/alecthomas/chroma/v2/@v/v2.20.0.zip"
+hash = "ff549a1706f8d23a7120053a4eac0013d77d2dfedbff7c94b5dcfbd0018065ff"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/alecthomas/kong/@v/v1.15.0.mod"
+hash = "29b0d692b7ac157c1bf58ab8f9e0439956d9148df86dbd52114514d3595c4046"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/alecthomas/kong/@v/v1.15.0.zip"
+hash = "40af0f7342da8b195cfa4b95abec2120201fca16c1563e08dbf60efb8583f9e0"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/alecthomas/mango-kong/@v/v0.1.0.mod"
+hash = "e9b003cec4e6a3092b3fdf0ce8c7dd4c4bb79c931dbea5d764521b3a598bd000"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/alecthomas/mango-kong/@v/v0.1.0.zip"
+hash = "f6a84e40ab8ce0440dbf941a1c76930aef64bada0a74a97cce324c5767869433"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/alecthomas/repr/@v/v0.5.2.mod"
+hash = "2bf2cbe500e28f4ba81107985bf0f311221c5889aefb926d52306068894432b4"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/alecthomas/repr/@v/v0.5.2.zip"
+hash = "2320e5c47df0fa1fe52583c8574dc0947381ea6bb293d67de572346e47d0cea3"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/atotto/clipboard/@v/v0.1.4.mod"
+hash = "871822cbc7df3792f78a100886b7f499f73555938e336b918682119688ea8ad0"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/atotto/clipboard/@v/v0.1.4.zip"
+hash = "d67b2c36c662751309fd2ec351df3651584bea840bd27be9a90702c3a238b43f"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/aymanbagabas/go-udiff/@v/v0.4.1.mod"
+hash = "c03ad1d34f81476b00ebc5b3b31ab7535b64631e3b24331ad33945182e77492d"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/aymanbagabas/go-udiff/@v/v0.4.1.zip"
+hash = "3782bb9735dc4c1e4c98ff7d7713af27f276e1a0ff493e4b237ff51ebd92efbd"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/aymerick/douceur/@v/v0.2.0.mod"
+hash = "5e0454241c257b4c4f9dbddc84e78e99e29c5275b3cfaee8afd2bb476e724897"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/aymerick/douceur/@v/v0.2.0.zip"
+hash = "dcbf69760cc1a8b32384495438e1086e4c3d669b2ebc0debd92e1865ffd6be60"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/colorprofile/@v/v0.4.3.mod"
+hash = "4da50dc5179ea48dc7c55db78f05b4911047341ef749027b3969130edf1fd43b"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/colorprofile/@v/v0.4.3.zip"
+hash = "656472ff48f01a098418a31667f3253cf34e04d4e1cb6c1a0a80f76ad370b689"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/ultraviolet/@v/v0.0.0-20260703014108-f5a850f9c2b7.mod"
+hash = "f57eff8111d573347030016bea9b9d8320bc1d1c582b626fc7c3a7771a88c8fe"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/ultraviolet/@v/v0.0.0-20260703014108-f5a850f9c2b7.zip"
+hash = "50b02b46f486e24d807a9784b68968743b1e502b09d08d9fb9b71484bbc50c1f"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/ansi/@v/v0.11.7.mod"
+hash = "aaef80208dfa0cab40a81411c7c4f0884e0af69be60ddd24e5d62cb40f05db6d"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/ansi/@v/v0.11.7.zip"
+hash = "1d52a11e3ddfeabe350df8b1a5ee7a8660ac6903ae3a9f1031d9668384d59f6a"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/conpty/@v/v0.1.1.mod"
+hash = "2a1bbf5941bda49dd62b391b709974cd4c7e8757a4b8e50354433fdc172ee889"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/conpty/@v/v0.1.1.zip"
+hash = "3d9c3c685adbd0ea83befc3b1ccea07a0ddb7ebb764066cda92020cb49d50d08"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/editor/@v/v0.2.0.mod"
+hash = "f01e1d808d8ba73fae59791e3f53248f7a099debc6927a91250b4bc72e130c9b"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/editor/@v/v0.2.0.zip"
+hash = "4743c2803bfc0a2d60541a2dc2233982fb1d3186c79a57064528141731223208"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/errors/@v/v0.0.0-20240508181413-e8d8b6e2de86.mod"
+hash = "0572bfef776be5eaf8c653cb2349eb37853b884ba06ddffdc289b00c4c56b6aa"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/errors/@v/v0.0.0-20240508181413-e8d8b6e2de86.zip"
+hash = "045d8c92796b51ec4d62cf60b313cc59719ee5cf4af58890fa0d0059860bfb62"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/exp/golden/@v/v0.0.0-20250806222409-83e3a29d542f.mod"
+hash = "1b93bb4e83fb71d5869a8dc7f65ef716291b28af5407d69309c6cf95ac978805"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/exp/golden/@v/v0.0.0-20250806222409-83e3a29d542f.zip"
+hash = "68636b6cdec0e4fc0bbe0b50c4efc52c82f2e175d118a9033631abdd9594b527"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/exp/ordered/@v/v0.1.0.mod"
+hash = "7740b5f56ecd6af5fdb9fe8ca245a01bdfde4ceda00d206ae96149c410b84b85"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/exp/ordered/@v/v0.1.0.zip"
+hash = "80554ac3bf96f3a1c4782708c820c757b9092652c5c1d6b421f397821d27689a"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/exp/slice/@v/v0.0.0-20250327172914-2fdc97757edf.mod"
+hash = "b9c0f0a41d477d97b773eafb5178c632d928e5b5100281d19306c053751fe54b"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/exp/slice/@v/v0.0.0-20250327172914-2fdc97757edf.zip"
+hash = "100307c643f8df1c04c0ec05685da27c23c15bdff216d533eb8b7d675d3b5dbe"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/term/@v/v0.2.2.mod"
+hash = "6df18166815b45f523a79580acfa95f12990a1568e6325f9d60b5825df952962"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/term/@v/v0.2.2.zip"
+hash = "0452a430f7e6882393f81ba19a70a63709960acb9743e1199a7b04d908e6b506"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/termios/@v/v0.1.1.mod"
+hash = "4094a8d0a57055f0bfb8a1191e69ee282e2de40d3ab7724cc134ca26fc02b9d1"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/termios/@v/v0.1.1.zip"
+hash = "3dd9823ed5db08d398c276e216e4150560d3a6894814c4404251b4210b22abed"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/windows/@v/v0.2.2.mod"
+hash = "2256def13bee56024d8300ad8474563bb2b0d5f769ac9ca9f89868cab014b6e3"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/windows/@v/v0.2.2.zip"
+hash = "fb3f82357ad9a8a25a42dfa1880434149dd6fcc43e0b32a03664f72082ce5c2f"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/xpty/@v/v0.1.3.mod"
+hash = "58367f9bfa72427877c256c0ea89fba9019f4053e581c13f467dd7b6bcbcb022"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/charmbracelet/x/xpty/@v/v0.1.3.zip"
+hash = "58c3673d3052cb0093419eba927062883aab389036ae5f1840fdef0f54817c6e"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/clipperhouse/displaywidth/@v/v0.11.0.mod"
+hash = "643bf909351d7bc8ff29a8a7bb44cca11efe181ed66e5efe57d695bb023effb3"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/clipperhouse/displaywidth/@v/v0.11.0.zip"
+hash = "27830c91cdfb2a648748db21f7a2734dcb50d21c620edde51d488ba4e7967e3d"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/clipperhouse/uax29/v2/@v/v2.7.0.mod"
+hash = "f3c5f4e4f9e7fb16aea5fd9dc5f24c3ff9c157b1a67576c0f2140117589507a0"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/clipperhouse/uax29/v2/@v/v2.7.0.zip"
+hash = "67b1278f1ffb4e4d783a390e48fe7396864650138e785d4b4bfca5914333f761"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/creack/pty/@v/v1.1.24.mod"
+hash = "a3979fd32c00f35d17eb3b97d0b3cc6f4efb057bf78271361fa773531e601531"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/creack/pty/@v/v1.1.24.zip"
+hash = "754e25253e76a5583b80d57d3add3afe68fc4d9f2a490968a9d1eda8c8fd8815"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.1.mod"
+hash = "bcb29393251237b79a17b6c19bf29134f43e8f438c3198988fcd461a1cdf05cc"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.1.zip"
+hash = "6b44a843951f371b7010c754ecc3cabefe815d5ced1c5b9409fb2d697e8a890d"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/dlclark/regexp2/@v/v1.11.5.mod"
+hash = "7017e81fb9fa9227a3180a62e323158b4523c67062f0a8aa08637c092b8d4aa7"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/dlclark/regexp2/@v/v1.11.5.zip"
+hash = "cb2418e33b59eaaf5f57874db895cb620833e7a5e6eaf5a2c2deef7d47b70610"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/dustin/go-humanize/@v/v1.0.1.mod"
+hash = "4325999d0a6841031258a2561c22879d9fbdf77abc6b32a17b1cb6edf0810fb2"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/dustin/go-humanize/@v/v1.0.1.zip"
+hash = "319404ea84c8a4e2d3d83f30988b006e7dd04976de3e1a1a90484ad94679fa46"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/go-logfmt/logfmt/@v/v0.6.1.mod"
+hash = "0b2156771924d6013115a2e80b391afc2ff9d6a22f1bd83a03acf621be39ee4c"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/go-logfmt/logfmt/@v/v0.6.1.zip"
+hash = "20f61151ffe33e64602b3a0db4eaed9ef60a84398a4a495a7434ffb90635751b"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.7.0.mod"
+hash = "31c874a1d2a18e62b0550f823ce7a575c8dec7f8fd9d4fa1959bb12d7f7c0f14"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.7.0.zip"
+hash = "64a9ce046f2c320e3783fba0d1f4a15f8a18f0b009b67bf27f7630919db3f539"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/gorilla/css/@v/v1.0.1.mod"
+hash = "c8ebcaf74e2ef78530fbe2f63aeedd6bd6ba8845f4b3537f77ea55c0fda0f55c"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/gorilla/css/@v/v1.0.1.zip"
+hash = "870531962ce9787f8dfa2d7a5476be66e08a133c6c75155b20c551e7ac5bc25c"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/hexops/gotextdiff/@v/v1.0.3.mod"
+hash = "a947dd8b78793dd398ea20adee1f7d33ccf2767dbf8ee6b3cd77b71f19e6fb9b"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/hexops/gotextdiff/@v/v1.0.3.zip"
+hash = "a10c3942f09bc5132268d22d4bb9d0c1849122d533fe8cdf65ea69da05cebbaf"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/kylelemons/godebug/@v/v1.1.0.mod"
+hash = "1605871e895331a39f5952559ebbc91228d86b8100354f857b562866eca5bb13"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/kylelemons/godebug/@v/v1.1.0.zip"
+hash = "dbbd0ce8c2f4932bb03704d73026b21af12bd68d5b8f4798dbf10a487a2b6d13"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/lucasb-eyer/go-colorful/@v/v1.4.0.mod"
+hash = "84f9c38e9884ab013c837cb16aee139500d3d5c6ccab02439881db2ecf28f660"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/lucasb-eyer/go-colorful/@v/v1.4.0.zip"
+hash = "f2c9689fc5ca32b6ed1436bcce879b44e7b9d14f670681ab41974213f2acb217"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-runewidth/@v/v0.0.24.mod"
+hash = "f18f3c73f59d138fd565f9e019b4187136381589e88507704f4618e42d5af58e"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-runewidth/@v/v0.0.24.zip"
+hash = "d517d2a2c73f75892a25c895ed40313b4906264e76a64509e3c2215800d34210"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/microcosm-cc/bluemonday/@v/v1.0.27.mod"
+hash = "4e042dd3e15e847f65e8fabbd3601cfc063a58e840605f82fff22e908307c8e0"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/microcosm-cc/bluemonday/@v/v1.0.27.zip"
+hash = "dbbc62b06600331e29a4d453b8b3e95b1ba48e50baddfd981a3825f8d0043011"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/muesli/cancelreader/@v/v0.2.2.mod"
+hash = "4343f36dcc06d4ce4e170190062b5d224ff5be831f742531ec27a3d709378fe1"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/muesli/cancelreader/@v/v0.2.2.zip"
+hash = "f0654e7f8f8a49b02ff10a75ccaa0eb08a65aaacbc45f5ba93305276e2ac7f61"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/muesli/mango/@v/v0.2.0.mod"
+hash = "188182a93506614d7ad92b3a87734e2368e458a2c5144adc10a65d8d82693059"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/muesli/mango/@v/v0.2.0.zip"
+hash = "a95275afdeaf6ac18526e5574d0814a3425a468849fdbfbfca5893fc775da32d"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/muesli/roff/@v/v0.1.0.mod"
+hash = "fb95b862f047ba0231baded8e65118883590f4be280642095287fb90b8efe478"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/muesli/roff/@v/v0.1.0.zip"
+hash = "9fd6265f0207b4af5786049c728c0ed9844b83cab8c0bfe419c49378dc08a173"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/pmezard/go-difflib/@v/v1.0.0.mod"
+hash = "74b2e766eb215377864d587badf57e95521f692d2a7860b3c7759093f9c9bec2"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/pmezard/go-difflib/@v/v1.0.0.zip"
+hash = "de04cecc1a4b8d53e4357051026794bcbc54f2e6a260cfac508ce69d5d6457a0"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/rivo/uniseg/@v/v0.4.7.mod"
+hash = "a1e174890fc9f252450211fadeb53756f9cf5ab7b19697765f9fb255f81ea898"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/rivo/uniseg/@v/v0.4.7.zip"
+hash = "b995e4aa0cc1e5779cc61138ac925cb8c1e963e40c80e4b93ee8553812ebb792"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/sahilm/fuzzy/@v/v0.1.3.mod"
+hash = "65031811e1fd30cf3402438ba852756d95990a9e7e4a466592b9e92ab6e22f8a"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/sahilm/fuzzy/@v/v0.1.3.zip"
+hash = "d93c49af536d39cd2f25be6f75e4bd4c3af5b0ca8f9b19121f9b7a6536d05c30"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.11.1.mod"
+hash = "5846af204043f29df285026109bf32db6519c3d7e1d5c3a65fefb174f9d81d33"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.11.1.zip"
+hash = "b7325b561ead5304b72b9f32aebc871ff49b3823667d530a49fd6c8f3adfc96e"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/xo/terminfo/@v/v0.0.0-20220910002029-abceb7e1c41e.mod"
+hash = "719d53397f5ee7a2a8a47b06acd9ddae063cbe3d6caf38edeca477c2d1fe2cce"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/xo/terminfo/@v/v0.0.0-20220910002029-abceb7e1c41e.zip"
+hash = "b8f4270191e08e135e932dfe168769046a4268ec7f3892593b1d773b2c5fa4cf"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/yuin/goldmark-emoji/@v/v1.0.6.mod"
+hash = "1932f18ec83e8073b275a4d41ce10f856b44a5063235dabcb07b5b34cfff02b8"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/yuin/goldmark-emoji/@v/v1.0.6.zip"
+hash = "a993ef47fd534db3246a5676611906bf9636dae575c6526410db4c60f38cdb2a"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/yuin/goldmark/@v/v1.7.17.mod"
+hash = "b78e60b0c300e7d48dcc234a7e0103eeb8d6cf40ca9cde9d01e6a3a7f1086045"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/github.com/yuin/goldmark/@v/v1.7.17.zip"
+hash = "767b878bee332425b40b47cddf5eadc694c009d1f1d6897aa09f98feb1439042"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/golang.org/x/exp/@v/v0.0.0-20240613232115-7f521ea00fb8.mod"
+hash = "2d10c3ce457bfcef6f5d92f15cb042a45aeec665e9212ffd49448900d79e4075"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/golang.org/x/exp/@v/v0.0.0-20240613232115-7f521ea00fb8.zip"
+hash = "6eb26680af2aa58ef3c347b79a34627bdaccd8264c8d544def8ef34bd799bb67"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.40.0.mod"
+hash = "3258ec9e17abe2bf1053d0b176d3d50367815237a7701eb373c38152bbd6b9a0"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.40.0.zip"
+hash = "388e4a624f48990057f1a2a2cc5f3e0f81e41b99dd2036247d98c931c59d44d4"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.21.0.mod"
+hash = "a3e29e76060bd561060454b1fa2bdcd66674f60c9ca93833b8106355e34c603c"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.21.0.zip"
+hash = "ee65459023de7f24836f6e2123144b5329bd0a4d05a87c3c448509378e2e6be7"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.46.0.mod"
+hash = "57f4393ea18d5446a12363b35c23a616d843fa1669c7121a70a2bc3a9677d665"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.46.0.zip"
+hash = "36dc83b6bc5884d260cdbd9d09e597b1eed64d15dfdc374ca6e31aef99d533d7"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.39.0.mod"
+hash = "40e9425e17dcc56faf496619fde6908631d57b2cce0f766c4dca6bea8fc93838"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.39.0.zip"
+hash = "cbfa33111dfa6cbafef63103b82c544d35df425824ac94ea19629a12bdbf0523"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v3/@v/v3.0.1.mod"
+hash = "21579860a20306fcf43b1bd234d1fba319499c77611b71c05f9bf3ba90dab939"
+
+[[gum.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v3/@v/v3.0.1.zip"
+hash = "aab8fbc4e6300ea08e6afe1caea18a21c90c79f489f52c53e2f20431f1a9a015"

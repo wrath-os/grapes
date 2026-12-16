@@ -1,0 +1,11 @@
+[[package]]
+id = "litestream"
+version = "0.5.21"
+description = "Streams SQLite changes to object storage for backups and restores"
+scope = "runtime"
+sources = [{ url = "https://github.com/benbjohnson/litestream/archive/v{version}/litestream-{version}.tar.gz" }]
+smoke = ["bin/litestream version"]
+
+[package.go]
+packages = ["./cmd/litestream"]
+ldflags = "-X main.Version=v{version}"

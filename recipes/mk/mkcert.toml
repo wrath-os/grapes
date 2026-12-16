@@ -1,0 +1,10 @@
+[[package]]
+id = "mkcert"
+version = "1.4.4"
+description = "Makes locally trusted certificates for development"
+scope = "runtime"
+sources = [{ url = "https://github.com/FiloSottile/mkcert/archive/v{version}/mkcert-{version}.tar.gz" }]
+smoke = ["bin/mkcert -version"]
+
+[package.go]
+ldflags = "-X main.Version=v{version}"

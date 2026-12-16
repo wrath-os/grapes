@@ -1,0 +1,14 @@
+[[package]]
+id = "golangci-lint"
+version = "2.16.0"
+description = "Fast runner for many Go linters at once"
+scope = "runtime"
+sources = [{ url = "https://github.com/golangci/golangci-lint/archive/v{version}/golangci-lint-{version}.tar.gz" }]
+smoke = [
+  "sh: $OUT/bin/golangci-lint version | grep -q 'version {version}'", "bin/golangci-lint --help",
+]
+
+[package.go]
+packages = ["./cmd/golangci-lint"]
+# Without a date it reports the version of its build information, which is `(devel)`.
+ldflags = "-X main.version={version} -X main.date=2026-12-09T12:45:05Z"

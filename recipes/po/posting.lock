@@ -1,7 +1,7 @@
 [posting]
 style = "python"
-record = "77e9a1a51efc3f3ba4e4679ca5072eee0a3896a42dabd56886a4c92adad5a7e6"
-from = "0976459d3d4d481dd50700e6879b14a77093862c835eb1c6922a16a0667c380e"
+record = "f357c123483787b824fef3ca29884a443b2d132c73d203591e5d88cd2da25fb0"
+from = "649d128d9e704c7ffdd891e0d41d03f4af6362d4fa00549c43d6fc0674de7c97"
 deps = ["python3", "uv", "python-build-backends"]
 
 [[posting.sources]]

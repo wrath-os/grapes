@@ -1,0 +1,161 @@
+[protoc-gen-go-grpc]
+style = "go"
+record = "dc84835e8f3c3ae5bb2a9462c9d4cc4a6171af0a440c35a419f3aaa286264830"
+from = "f23aa0bfd4f0534772e8a889ef92d8f9a53612c9ed13f38537e0d2ab9d20259b"
+deps = ["go"]
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://github.com/grpc/grpc-go/archive/refs/tags/cmd/protoc-gen-go-grpc/v1.6.2.tar.gz"
+hash = "a5f284c76292c8f4460aa57d0dfe81ee44f4670082a575f43324523ec6ef15e7"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/github.com/cespare/xxhash/v2/@v/v2.3.0.mod"
+hash = "a090f8eaaf59cc2adf163299ebefe797e1dca3f6add2c8e88a6a3b90ba538b02"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/github.com/cespare/xxhash/v2/@v/v2.3.0.zip"
+hash = "145a26cdc7c49db566017b807c4989ee7f7ddeb569423e9cb99f995fac3621d3"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/logr/@v/v1.4.3.mod"
+hash = "c496f30d700f02b49a1b50bc2486a27c2f74df3dce75d9db6d2d43975b381727"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/logr/@v/v1.4.3.zip"
+hash = "523d7a3587fe73f61ef41c8bc627f7d7f38de8104d46278154b307e60770ad70"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/stdr/@v/v1.2.2.mod"
+hash = "0812160f77474d8dbf692b7caaee7fd5508448c705d9b54b5a3496ac44468c2c"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/stdr/@v/v1.2.2.zip"
+hash = "9dd6893bf700198485ae699640b49bc1efbc6c73b37cb5792a0476e1fd8f7fef"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.5.4.mod"
+hash = "c5f873c621cfaaf563f8b66a0501a5be14390cb0859e5187ce616d0312a6c8f8"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/github.com/golang/protobuf/@v/v1.5.4.zip"
+hash = "9a2f43d3eac8ceda506ebbeb4f229254b87235ce90346692a0e233614182190b"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.7.0.mod"
+hash = "31c874a1d2a18e62b0550f823ce7a575c8dec7f8fd9d4fa1959bb12d7f7c0f14"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.7.0.zip"
+hash = "64a9ce046f2c320e3783fba0d1f4a15f8a18f0b009b67bf27f7630919db3f539"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/github.com/google/uuid/@v/v1.6.0.mod"
+hash = "73da47b6338b00a082fd451aa35a3273d3adc09b8e9bba98dab01091e402af6e"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/github.com/google/uuid/@v/v1.6.0.zip"
+hash = "d0f02f377217f42702e259684e06441edbf5140dddcc34ba9bea56038b38a6ed"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/auto/sdk/@v/v1.2.1.mod"
+hash = "6c4d2df014d59fd6555897fd4e5bbc0316e8df4c737fbfdde5cd119fdefeeea9"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/auto/sdk/@v/v1.2.1.zip"
+hash = "a08a16fc0a7041cdb875f47a260a56000632212c85f65a302a043c76380c8335"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/@v/v1.43.0.mod"
+hash = "84c9cb2ac7f3983f465b4335ac4a9a037b2d9b4f2253cbb74ac4548d405a01ed"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/@v/v1.43.0.zip"
+hash = "177d24c79e756950c431aa87c1c613bb807cc7fe435260b72c5f675b01651921"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/metric/@v/v1.43.0.mod"
+hash = "d18e909369700a606926eb98566ff1bc6550cff697b32cb455e53ae779532291"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/metric/@v/v1.43.0.zip"
+hash = "3efb5ad706fab815f4b2e8fc89c1656ec8d2403f07edd406c17c2310dd8a08a6"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/@v/v1.43.0.mod"
+hash = "ed94ca8f657473e2ad1307f9dbcae460eb00032b9ac11e44b1b5507d789f3c90"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/@v/v1.43.0.zip"
+hash = "cf46abeb516a88a0eb33117103e39fb3161f0db91cd487a84748aae16938e8f2"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/metric/@v/v1.43.0.mod"
+hash = "709c3201c2cd39688c2df95f640812e9ccbf3ef58be8c199fe9b45a3b2791322"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/sdk/metric/@v/v1.43.0.zip"
+hash = "b02c5dded25925d2becf8ea69d446f2eb786a576ab4a7dd8014f3afbd861fc49"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/trace/@v/v1.43.0.mod"
+hash = "e0b407a91f01ffd29f355b516c7900ba4fd842de1f2733a04c47e82496c649b9"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/go.opentelemetry.io/otel/trace/@v/v1.43.0.zip"
+hash = "34fdc70a75e90d68e36caa59b9e800a5de5266118393eaee4489dd0abe3cb62d"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.51.0.mod"
+hash = "f0d5137168780ea639b43f534ab5a0d2295031f1557fd2bcf5b20656ebd57478"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.51.0.zip"
+hash = "a2e41cffc071ee3a6ad731c4bfbf11e1de6e8509691953aa221f8fe7828839eb"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.42.0.mod"
+hash = "57f4393ea18d5446a12363b35c23a616d843fa1669c7121a70a2bc3a9677d665"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.42.0.zip"
+hash = "99df0ad90183debc80aee0b7489648574c6baa0c1cf5da37aaf591cf2e2d426a"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.34.0.mod"
+hash = "43b8c43b254e9c1895aca686f562dc9029ec3051f5fc568c56eff7c282084dcf"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.34.0.zip"
+hash = "67a6cab352a4f313d56671618dfff2f82d908a17151dc4ca9b7fbbfd40828134"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/gonum.org/v1/gonum/@v/v0.17.0.mod"
+hash = "8a17681ea0d86cd2de00b2a87745287f5a8d7a0ad55ec0c26c5b52f3552d30e7"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/gonum.org/v1/gonum/@v/v0.17.0.zip"
+hash = "dadeb3d260548de27375f7188bdfd5a175110120fd8ee8085a63b0dff2cae501"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/googleapis/rpc/@v/v0.0.0-20260226221140-a57be14db171.mod"
+hash = "67711b6f9adde7cd2d23ba3512bf371ddc628709a4b7ff598794e638607e9987"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/google.golang.org/genproto/googleapis/rpc/@v/v0.0.0-20260226221140-a57be14db171.zip"
+hash = "ef979e597bd8f6d7e9aa2f427b7553bae7cff3ea0355c3898133303bcd1a0c47"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.81.0.mod"
+hash = "56f71d12dc324448657b1d86d4bfb4df861d2827ce8a246d284fad5ff08e6394"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/google.golang.org/grpc/@v/v1.81.0.zip"
+hash = "988f30793f5df8e4238c51ecf98a7315e574f90c9e9b4152c0637cd45099a555"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.11.mod"
+hash = "a75c105a852fbd8da8d8cfac09c2eab9a206cfd27ed37c973737e23f632ca96e"
+
+[[protoc-gen-go-grpc.sources]]
+url = "https://proxy.golang.org/google.golang.org/protobuf/@v/v1.36.11.zip"
+hash = "14983d36c56a814ed91b6d652f2b8f895baba1b84eb43b28a0b132c8637cd274"

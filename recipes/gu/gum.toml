@@ -1,0 +1,10 @@
+[[package]]
+id = "gum"
+version = "2.0.2"
+description = "Prompts, spinners and other bits for good-looking shell scripts"
+scope = "runtime"
+sources = [{ url = "https://github.com/charmbracelet/gum/archive/v{version}/gum-{version}.tar.gz" }]
+smoke = ["bin/gum --version"]
+
+[package.go]
+ldflags = "-X main.Version={version}"

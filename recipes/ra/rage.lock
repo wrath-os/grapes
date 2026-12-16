@@ -1,0 +1,9 @@
+[rage]
+style = "cargo"
+record = "b49f1cdb5405933ba2fe64730b16fbdc74d24a82af221c43bdefa013e7caedad"
+from = "e6073586d32ae56dd54620cc188a5112b2ac24eb373a62943aff65dd006cb0e1"
+deps = ["rust-bin"]
+
+[[rage.sources]]
+url = "https://github.com/str4d/rage/archive/v0.13.0/rage-0.13.0.tar.gz"
+hash = "de27faca0514d83d89ab42cd52657e263b0e0b4434accb621cf571df6a803ff8"

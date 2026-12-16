@@ -1,0 +1,469 @@
+[krew]
+style = "go"
+record = "72759f41d5b8c3a2628ccaba0d9eb7caa2df4036ed0b1773938bdb2b12b99314"
+from = "d56c011d34a62cd3489d0b530e29a1d2c9fabf42433af90f3afa7672e4843b39"
+deps = ["go"]
+
+[[krew.sources]]
+url = "https://github.com/kubernetes-sigs/krew/archive/v0.5.0/krew-0.5.0.tar.gz"
+hash = "2a9a751d63f67dfc21998774ec9cccf19aa5f1a22596f43226e211578f9f6469"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/cpuguy83/go-md2man/v2/@v/v2.0.6.mod"
+hash = "bb81a9e2d14d9a586f0591853bdaad230d8cdf0d8d6ffa71dddae249ad573cc9"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.0.mod"
+hash = "bcb29393251237b79a17b6c19bf29134f43e8f438c3198988fcd461a1cdf05cc"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.1.mod"
+hash = "bcb29393251237b79a17b6c19bf29134f43e8f438c3198988fcd461a1cdf05cc"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/davecgh/go-spew/@v/v1.1.1.zip"
+hash = "6b44a843951f371b7010c754ecc3cabefe815d5ced1c5b9409fb2d697e8a890d"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/fatih/color/@v/v1.18.0.mod"
+hash = "8732da74f45ec4c0ea5a7a3072c4d458aafb6102af75155d459dcb70afce6ae6"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/fatih/color/@v/v1.18.0.zip"
+hash = "4dc6907b7f6807b37c21ad527d966437d398f03472115f471eaa8fe5875363d3"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/fxamacker/cbor/v2/@v/v2.9.0.mod"
+hash = "d7bbc7167a38275831838773356370c370d2ce3ed28c60486f52cdd5a799c92b"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/fxamacker/cbor/v2/@v/v2.9.0.zip"
+hash = "5b0ec6424bd522aeeeab30cbdcad6f40bf976a9a2ddf125ab27b97826140d97a"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/git-lfs/go-netrc/@v/v0.0.0-20250218165306-ba0029b43d11.mod"
+hash = "553b892526d6e08227a5fe713e211dcc21d2b50f8019a7ae3d8f2bf87d5608e6"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/git-lfs/go-netrc/@v/v0.0.0-20250218165306-ba0029b43d11.zip"
+hash = "88471d8a25b6dc8632d4610a14b7ba4708b61e375e5d38c93fd54c95aed70311"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/logr/@v/v1.4.2.mod"
+hash = "c496f30d700f02b49a1b50bc2486a27c2f74df3dce75d9db6d2d43975b381727"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/go-logr/logr/@v/v1.4.2.zip"
+hash = "9f8926fda6dee61e68522421963d5804baeb10024aa02b318d9bd50fdcfdd7d1"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/gogo/protobuf/@v/v1.3.2.mod"
+hash = "966ea4df61e985609676423eebcfbe5f08c86652d3aaddf6f78c28c72c81e9dc"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/gogo/protobuf/@v/v1.3.2.zip"
+hash = "dd2b73f163c8183941626360196c8f844addd95423d341a0412e1b22d0104ff7"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.7.0.mod"
+hash = "31c874a1d2a18e62b0550f823ce7a575c8dec7f8fd9d4fa1959bb12d7f7c0f14"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.7.0.zip"
+hash = "64a9ce046f2c320e3783fba0d1f4a15f8a18f0b009b67bf27f7630919db3f539"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/google/gofuzz/@v/v1.0.0.mod"
+hash = "fb009c01ee165bbaa85c85e8a3a794ea8e83f80714d4183465dc81d811b54427"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/inconshreveable/mousetrap/@v/v1.1.0.mod"
+hash = "1c1b15911aa8a0bd5cd0f6670ec23d1086496f3615fdf53306aff2b476ce9be1"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/inconshreveable/mousetrap/@v/v1.1.0.zip"
+hash = "526674de624d7db108cfe7653ef110ccdfd97bc85026254224815567928ed243"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/json-iterator/go/@v/v1.1.12.mod"
+hash = "518e57c22d1781c59ab33788c9a9fc2edc43583ef7c9fc8892a3490c12d61226"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/json-iterator/go/@v/v1.1.12.zip"
+hash = "d001ea57081afd0e378467c8f4a9b6a51259996bb8bb763f78107eaf12f99501"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/kisielk/errcheck/@v/v1.5.0.mod"
+hash = "107d26460d41b5322b6911c9b5eb233117421943b3a1453ba99f01c4fdf2f8e8"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/kisielk/gotool/@v/v1.0.0.mod"
+hash = "77aca7bffc0ec29fc9f088d5962ab3128f405d7b10c7ceb9693ff7a08958955d"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/kylelemons/godebug/@v/v1.1.0.mod"
+hash = "1605871e895331a39f5952559ebbc91228d86b8100354f857b562866eca5bb13"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/kylelemons/godebug/@v/v1.1.0.zip"
+hash = "dbbd0ce8c2f4932bb03704d73026b21af12bd68d5b8f4798dbf10a487a2b6d13"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-colorable/@v/v0.1.13.mod"
+hash = "d6743ae2eae65716122f12b42c9f3f83a805c0ae32bd3c553d4a6f1bcb9243a5"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-colorable/@v/v0.1.13.zip"
+hash = "08be322dcc584a9fcfde5caf0cf878b4e11cd98f252e32bc704e92c5a4ba9d15"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-isatty/@v/v0.0.16.mod"
+hash = "714766ec82d67db895ade8af6b8054ad430c3cea5e15b3a888f23ed2f3e1b863"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-isatty/@v/v0.0.20.mod"
+hash = "1eeabef1b4d98db73c6c2073289163649bc9a044552aca86b9d592fe84eaa1c8"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/mattn/go-isatty/@v/v0.0.20.zip"
+hash = "f2d5f89ca451577e17464b9bb596dc0d0ecececb5eaa63622c41b57cd0b7b8cc"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/concurrent/@v/v0.0.0-20180228061459-e0a39a4cb421.mod"
+hash = "27a5e9f05c71089b6fd5e119fc1c8ce81f0c16da4ec3357157b1d85e2ba85ae2"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/concurrent/@v/v0.0.0-20180306012644-bacd9c7ef1dd.mod"
+hash = "27a5e9f05c71089b6fd5e119fc1c8ce81f0c16da4ec3357157b1d85e2ba85ae2"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/concurrent/@v/v0.0.0-20180306012644-bacd9c7ef1dd.zip"
+hash = "91ef49599bec459869d94ff3dec128871ab66bd2dfa61041f1e1169f9b4a8073"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/reflect2/@v/v1.0.2.mod"
+hash = "099ee58ec210155280692f9e2360f523272e525f06272754be7a2a44dbfa0623"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/reflect2/@v/v1.0.3-0.20250322232337-35a7c28c31ee.mod"
+hash = "099ee58ec210155280692f9e2360f523272e525f06272754be7a2a44dbfa0623"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/modern-go/reflect2/@v/v1.0.3-0.20250322232337-35a7c28c31ee.zip"
+hash = "49f3fb0f76b1b98b52b5e6e8eab2a48454eab33904b937625941c28138a7fea4"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/pkg/errors/@v/v0.9.1.mod"
+hash = "df28c6a823f181d76179697177c0c5943c6ffb38f3c10b2dc53be360ee7d4589"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/pkg/errors/@v/v0.9.1.zip"
+hash = "d4c36b8bcd0616290a3913215e0f53b931bd6e00670596f2960df1b44af2bd07"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/pmezard/go-difflib/@v/v1.0.0.mod"
+hash = "74b2e766eb215377864d587badf57e95521f692d2a7860b3c7759093f9c9bec2"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/pmezard/go-difflib/@v/v1.0.0.zip"
+hash = "de04cecc1a4b8d53e4357051026794bcbc54f2e6a260cfac508ce69d5d6457a0"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/russross/blackfriday/v2/@v/v2.1.0.mod"
+hash = "c39547cce6e866e8cfa395d2937bce30801cd07f0b901c2133248f1fba12f58d"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/sahilm/fuzzy/@v/v0.1.1.mod"
+hash = "bbdcc8e6b5c13d65f0aed0d9c029c39f117b71b8f03343edd9a9d974a2d042cf"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/sahilm/fuzzy/@v/v0.1.1.zip"
+hash = "ea29d62ead95ddb604f29ea9f26805ce20d451440fa511d7aaa7356bcebdaa1f"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/spf13/cobra/@v/v1.10.1.mod"
+hash = "a501ef186772adafdaabb7aa78623b691890e87accd0715674e69949da6b586e"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/spf13/cobra/@v/v1.10.1.zip"
+hash = "00955783267c9ced54274df456377a15bc1b658362f93f85dfda0708b54f9a28"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/spf13/pflag/@v/v1.0.10.mod"
+hash = "16c6dfc0eb58eb3c9113ce197d460c6725c647e4688ac26d31c8ed69f1ebbc68"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/spf13/pflag/@v/v1.0.10.zip"
+hash = "a246b8c9d3daa87d6c634cdfee1bdf7fa53d5817eeef4fa0c6da43edd12de4ca"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/spf13/pflag/@v/v1.0.9.mod"
+hash = "16c6dfc0eb58eb3c9113ce197d460c6725c647e4688ac26d31c8ed69f1ebbc68"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/objx/@v/v0.1.0.mod"
+hash = "1350354d52d2287a62336ecc0d56232d4c47699af9bba49c67c2b48254da98f1"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.10.0.mod"
+hash = "c0a648a037da54a6b02e8a811b1d3917d49dc4e1841cd756f28f0c4f1593933c"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.10.0.zip"
+hash = "36c87573527a97ce97fc15ce2a101e65e5ebb350db142d09f633580cb8d5c839"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/stretchr/testify/@v/v1.3.0.mod"
+hash = "ab063d5154a8e8730bced4c52698e5770eb50bfae347bebc35eca488b8e3f6e3"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/x448/float16/@v/v0.8.4.mod"
+hash = "f8a8238aa734c1d2463d48f8808e35124546bd5222b13e4c097746ded5a57e1e"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/x448/float16/@v/v0.8.4.zip"
+hash = "73b24a41037ea999ab66851e3798a0973dbb1f214925915b01f0820f7b2f1500"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/yuin/goldmark/@v/v1.1.27.mod"
+hash = "e2c763f861ada05c6150c32f804bca31c96a18b944320e0ee9bbf0d6c6075ad7"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/github.com/yuin/goldmark/@v/v1.2.1.mod"
+hash = "e2c763f861ada05c6150c32f804bca31c96a18b944320e0ee9bbf0d6c6075ad7"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v2/@v/v2.4.2.mod"
+hash = "454ebfc61b84b0c083307ce86a5b487c2b382696a818cb236ef7e6de688c1377"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v2/@v/v2.4.2.zip"
+hash = "ed63e181cbb5a991c104639b0e6d48d45fd951f22b47d4c5d1a36156d8ed06ee"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v3/@v/v3.0.4.mod"
+hash = "2989f8b800605890ad40cf49109b0b6a972bda79d92df236d40ddb798093127e"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/go.yaml.in/yaml/v3/@v/v3.0.4.zip"
+hash = "0317dae56eaa9e9954467c8768fd6a89ba2005f1534e2c26fce5163ad8d2ef31"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.0.0-20190308221718-c2843e01d9a2.mod"
+hash = "33ed070a5a66e0960685ac5386440e1b59899e74d8a38a1180685e72a2195ded"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.0.0-20191011191535-87dc89f01550.mod"
+hash = "3ab9f01f4610fe7b39bd85d68e8d97825351e7e282c39cda41457c2a276f3be3"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/crypto/@v/v0.0.0-20200622213623-75b288015ac9.mod"
+hash = "b2b12d09f81915fbcf4226009e50f9efda8bd3757d2055d8ec07977e65bc6618"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.2.0.mod"
+hash = "b288f088fd851885a6d348339e2f588e58a94e6c76e5e634ae1d67c2749eb413"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.3.0.mod"
+hash = "b288f088fd851885a6d348339e2f588e58a94e6c76e5e634ae1d67c2749eb413"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20190404232315-eb5bcb51f2a3.mod"
+hash = "f7046769daac02beb57cbcc481280df59fb403c96fe8262282aba858c7f7fa4d"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20190620200207-3b0461eec859.mod"
+hash = "e6efdaf78a29503f080cf6d2615e289cfb1d9e3ab7d570f53668eca2b4ab41da"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20200226121028-0de0cce0169b.mod"
+hash = "e6efdaf78a29503f080cf6d2615e289cfb1d9e3ab7d570f53668eca2b4ab41da"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.0.0-20201021035429-f5854403a974.mod"
+hash = "66fc44a0644a506da780f7a22a5d73dd025d44a6e58740b62d27f74d7c3a4948"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.38.0.mod"
+hash = "40ce292ac95117af2d59570f22492d17248545c40847e573c0924a70c975af24"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.38.0.zip"
+hash = "ac5b507ce23ade56ab75ba16eee5da96db1549a427018290c22acce501c261b9"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.0.0-20190423024810-112230192c58.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.0.0-20190911185100-cd5d95a43a6e.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.0.0-20201020160332-67f06af15bc9.mod"
+hash = "421f6139686d5891f3dc5a563d0995780d3279f65cad4d225cea52686794161c"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20190215142949-d0b11bdaac8a.mod"
+hash = "8969115e4a39108848324e79a1bd8a8445230e6e3aaccbe9f8057fb50fffc8c1"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20190412213103-97732733099d.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20200930185726-fdedc70b468f.mod"
+hash = "181979e8bd57d2d9e064182da86c9a6111aa69755e888f08431ece4742aec343"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.0.0-20220811171246-fbc7d0a398ab.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.31.0.mod"
+hash = "f67e3e18f4c08e60a7e80726ab36b691fdcea5b81ae1c696ff64caf518bcfe3d"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.31.0.zip"
+hash = "55f8255602c7a68419745943298893f0a83d6d6696199cfe6b644054669509f3"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.6.0.mod"
+hash = "f033333096fe198f3151deed93f2deba74e50bbfe7739134045bc3b7ce4a5024"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.23.0.mod"
+hash = "4d7b57f8a9831dbe1e0181ada9b7d9a4088bca65a19bcc922061e6a73c7f461e"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.23.0.zip"
+hash = "49043b8f569a76d094e6be46ee983df62ff93be4988f665f39f05da1b28b7102"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.3.0.mod"
+hash = "36879d586fd8001e84da8787190a11e4f78749e2a81dfe8b9b6931899fff31cf"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/text/@v/v0.3.3.mod"
+hash = "fbb7a88ed140515e790eca7a10ffd319c9786b11c6a6c7e59f80f7fb37bb4542"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20180917221912-90fa682c2a6e.mod"
+hash = "a0e02f0678fe62dc3c4b4bc77fa912c9b70de10fa9f7cf2f7aad0337392b52af"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20191119224855-298f0cb1881e.mod"
+hash = "88d479265f886f5e598d76c003d0f257b42dbf1b895d820a12b5ab0b3501aca1"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20200619180055-7c47624df98f.mod"
+hash = "ef6e2f94244214971780f9ba31d90806928ad410c82b04d8888f815341f7a667"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/tools/@v/v0.0.0-20210106214847-113979e3529a.mod"
+hash = "25d72c03e7aa571136087ebafc9e83d004d0bd8cd3864d78c2f5813e122aba81"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/xerrors/@v/v0.0.0-20190717185122-a985d3407aa7.mod"
+hash = "aa5e3ec9bb7b9f681609efac019d9de1a7ba7719248ff1eaa27e78882db3d7f5"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/xerrors/@v/v0.0.0-20191011141410-1b5146add898.mod"
+hash = "aa5e3ec9bb7b9f681609efac019d9de1a7ba7719248ff1eaa27e78882db3d7f5"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/xerrors/@v/v0.0.0-20191204190536-9bdfabe68543.mod"
+hash = "aa5e3ec9bb7b9f681609efac019d9de1a7ba7719248ff1eaa27e78882db3d7f5"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/golang.org/x/xerrors/@v/v0.0.0-20200804184101-5ec99f83aff1.mod"
+hash = "aa5e3ec9bb7b9f681609efac019d9de1a7ba7719248ff1eaa27e78882db3d7f5"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/gopkg.in/check.v1/@v/v0.0.0-20161208181325-20d25e280405.mod"
+hash = "5c306e0d633cd66a11b40e2e5fbbc6da42110db7d72ea3c1524ceb45ee40c33f"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/gopkg.in/check.v1/@v/v0.0.0-20161208181325-20d25e280405.zip"
+hash = "4e1817f964ca34e545b81afda0325a5e89cf58de2e413d8207c0afddd0fdc15c"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/gopkg.in/inf.v0/@v/v0.9.1.mod"
+hash = "ff919638534d3e5b7df9a4283eeb633040e6d206b200a18a47f9c7ff3c4bfabe"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/gopkg.in/inf.v0/@v/v0.9.1.zip"
+hash = "08abac18c95cc43b725d4925f63309398d618beab68b4669659b61255e5374a0"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v3/@v/v3.0.1.mod"
+hash = "21579860a20306fcf43b1bd234d1fba319499c77611b71c05f9bf3ba90dab939"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/gopkg.in/yaml.v3/@v/v3.0.1.zip"
+hash = "aab8fbc4e6300ea08e6afe1caea18a21c90c79f489f52c53e2f20431f1a9a015"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/k8s.io/apimachinery/@v/v0.34.1.mod"
+hash = "4bb9b98e8b28d6d08e6e06dd524dbf9c2aec6993d442b5b29c0611ad39720ddb"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/k8s.io/apimachinery/@v/v0.34.1.zip"
+hash = "af3797ffc3968376dae1f74964f6ffe83574fc16358ddcba768649a553f0f664"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/k8s.io/client-go/@v/v0.34.1.mod"
+hash = "5984a3bd3f590acae8fb889f67d8a4187f2954ea13ddf14fdac6b21fc52b6efc"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/k8s.io/client-go/@v/v0.34.1.zip"
+hash = "8ad117bbb59cb4255e1dc2c9470aca5f252086a077337c4ecb09973dc54851bb"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/k8s.io/klog/v2/@v/v2.130.1.mod"
+hash = "65e41a00f5e285f24705eb0658b1578c4add8fba2d8da5f71a6849a96c45f647"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/k8s.io/klog/v2/@v/v2.130.1.zip"
+hash = "262b961175bbe8cf6ecf227d06303df2eb47bfb890e19d516846422f7d406cb9"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/k8s.io/utils/@v/v0.0.0-20250604170112-4c0f3b243397.mod"
+hash = "f071dd79b5746ef7202f3fa2733172a06797daf1dc11ca38326c213a22e98fb1"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/k8s.io/utils/@v/v0.0.0-20250604170112-4c0f3b243397.zip"
+hash = "3687c33444d57ee4b35e7e7e6baa2627096057dd4d2819a82ac73d3823bced28"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/json/@v/v0.0.0-20241014173422-cfa47c3a1cc8.mod"
+hash = "d584b68f8fa7ec7dbd71381e619036bbc64bfea3cc71c244e31f9ff429511620"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/json/@v/v0.0.0-20241014173422-cfa47c3a1cc8.zip"
+hash = "4a5cb30c1b7406bd9684b3dbe118308cb565ba57157f7242b06a4815fbc24ed7"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/randfill/@v/v1.0.0.mod"
+hash = "1e6a13decd1d66ad37abfe7e3f7ede5732c6ca6e81eacd2cc7739650652d0e4a"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/randfill/@v/v1.0.0.zip"
+hash = "31dbbfc44ce12f78f1b68d6bbeed8526aa73c53243353d44d50b2532c828f5f1"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/structured-merge-diff/v6/@v/v6.3.0.mod"
+hash = "7a7ab164fd592cdd515af7f0e556d2a5e9277652506943ba98e3d6ee035abe2c"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/structured-merge-diff/v6/@v/v6.3.0.zip"
+hash = "bcb0e662e31cfbd06b4cb52eb59eef6f0da101bce5aedca7dbce1f78c34d637a"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/yaml/@v/v1.6.0.mod"
+hash = "4e3c3c1d49a6652440ff70fb475e54ae46be2cab63cc46721b3c02fd9cca985e"
+
+[[krew.sources]]
+url = "https://proxy.golang.org/sigs.k8s.io/yaml/@v/v1.6.0.zip"
+hash = "cf88648a471581817b00a42ee8d24fd73eb0e3503998cf46d8e63787e11e5052"

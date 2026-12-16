@@ -1,0 +1,23 @@
+[[package]]
+id = "buildifier"
+version = "10.3.0"
+description = "Formatter and linter for Bazel's BUILD and .bzl files"
+scope = "runtime"
+sources = [{ url = "https://github.com/bazelbuild/buildtools/archive/v{version}/buildtools-{version}.tar.gz" }]
+smoke = ["bin/buildifier --version", "bin/buildifier --help"]
+
+[package.go]
+packages = ["./buildifier"]
+ldflags = "-X main.buildVersion=v10.3.0 -X main.buildScmRevision=v10.3.0"
+
+[[package]]
+id = "buildozer"
+version = "10.3.0"
+description = "Edits Bazel's BUILD files from the command line"
+scope = "runtime"
+sources = [{ url = "https://github.com/bazelbuild/buildtools/archive/v{version}/buildtools-{version}.tar.gz" }]
+smoke = ["bin/buildozer --version", "sh: $OUT/bin/buildozer -help 2>&1 | grep -q buildozer"]
+
+[package.go]
+packages = ["./buildozer"]
+ldflags = "-X main.buildVersion=v10.3.0 -X main.buildScmRevision=v10.3.0"

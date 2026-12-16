@@ -1,0 +1,14 @@
+# It links through `zig`, found by name. Cargo comes from wherever it runs, such as a project's
+# own toolchain.
+[[package]]
+id = "cargo-zigbuild"
+version = "0.25.0"
+description = "Cargo plugin that cross-compiles and links with Zig"
+scope = "runtime"
+runtime_deps = ["zig-bin"]
+runs = ["zig"]
+sources = [{ url = "https://github.com/rust-cross/cargo-zigbuild/archive/v{version}/cargo-zigbuild-{version}.tar.gz" }]
+smoke = ["bin/cargo-zigbuild --version", "bin/cargo-zigbuild --help"]
+
+[package.cargo]
+programs = ["cargo-zigbuild"]

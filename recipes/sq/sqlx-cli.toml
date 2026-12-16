@@ -1,0 +1,14 @@
+# Postgres and SQLite, with rustls for TLS. The published crate, since the repository keeps no
+# Cargo.lock.
+[[package]]
+id = "sqlx-cli"
+version = "0.9.1"
+description = "Command line for SQLx: databases, migrations and offline query data"
+scope = "runtime"
+sources = [{ url = "https://static.crates.io/crates/sqlx-cli/sqlx-cli-{version}.crate" }]
+smoke = ["bin/sqlx --version", "bin/cargo-sqlx sqlx --help", "bin/sqlx migrate --help"]
+
+[package.cargo]
+programs = ["sqlx", "cargo-sqlx"]
+default_features = false
+features = ["postgres", "sqlite", "rustls", "completions", "sqlx-toml"]

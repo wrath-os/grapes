@@ -1,0 +1,11 @@
+[[package]]
+id = "zola"
+version = "0.23.6"
+description = "Static site generator in a single program"
+scope = "runtime"
+sources = [{ url = "https://github.com/getzola/zola/archive/v{version}/zola-{version}.tar.gz" }]
+smoke = ["bin/zola --version", "bin/zola --help"]
+
+[package.cargo]
+packages = ["zola"]
+programs = ["zola"]

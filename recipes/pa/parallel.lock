@@ -1,0 +1,9 @@
+[parallel]
+style = "autotools"
+record = "67c4dd0647b302526b0bfd779f33535485bc34cf9a36285b7ef17aeb17251b6b"
+from = "78f3080d61ee1a6e2e1f821c455075d7a7c615a9ebdeb4e503dda67dfae9cc74"
+deps = []
+
+[[parallel.sources]]
+url = "https://ftp.gnu.org/gnu/parallel/parallel-20261122.tar.bz2"
+hash = "95d3f68a482561c68fbc1a136b7e10098b7068493451b53380b322388403aa6f"

@@ -1,0 +1,9 @@
+[age-plugin-yubikey]
+style = "cargo"
+record = "ca99d6565f231c7e90b77e551d3a624664111da9b29f7e6486e6dc9199bda137"
+from = "857dc70ae51cb9964925e3aa6c81e688d0f2e3d459e0f8dd23aea7bf6af3784c"
+deps = ["rust-bin"]
+
+[[age-plugin-yubikey.sources]]
+url = "https://github.com/str4d/age-plugin-yubikey/archive/v0.6.0/age-plugin-yubikey-0.6.0.tar.gz"
+hash = "728498438591e11be0b0906ea9bbcc533ad90c5b885ebf7445519d7c8b710657"

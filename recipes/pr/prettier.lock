@@ -1,0 +1,5 @@
+[prettier]
+
+[[prettier.sources]]
+url = "https://registry.npmjs.org/prettier/-/prettier-3.10.3.tgz"
+hash = "ffa3b7561988ecf005bf73684c2a04364470f11c8c12834224bc8915d797467c"

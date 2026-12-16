@@ -1,0 +1,9 @@
+[ansible-core]
+style = "python"
+record = "6e55f779ad563d9b166b79aba11cdc47429d9f5eec031fdca2d2a5a3ae4b7f99"
+from = "90985ddc75f1ad6d3317fee344ccd25bdccf16d8747493cb76c541885c15b53d"
+deps = ["python3", "uv", "python-build-backends"]
+
+[[ansible-core.sources]]
+url = "https://github.com/ansible/ansible/archive/v2.22.1/ansible-2.22.1.tar.gz"
+hash = "2e3d495a9334806ddaefb4e9e57a2e28c8a380282e2fc96c5bbf46db09aa9183"

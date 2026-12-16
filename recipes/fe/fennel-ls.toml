@@ -1,0 +1,19 @@
+# It builds with the Fennel it vendors. Its manual page needs pandoc, so only the program is
+# installed.
+[[package]]
+id = "fennel-ls"
+version = "0.2.4"
+description = "Language server for Fennel"
+scope = "runtime"
+deps = ["lua"]
+sources = [{ url = "https://git.sr.ht/~xerool/fennel-ls/archive/{version}.tar.gz" }]
+script = '''
+make fennel-ls
+install -Dm755 fennel-ls $DEST$PREFIX/bin/fennel-ls
+'''
+smoke = [
+  "bin/fennel-ls --help",
+  """sh: m='{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"capabilities":{}}}'; \
+    (printf 'Content-Length: %d\\r\\n\\r\\n%s' ${#m} "$m"; sleep 2) \
+    | timeout 20 $OUT/bin/fennel-ls | grep -q '"id":1'""",
+]

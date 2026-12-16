@@ -1,0 +1,10 @@
+[[package]]
+id = "protoc-gen-connect-go"
+version = "2.2.0"
+description = "Protocol Buffers compiler plugin that generates Connect clients and servers in Go"
+scope = "runtime"
+sources = [{ url = "https://github.com/connectrpc/connect-go/archive/v{version}/connect-go-{version}.tar.gz" }]
+smoke = ["bin/protoc-gen-connect-go --version"]
+
+[package.go]
+packages = ["./cmd/protoc-gen-connect-go"]

@@ -1,0 +1,9 @@
+[sccache]
+style = "cargo"
+record = "275f6d1492349ac5562c3d97cd0bcd769d810873e29d6fab3007ee87353c7b0b"
+from = "ae4880666721c1d2899f645738368543bb23941ee6f51e29981b7af8a1eb4ec9"
+deps = ["rust-bin", "openssl", "pkgconf"]
+
+[[sccache.sources]]
+url = "https://github.com/mozilla/sccache/archive/v0.21.0/sccache-0.21.0.tar.gz"
+hash = "9c4e1b4f0da88a35b4018141d8331535b538a662027d8138b39d1f8099df7027"

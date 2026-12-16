@@ -1,0 +1,65 @@
+[goimports]
+style = "go"
+record = "4a513371d4754de0509d7a93db28e29a7daa251f70c025061eea1db3a059b748"
+from = "d8a25f881bdfb11b7504c25d1995a9471c639cc17447b348d1406a4b1315d6ff"
+deps = []
+
+[[goimports.sources]]
+url = "https://github.com/golang/tools/archive/v0.54.0/tools-0.54.0.tar.gz"
+hash = "80dc8338045e949a871411cd6a782a7c1aded8cd564ec8e3105df4bcb5f6c43a"
+
+[[goimports.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.6.0.mod"
+hash = "e7c7669d4a1dd589ba3e024ba27f43f293db611fe075ce20d7b884370d63febd"
+
+[[goimports.sources]]
+url = "https://proxy.golang.org/github.com/google/go-cmp/@v/v0.6.0.zip"
+hash = "4b4e9bf6c48211080651b491dfb48d68b736c66a305bcf94605606e1ba2eaa4a"
+
+[[goimports.sources]]
+url = "https://proxy.golang.org/github.com/yuin/goldmark/@v/v1.4.13.mod"
+hash = "ee7fe4466203a01d3ac19adc134cdec99bc6de71992c28f3dd9a74480bff0603"
+
+[[goimports.sources]]
+url = "https://proxy.golang.org/github.com/yuin/goldmark/@v/v1.4.13.zip"
+hash = "bb41a602b174345fda392c8ad83fcc93217c285c763699677630be90feb7a5e3"
+
+[[goimports.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.44.0.mod"
+hash = "99762ba2501916251ad6e92d856a611eb05137611a928a354fc0d1cc5f8f1bd3"
+
+[[goimports.sources]]
+url = "https://proxy.golang.org/golang.org/x/mod/@v/v0.44.0.zip"
+hash = "8affc4bf325b5460f294b757d51a7a33cecd9419ab212a7f42a411f6e99429ad"
+
+[[goimports.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.65.0.mod"
+hash = "37a1bbb96716ed4d2710d97e0b0009c1811a5fd00ac732bf3adb737840383e74"
+
+[[goimports.sources]]
+url = "https://proxy.golang.org/golang.org/x/net/@v/v0.65.0.zip"
+hash = "b3aebf558583782a18b000993e0c0c0322fd011db5170718cc4650a4c4dab36b"
+
+[[goimports.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.25.0.mod"
+hash = "febf4fed5dc12c0de24528f7065bf071cc74a2424070194aaf24617b91066cda"
+
+[[goimports.sources]]
+url = "https://proxy.golang.org/golang.org/x/sync/@v/v0.25.0.zip"
+hash = "c27da17d7e217dec0c2f8c715e5ce2b92815fa76fc08da13c41a73dd6a67dfe0"
+
+[[goimports.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.51.0.mod"
+hash = "9522f4c9806d1c26586ea80fa56292929bd295865e71981927f52996c6b1c831"
+
+[[goimports.sources]]
+url = "https://proxy.golang.org/golang.org/x/sys/@v/v0.51.0.zip"
+hash = "10f9cb628114e11cc863455fadc93013e1b666dc99267c37eb9125dabab4b02c"
+
+[[goimports.sources]]
+url = "https://proxy.golang.org/golang.org/x/telemetry/@v/v0.0.0-20261209163622-71384a4e5764.mod"
+hash = "234d4b068b32b2ae9c75ca85d7dc51adcc9fe520dcb7f71287db689b912f4f06"
+
+[[goimports.sources]]
+url = "https://proxy.golang.org/golang.org/x/telemetry/@v/v0.0.0-20261209163622-71384a4e5764.zip"
+hash = "78aabdf4b32df2f242982089f023bf89fa772bb25b5a80a584cbc4c7126c0302"

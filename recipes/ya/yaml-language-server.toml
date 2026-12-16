@@ -1,0 +1,11 @@
+[[package]]
+id = "yaml-language-server"
+version = "2.0.0"
+description = "Language server for YAML, with JSON schemas"
+scope = "runtime"
+sources = [{ url = "https://github.com/redhat-developer/yaml-language-server/archive/{version}/yaml-language-server-{version}.tar.gz" }]
+smoke = [
+  """sh: m='{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"capabilities":{}}}'; \
+    (printf 'Content-Length: %d\\r\\n\\r\\n%s' ${#m} "$m"; sleep 5) \
+    | timeout 20 $OUT/bin/yaml-language-server --stdio | grep -q '"id":1'""",
+]

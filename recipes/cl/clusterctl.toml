@@ -1,0 +1,15 @@
+[[package]]
+id = "clusterctl"
+version = "1.15.0"
+description = "Creates and manages Kubernetes clusters with Cluster API"
+scope = "runtime"
+sources = [{ url = "https://github.com/kubernetes-sigs/cluster-api/archive/v{version}/cluster-api-{version}.tar.gz" }]
+smoke = ["bin/clusterctl version", "bin/clusterctl --help"]
+
+[package.go]
+packages = ["./cmd/clusterctl"]
+ldflags = """\
+  -X sigs.k8s.io/cluster-api/version.gitVersion=v1.15.0 \
+  -X sigs.k8s.io/cluster-api/version.gitMajor=1 \
+  -X sigs.k8s.io/cluster-api/version.gitMinor=15 \
+  -X sigs.k8s.io/cluster-api/version.gitTreeState=clean"""

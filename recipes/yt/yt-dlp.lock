@@ -1,7 +1,7 @@
 [yt-dlp]
 style = "python"
-record = "8ed5cc061b1b66c81f2c1b9f6d36ddd0340441eb6e3f78e16b91418de596604d"
-from = "99d387b812e41d3a4b729742294ea9f5a7c60d0f34b39feefb12eb28eb9593e7"
+record = "3c74fa335f56ce3c01ad0d5e7a71bf411eccf56c241782ede085bd946a5363b1"
+from = "5ca30836b3eb9c8e2340ffdcda0934af013ffdc9df4254632242b5aabe8750e3"
 deps = ["python3", "uv", "python-build-backends"]
 
 [[yt-dlp.sources]]
