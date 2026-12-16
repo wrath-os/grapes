@@ -9,8 +9,9 @@ smoke = ["bin/ocaml -version", "bin/ocamlopt -version"]
 [package.autotools]
 
 [[package]]
-id = "ocaml-4"
+id = "ocaml"
 version = "4.14.2"
+track = "4."
 description = "OCaml 4.14, for programs that don't build with OCaml 5 yet, such as coccinelle"
 scope = "runtime"
 sources = [{ url = "https://github.com/ocaml/ocaml/archive/{version}/ocaml-{version}.tar.gz" }]

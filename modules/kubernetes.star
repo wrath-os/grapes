@@ -11,8 +11,8 @@
 RUN = "/run/kubernetes"
 PKI = "/var/lib/kubernetes/pki"
 NODE = RUN + "/node.env"
-# The minor versions there are, newest first. The newest one's packages are the ones without a
-# version in their names.
+# The minor versions there are, newest first. The newest one's packages are the defaults, and
+# the others are lines of them, such as `kubelet@1.36`.
 VERSIONS = ["1.37", "1.36", "1.35"]
 KUBELET_CONFIG = "/etc/kubernetes/kubelet.json"
 PROXY_CONFIG = "/etc/kubernetes/kube-proxy.json"
@@ -562,7 +562,7 @@ def acts_as(cfg: dict[str, typing.Any]) -> str:
 
 def versioned(package: str, version: str) -> str:
     """`package`, one of Kubernetes' own, at `version`."""
-    return package if version == VERSIONS[0] else "%s-%s" % (package, version)
+    return package if version == VERSIONS[0] else "%s@%s" % (package, version)
 
 def node(
         ctx: Context,
