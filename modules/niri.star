@@ -164,8 +164,10 @@ def render(ctx: Context) -> None:
              reload = "watched")
     for user, own in users.items():
         if own:
+            # niri notices a change on its own, but only when its watcher next looks; told, it
+            # loads the file at once.
             ctx.file(USER_CONFIG, config(SYSTEM_CONFIG, own), user = user, setting = True,
-                     reload = "watched")
+                     reload = ["niri", "msg", "action", "load-config-file"])
 
 SETTINGS = types.record(
     settings = option(
