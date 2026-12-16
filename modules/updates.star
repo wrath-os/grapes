@@ -11,6 +11,33 @@ def render(ctx: Context) -> None:
             "updates.from",
             "machines upgrade from `github:owner/repo//dir`, an `https://` archive or `path:DIR`",
         )
+    signed_by = ctx.read("updates.signed_by")
+    if signed_by and not source:
+        ctx.error("updates.signed_by", "following releases needs `updates.from` to follow")
+    for key in signed_by:
+        if not (key.startswith("ssh-ed25519 ") or key.startswith("sk-ssh-ed25519@openssh.com ")):
+            ctx.error(
+                "updates.signed_by",
+                "releases are signed with ed25519 keys, in a file or on a hardware key: " +
+                "`ssh-ed25519 AAAA...` or `sk-ssh-ed25519@openssh.com AAAA...`",
+            )
+    signatures = ctx.read("updates.signatures")
+    if signed_by and (signatures < 1 or signatures > len(signed_by)):
+        ctx.error(
+            "updates.signatures",
+            "%d signatures can't come from the %d keys `updates.signed_by` lists" % (
+                signatures,
+                len(signed_by),
+            ),
+        )
+    releases = ctx.read("updates.releases")
+    if releases and not signed_by:
+        ctx.error("updates.releases", "releases are followed once `updates.signed_by` lists keys")
+    if releases and not any([releases.startswith(scheme) for scheme in ["github:", "path:"]]):
+        ctx.error(
+            "updates.releases",
+            "releases are kept at `github:owner/repo/branch` or `path:DIR`",
+        )
     when = ctx.read("updates.automatic")
     if not when:
         return
@@ -110,6 +137,33 @@ module(
             default = 3,
             doc = "How many generations before the current one an automatic upgrade keeps " +
                   "when it cleans.",
+        ),
+        "updates.signed_by": option(
+            types.list(types.str),
+            default = [],
+            doc = "SSH keys that sign releases this machine follows, as `ssh-ed25519 AAAA...` " +
+                  "lines. With any listed, the machine applies only releases signed by " +
+                  "`updates.signatures` of them, instead of the newest commit.",
+        ),
+        "updates.signatures": option(
+            types.int,
+            default = 1,
+            doc = "How many of the keys in `updates.signed_by` must sign a release before " +
+                  "this machine applies it. Roles can differ: test machines may take what CI " +
+                  "signed, production what a person signed too.",
+        ),
+        "updates.releases": option(
+            types.str,
+            optional = True,
+            doc = "Where releases are kept, when not on the `wrath-releases` branch of the " +
+                  "GitHub repository `updates.from` names: `github:owner/repo/branch` or " +
+                  "`path:DIR`.",
+        ),
+        "updates.release_warn": option(
+            types.int,
+            default = 30,
+            doc = "After how many days without a new release a machine says so at login, " +
+                  "since where releases are kept may be holding them back.",
         ),
         "updates.build": option(
             types.bool,

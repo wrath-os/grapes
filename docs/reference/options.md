@@ -533,6 +533,10 @@
 - `updates.from`: a string, optional. Where machines running this configuration upgrade from, such as `github:owner/repo//dir`. `wrath apply` with no configuration given fetches the newest commit there.
 - `updates.keep`: an integer, default 3. How many generations before the current one an automatic upgrade keeps when it cleans.
 - `updates.reboot`: a boolean, default false. Whether the machine reboots when an automatic upgrade has changes that wait for a boot. Modules with a say in it, such as Kubernetes, have it first.
+- `updates.release_warn`: an integer, default 30. After how many days without a new release a machine says so at login, since where releases are kept may be holding them back.
+- `updates.releases`: a string, optional. Where releases are kept, when not on the `wrath-releases` branch of the GitHub repository `updates.from` names: `github:owner/repo/branch` or `path:DIR`.
+- `updates.signatures`: an integer, default 1. How many of the keys in `updates.signed_by` must sign a release before this machine applies it. Roles can differ: test machines may take what CI signed, production what a person signed too.
+- `updates.signed_by`: a list of items that are each a string, default []. SSH keys that sign releases this machine follows, as `ssh-ed25519 AAAA...` lines. With any listed, the machine applies only releases signed by `updates.signatures` of them, instead of the newest commit.
 - `updates.switch`: one of "auto", "now", "boot", default "auto". What an automatic upgrade does: `now` switches, `boot` makes it the system booted next, and `auto` switches when every change takes effect live or at the next login, and otherwise waits for the next boot.
 - `updates.token`: an absolute path or one starting with `~/`, optional. A GitHub token that can read `updates.from`, and the private sources its lock pins, such as `{ secret = "github-token" }`. Without it, upgrades use `GH_TOKEN` or the token `gh` is logged in with.
 

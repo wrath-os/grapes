@@ -1,0 +1,6 @@
+error: 2 signatures can't come from the 1 keys `updates.signed_by` lists
+ --> modules/tests/updates-releases-signatures/system.toml:7:14
+  |
+7 | signatures = 2
+  |              ^ `updates.signatures` is set here
+  = reported by modules/updates.star
