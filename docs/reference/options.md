@@ -135,7 +135,9 @@
 - `files.<name>.text`: a string, optional. The file's text, as it's written.
 - `users.<name>.files.<name>.format`: one of "json", "kdl", "systemd", "toml", optional. What to write `settings` as: `systemd` is `[Section]` and `key=value` lines.
 - `users.<name>.files.<name>.group`: a string, optional. The group that owns the file, such as one a service runs as, to let it read it.
+- `users.<name>.files.<name>.hint`: a string, optional. How to see or undo what those files hold, said along with them.
 - `users.<name>.files.<name>.mode`: an integer, optional. 0644, or 0400 with secrets in the text.
+- `users.<name>.files.<name>.overridden_by`: a list of items that are each a string, optional. Files in your home the program keeps of its own and reads over this one, such as what its settings window saved. A switch that changes this file says so when one of them is there.
 - `users.<name>.files.<name>.owner`: a string, optional. Only for text with secrets; root.
 - `users.<name>.files.<name>.reload`: a list of items that are each a string, optional. A command run in your session when the file changes, to tell a program already running to read it again, such as `["makoctl", "reload"]`.
 - `users.<name>.files.<name>.settings`: any value, optional. The file's contents as TOML, written out in `format`.

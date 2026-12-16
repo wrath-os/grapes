@@ -1,10 +1,12 @@
 # The noctalia shell around the compositor: its bar, launcher, notifications and lock screen, run
 # as a user service, and its settings. noctalia reads every `*.toml` in `~/.config/noctalia`, then
-# what its own settings window saved in `~/.local/state/noctalia/settings.toml`, which wins.
+# what its own settings window saved in `~/.local/state/noctalia/settings.toml`, which wins; a
+# switch that changes the settings says so when that file is there.
 
 load("lib/merge.star", "merge")
 
 CONFIG = "~/.config/noctalia/config.toml"
+OWN = "~/.local/state/noctalia/settings.toml"
 
 def render(ctx: Context) -> None:
     system = ctx.read("programs.noctalia")["settings"]
@@ -26,7 +28,11 @@ def render(ctx: Context) -> None:
     for user, own in users.items():
         settings = merge(system, own)
         if settings:
-            ctx.file(CONFIG, formats.toml(settings), user = user, setting = True)
+            ctx.file(CONFIG, formats.toml(settings), user = user, setting = True,
+                     overridden_by = [OWN],
+                     hint = "noctalia's settings window saves there. Reset a setting in the " +
+                            "window, or remove the file, to use yours; " +
+                            "`noctalia config export merged` shows what applies")
 
 SETTINGS = types.record(
     settings = option(
