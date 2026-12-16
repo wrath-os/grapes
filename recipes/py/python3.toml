@@ -1,6 +1,8 @@
 [[package]]
 id = "python3"
 version = "3.13.7"
+# The default, which what builds with Python builds with, until those move to a newer line.
+default = true
 description = "Python interpreter and standard library"
 scope = "runtime"
 toolchain = "compilers"
@@ -20,6 +22,97 @@ smoke = [
   "bin/python3 -c 'import ssl, zlib, bz2, lzma, readline, pyexpat, sqlite3, curses, curses.panel, ctypes, hashlib, decimal, uuid'",
 ]
 check = "make test TESTOPTS='-j32 test_zlib test_bz2 test_lzma test_ssl test_xml_etree test_sqlite3'"
+
+# Python finds the modules of Python packages, which keep them in `site`, on PYTHONPATH.
+[[package.search_paths]]
+variable = "PYTHONPATH"
+files = ["site"]
+
+[[package]]
+id = "python3"
+version = "3.15.3"
+track = "3.15."
+description = "Python interpreter and standard library"
+scope = "runtime"
+toolchain = "compilers"
+deps = [
+  "libffi", "zlib", "bzip2", "xz", "expat", "openssl", "readline", "sqlite", "ncurses", "pkgconf",
+]
+# Its curses header includes ncurses' own.
+propagates = ["ncurses"]
+sources = [{ url = "https://www.python.org/ftp/python/{version}/Python-{version}.tar.xz" }]
+script = '''
+./configure --prefix=$PREFIX --enable-shared --without-ensurepip --with-system-expat
+make -j$NPROC
+make install DESTDIR=$DEST
+'''
+# Every module of the standard library it's meant to have, so one left out fails here.
+smoke = [
+  "bin/python3 -c 'import ssl, zlib, bz2, lzma, readline, pyexpat, sqlite3, curses, curses.panel, ctypes, hashlib, decimal, uuid'",
+]
+check = "make test TESTOPTS='-j32 test_zlib test_bz2 test_lzma test_ssl test_xml_etree test_sqlite3'"
+
+# Python finds the modules of Python packages, which keep them in `site`, on PYTHONPATH.
+[[package.search_paths]]
+variable = "PYTHONPATH"
+files = ["site"]
+
+[[package]]
+id = "python3"
+version = "3.14.11"
+track = "3.14."
+description = "Python interpreter and standard library"
+scope = "runtime"
+toolchain = "compilers"
+deps = [
+  "libffi", "zlib", "bzip2", "xz", "expat", "openssl", "readline", "sqlite", "ncurses", "pkgconf",
+]
+# Its curses header includes ncurses' own.
+propagates = ["ncurses"]
+sources = [{ url = "https://www.python.org/ftp/python/{version}/Python-{version}.tar.xz" }]
+script = '''
+./configure --prefix=$PREFIX --enable-shared --without-ensurepip --with-system-expat
+make -j$NPROC
+make install DESTDIR=$DEST
+'''
+# Every module of the standard library it's meant to have, so one left out fails here.
+smoke = [
+  "bin/python3 -c 'import ssl, zlib, bz2, lzma, readline, pyexpat, sqlite3, curses, curses.panel, ctypes, hashlib, decimal, uuid'",
+]
+check = "make test TESTOPTS='-j32 test_zlib test_bz2 test_lzma test_ssl test_xml_etree test_sqlite3'"
+
+# Python finds the modules of Python packages, which keep them in `site`, on PYTHONPATH.
+[[package.search_paths]]
+variable = "PYTHONPATH"
+files = ["site"]
+
+[[package]]
+id = "python3"
+version = "3.12.16"
+track = "3.12."
+description = "Python interpreter and standard library"
+scope = "runtime"
+toolchain = "compilers"
+deps = [
+  "libffi", "zlib", "bzip2", "xz", "expat", "openssl", "readline", "sqlite", "ncurses", "pkgconf",
+]
+# Its curses header includes ncurses' own.
+propagates = ["ncurses"]
+sources = [{ url = "https://www.python.org/ftp/python/{version}/Python-{version}.tar.xz" }]
+script = '''
+./configure --prefix=$PREFIX --enable-shared --without-ensurepip --with-system-expat
+make -j$NPROC
+make install DESTDIR=$DEST
+'''
+# Every module of the standard library it's meant to have, so one left out fails here.
+smoke = [
+  "bin/python3 -c 'import ssl, zlib, bz2, lzma, readline, pyexpat, sqlite3, curses, curses.panel, ctypes, hashlib, decimal, uuid'",
+]
+# Its sqlite test makes a full-text table, which needs FTS4 in sqlite, and later lines skip it.
+check = '''
+make test TESTOPTS="-j32 -i test_dump_virtual_tables test_zlib test_bz2 test_lzma test_ssl \
+    test_xml_etree test_sqlite3"
+'''
 
 # Python finds the modules of Python packages, which keep them in `site`, on PYTHONPATH.
 [[package.search_paths]]

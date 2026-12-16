@@ -3,3 +3,21 @@
 [[python3.sources]]
 url = "https://www.python.org/ftp/python/3.13.7/Python-3.13.7.tar.xz"
 hash = "5462f9099dfd30e238def83c71d91897d8caa5ff6ebc7a50f14d4802cdaaa79a"
+
+["python3@3.12"]
+
+[["python3@3.12".sources]]
+url = "https://www.python.org/ftp/python/3.12.16/Python-3.12.16.tar.xz"
+hash = "b5796915dc45ff745cfb4e990a7e7c93d6f546328a102ce31448d69ebc37575c"
+
+["python3@3.14"]
+
+[["python3@3.14".sources]]
+url = "https://www.python.org/ftp/python/3.14.11/Python-3.14.11.tar.xz"
+hash = "700b6544c39dab58dcde2d9358e77a3408995aa1bf9fa6eb51105432fe4e6335"
+
+["python3@3.15"]
+
+[["python3@3.15".sources]]
+url = "https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tar.xz"
+hash = "56662f9aa410e0477977b21dcda5f81884e5e0083c915e7259d2f4ccde4fb1a8"

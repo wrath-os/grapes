@@ -7,3 +7,15 @@ deps = ["patchelf"]
 [[node.sources]]
 url = "https://nodejs.org/dist/v26.14.0/node-v26.14.0-linux-x64.tar.xz"
 hash = "9d71dc178e15eb59247e7acfc863b1ad501d0c8feffbec81ff775d43cfb0e8f1"
+
+["node@22"]
+
+[["node@22".sources]]
+url = "https://nodejs.org/dist/v22.24.0/node-v22.24.0.tar.xz"
+hash = "96126a642227a60dc2c2b30d8ded771141da9e126903618e6ce2a6ac6d452102"
+
+["node@24"]
+
+[["node@24".sources]]
+url = "https://nodejs.org/dist/v24.24.0/node-v24.24.0.tar.xz"
+hash = "8ee4652b61182ed3770d20d2d2e3ac9cdab571328ebd3f0289359ae2392fbbdd"
