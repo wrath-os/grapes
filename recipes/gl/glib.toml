@@ -17,4 +17,7 @@ check = "meson test -C /build/b --num-processes $NPROC --print-errorlogs"
 args = [
     "-D tests=true", "-D introspection=disabled", "-D man-pages=disabled", "-D selinux=disabled",
     "-D xattr=false",
+    # gnulib's charset.alias, which glibc has no use for: under the package, gcc copies its path
+    # in overlapping pieces, and glib would stay whole with its python scripts.
+    "-D charsetalias_dir=/etc",
 ]

@@ -1512,3 +1512,19 @@ style (Starlark), the builder (Rust), or the recipe.
 - **What would prevent it:** the ratchet, which builds changed recipes twice before they land.
 - **Belongs in:** grapes' cargo style, per crate; node and Python 3.15 in their recipes.
 - **Status:** fixed for fennel, mdbook and zola; open for node and Python 3.15.
+
+### Libraries that carry python, and a whole system, to every program using them
+- **Seen in:** `wrath build firefox chromium --check`, whose closures held python3 (74 MiB) through
+  glib, and logs/whole.txt, where glib, gtk3, gtk4, gstreamer, gegl, libqalculate and groff stayed
+  whole because a file "names its path with the name after the hash cut apart".
+- **What happened:** gcc copies a constant path, such as glib's charset.alias or gstreamer's
+  `lib`, in overlapping 16-byte pieces, so the package's own path is in the library as
+  `…-gstreamer-amer-1.28.9/lib`. The splitter couldn't tell what it named and kept the package
+  whole, and a whole glib keeps `glib-mkenums` and the other python scripts beside its library.
+- **The fix:** the splitter reads such a path back when one overlap explains it, and the reference
+  scanner drops the repeat, so gstreamer splits. glib's piece ends in code, so its recipe moves the
+  charset.alias directory, which glibc has no use for, out of the package.
+- **What would prevent it:** `--check`'s "runs with", which shows what a package's closure holds.
+- **Belongs in:** wrath; glib's recipe.
+- **Status:** fixed for glib and gstreamer. gtk3 names its bare prefix, and systemd's libraries its
+  unit directories, so both stay whole for now.
