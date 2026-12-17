@@ -1,7 +1,7 @@
 [cargo-deny]
 style = "cargo"
 record = "466b0e1255db30b630e6ee8c28f692a3d998393a920073e949e1ab97af83d3bc"
-from = "b4222ca556da89077c9bdbf8d7205829e4a013e80ad17800907b2f0b7ae8276d"
+from = "802cca7b0d8189a39cbd8b8fdf0dc6d9d16c9ccdf6b3ac6915d4c64ac3f19508"
 deps = ["rust-bin"]
 
 [[cargo-deny.sources]]

@@ -1,7 +1,7 @@
 [eza]
 style = "cargo"
 record = "e89609ea0cd7154d71965dbfdef497e5a041a3b2d62121a21fe82d1097ea36f6"
-from = "38e8d021e2d586c295250cbbfeb917c58a8562e664ebe399f756a3761ef11b87"
+from = "d270531af5a8b4c7cfbec71f00baab19befdf7c16e46f04fc963618f5fd6bb3c"
 deps = ["rust-bin", "openssl", "pkgconf"]
 
 [[eza.sources]]

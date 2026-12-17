@@ -1,7 +1,7 @@
 [starmole]
 style = "cargo"
 record = "27cbf2fcc30c0377c21cc1cdb80b59fa47062beb3c0c06c2cf2ba29274cf2f4e"
-from = "4f70922e69193fa44b46355e4200593210157795a390c2d2558af1018938bb58"
+from = "3ceb6fa1e384d6fb160c62b1d32253b600a39d751690fa69343c8f29b8699d6e"
 deps = ["rust-bin"]
 
 [[starmole.sources]]

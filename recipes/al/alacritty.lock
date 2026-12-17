@@ -1,7 +1,7 @@
 [alacritty]
 style = "cargo"
 record = "2e9d37c6e333596effbbf764dabc163315e3a58fd530595488ab4c99e74b3d96"
-from = "0f808d124fe8149fe3abd03239dd7f4cc125d9e3b099f7bbaca8ab856ed6e0d8"
+from = "028b38cd3e9837a55f7cf9c4d78ff89b55a67628c9b85506e9708d995bc38e56"
 deps = []
 
 [[alacritty.sources]]

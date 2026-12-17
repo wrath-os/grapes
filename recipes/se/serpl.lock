@@ -1,7 +1,7 @@
 [serpl]
 style = "cargo"
 record = "2c2f64cf4003a44ea8ecf8592fc128a70dc1b7fde90aefccb1696752e347075c"
-from = "be79002a9bb8a6646520c64745e4d3cb608e2f4434ad60b2b5cfa86c2ca3ea97"
+from = "1081665ca9a1a844839fa51c92a4c59ca1c264e36fe30211d4feac79aef34e51"
 deps = ["rust-bin"]
 
 [[serpl.sources]]

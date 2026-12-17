@@ -1,7 +1,7 @@
 [cargo-c]
 style = "cargo"
 record = "fcfda727641014055174a8aef741e2e04084efeb7e722368239443e4e5eaefb1"
-from = "0b5c679967f4a8afce5bda22e54287b7783552ceb2ce2648c6b7a55111f0e97c"
+from = "d091666ba43cf619dc935a434fc07c4c51cdc0709f89764ffe62fd275c445395"
 deps = []
 
 [[cargo-c.sources]]

@@ -1,7 +1,7 @@
 [age-plugin-yubikey]
 style = "cargo"
 record = "ca99d6565f231c7e90b77e551d3a624664111da9b29f7e6486e6dc9199bda137"
-from = "857dc70ae51cb9964925e3aa6c81e688d0f2e3d459e0f8dd23aea7bf6af3784c"
+from = "a7292e034023789b9b82dbeeee07cb07facf8dff8f3aaa6df84cd6738e7cc1da"
 deps = ["rust-bin"]
 
 [[age-plugin-yubikey.sources]]

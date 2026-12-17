@@ -1,7 +1,7 @@
 [watchexec]
 style = "cargo"
 record = "a05c8088495164160d20cabd4f37988f3683d0bdb9c720097ae69cd7c4b59c02"
-from = "cf006b2097eb5517f10f6b17666d28fe9ae836f33251d81e3fd48d4e7475114e"
+from = "0cbba5288a490267bbb5d5b92b243dbd0436ad4d25ad54176fcda364c0e9b2b8"
 deps = ["rust-bin"]
 
 [[watchexec.sources]]

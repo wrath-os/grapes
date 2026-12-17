@@ -1,7 +1,7 @@
 [mergiraf]
 style = "cargo"
 record = "f7a48935b098f25b15b2c3647ea0127dfb4ca33bc2f455c720232cd59075c310"
-from = "4280796a4a72670dd66dcb32f457c3ccc5b4d6789215494cba382af2e8d26b1f"
+from = "df77c70cbb87f94dee0e0f97c930ca0c582270a58151ab3260a60768192daa20"
 deps = ["rust-bin"]
 
 [[mergiraf.sources]]

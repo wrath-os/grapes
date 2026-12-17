@@ -1,7 +1,7 @@
 [zola]
 style = "cargo"
-record = "bbb95e8600b8cd8554620968efc870bd43fa9ed6bf2418773b61fb603da6b144"
-from = "84ad17887541f05f6b0a88e8e1a09bdbbf96b0f90ceec1221b919185150242e7"
+record = "788bf93d2543aa59b894cb07739549d806f9b15f5ed0fa8a4cb94121a85628c8"
+from = "9b6b7fd18203b29d795180e3bf1d65ffc850793ff9b3b5ae7ab8faec43819b43"
 deps = ["rust-bin"]
 
 [[zola.sources]]

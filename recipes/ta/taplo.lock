@@ -1,7 +1,7 @@
 [taplo]
 style = "cargo"
 record = "450a6c623d6fce6684420f0493aadadfdc3b6ccbdafb2350837c388963212fbf"
-from = "1c95d8cfdf2b1a72cc55f5e79672d2cd3c7e215486094cfb2ee7027786455f29"
+from = "3a662469864a72e50eaf0e68b043d01da7eb1573d5732d874182f9da2444b94b"
 deps = ["rust-bin", "openssl", "pkgconf"]
 
 [[taplo.sources]]

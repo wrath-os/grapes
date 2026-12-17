@@ -1,7 +1,7 @@
 [atuin]
 style = "cargo"
 record = "c66b3c1425e509d3e1618bbdd0de75e63fe35418b8fe6905cf3504755d2b6768"
-from = "999c2fe1a00ea1660d975a11777f4176ecd797f3d0914f9dfe28a0b1e0bd7d43"
+from = "815fb265065e570c0c0abe911872213325d46d57a9c7d18318be529d8e98ab0d"
 deps = ["rust-bin", "openssl", "pkgconf"]
 
 [[atuin.sources]]

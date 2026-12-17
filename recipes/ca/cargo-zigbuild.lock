@@ -1,7 +1,7 @@
 [cargo-zigbuild]
 style = "cargo"
 record = "c10fac9a045d9bba8a476b0cd3fda4070aae9440b860921cd305bb5193ed7544"
-from = "bcfbb237f44a5edbe379ff75e9203528b028f03311e45cecc086ed64014be874"
+from = "073ca7b05fb69b2b0ec1aa5f5ffd82255f828353c53e164f562fe394b5db04de"
 deps = ["rust-bin"]
 
 [[cargo-zigbuild.sources]]

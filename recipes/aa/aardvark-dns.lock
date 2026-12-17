@@ -1,7 +1,7 @@
 [aardvark-dns]
 style = "cargo"
 record = "5e4509f5a8f1672ea7fafadccd22b1c720814745535f87ff7b145b0c47d7d3da"
-from = "513d1c30e003799c68bea292d5ae167856c45728a1c7ea3b1d8e16de5a48ff3a"
+from = "86597ad4e01083c6802068fe38b73a2b0accb644570230255c2768375ee46a6b"
 deps = ["rust-bin"]
 
 [[aardvark-dns.sources]]

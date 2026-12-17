@@ -1,7 +1,7 @@
 [tealdeer]
 style = "cargo"
 record = "c5db59acd948275a1fea9fb0fa79625e9094c889c5cfaadd17941504e8782110"
-from = "3f5ce0d6f85d5f2ab96767327b7985215d4876c2c765ce50b4a485fc25ebf171"
+from = "4e8fee5b53d485c83370482819f381ec8a524586ff95aeab341dd4d20f12c21e"
 deps = ["rust-bin", "openssl", "pkgconf"]
 
 [[tealdeer.sources]]

@@ -1,7 +1,7 @@
 [jwt-cli]
 style = "cargo"
 record = "93050b89142ff099cb63e56ad496ff15b406f30dd6bb9759b757f28fe40ce7d3"
-from = "2f59def47700ce615802b07b99cfee8ae6bf159290699a3a188c01cd86146a66"
+from = "6176be0c554da3db6e6dd6d8dce2a3ffc9bc994036eb969cdf70d979d313ec28"
 deps = ["rust-bin"]
 
 [[jwt-cli.sources]]

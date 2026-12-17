@@ -1,7 +1,7 @@
 [rust-analyzer]
 style = "cargo"
 record = "b7ccd9a31346b27a3a5d51d760b208947a3cb130539812f31698e5836549e815"
-from = "49dd9d886f2ddc20176b5f38bbcd5fb9eac122dfe53e118efd25cde479aa47aa"
+from = "01bb4b1fb9bb85c52b96139e817cd8ef4f71e8988295104164dbd95abdcfc05e"
 deps = ["rust-bin"]
 
 [[rust-analyzer.sources]]

@@ -1,7 +1,7 @@
 [mdbook]
 style = "cargo"
-record = "3381b46c27f4eed85d5d43b44f52b8c9e2c4fd0f7d3249d4599436ea8a36ced8"
-from = "043734152013eb466011ef76ae2ab8378fb23b89d01d6c8da3e97f197f861fce"
+record = "fa972d9a7c4ebc02ddf3f64640a83dca3ace7d172b489baa0226721b6deab91e"
+from = "7ef414d855c32740ee91ae7a42906a925f5e41efbc33312b411fd437b3534e7e"
 deps = ["rust-bin"]
 
 [[mdbook.sources]]

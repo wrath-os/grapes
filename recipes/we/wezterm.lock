@@ -1,7 +1,7 @@
 [wezterm]
 style = "cargo"
 record = "2a88f77644b0b00b318ddf4e1fdfe0763faeaedb747f43d59398aa8d66c1e633"
-from = "cbdd218b1af38de0ededd5d50d440c6b794d1840a8e43ae77fb57ec5a6b2a1ec"
+from = "bbf0a20d5286a9a8923506e34ce42a3abdbe376279928f5915d0260d52721fbc"
 deps = []
 
 [[wezterm.sources]]

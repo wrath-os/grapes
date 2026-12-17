@@ -1,7 +1,7 @@
 [sd]
 style = "cargo"
 record = "72ac550a8d26ded4fab291e254fcce1654a2410ede31f2de58801ed9fb52a5cd"
-from = "a4376b709f3f0ec41a5826e1187ce0412464ca73f653e26fae3835de35d3c188"
+from = "00a94ce85f3702eb56e139df48abb29d23c31e3364e9abe0331206dd6c887917"
 deps = ["rust-bin"]
 
 [[sd.sources]]

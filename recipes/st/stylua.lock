@@ -1,7 +1,7 @@
 [stylua]
 style = "cargo"
 record = "79ebe7b5bb1c74f897dcfa14f0d9a1df123752e9dab557ceb560d034c377f082"
-from = "a8867db01ed61b012bc96b598a15393991a8d32ff0c7eba19d34daaf9ef0d329"
+from = "c2d6b0e9e11c798f46ef98a36d8bd203d6d3bd11e14648f6e0972156744ae39d"
 deps = ["rust-bin"]
 
 [[stylua.sources]]

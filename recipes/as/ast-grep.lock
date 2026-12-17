@@ -1,7 +1,7 @@
 [ast-grep]
 style = "cargo"
 record = "de6e8bf04b0df1fadbb701756d86b012bcca4b40376808d310d650db8dc738a7"
-from = "e16575820f0c5f2769662f9a82417e925bd78592b85cf47438d97c69e32e69f6"
+from = "21dd5f6051ce48cc708530b660ef19eacab098c87dd36c386203d1a7226fce2f"
 deps = ["rust-bin"]
 
 [[ast-grep.sources]]

@@ -1,7 +1,7 @@
 [zellij]
 style = "cargo"
 record = "8ae914857480b7e11856a9b2b427ca67be2495b4a33e31f67e8ad78b3b45eb0f"
-from = "440a8428db96a1bce615bfe12872ead70672378ec2c8e3da64b6c9b1b586ad47"
+from = "8250e17ac1b35a54ca855bdf3ebe2eb20048b1ceba39d0e16ecf586edb93b000"
 deps = ["rust-bin", "openssl", "pkgconf"]
 
 [[zellij.sources]]

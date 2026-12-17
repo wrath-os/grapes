@@ -1,7 +1,7 @@
 [ruff]
 style = "cargo"
 record = "818763f443491e68612fdd590afbbf2bd17a2446d37c27b7759ad3b19ddd94ac"
-from = "133a42bebb824eee41ec5a14654efa1faef5ae19d63011c6cdfd8989ff4c1850"
+from = "1c4cc3aadb74b070fa0714f7122a760ea269059119463d06bef51bb51b3ca2e1"
 deps = ["rust-bin"]
 
 [[ruff.sources]]

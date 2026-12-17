@@ -1,7 +1,7 @@
 [cargo-insta]
 style = "cargo"
 record = "79cff01a39cdfb85d6419b59b98006f1c96c742fbde9ccf70d2f0ede88716f61"
-from = "ae894c00fe28913f9d060a2bc9355dffcc552a9273c39a940b9c919ce6eaec9d"
+from = "355b5473517baef9806aad4b854ee03e26b88950f6feb78be6c825b658798c71"
 deps = ["rust-bin"]
 
 [[cargo-insta.sources]]

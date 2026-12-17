@@ -1,7 +1,7 @@
 [greed]
 style = "cargo"
 record = "3dc8d425722ae6a832af6413ad1934258012c63f59f92e4cf0cd6556d70590b7"
-from = "c00ebb22f1304bce6db26c3369a1a7f291d36a471cff6a120a96ca3a2fb0922a"
+from = "9db47571d21720383fe1a8e5269dcf4917693346cea52230233ef8bc455280eb"
 deps = ["rust-bin"]
 
 [[greed.sources]]

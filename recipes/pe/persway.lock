@@ -1,7 +1,7 @@
 [persway]
 style = "cargo"
 record = "38c1dd075141c0581ddbe7325cc8532fb9f525c9821037b1712d85f3977386b5"
-from = "d229138a22b47e0b701385b5279ded5b81502a68bd31943af39bb05021b6f534"
+from = "bab95d4bad911890b8f5de8f55246431ffce430428282c1e0086e0a1dc3aea6f"
 deps = ["rust-bin"]
 
 [[persway.sources]]

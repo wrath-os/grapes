@@ -1,7 +1,7 @@
 [helix]
 style = "cargo"
 record = "1839a294a79b813f97b9f636c5b9f23989a4d6c9c04f1f8f715e6dd9ff5bd738"
-from = "d2fbdc206f968f349cf435ad286023a7a2e477d97b3f6962e9874333a77c9b39"
+from = "ba343c403bc91ea22ba47402dfd30e619136a1af1ff9fdc84bc59f6feb3ba601"
 deps = ["rust-bin"]
 
 [[helix.sources]]

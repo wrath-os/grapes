@@ -1,7 +1,7 @@
 [just]
 style = "cargo"
 record = "1674ac0ec68d2e4d6cd79d76bffadb8aa14ce39fca0a49909e078fac73c70a9c"
-from = "ddfdfb2a4f65420dfba9b40c68917c511b9e9fa4896b8a7ac5004166089c69fd"
+from = "a061445aa09c8fa14b374681b2778ba6a64d01cfee16427ac619123552be8295"
 deps = ["rust-bin"]
 
 [[just.sources]]

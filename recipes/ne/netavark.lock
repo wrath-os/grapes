@@ -1,7 +1,7 @@
 [netavark]
 style = "cargo"
 record = "3cd5b4eb89d8c8715c9a30bf12b5be95fae132d69079ce44ab57b03cba23c007"
-from = "347398e64a828f22f7da7865055fa1508ac8fd67bafad9272e1c6999f06a5a8c"
+from = "514d228d04e152d609a4bdf6a04e5d57491f471a57722e2818a0de2d290d708c"
 deps = ["rust-bin"]
 
 [[netavark.sources]]

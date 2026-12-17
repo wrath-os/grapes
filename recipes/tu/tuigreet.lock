@@ -1,7 +1,7 @@
 [tuigreet]
 style = "cargo"
 record = "a7e15fb8409158d6623f4d63e25952b66739249cdf44e41149fb6c9065c6395e"
-from = "918fe01168beb92164618b1a6964da80235d17de86ff2104e477b87a4ab3e2da"
+from = "14aaf5e1a2784d508b96255c0817747784620aea734226bfbdaf104b54156f54"
 deps = []
 
 [[tuigreet.sources]]

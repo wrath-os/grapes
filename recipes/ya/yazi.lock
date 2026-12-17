@@ -1,7 +1,7 @@
 [yazi]
 style = "cargo"
 record = "04733c66a9ae6f6bb76a6369609997575613a1153390a9078a4d39634f86d91c"
-from = "feb97e56dad1fae63f846a60418d8412face1202b921f1e08856c9299eff753b"
+from = "6710020a5401928edde41ff531139a1b60d5f58b010c08b7916ef0f88d30e6f5"
 deps = ["rust-bin"]
 
 [[yazi.sources]]

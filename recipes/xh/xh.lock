@@ -1,7 +1,7 @@
 [xh]
 style = "cargo"
 record = "726401c5120e7859c9767327702507656182f8f8ae27ed6ffe74bacb312e1c8f"
-from = "11202be3bcca3f8525667a3b03dae7dfa54be3e9bc64bfbd6f02fdeb7ebe3341"
+from = "44a2b0687c353e13f5c7b3e02976cf48211b87d8d260d666ca4588d71cf052e9"
 deps = ["rust-bin", "openssl", "pkgconf"]
 
 [[xh.sources]]

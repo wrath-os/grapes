@@ -17,6 +17,22 @@ NATIVE_ENV = {
     "openssl-sys": {"OPENSSL_NO_VENDOR": "1"},
 }
 
+# Crates whose build script writes code in an order that changes from one build to the next, as
+# it walks a HashMap, seeded anew in each process, or a directory: what keeps it in one order,
+# run in the crate's vendored copy. Each fails loudly when a new version no longer matches.
+ORDERED = {
+    "font-awesome-as-a-crate": """sed -i -e 's/HashMap/BTreeMap/g' \\
+    -e 's/for file in dir {/let mut dir: Vec<_> = dir.collect(); SORTED for file in dir {/' \\
+    -e 's/SORTED/dir.sort_by_key(|f| f.as_ref().map(|f| f.file_name()).ok());/' \\
+    build.rs
+grep -q 'BTreeMap::new()' build.rs && grep -q sort_by_key build.rs
+""",
+    "minify-html-common": """sed -i -e 's/\\bHashMap\\b/BTreeMap/g' \\
+    -e 's/derive(Deserialize, Hash, PartialEq, Eq,/& PartialOrd, Ord,/' build.rs
+grep -q 'PartialOrd, Ord' build.rs && ! grep -q '\\bHashMap\\b' build.rs
+""",
+}
+
 # Crates go in a directory of their own, since some projects ship a `vendor` of theirs.
 VENDOR = """# Cargo checks each vendored crate against a hash in this file, and its Cargo.lock has them.
 awk -F'"' '
@@ -110,6 +126,13 @@ def build(recipe: Recipe, options: dict[str, typing.Any]) -> dict[str, typing.An
     prepare = ""
     if options["lock"] != "Cargo.lock":
         prepare = "cp %s Cargo.lock\n" % options["lock"]
+    for package in lock["package"]:
+        if package.get("source") == REGISTRY and package["name"] in ORDERED:
+            prepare += "(cd .cargo-vendor/%s-%s\n%s)\n" % (
+                package["name"],
+                package["version"],
+                ORDERED[package["name"]],
+            )
     found = ""
     if patches:
         found = CRATE_IN

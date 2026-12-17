@@ -1,7 +1,7 @@
 [skim]
 style = "cargo"
 record = "8762cac07826d1511810b11641e4d81436d3840c37e2b0be22dff02a0b585db6"
-from = "3dd8225ac1d67c8ff3696f411b87c108926d7cf2061bdece97e9104dc20f6907"
+from = "506a2e455528e5f06f56fc78ff9c160460235a62f8e3323134c950d5923aa5ba"
 deps = ["rust-bin"]
 
 [[skim.sources]]

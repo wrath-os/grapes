@@ -1,7 +1,7 @@
 [dust]
 style = "cargo"
 record = "4e94c97ab6287a5e8e64234371a3288637093cc886fc9ed225307c889ca141d8"
-from = "33ffdcf73cf20e4aa029032bf33e98f4e3980f9917e74b17fc492e7aa0ec2d99"
+from = "8fed479d557f466bd0fffc740f9bbd274e9377d9a9b45e394223ee39542045ee"
 deps = ["rust-bin"]
 
 [[dust.sources]]

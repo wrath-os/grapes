@@ -1,7 +1,7 @@
 [rage]
 style = "cargo"
 record = "b49f1cdb5405933ba2fe64730b16fbdc74d24a82af221c43bdefa013e7caedad"
-from = "e6073586d32ae56dd54620cc188a5112b2ac24eb373a62943aff65dd006cb0e1"
+from = "a4794a4f52c880a604fd2fe52419f059c02ea5793a407f2e71c9ce4c25e76495"
 deps = ["rust-bin"]
 
 [[rage.sources]]

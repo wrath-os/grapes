@@ -1,7 +1,7 @@
 [sqlx-cli]
 style = "cargo"
 record = "e90eafa39798c9e12cf873b85fb31ea006b37291fa166320520682c921af2040"
-from = "1bb46ff1742030f30c949dcb13b85e677823bb1bbc8fd459958cf939d3ebffe5"
+from = "a96be9123ae68f9c300b93e49fe896c2c3219f0b36c0f46c94944307d62b825f"
 deps = ["rust-bin", "openssl", "pkgconf"]
 
 [[sqlx-cli.sources]]

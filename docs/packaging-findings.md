@@ -1499,12 +1499,16 @@ style (Starlark), the builder (Rust), or the recipe.
 - **Seen in:** `wrath dev repro` of node 22.24.0 and 24.24.0, built from source, where `bin/node`
   differs in most of its bytes, and of python3 3.15.3, where six `.pyc` files differ in size
   (`webbrowser` and a profiler test). go 1.26 and python3 3.12 and 3.14 reproduce. Of the 60
-  tools added the same night, 57 reproduce: fennel, mdbook and zola don't.
-- **What happened:** not looked into yet. For node the V8 snapshot that `mksnapshot` writes at
-  build time is the first suspect; for Python 3.15, how `compileall` marshals those two modules.
-  fennel compiles itself, and the order of the checks it writes follows Lua's table order,
-  which Lua seeds from the clock. mdbook and zola differ in much of their programs, perhaps
-  assets embedded in an order that changes.
+  tools added the same night, 57 reproduce: fennel, mdbook and zola didn't.
+- **What happened:** mdbook and zola each take a crate whose build script writes Rust code by
+  walking a `HashMap`, which Rust seeds anew in every process, so the code, and the program, come
+  out in another order each time: `font-awesome-as-a-crate` (and its `read_dir`, whose order is
+  the filesystem's) and `minify-html-common`. fennel was 1.0.0, whose compiler writes pattern
+  checks in Lua's table order; 1.6.1 doesn't. Node and Python 3.15 aren't looked into yet; for
+  node the V8 snapshot `mksnapshot` writes is the first suspect, for Python 3.15 how
+  `compileall` marshals those modules.
+- **The fix:** the cargo style's `ORDERED` table makes each such crate's vendored copy keep one
+  order, for every recipe whose lock names it; fennel moved to 1.6.1. All three reproduce now.
 - **What would prevent it:** the ratchet, which builds changed recipes twice before they land.
-- **Belongs in:** those recipes; for fennel, maybe a fixed seed for Lua while it builds.
-- **Status:** open; all of them are in grapes and work, but don't reproduce yet.
+- **Belongs in:** grapes' cargo style, per crate; node and Python 3.15 in their recipes.
+- **Status:** fixed for fennel, mdbook and zola; open for node and Python 3.15.

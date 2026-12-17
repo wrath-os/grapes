@@ -1,7 +1,7 @@
 [sccache]
 style = "cargo"
 record = "275f6d1492349ac5562c3d97cd0bcd769d810873e29d6fab3007ee87353c7b0b"
-from = "ae4880666721c1d2899f645738368543bb23941ee6f51e29981b7af8a1eb4ec9"
+from = "c0499b127e71272b1d0695bc9fa0dddc0c1964d2c5762c9e082e378082000adc"
 deps = ["rust-bin", "openssl", "pkgconf"]
 
 [[sccache.sources]]

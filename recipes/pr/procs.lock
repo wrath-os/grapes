@@ -1,7 +1,7 @@
 [procs]
 style = "cargo"
 record = "5e7ee862e26e0a7c80118f1b18e61b846a0b1fba61ff1e3d89f6352dc829f10d"
-from = "756f2b5abc9ef10c091285b1c3842e1473210c72b8aa1f9cddf94891852e49b8"
+from = "f07df363fe670f6bf237019960291084521db2bcf7a72ecf121262e0e81635bf"
 deps = ["rust-bin"]
 
 [[procs.sources]]

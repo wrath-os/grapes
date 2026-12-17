@@ -11,7 +11,7 @@ hash = "7311b4bcda22cfc19cb99680eb1c35cfc1ea885981310639f0429fe2948c122e"
 [xwayland-satellite]
 style = "cargo"
 record = "d6b66696c1698bea5eed056c3f8d419cd33586efec8395964913d5a38e1150e7"
-from = "18e503f15c0b671f26f8ddd80f5d20f5a9ca43641f525bc0eeaef0c9b539fe40"
+from = "208e7d8172657849413261de3352b583f8fa8a369896a67c89fdf5800964c98d"
 deps = []
 
 [[xwayland-satellite.sources]]

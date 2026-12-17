@@ -1,7 +1,7 @@
 [bottom]
 style = "cargo"
 record = "4f172704f28e8007a0f079e3f077262fdd220ef7d6a474e14c2ed146e901730e"
-from = "1ca85cd9ef4983bef35e6cdfeaa2b6f1450508d35eafbd101af75c7b3f438759"
+from = "f0e59b9fcee71fcbeefc6fd4ea6ce22ffc577eaa05f731219d565be14617812d"
 deps = ["rust-bin"]
 
 [[bottom.sources]]

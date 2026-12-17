@@ -1,7 +1,7 @@
 [librsvg]
 style = "cargo"
 record = "2d5c156f359a91d769fc897f7cbca379f17f5eb739c90ff5b95953f7fbfb1bee"
-from = "1c41c47df274076cdfb5bda2670cbd2fd0d1c3a41efc51c8c5ad52f61173b8eb"
+from = "fb4e2ca9944863b1a7553567c0b6d9f19f1d7b867d26e16323687047845bc959"
 deps = []
 
 [[librsvg.sources]]

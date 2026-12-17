@@ -1,7 +1,7 @@
 [difftastic]
 style = "cargo"
 record = "f5afd06c9c2ac46b43ac02f55b8b0f8b12f59fba91cae6eb9a41e838e6a19a33"
-from = "e63bb997b075db49d08304ae5cfa04660c279f2b328648066a7d5734fd66ac95"
+from = "fcfcaec8936c53b263f071dfb694e39db99637a273722bd341d57bad0b658354"
 deps = ["rust-bin"]
 
 [[difftastic.sources]]
