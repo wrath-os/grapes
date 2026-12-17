@@ -1,7 +1,7 @@
 [node]
 style = "prebuilt"
-record = "e368b5be32cd314e91d0326cd4308c65200029963a59d5b3e195c298b82d58b4"
-from = "ae384fb9090e27b7b5d95ac95685a7af7c0fe7532a3428ce8a5456c9caefb4f5"
+record = "8b8078c378dfd072b126a6e56e8f4de7218a7f7eba4c2e8caadb4cfa6d7b5982"
+from = "a6e4e856b6ed5e09cdbaadf9928f578cdd5aee707036a2ad2aa05de6c5cfc618"
 deps = ["patchelf"]
 
 [[node.sources]]

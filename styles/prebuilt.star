@@ -4,12 +4,32 @@
 #
 # Each program gets our loader, and its own directory and the recipe's dependencies' libraries as
 # an old-style run path (DT_RPATH), which the loader also uses for the libraries the program
-# loads, and those load, when they have no run path of their own. Libraries are left as built
-# unless a recipe names them for the programs' run path: Mozilla's pack their relocations with
-# code of their own that breaks when a tool moves their sections.
+# loads, and those load, when they have no run path of their own. A dependency's directory stays
+# only when it holds a library the build needs or names, or one those need, so the build tools
+# every recipe has don't come along to the machine. Libraries are left as built unless a recipe
+# names them for the programs' run path: Mozilla's pack their relocations with code of their own
+# that breaks when a tool moves their sections.
 
 PATCH = """loader=$WRATH_LOADER
-rpath='$ORIGIN':$(printf '%s\\n' $WRATH_LINK_FLAGS | sed -n 's/^-Wl,-rpath,//p' | paste -sd: -)
+needed() { readelf -d "$1" 2>/dev/null | sed -n 's/.*Shared library: \\[\\(.*\\)\\]/\\1/p'; }
+dirs=$(printf '%s\\n' $WRATH_LINK_FLAGS | sed -n 's/^-Wl,-rpath,//p')
+wanted=$(find "$app" -type f | while read -r file; do
+    [ "$(head -c 4 "$file" | od -An -c | tr -d ' ')" = '177ELF' ] || continue
+    needed "$file"
+    grep -aoE 'lib[A-Za-z0-9_+.-]*\\.so(\\.[0-9]+)*' "$file" || true
+done | sort -u)
+while :; do
+    more=$(for dir in $dirs; do for lib in $wanted; do
+        if [ -e "$dir/$lib" ]; then needed "$dir/$lib"; fi
+    done; done)
+    next=$(printf '%s\\n' $wanted $more | sort -u)
+    [ "$next" = "$wanted" ] && break
+    wanted=$next
+done
+kept=$(for dir in $dirs; do for lib in $wanted; do
+    if [ -e "$dir/$lib" ]; then echo "$dir"; break; fi
+done; done | paste -sd: -)
+rpath='$ORIGIN'${kept:+:$kept}
 find "$app" -type f | while read -r file; do
     [ "$(head -c 4 "$file" | od -An -c | tr -d ' ')" = '177ELF' ] || continue
     readelf -l "$file" | grep -q 'program interpreter' || continue

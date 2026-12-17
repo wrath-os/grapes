@@ -1,7 +1,7 @@
 [pnpm]
 style = "prebuilt"
-record = "31b0d9b08fc20b4d279abd3a1c04f183371119454d142334e4493a0cea317fd1"
-from = "13293a1934ab24170acf8276d76d801194a0f7e6c5e6e106c889c0a76dc9fea3"
+record = "725cbf8301c5ba7b808ccc4fc8bfba0ff63ef2c5e913b94a318f7d461126303a"
+from = "684fd99a15069320f65f0358c663f604ccc409a4dafa52223611e8a67c899865"
 deps = ["patchelf"]
 
 [[pnpm.sources]]

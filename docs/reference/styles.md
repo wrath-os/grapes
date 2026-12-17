@@ -97,7 +97,7 @@ Picked by `package-lock.json`, `pnpm-lock.yaml`, `package.json`.
 
 Programs as their projects build them for other distributions, such as browsers, which take an hour or more and their own toolchains to compile. The build is copied whole into a directory of its own and its programs pointed at our loader and libraries.
 
-Each program gets our loader, and its own directory and the recipe's dependencies' libraries as an old-style run path (DT_RPATH), which the loader also uses for the libraries the program loads, and those load, when they have no run path of their own. Libraries are left as built unless a recipe names them for the programs' run path: Mozilla's pack their relocations with code of their own that breaks when a tool moves their sections.
+Each program gets our loader, and its own directory and the recipe's dependencies' libraries as an old-style run path (DT_RPATH), which the loader also uses for the libraries the program loads, and those load, when they have no run path of their own. A dependency's directory stays only when it holds a library the build needs or names, or one those need, so the build tools every recipe has don't come along to the machine. Libraries are left as built unless a recipe names them for the programs' run path: Mozilla's pack their relocations with code of their own that breaks when a tool moves their sections.
 
 Never picked by the files, so a recipe names it.
 

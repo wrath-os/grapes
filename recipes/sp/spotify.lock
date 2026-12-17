@@ -1,7 +1,7 @@
 [spotify]
 style = "prebuilt"
-record = "c30d6d5bb7ca7c1b9811de4930a3243ac1325f835e5e2c194c33e36147a25be8"
-from = "08d38e430f90b82868c83d977466f4da4c73e727abea57cdce4301c6ab281798"
+record = "148d6329c21fe908e8e978a60e3e1e4228baed8ac5f42f82e623e76471be221d"
+from = "e51c71b4e462dd8ad12c3b81c3d0189648f8c623e5ed5525bd0db261af2ba7e7"
 deps = ["patchelf", "xz", "zstd"]
 
 [[spotify.sources]]

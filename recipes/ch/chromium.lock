@@ -1,7 +1,7 @@
 [chromium]
 style = "prebuilt"
-record = "a41b153c11cc125626216b6d6ce8b67e707e80f0372528a62ab5529162dfa67c"
-from = "3cc1ed320a54894dc2bfb2d6ee4c9e08dbd376d3f58afecaa72a24b2da4eefbd"
+record = "99a58b740c1483c709d7c314ba90222d9c04c32adbffd41c69fcc3b79220cd3c"
+from = "a4df768c7a98610086986a86452de2fbb103e0491f0f247f2f263ced186dd6a0"
 deps = ["patchelf"]
 
 [[chromium.sources]]
