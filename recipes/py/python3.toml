@@ -13,7 +13,8 @@ deps = [
 propagates = ["ncurses"]
 sources = [{ url = "https://www.python.org/ftp/python/{version}/Python-{version}.tar.xz" }]
 script = '''
-./configure --prefix=$PREFIX --enable-shared --without-ensurepip --with-system-expat
+./configure --prefix=$PREFIX --enable-shared --without-ensurepip --with-system-expat \
+    --disable-test-modules --without-static-libpython
 make -j$NPROC
 make install DESTDIR=$DEST
 '''
@@ -42,7 +43,8 @@ deps = [
 propagates = ["ncurses"]
 sources = [{ url = "https://www.python.org/ftp/python/{version}/Python-{version}.tar.xz" }]
 script = '''
-./configure --prefix=$PREFIX --enable-shared --without-ensurepip --with-system-expat
+./configure --prefix=$PREFIX --enable-shared --without-ensurepip --with-system-expat \
+    --disable-test-modules --without-static-libpython
 make -j$NPROC
 make install DESTDIR=$DEST
 '''
@@ -71,7 +73,8 @@ deps = [
 propagates = ["ncurses"]
 sources = [{ url = "https://www.python.org/ftp/python/{version}/Python-{version}.tar.xz" }]
 script = '''
-./configure --prefix=$PREFIX --enable-shared --without-ensurepip --with-system-expat
+./configure --prefix=$PREFIX --enable-shared --without-ensurepip --with-system-expat \
+    --disable-test-modules --without-static-libpython
 make -j$NPROC
 make install DESTDIR=$DEST
 '''
@@ -100,7 +103,8 @@ deps = [
 propagates = ["ncurses"]
 sources = [{ url = "https://www.python.org/ftp/python/{version}/Python-{version}.tar.xz" }]
 script = '''
-./configure --prefix=$PREFIX --enable-shared --without-ensurepip --with-system-expat
+./configure --prefix=$PREFIX --enable-shared --without-ensurepip --with-system-expat \
+    --disable-test-modules --without-static-libpython
 make -j$NPROC
 make install DESTDIR=$DEST
 '''
