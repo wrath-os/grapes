@@ -1580,3 +1580,18 @@ style (Starlark), the builder (Rust), or the recipe.
   that no build system uses already.
 - **Belongs in:** the recipes; wrath for the variable's name.
 - **Status:** fixed.
+
+### Modules built outside the kernel that never load
+- **Seen in:** the ZFS scenarios, once the kernel had BTF turned on for Kubernetes' networking.
+- **What happened:** `linux-dev` copies the kernel's configuration and runs `make olddefconfig`,
+  without pahole, which the kernel builds with. Kconfig quietly dropped `DEBUG_INFO_BTF`, which
+  takes 24 bytes out of `struct module`, so zfs, drbd and nvidia's modules were built for a
+  layout the kernel doesn't have. Loading them failed with "Invalid relocation target, existing
+  value is nonzero" and `Exec format error`.
+- **The fix:** `linux-dev` takes the tools `linux` builds with, and fails when its configuration
+  comes out different from the kernel's.
+- **What would prevent it:** a build that prepares from another's configuration checking it came
+  out the same, which `linux-dev` does now; a smoke test that loads each module package's
+  modules into the kernel they're for.
+- **Belongs in:** the recipes.
+- **Status:** fixed.
