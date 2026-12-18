@@ -1,0 +1,3 @@
+# A QEMU virtual machine, such as the ones `wrath dev test` starts. It needs nothing of its own.
+[matches]
+system.vendor = "QEMU"
