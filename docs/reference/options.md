@@ -299,6 +299,8 @@
 - `networking.links.<name>.ring_buffers.rx`: an integer, optional. Receive ring entries, such as 4096.
 - `networking.links.<name>.ring_buffers.tx`: an integer, optional. Transmit ring entries, such as 4096.
 - `networking.links.<name>.sections.<name>`: a table whose values are each a string, default {}. Settings for the `.link` file's section of this name, such as `Link.WakeOnLan = "magic"`.
+- `networking.lldp.announce`: a boolean, default false. Tell the switch at the other end of each port this machine's name and which of its ports it is.
+- `networking.lldp.listen`: one of "switches", "all", "off", default "switches". Whose LLDP announcements to keep, which `wrath status --hardware` shows for each port: those of `switches` and routers, `all` of them, such as other servers', or none.
 - `networking.loopback.addresses`: a list of items that are each a string, default []. Addresses on `lo` besides its own, such as `fd00::1/128` for a service announced over BGP.
 - `networking.networks.<name>.accept_ra`: a boolean, optional. Accept IPv6 router advertisements.
 - `networking.networks.<name>.addresses`: a list of items that are each a string, default []. Static addresses with their prefix length, such as `2001:db8::10/64`. A machine value works, as `${machine.address}/64`.

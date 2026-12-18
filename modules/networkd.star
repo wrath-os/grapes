@@ -1,13 +1,15 @@
 # Networking: systemd-networkd, and DHCP on every wired interface
 # unless the configuration describes its networks.
 
+load("lib/lldp.star", "lldp_keys")
+
 def render(ctx: Context) -> None:
     dhcp = ctx.read("networking.dhcp")
     resolved = ctx.read("networking.resolved")
     if dhcp:
         ctx.file("/etc/systemd/network/99-dhcp.network", formats.systemd({
             "Match": {"Type": "ether", "Kind": "!*"},
-            "Network": {"DHCP": "yes"},
+            "Network": dict({"DHCP": "yes"}, **lldp_keys(ctx.read("networking.lldp"))),
         }))
     if dhcp or ctx.read("networking.networks"):
         ctx.enable("systemd-networkd.service")

@@ -1,0 +1,9 @@
+[Match]
+Name=eth0
+
+[Network]
+Address=192.0.2.10/24
+DHCP=no
+EmitLLDP=nearest-bridge
+IPv6PrivacyExtensions=no
+LLDP=yes

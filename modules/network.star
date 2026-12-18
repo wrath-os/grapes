@@ -3,6 +3,8 @@
 # when it changes: `.link` files for physical ports, `.netdev` files for bonds, VLANs, bridges
 # and VRFs, and `.network` files for addresses, routes and what joins what.
 
+load("lib/lldp.star", "lldp_keys")
+
 NETWORK_DIR = "/etc/systemd/network/"
 
 def sections(file: str, example: str) -> typing.Any:
@@ -357,6 +359,7 @@ def render_network(
     if "mtu" in cfg:
         sections.setdefault("Link", {})["MTUBytes"] = cfg["mtu"]
     network = sections["Network"]
+    network.update(lldp_keys(ctx.read("networking.lldp")))
     if "accept_ra" in cfg:
         network["IPv6AcceptRA"] = cfg["accept_ra"]
     if "ignore_carrier_loss" in cfg:
@@ -490,6 +493,21 @@ module(
     name = "network",
     options = {
         "networking.networks": types.map(network),
+        "networking.lldp": types.record(
+            listen = option(
+                types.one_of(["switches", "all", "off"]),
+                default = "switches",
+                doc = "Whose LLDP announcements to keep, which `wrath status --hardware` shows " +
+                      "for each port: those of `switches` and routers, `all` of them, such as " +
+                      "other servers', or none.",
+            ),
+            announce = option(
+                types.bool,
+                default = False,
+                doc = "Tell the switch at the other end of each port this machine's name and " +
+                      "which of its ports it is.",
+            ),
+        ),
         "networking.links": option(
             types.map(link),
             doc = "Settings for physical ports, matched by what they are, such as their driver.",

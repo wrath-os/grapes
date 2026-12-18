@@ -1,0 +1,8 @@
+[Match]
+Kind=!*
+Type=ether
+
+[Network]
+DHCP=yes
+EmitLLDP=nearest-bridge
+LLDP=yes

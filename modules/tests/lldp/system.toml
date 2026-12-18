@@ -1,0 +1,13 @@
+# A server that keeps every neighbour's LLDP announcements and tells the switch which machine and
+# port it is, on the network it describes and on DHCP alike.
+[system]
+hostname = "box"
+
+[networking]
+dhcp = true
+lldp = { listen = "all", announce = true }
+
+[networking.networks.uplink]
+match = ["eth0"]
+dhcp = "no"
+addresses = ["192.0.2.10/24"]
