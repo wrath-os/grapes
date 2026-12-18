@@ -11,7 +11,7 @@ check_build = "make -j$NPROC check TESTS="
 check = "make -j$NPROC check"
 
 [package.autotools]
-args = ["--disable-nls", "--disable-static"]
+args = ["--disable-nls", "--disable-static", "M4=$WRATH_DEP_m4_final/bin/m4"]
 install = '''
 ln -s flex $DEST$PREFIX/bin/lex
 '''

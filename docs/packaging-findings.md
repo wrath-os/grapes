@@ -1528,3 +1528,20 @@ style (Starlark), the builder (Rust), or the recipe.
 - **Belongs in:** wrath; glib's recipe.
 - **Status:** fixed for glib and gstreamer. gtk3 names its bare prefix, and systemd's libraries its
   unit directories, so both stay whole for now.
+
+### Programs that run what the build found, by the build's path
+- **Seen in:** the first full `wrath build --all --check`. flex and bison failed their smoke
+  tests ("exec of /usr/bin/m4 failed"). python3 3.14 and 3.15, qt6-base and emacs took in the
+  seed, 322 MiB.
+- **What happened:** configure looks programs up on the build's path and writes what it finds
+  into what it installs. flex and bison found m4 in the view's `/usr/bin`, which a machine doesn't
+  have. python3 3.14 recorded `CXX` as the compiler wrapper's full path, qt6-base its compilers in
+  `qt.toolchain.cmake`, and emacs the build's path in its dump. The wrapper only builds, and it's
+  linked against the seed.
+- **The fix:** flex and bison are given m4 from the store (`M4=$WRATH_DEP_m4_final/bin/m4`).
+  Fixup turns a compiler recorded through the wrapper into its bare name, and any other mention
+  of the wrapper into a path that names nothing.
+- **What would prevent it:** `--check`'s smoke tests run outside the build's view, and "runs
+  with" fails a package that refers to the seed.
+- **Belongs in:** wrath for the wrapper; the recipes for programs that run others.
+- **Status:** fixed.

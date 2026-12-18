@@ -13,4 +13,4 @@ check = "make -j$NPROC check"
 check_in_view = true
 
 [package.autotools]
-args = ["--disable-nls"]
+args = ["--disable-nls", "M4=$WRATH_DEP_m4_final/bin/m4"]
