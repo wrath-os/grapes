@@ -1,0 +1,31 @@
+# A desktop as wrath's installer starts it. Install fills in the machine's name, time zone,
+# language and disks, and the user, whose tables here are under `USER`.
+
+# A terminal, an editor, a browser and everyday tools.
+packages = [
+  "ghostty", "helix", "firefox", "fuzzel", "git", "jujutsu", "curl", "ripgrep", "fd",
+  "bat", "htop", "jq", "unzip", "wl-clipboard",
+]
+
+[system]
+hostname = "HOSTNAME"
+
+[networking.wireless]
+enable = true
+
+[bluetooth]
+enable = true
+
+[audio]
+enable = true
+
+[services.printing]
+enable = true
+
+# The niri desktop, logged in to at the greeter.
+[desktop]
+session = "niri"
+shell = "noctalia"
+
+[users.USER]
+extra_groups = ["wheel"]

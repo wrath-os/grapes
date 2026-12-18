@@ -1,0 +1,11 @@
+# A server as wrath's installer starts it: a console, and SSH for the user when they gave a key.
+# Install fills in the machine's name, time zone, language and disks, and the user, whose tables
+# here are under `USER`.
+
+packages = ["git", "curl", "htop", "jq"]
+
+[system]
+hostname = "HOSTNAME"
+
+[users.USER]
+extra_groups = ["wheel"]
