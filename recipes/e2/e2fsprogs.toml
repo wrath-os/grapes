@@ -14,5 +14,6 @@ make install DESTDIR=$DEST
 '''
 smoke = ["sbin/mke2fs -V"]
 check_in_view = true
-check = "cd ../b && make -j$NPROC check"
+# Its tests take `$OUT` as the file each writes, and the build has it as the package.
+check = "cd ../b && env -u OUT make -j$NPROC check"
 check_deps = ["perl"]

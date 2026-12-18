@@ -18,7 +18,11 @@ deps = [
 # Slack builds it for x86_64 only.
 arch_names = { x86_64 = "amd64" }
 sources = [{ url = "https://downloads.slack-edge.com/desktop-releases/linux/x64/{version}/slack-desktop-{version}-{arch_name}.deb", file = true, into = "slack.deb" }]
-smoke = ["bin/slack --version"]
+# Electron starts its sandbox before it reads `--version`, and it can't run as node; the loader
+# only lists what it would load.
+smoke = ['''sh: l=$(LD_TRACE_LOADED_OBJECTS=1 $OUT/bin/slack) &&
+    echo "$l" | grep -q 'libgtk-3.so.0 => /' && ! echo "$l" | grep 'not found'
+''']
 
 [package.prebuilt]
 deb = "slack.deb"

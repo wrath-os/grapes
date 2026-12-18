@@ -112,11 +112,9 @@ make install DESTDIR=$DEST
 smoke = [
   "bin/python3 -c 'import ssl, zlib, bz2, lzma, readline, pyexpat, sqlite3, curses, curses.panel, ctypes, hashlib, decimal, uuid'",
 ]
-# Its sqlite test makes a full-text table, which needs FTS4 in sqlite, and later lines skip it.
-check = '''
-make test TESTOPTS="-j32 -i test_dump_virtual_tables test_zlib test_bz2 test_lzma test_ssl \
-    test_xml_etree test_sqlite3"
-'''
+# Its sqlite tests need `_testcapi`, one of the test modules it's built without; the smoke
+# command imports sqlite3.
+check = "make test TESTOPTS='-j32 test_zlib test_bz2 test_lzma test_ssl test_xml_etree'"
 
 # Python finds the modules of Python packages, which keep them in `site`, on PYTHONPATH.
 [[package.search_paths]]

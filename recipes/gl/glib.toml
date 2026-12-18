@@ -11,7 +11,12 @@ indexes = [
 sources = [{ url = "https://download.gnome.org/sources/glib/{series}/glib-{version}.tar.xz" }]
 smoke = ["bin/gio version", "bin/glib-compile-schemas --version"]
 check_in_view = true
-check = "meson test -C /build/b --num-processes $NPROC --print-errorlogs"
+# Three tests need what no build has: time zones, a machine id and an X server to start D-Bus.
+check = '''
+tests=$(meson test -C /build/b --list 2>/dev/null | sed 's/.* \/ //' |
+    grep -vxE 'gdatetime|gdbus-peer|gdbus-address-get-session' | sort -u)
+meson test -C /build/b --num-processes $NPROC --print-errorlogs $tests
+'''
 
 [package.meson]
 args = [

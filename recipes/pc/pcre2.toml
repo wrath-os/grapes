@@ -7,7 +7,8 @@ deps = ["zlib", "bzip2"]
 sources = [{ url = "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-{version}/pcre2-{version}.tar.bz2" }]
 smoke = ["bin/pcre2grep --version"]
 check_build = "make -j$NPROC check TESTS="
-check = "make -j$NPROC check"
+# Its grep tests run `/bin/echo`, which the build's view has only in `/usr/bin`.
+check = "sed -i 's#/bin/echo#/usr/bin/echo#' RunGrepTest && make -j$NPROC check"
 check_in_view = true
 
 [package.autotools]

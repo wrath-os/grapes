@@ -13,7 +13,11 @@ deps = [
 ]
 arch_names = { x86_64 = "x64", aarch64 = "arm64" }
 sources = [{ url = "https://github.com/mattermost/desktop/releases/download/v{version}/mattermost-desktop-{version}-linux-{arch_name}.tar.gz" }]
-smoke = ["bin/mattermost-desktop --version"]
+# Electron starts its sandbox before it reads `--version`, and it can't run as node; the loader
+# only lists what it would load.
+smoke = ['''sh: l=$(LD_TRACE_LOADED_OBJECTS=1 $OUT/bin/mattermost-desktop) &&
+    echo "$l" | grep -q 'libgtk-3.so.0 => /' && ! echo "$l" | grep 'not found'
+''']
 
 [package.prebuilt]
 programs = { mattermost-desktop = "com.Mattermost.Desktop" }

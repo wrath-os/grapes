@@ -7,7 +7,11 @@ deps = ["pkgconf", "ncurses", "zlib"]
 sources = [{ url = "https://www.kernel.org/pub/linux/utils/util-linux/v2.41/util-linux-{version}.tar.xz" }]
 smoke = ["bin/lsblk --version", "bin/mount --version"]
 check_build = "make -j$NPROC check-programs"
-check = "tests/run.sh --parallel=$NPROC --exclude=script"
+# These fail in the build's sandbox, which has no network, and limits inotify, seccomp and signals.
+check = '''
+tests/run.sh --parallel=$NPROC --exclude="script column/invalid-multibyte kill/decode \
+    lsfd/column-ainodeclass lsfd/column-type lsfd/mkfds-udp lsfd/mkfds-udp6 misc/enosys"
+'''
 check_in_view = true
 
 [package.autotools]

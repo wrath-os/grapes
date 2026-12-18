@@ -7,7 +7,12 @@ deps = ["attr"]
 sources = [{ url = "https://download.savannah.gnu.org/releases/acl/acl-{version}.tar.xz" }]
 smoke = ["bin/getfacl --version"]
 check_in_view = true
-check = "make -j$NPROC check"
+# Three tests give other users access, and a build's user namespace has no one else to store.
+check = '''
+tests=$(printf 'show:\n\t@echo $(TESTS)\n' | make -s -f Makefile -f - show |
+    tr ' ' '\n' | grep -vxE 'test/(cp|misc|setfacl-X)\.test' | tr '\n' ' ')
+make -j$NPROC check TESTS="$tests"
+'''
 check_deps = ["perl"]
 
 [package.autotools]

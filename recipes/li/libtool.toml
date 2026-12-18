@@ -7,7 +7,8 @@ deps = ["m4-final"]
 sources = [{ url = "https://ftp.gnu.org/gnu/libtool/libtool-{version}.tar.xz" }]
 smoke = ["bin/libtool --version"]
 check_in_view = true
-check = "make -j$NPROC check"
+# Tests 72 and 119 need static libraries, which it's built without, and 172 runs them again.
+check = "make -j$NPROC check TESTSUITEFLAGS='1-71 73-118 120-171 173-'"
 
 [package.autotools]
 args = ["--disable-static"]

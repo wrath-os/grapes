@@ -22,4 +22,5 @@ make -j$NPROC
 make install DESTDIR=$DEST INSTALL_OWNER= sysconfdir=$PREFIX/etc rundir=$PREFIX/run \
     vardir=$PREFIX/var
 '''
-smoke = ["bin/sudo --version"]
+# sudo won't start where no new privileges can be had, as in a build; visudo shares its code.
+smoke = ["bin/visudo --version"]

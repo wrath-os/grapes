@@ -1545,3 +1545,38 @@ style (Starlark), the builder (Rust), or the recipe.
   with" fails a package that refers to the seed.
 - **Belongs in:** wrath for the wrapper; the recipes for programs that run others.
 - **Status:** fixed.
+
+### Test suites that check what the build fixes on purpose
+- **Seen in:** the full `wrath build --all --check`. perl failed `op/each.t` and `run/runenv.t`,
+  python3 3.12 its sqlite tests.
+- **What happened:** every build runs with `PERL_HASH_SEED=0` so its output comes out the same,
+  and perl's own tests check that hashes are ordered at random. python3 is built without its test
+  modules, and 3.12's sqlite tests import `_testcapi`, one of them.
+- **The fix:** perl's check runs its tests without the seed variables, and 3.12's check leaves
+  out `test_sqlite3`; its smoke command still imports `sqlite3`.
+- **What would prevent it:** checks running without the variables that only make builds
+  reproducible. That changes how every step runs, so it waits for a rebuild anyway.
+- **Belongs in:** the recipes for now, wrath later.
+- **Status:** fixed in the recipes.
+
+### Checks that assume a desktop, a daemon or the build's own names
+- **Seen in:** the full `wrath build --all --check`, after the seed leaks were gone.
+- **What happened:** pcre2's grep tests run `/bin/echo`, which the view has only in `/usr/bin`.
+  e2fsprogs' tests write to `$OUT`, which every build sets to the package. glib's need time
+  zones, a machine id and an X server. Slack and Mattermost start Chromium's sandbox before they
+  read `--version`, sudo refuses to start without new privileges, and `upower --version` asks
+  the daemon. texinfo 7.2 writes `! $file eq ''`, which perl 5.42 warns about, and its tests
+  compare the warnings.
+- **The fix:** pcre2's check points the tests at `/usr/bin/echo`, e2fsprogs' runs without
+  `OUT`, glib's leaves out the three tests. The Electron apps' smoke commands have the loader
+  list their libraries, which runs nothing, sudo's runs `visudo` and upower's the daemon's
+  `--help`. texinfo's source is fixed before it's
+  built. kbd runs its unit tests without valgrind, which has no recipe, and leaves out the
+  loadkeys tests that need a console; util-linux leaves out tests the sandbox stops. acl leaves
+  out three tests that give another user access: a build's user namespace maps only root and
+  build, so the kernel refuses the ACL. libtool leaves out 72, 119 and 172, which need the static
+  libraries it's built without.
+- **What would prevent it:** a build variable with a name of wrath's own, such as `WRATH_OUT`,
+  that no build system uses already.
+- **Belongs in:** the recipes; wrath for the variable's name.
+- **Status:** fixed.

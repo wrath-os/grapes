@@ -21,10 +21,12 @@ make -j$NPROC
 make install
 '''
 smoke = ["bin/perl -e 'print 1+1'", "bin/perl -MCompress::Zlib -e 1"]
+# The builds fix the hash seed, which its hash tests need to be random.
 check = '''
 ln -sf ../perl t/perl
 cd t
-TEST_JOBS=$NPROC LD_LIBRARY_PATH=/build/src ./perl -I../lib harness > /build/perl-tests.out 2>&1 || true
+env -u PERL_HASH_SEED -u PERL_PERTURB_KEYS TEST_JOBS=$NPROC LD_LIBRARY_PATH=/build/src \
+    ./perl -I../lib harness > /build/perl-tests.out 2>&1 || true
 sed -n '/^Test Summary/,$p' /build/perl-tests.out | grep 'Failed: [1-9]' | cut -d' ' -f1 | sort > /build/failed
 cat /build/failed
 printf '%s\n' ../cpan/ExtUtils-Constant/t/Constant.t ../cpan/ExtUtils-MakeMaker/t/02-xsdynamic.t \

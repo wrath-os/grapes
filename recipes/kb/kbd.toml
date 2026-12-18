@@ -7,7 +7,12 @@ deps = ["pkgconf", "flex", "bison-final", "m4-final", "autoconf", "automake", "p
 sources = [{ url = "https://www.kernel.org/pub/linux/utils/kbd/kbd-{version}.tar.xz" }]
 smoke = ["bin/loadkeys --version"]
 check_in_view = true
-check = "PATH=/build/src:$PATH make -j$NPROC check"
+# Its unit tests run under valgrind, which there's no recipe for, so they run on their own, and
+# loadkeys' tests need a console.
+check = '''
+printf '#!/bin/sh\nshift\nexec "$@" >stdout 2>stderr\n' > tests/valgrind.sh
+PATH=/build/src:$PATH make -j$NPROC check CHECK_KEYWORDS='unittest,!utils'
+'''
 
 [package.autotools]
 args = ["--disable-vlock", "--disable-nls"]

@@ -1,7 +1,7 @@
 [texinfo]
 style = "autotools"
-record = "8ca094e5355d09cc8d5a76165fdeb979b940c2e2f708e7d23fa1c639cc2774ef"
-from = "cb69c32d0fd19c16c5bf55da9310c9f52807548056d47d90309be05a4912bfe3"
+record = "0247b06b2569b6429e427099fbf5d400a4876537152fe4b2ba7539e2c0af9b0f"
+from = "f5a6c8c06568b1bc5d5b7a24165a34dffacf40e11bbd4c351cdf905391696b1d"
 deps = []
 
 [[texinfo.sources]]

@@ -11,3 +11,9 @@ check = "mkdir -p /build/locale; localedef -i en_US -f UTF-8 /build/locale/en_US
 
 [package.autotools]
 args = ["--disable-nls"]
+# `! $file eq ''` negates before comparing, which perl 5.42 warns about, and the tests compare
+# what it prints.
+prepare = '''
+sed -i "s/if (! \$output_file eq '')/if (\$output_file ne '')/" \
+    tp/Texinfo/Convert/Converter.pm tp/Texinfo/Convert/LaTeX.pm
+'''
