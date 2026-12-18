@@ -1591,7 +1591,9 @@ style (Starlark), the builder (Rust), or the recipe.
 - **The fix:** `linux-dev` takes the tools `linux` builds with, and fails when its configuration
   comes out different from the kernel's.
 - **What would prevent it:** a build that prepares from another's configuration checking it came
-  out the same, which `linux-dev` does now; a smoke test that loads each module package's
-  modules into the kernel they're for.
+  out the same, which `linux-dev` does now; and a module built against it checked against one
+  the kernel built. `linux-dev` builds a tiny module and compares where its init and exit
+  functions sit in `struct module`, and its vermagic, with the kernel's dummy driver. The size
+  of the struct alone doesn't do: it's padded, and 24 bytes less came out the same size.
 - **Belongs in:** the recipes.
-- **Status:** fixed.
+- **Status:** fixed, and both checks are in `linux-dev`, so every module package is covered.

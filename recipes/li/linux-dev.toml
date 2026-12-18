@@ -22,4 +22,22 @@ if ! cmp -s .config $WRATH_DEP_linux/.config; then
 fi
 make -j$NPROC modules_prepare
 make run-command KBUILD_RUN_COMMAND="scripts/package/install-extmod-build $DEST$PREFIX/build"
+# A module built here has to look like one the kernel built, or it won't load: its init and exit
+# functions where the kernel's dummy driver has them in `struct module`, and the same vermagic.
+mkdir probe
+printf '%s\n' '#include <linux/module.h>' 'static int __init probe_init(void) { return 0; }' \
+    'static void __exit probe_exit(void) {}' 'module_init(probe_init);' 'module_exit(probe_exit);' \
+    'MODULE_LICENSE("GPL");' 'MODULE_DESCRIPTION("probe");' > probe/probe.c
+echo 'obj-m := probe.o' > probe/Kbuild
+make -C $DEST$PREFIX/build M=$PWD/probe modules
+layout() {
+    readelf -rW $1 | awk '/^Relocation section/ { on = /this_module/ } on && $5 ~ /_module$/ { print $1, $5 }'
+    tr '\0' '\n' < $1 | grep '^vermagic='
+}
+theirs=$(layout $WRATH_DEP_linux/lib/modules/*/kernel/drivers/net/dummy.ko)
+ours=$(layout probe/probe.ko)
+if [ -z "$theirs" ] || [ "$ours" != "$theirs" ]; then
+    echo "a module built here won't load into the kernel: '$ours', the kernel's '$theirs'" >&2
+    exit 1
+fi
 '''
