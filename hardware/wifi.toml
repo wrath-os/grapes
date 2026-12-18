@@ -1,0 +1,6 @@
+# Wifi cards load their firmware when the driver starts.
+[matches]
+interfaces = { kind = "wifi" }
+
+[hardware]
+firmware = ["linux-firmware"]

@@ -1,0 +1,6 @@
+# AMD processors take AMD's microcode, loaded early in boot.
+[matches]
+cpus = { vendor = "amd" }
+
+[hardware]
+microcode = "amd"

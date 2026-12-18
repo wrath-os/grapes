@@ -1,9 +1,0 @@
-# A Framework Desktop, with an AMD Ryzen AI Max 300: its graphics, wifi and ethernet need
-# firmware the kernel loads, and the CPU takes AMD's microcode.
-[matches]
-system = { vendor = "Framework", family = "Desktop" }
-cpus = { vendor = "amd" }
-
-[hardware]
-microcode = "amd"
-firmware = ["linux-firmware"]

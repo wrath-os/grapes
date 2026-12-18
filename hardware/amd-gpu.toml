@@ -1,0 +1,6 @@
+# AMD graphics load their firmware when the driver starts.
+[matches]
+gpus = { vendor = "amd" }
+
+[hardware]
+firmware = ["linux-firmware"]

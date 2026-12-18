@@ -1,0 +1,7 @@
+# NVIDIA graphics, with NVIDIA's driver and the firmware it loads.
+[matches]
+gpus = { vendor = "nvidia" }
+
+[hardware]
+nvidia.enable = true
+firmware = ["linux-firmware"]

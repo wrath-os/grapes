@@ -1,0 +1,6 @@
+# Intel processors take Intel's microcode, loaded early in boot.
+[matches]
+cpus = { vendor = "intel" }
+
+[hardware]
+microcode = "intel"

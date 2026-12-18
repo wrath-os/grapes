@@ -1,0 +1,6 @@
+# Intel graphics load their firmware when the driver starts.
+[matches]
+gpus = { vendor = "intel" }
+
+[hardware]
+firmware = ["linux-firmware"]
