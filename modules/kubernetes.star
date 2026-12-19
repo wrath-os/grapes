@@ -91,7 +91,7 @@ def access(roles: dict[str, str], assignable: bool) -> dict[str, typing.Any]:
                 {"apiGroups": [group], "resources": resources, "verbs": verbs}
                 for group, resources, verbs in [
                     ("", ["nodes"], ["get", "list", "watch"]),
-                    ("", ["nodes/status"], ["patch"]),
+                    ("", ["nodes/status"], ["get", "patch"]),
                     ("", ["services", "endpoints", "namespaces"], ["list", "watch"]),
                     ("discovery.k8s.io", ["endpointslices"], ["list", "watch"]),
                 ]
@@ -120,11 +120,60 @@ def access(roles: dict[str, str], assignable: bool) -> dict[str, typing.Any]:
             "labels": {"wrath.build/access": ""},
         }}
         for caller, role in sorted(roles.items())
-    ] + only_admitted() + ([] if assignable else [
+    ] + only_admitted() + probes() + ([] if assignable else [
         # Nodes whose configuration names the cluster join with the token they share.
         binding("wrath:node-join", "system:node-bootstrapper", "Group", "system:bootstrappers"),
         binding("wrath:node-approve", signing + "nodeclient", "Group", "system:bootstrappers"),
     ])}
+
+def probes() -> list[dict[str, typing.Any]]:
+    """A pod on each node that only answers pings, and a Service that lists them, so each node can
+    tell whether the others' pods answer it. It runs the image that holds a pod's namespaces,
+    which every node has."""
+    labels = {"app.kubernetes.io/name": "wrath-probe"}
+    return [
+        {
+            "apiVersion": "apps/v1",
+            "kind": "DaemonSet",
+            "metadata": {"name": "wrath-probe", "namespace": "kube-system", "labels": labels},
+            "spec": {
+                "selector": {"matchLabels": labels},
+                "updateStrategy": {"rollingUpdate": {"maxUnavailable": "100%"}},
+                "template": {
+                    "metadata": {"labels": labels},
+                    "spec": {
+                        "containers": [{
+                            "name": "probe",
+                            "image": "wrath.local/pause:system",
+                            "imagePullPolicy": "Never",
+                            "resources": {
+                                "requests": {"cpu": "1m", "memory": "2Mi"},
+                                "limits": {"memory": "16Mi"},
+                            },
+                            "securityContext": {
+                                "allowPrivilegeEscalation": False,
+                                "readOnlyRootFilesystem": True,
+                                "runAsNonRoot": True,
+                                "runAsUser": 65535,
+                                "capabilities": {"drop": ["ALL"]},
+                            },
+                        }],
+                        "automountServiceAccountToken": False,
+                        "enableServiceLinks": False,
+                        "priorityClassName": "system-node-critical",
+                        "terminationGracePeriodSeconds": 0,
+                        "tolerations": [{"operator": "Exists"}],
+                    },
+                },
+            },
+        },
+        {
+            "apiVersion": "v1",
+            "kind": "Service",
+            "metadata": {"name": "wrath-probe", "namespace": "kube-system", "labels": labels},
+            "spec": {"clusterIP": "None", "selector": labels, "publishNotReadyAddresses": True},
+        },
+    ]
 
 def only_admitted() -> list[dict[str, typing.Any]]:
     """Keeps a machine that was taken out from adding its node again with the certificate it has."""
@@ -881,11 +930,15 @@ def commands(
     )
     program(
         "status",
-        ["etcdctl"],
+        ["etcdctl", "iputils"],
         "Show this node, and from a control plane the cluster's nodes and etcd. `--json` gives " +
         "the fields the agent reads.",
     )
-    program("report", ["etcdctl"], "Keep what the agent and the console say of this node.")
+    program(
+        "report",
+        ["etcdctl", "iputils"],
+        "Keep what the agent and the console say of this node.",
+    )
     if controls:
         script(
             "credential",
