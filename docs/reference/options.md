@@ -4,6 +4,11 @@
 
 ## A machine's configuration
 
+### accounts
+
+- `security.sudo.minutes`: an integer, default 5. How long sudo remembers a password, in minutes. With 0 it asks every time.
+- `security.sudo.per_terminal`: a boolean, default true. Whether a password counts only in the terminal it was typed in. With `false` it counts in all of a user's sessions, also commands over SSH that have no terminal, as long as it's remembered.
+
 ### agent
 
 - `agent.allow`: a list of items that are each a table, default []. Who may use the agent, and for what, besides what `provide.people` allows.
@@ -570,6 +575,7 @@
 
 - `networking.wireless.country`: a string, optional. The country whose radio rules apply, such as `SE`.
 - `networking.wireless.enable`: a boolean, default false. Whether it's on.
+- `networking.wireless.power_save`: a boolean, default true. Whether the card saves power between packets. Turn it off for a card that stays connected but stops passing traffic after a while.
 
 ### zen
 
