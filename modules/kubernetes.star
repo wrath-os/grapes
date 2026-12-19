@@ -786,6 +786,29 @@ def kube_proxy(ctx: Context, cfg: dict[str, typing.Any]) -> None:
         "Environment": "PATH=/run/system/bin",
     }, after = ["kubelet.service"], restart_on = [PROXY_CONFIG, "/etc/protocols"])
 
+def leftovers(ctx: Context, cfg: dict[str, typing.Any]) -> None:
+    """Clears what flannel or kube-proxy left once the node goes without them, before pods start:
+    flannel's interfaces hold the ports a network installed in the cluster wants, and
+    kube-proxy's rules would still answer for services."""
+    clear = []
+    if cfg["network"] != "flannel":
+        ctx.package("iproute2")
+        links = ["flannel.1", "flannel-wg", "cni0"]
+        clear += ["-%sip link delete %s" % (BIN, link) for link in links]
+    if cfg["services"] != "kube-proxy":
+        ctx.package("nftables")
+        clear += ["-%snft delete table %s kube-proxy" % (BIN, family) for family in ["ip", "ip6"]]
+    if not clear:
+        return
+    ctx.unit("kubernetes-leftovers.service", {
+        "Unit": {
+            "Description": "Clear what the node's own pod network or service proxy left",
+            "Before": ["containerd.service", "kubelet.service"],
+        },
+        "Service": {"Type": "oneshot", "RemainAfterExit": True, "ExecStart": clear},
+        "Install": {"WantedBy": "kubernetes.target"},
+    })
+
 def open_firewall(ctx: Context, cfg: dict[str, typing.Any], controls: bool) -> None:
     flannel = cfg["network"] == "flannel"
     ctx.set("networking.firewall.zones", {
@@ -1102,6 +1125,7 @@ def render(ctx: Context) -> None:
         flannel(ctx, cfg)
     if cfg["services"] == "kube-proxy":
         kube_proxy(ctx, cfg)
+    leftovers(ctx, cfg)
 
     upgrades(ctx, controls)
     if controls:

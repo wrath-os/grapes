@@ -1,0 +1,16 @@
+[Unit]
+Before=containerd.service
+Before=kubelet.service
+Description=Clear what the node's own pod network or service proxy left
+
+[Service]
+ExecStart=-/run/system/bin/ip link delete flannel.1
+ExecStart=-/run/system/bin/ip link delete flannel-wg
+ExecStart=-/run/system/bin/ip link delete cni0
+ExecStart=-/run/system/bin/nft delete table ip kube-proxy
+ExecStart=-/run/system/bin/nft delete table ip6 kube-proxy
+RemainAfterExit=yes
+Type=oneshot
+
+[Install]
+WantedBy=kubernetes.target
