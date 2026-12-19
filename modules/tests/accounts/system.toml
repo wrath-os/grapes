@@ -11,3 +11,7 @@ extra_groups = ["wheel"]
 
 [users.cy]
 description = "Cy"
+
+[security.sudo]
+minutes = 10
+per_terminal = false

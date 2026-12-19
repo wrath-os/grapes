@@ -1,0 +1,5 @@
+Defaults secure_path=/run/wrath/wrappers/bin:/run/system/bin
+Defaults timestamp_timeout=10
+Defaults timestamp_type=global
+root ALL=(ALL:ALL) SETENV: ALL
+%wheel ALL=(ALL:ALL) SETENV: ALL

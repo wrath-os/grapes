@@ -169,12 +169,19 @@ def render(ctx: Context) -> None:
     # unix_chkpwd lets PAM check a password for someone who isn't root.
     for name in ["sudo", "su", "passwd", "unix_chkpwd"]:
         ctx.wrapper(name, source = SW + name)
-    # What sudo runs is found among the system's programs only. A user's own come first on their
-    # PATH, and anything that got to write there would otherwise run as root at the next sudo.
+    sudo = ctx.read("security.sudo")
+    defaults = [
+        # What sudo runs is found among the system's programs only. A user's own come first on
+        # their PATH, and anything that got to write there would otherwise run as root at the
+        # next sudo.
+        "Defaults secure_path=/run/wrath/wrappers/bin:%s" % SW.removesuffix("/"),
+        "Defaults timestamp_timeout=%d" % sudo["minutes"],
+    ]
+    if not sudo["per_terminal"]:
+        defaults.append("Defaults timestamp_type=global")
     ctx.file(
         "/etc/sudoers",
-        lines([
-            "Defaults secure_path=/run/wrath/wrappers/bin:%s" % SW.removesuffix("/"),
+        lines(defaults + [
             "root ALL=(ALL:ALL) SETENV: ALL",
             "%wheel ALL=(ALL:ALL) SETENV: ALL",
         ]),
@@ -201,6 +208,21 @@ def render(ctx: Context) -> None:
 
 module(
     name = "accounts",
-    options = {},
+    options = {
+        "security.sudo": types.record(
+            minutes = option(
+                types.int,
+                default = 5,
+                doc = "How long sudo remembers a password, in minutes. With 0 it asks every time.",
+            ),
+            per_terminal = option(
+                types.bool,
+                default = True,
+                doc = "Whether a password counts only in the terminal it was typed in. With " +
+                      "`false` it counts in all of a user's sessions, also commands over SSH " +
+                      "that have no terminal, as long as it's remembered.",
+            ),
+        ),
+    },
     render = render,
 )
