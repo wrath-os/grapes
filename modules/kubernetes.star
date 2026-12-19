@@ -1007,6 +1007,12 @@ def render(ctx: Context) -> None:
     # A role's machines are only named on the machine, so a role says what they are.
     hostname = ctx.read("system").get("hostname")
     controls = cfg.get("control_plane", hostname in planes)
+    if planes and not hostname and "control_plane" not in cfg:
+        ctx.error(
+            "services.kubernetes.control_planes",
+            "this configuration's machines are named only once they run, so say whether they're " +
+            "among `control_planes` with `control_plane = true`, or `false` for workers",
+        )
     if planes and hostname and controls and hostname not in planes:
         ctx.error(
             "services.kubernetes.control_plane",
