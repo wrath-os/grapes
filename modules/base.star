@@ -40,6 +40,10 @@ def kernel_params(ctx: Context, boot: dict[str, typing.Any]) -> list[str]:
     params = []
     if ctx.read("image.live") or (not ctx.read("disks") and not ctx.read("filesystems")):
         params = ["root=LABEL=" + ROOT_LABEL, "rw"]
+    # The kernel's warnings stay off a desktop's screen, where they'd print over the login; they're
+    # in the journal. A `loglevel` of the configuration's own comes later and wins.
+    if "session" in ctx.read("desktop"):
+        params.append("loglevel=3")
     params += boot["kernel_params"]
     # A panic reboots, so a boot that panics uses up a try.
     panic = boot["reboot_after_panic"]
