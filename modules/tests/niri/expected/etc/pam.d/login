@@ -9,5 +9,6 @@ password sufficient pam_unix.so nullok yescrypt
 session required pam_env.so conffile=/etc/pam/environment readenv=0
 session required pam_unix.so
 session optional /run/system/lib/security/pam_systemd.so
+session [success=1 default=ignore] pam_succeed_if.so quiet uid < 1000
 session optional /run/system/lib/security/pam_gnome_keyring.so auto_start
 session optional pam_motd.so motd_dir=/wrath/system/notice.d

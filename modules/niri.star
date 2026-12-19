@@ -112,8 +112,20 @@ def unlock_keyring_at_login(ctx: Context) -> None:
                 "before": "unix",
             },
         ],
-        "session": [{"name": "keyring", "control": "optional", "module": KEYRING,
-                     "args": ["auto_start"], "after": "systemd"}],
+        "session": [
+            # System users, such as the greeter's, have no keyring to open: their sessions skip
+            # the next rule instead of starting a daemon that can't unlock anything.
+            {
+                "name": "keyring-users",
+                "control": "[success=1 default=ignore]",
+                "module": "pam_succeed_if.so",
+                "args": ["quiet", "uid", "<", "1000"],
+                "after": "systemd",
+                "before": "keyring",
+            },
+            {"name": "keyring", "control": "optional", "module": KEYRING,
+             "args": ["auto_start"], "after": "systemd"},
+        ],
     })
 
 def render(ctx: Context) -> None:
