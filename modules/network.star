@@ -354,6 +354,9 @@ def render_network(
         "Match": {"Name": cfg["match"]},
         "Network": {"DHCP": cfg["dhcp"], "IPv6PrivacyExtensions": cfg["ipv6_privacy"]},
     }
+    # The configuration names the machine, so the network doesn't.
+    if cfg["dhcp"] in ("yes", "ipv4"):
+        sections["DHCPv4"] = {"UseHostname": False}
     if not cfg["required_for_online"]:
         sections["Link"] = {"RequiredForOnline": False}
     if "mtu" in cfg:

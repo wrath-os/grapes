@@ -1,6 +1,9 @@
 [Match]
 Type=wlan
 
+[DHCPv4]
+UseHostname=no
+
 [Link]
 RequiredForOnline=routable
 

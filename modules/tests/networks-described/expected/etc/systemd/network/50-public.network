@@ -1,6 +1,9 @@
 [Match]
 Name=enp1s0
 
+[DHCPv4]
+UseHostname=no
+
 [Network]
 Address=192.0.2.10/24
 DHCP=yes

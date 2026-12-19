@@ -1,6 +1,9 @@
 [Match]
 Name=enp2s0
 
+[DHCPv4]
+UseHostname=no
+
 [Link]
 RequiredForOnline=no
 

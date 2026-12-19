@@ -4,3 +4,4 @@ hostname = "box"
 [networking.wireless]
 enable = true
 country = "SE"
+power_save = false
