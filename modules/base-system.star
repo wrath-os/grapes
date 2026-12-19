@@ -197,7 +197,11 @@ def render(ctx: Context) -> None:
     # a file of their own, which `journalctl --user` reads. Without the directory, journald keeps
     # everything in memory.
     if ctx.read("journal.persistent"):
-        ctx.file(JOURNAL_DIR_CONF, "d /var/log/journal 2755 root systemd-journal - -\n")
+        # Without copy-on-write, which btrfs would otherwise do on every write to a journal file.
+        ctx.file(JOURNAL_DIR_CONF, lines([
+            "d /var/log/journal 2755 root systemd-journal - -",
+            "h /var/log/journal - - - - +C",
+        ]))
         ctx.restart("systemd-journal-flush.service", on = [JOURNAL_DIR_CONF])
         # The journal moves to disk before tmpfiles runs at boot, so the directory is made first.
         ctx.unit("journal-directory.service", {
