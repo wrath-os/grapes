@@ -1,5 +1,6 @@
 # A router that only counts a boot as good once it routes and resolves: its DNS server runs, it
-# reaches the internet, names resolve, and the hardware watchdog resets it if it hangs.
+# reaches its gateway and the internet, names resolve, and the hardware watchdog resets it if it
+# hangs.
 [system]
 hostname = "router"
 
@@ -8,6 +9,7 @@ watchdog = "30s"
 
 [boot.health]
 checks = ["systemd-networkd-wait-online.service"]
+gateway = true
 ping = ["192.0.2.1"]
 resolve = ["example.com"]
 tcp = ["192.0.2.1:53"]

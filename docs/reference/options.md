@@ -34,6 +34,7 @@
 
 - `audio.enable`: a boolean, default false. Run PipeWire for users.
 - `boot.health.checks`: a list of items that are each a string, default []. Units that must be running, or have finished without failing, for a boot to count as good.
+- `boot.health.gateway`: a boolean, default false. The gateway of the default route must answer a ping, whether it's set here or by DHCP, so a change that loses the machine its network goes back to the last good one.
 - `boot.health.http`: a list of items that are each a string, default []. URLs that must answer with success.
 - `boot.health.no_failed_units`: a boolean, default false. Any failed unit fails the boot.
 - `boot.health.ping`: a list of items that are each a string, default []. Hosts that must answer a ping.

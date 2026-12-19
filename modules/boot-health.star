@@ -32,6 +32,9 @@ check() {
     case $1 in
         unit) unit_ok "$2" ;;
         ping) ping -c 1 -W 2 "$2" >/dev/null 2>&1 ;;
+        gateway)
+            set -- $(ip route show default)
+            [ "${1:-}" = default ] && [ "${2:-}" = via ] && ping -c 1 -W 2 "$3" >/dev/null 2>&1 ;;
         resolve) getent ahosts "$2" >/dev/null 2>&1 ;;
         tcp) curl -s --connect-timeout 3 "telnet://$2" </dev/null >/dev/null 2>&1 ;;
         http) curl -sf --max-time 5 -o /dev/null "$2" ;;
@@ -79,6 +82,8 @@ systemctl start --no-block wrath-boot-failed.target
 
 def checks_of(health: dict[str, typing.Any]) -> list[dict[str, str]]:
     checks = [{"kind": "unit", "target": unit} for unit in sorted(health["checks"])]
+    if health["gateway"]:
+        checks.append({"kind": "gateway", "target": "default"})
     for kind in ["ping", "resolve", "tcp", "http"]:
         checks += [{"kind": kind, "target": target} for target in health[kind]]
     return checks
@@ -127,6 +132,8 @@ def render(ctx: Context) -> None:
         return
     ctx.package("curl")
     ctx.package("iputils")
+    ctx.package("iproute2")
+    ctx.package("jq")
     ctx.file("/etc/wrath/boot-health.json", formats.json(checks))
     ctx.file(HEALTH, CHECK, 0o755)
     units = [c["target"] for c in checks if c["kind"] == "unit"]

@@ -19,6 +19,13 @@ health = types.record(
               "count as good.",
     ),
     ping = option(types.list(types.str), doc = "Hosts that must answer a ping."),
+    gateway = option(
+        types.bool,
+        default = False,
+        doc = "The gateway of the default route must answer a ping, whether it's set here or " +
+              "by DHCP, so a change that loses the machine its network goes back to the last " +
+              "good one.",
+    ),
     resolve = option(types.list(types.str), doc = "Names that must resolve."),
     tcp = option(
         types.list(types.str),

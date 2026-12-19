@@ -14,6 +14,9 @@ check() {
     case $1 in
         unit) unit_ok "$2" ;;
         ping) ping -c 1 -W 2 "$2" >/dev/null 2>&1 ;;
+        gateway)
+            set -- $(ip route show default)
+            [ "${1:-}" = default ] && [ "${2:-}" = via ] && ping -c 1 -W 2 "$3" >/dev/null 2>&1 ;;
         resolve) getent ahosts "$2" >/dev/null 2>&1 ;;
         tcp) curl -s --connect-timeout 3 "telnet://$2" </dev/null >/dev/null 2>&1 ;;
         http) curl -sf --max-time 5 -o /dev/null "$2" ;;
