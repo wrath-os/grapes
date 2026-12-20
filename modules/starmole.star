@@ -49,6 +49,27 @@ def render(ctx: Context) -> None:
         },
         "Install": {"WantedBy": "multi-user.target"},
     })
+    # Joins with the invite `wrath install --join` placed, once: the first start of an installed
+    # machine. It tries again while the daemon starts and the network comes up, for a few minutes.
+    ctx.unit("starmole-join.service", {
+        "Unit": {
+            "Description": "Join the starmole network with the invite install placed",
+            "ConditionPathExists": "/etc/starmole/join",
+            "Requires": ["starmole.service"],
+            "After": ["starmole.service"],
+            "StartLimitIntervalSec": 600,
+            "StartLimitBurst": 30,
+        },
+        "Service": {
+            "Type": "oneshot",
+            "ExecStart": "/run/system/bin/starmole join -",
+            "StandardInput": "file:/etc/starmole/join",
+            "ExecStartPost": "rm -f /etc/starmole/join",
+            "Restart": "on-failure",
+            "RestartSec": 10,
+        },
+        "Install": {"WantedBy": "multi-user.target"},
+    })
 
     if cfg["open_firewall"] and "port" in net:
         ctx.set("networking.firewall.allowed_udp_ports", [net["port"]])
