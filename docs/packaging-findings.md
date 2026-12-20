@@ -1597,3 +1597,19 @@ style (Starlark), the builder (Rust), or the recipe.
   of the struct alone doesn't do: it's padded, and 24 bytes less came out the same size.
 - **Belongs in:** the recipes.
 - **Status:** fixed, and both checks are in `linux-dev`, so every module package is covered.
+
+### Proc macros that generate code in a hash map's order
+- **Seen in:** wrath itself, on a three-node lab. A machine upgrading itself built the same
+  pinned wrath as the laptop that had applied to it, with the same sources, and got a different
+  `bin/wrath`. The switch then restarted every unit that runs wrath, Kubernetes' included.
+- **What happened:** `i18n-embed-fl` 0.9, which age 0.11 uses, keeps a `fl!` call's arguments in
+  a `HashMap` and generates their inserts in its order, which is random in every compile. In
+  age's `EncryptError` display two arguments came out swapped; the rest of the binary matched.
+- **The fix:** wrath patches it with 0.10.1's change (a `Vec`, sorted by name) until age moves
+  to 0.10. Six rebuilds of age gave two different outputs before, and one after.
+- **What would prevent it:** `wrath dev repro` building more than twice: with one call site the
+  two builds match half the time, and an unpatched run did. Run it on wrath and Rust packages
+  with proc macros as part of releasing; and builds of the same key compared across machines,
+  which a cache that receives a build it already has can do.
+- **Belongs in:** wrath, and the release checks.
+- **Status:** fixed in wrath; the release check isn't there yet.
