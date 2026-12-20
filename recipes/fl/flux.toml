@@ -1,13 +1,40 @@
-# Flux, GitOps for Kubernetes: its command line, as the project builds it. Its own build fetches
-# the controllers' manifests it embeds while it runs, which a build here can't.
+# Flux, GitOps for Kubernetes: its command line. It embeds the controllers' manifests, which its
+# own build fetches while it runs, so each is a source here, put where its kustomization finds it.
+# A new release pins new controllers: take their versions from its manifests/bases.
 [[package]]
 id = "flux"
-version = "2.10.1"
+version = "2.10.2"
 description = "Command-line tool for GitOps on Kubernetes"
+homepage = "https://fluxcd.io"
 scope = "runtime"
-arch_names = { x86_64 = "amd64", aarch64 = "arm64" }
-sources = [{ url = "https://github.com/fluxcd/flux2/releases/download/v{version}/flux_{version}_{os}_{arch_name}.tar.gz" }]
-script = '''
-install -Dm755 flux $DEST$PREFIX/bin/flux
+deps = ["kustomize"]
+sources = [
+  { url = "https://github.com/fluxcd/flux2/archive/v{version}/flux2-{version}.tar.gz" },
+  { url = "https://github.com/fluxcd/source-controller/releases/download/v1.10.3/source-controller.crds.yaml", file = true, into = "manifests/bases/source-controller/source-controller.crds.yaml" },
+  { url = "https://github.com/fluxcd/source-controller/releases/download/v1.10.3/source-controller.deployment.yaml", file = true, into = "manifests/bases/source-controller/source-controller.deployment.yaml" },
+  { url = "https://github.com/fluxcd/kustomize-controller/releases/download/v1.10.3/kustomize-controller.crds.yaml", file = true, into = "manifests/bases/kustomize-controller/kustomize-controller.crds.yaml" },
+  { url = "https://github.com/fluxcd/kustomize-controller/releases/download/v1.10.3/kustomize-controller.deployment.yaml", file = true, into = "manifests/bases/kustomize-controller/kustomize-controller.deployment.yaml" },
+  { url = "https://github.com/fluxcd/helm-controller/releases/download/v1.7.3/helm-controller.crds.yaml", file = true, into = "manifests/bases/helm-controller/helm-controller.crds.yaml" },
+  { url = "https://github.com/fluxcd/helm-controller/releases/download/v1.7.3/helm-controller.deployment.yaml", file = true, into = "manifests/bases/helm-controller/helm-controller.deployment.yaml" },
+  { url = "https://github.com/fluxcd/notification-controller/releases/download/v1.10.2/notification-controller.crds.yaml", file = true, into = "manifests/bases/notification-controller/notification-controller.crds.yaml" },
+  { url = "https://github.com/fluxcd/notification-controller/releases/download/v1.10.2/notification-controller.deployment.yaml", file = true, into = "manifests/bases/notification-controller/notification-controller.deployment.yaml" },
+  { url = "https://github.com/fluxcd/image-reflector-controller/releases/download/v1.3.1/image-reflector-controller.crds.yaml", file = true, into = "manifests/bases/image-reflector-controller/image-reflector-controller.crds.yaml" },
+  { url = "https://github.com/fluxcd/image-reflector-controller/releases/download/v1.3.1/image-reflector-controller.deployment.yaml", file = true, into = "manifests/bases/image-reflector-controller/image-reflector-controller.deployment.yaml" },
+  { url = "https://github.com/fluxcd/image-automation-controller/releases/download/v1.3.1/image-automation-controller.crds.yaml", file = true, into = "manifests/bases/image-automation-controller/image-automation-controller.crds.yaml" },
+  { url = "https://github.com/fluxcd/image-automation-controller/releases/download/v1.3.1/image-automation-controller.deployment.yaml", file = true, into = "manifests/bases/image-automation-controller/image-automation-controller.deployment.yaml" },
+  { url = "https://github.com/fluxcd/source-watcher/releases/download/v2.3.2/source-watcher.crds.yaml", file = true, into = "manifests/bases/source-watcher/source-watcher.crds.yaml" },
+  { url = "https://github.com/fluxcd/source-watcher/releases/download/v2.3.2/source-watcher.deployment.yaml", file = true, into = "manifests/bases/source-watcher/source-watcher.deployment.yaml" },
+]
+smoke = ["bin/flux --version", "bin/flux install --export"]
+
+[package.go]
+packages = ["./cmd/flux"]
+ldflags = "-X main.VERSION=2.10.2"
+before = '''
+sed -i 's#https://github.com/fluxcd/[^/]*/releases/download/v[^/]*/##' manifests/bases/*/kustomization.yaml
+if grep -n 'https://' manifests/{bases/*,rbac,policies}/kustomization.yaml >&2; then
+    echo "flux: a manifest it embeds isn't among the sources" >&2
+    exit 1
+fi
+bash manifests/scripts/bundle.sh
 '''
-smoke = ["bin/flux --version"]
