@@ -8,6 +8,28 @@
 load("lib/boot_health.star", "boot_health", "gate_boot")
 load("lib/merge.star", "merge")
 
+JOIN = "/etc/wrath/starmole-join.sh"
+
+# Joins with the invite install placed, or else one the kernel command line gives as
+# `starmole.invite=`, as a network boot hands every installer the same one. The invite goes to
+# starmole on its input, so no command line the journal shows has it.
+JOIN_SCRIPT = """#!/bin/sh
+set -eu
+if [ -e /etc/starmole/join ]; then
+    exec /run/system/bin/starmole join - < /etc/starmole/join
+fi
+for word in $(cat /proc/cmdline); do
+    case $word in
+        starmole.invite=*)
+            printf '%s\\n' "${word#starmole.invite=}" | /run/system/bin/starmole join -
+            exit
+            ;;
+    esac
+done
+echo "no invite in /etc/starmole/join or as starmole.invite= on the kernel command line" >&2
+exit 1
+"""
+
 # What in config.toml has an option of its own, by where it is there.
 OPTIONS = {
     "network.id": "network.id",
@@ -49,12 +71,16 @@ def render(ctx: Context) -> None:
         },
         "Install": {"WantedBy": "multi-user.target"},
     })
-    # Joins with the invite `wrath install --join` placed, once: the first start of an installed
-    # machine. It tries again while the daemon starts and the network comes up, for a few minutes.
+    # Joins once, while the machine has no certificate: with the invite `wrath install --join`
+    # placed, at the first start of an installed machine, or on an installer with the one its
+    # kernel command line gives. It tries again while the daemon starts and the network comes up,
+    # for a few minutes.
+    ctx.file(JOIN, JOIN_SCRIPT, 0o755)
     ctx.unit("starmole-join.service", {
         "Unit": {
-            "Description": "Join the starmole network with the invite install placed",
-            "ConditionPathExists": "/etc/starmole/join",
+            "Description": "Join the starmole network with the invite install or the boot gave",
+            "ConditionPathExists": ["|/etc/starmole/join", "!/etc/starmole/cert"],
+            "ConditionKernelCommandLine": "|starmole.invite",
             "Requires": ["starmole.service"],
             "After": ["starmole.service"],
             "StartLimitIntervalSec": 600,
@@ -62,8 +88,7 @@ def render(ctx: Context) -> None:
         },
         "Service": {
             "Type": "oneshot",
-            "ExecStart": "/run/system/bin/starmole join -",
-            "StandardInput": "file:/etc/starmole/join",
+            "ExecStart": "/bin/sh " + JOIN,
             "ExecStartPost": "rm -f /etc/starmole/join",
             "Restart": "on-failure",
             "RestartSec": 10,
