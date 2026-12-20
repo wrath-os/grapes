@@ -8,10 +8,11 @@ STARMOLE_SOCKET = "/run/wrath-agent.sock"
 BLOCK_SOCKET = "/run/wrath-agent-block.sock"
 LOCAL_SOCKET = "/run/wrath-agent-local.sock"
 
-# What a rule may allow. `push` is every verb that runs a system the caller chooses.
+# What a rule may allow. `push` is every verb that runs a system the caller chooses. `install`,
+# on a live system, is being sent a system and installing it onto the disks.
 GRANTS = [
     "facts", "status", "plan", "logs", "dmesg", "units", "bundle", "follow", "reboot", "push",
-    "provide", "store", "*",
+    "provide", "store", "install", "*",
 ]
 PUSHING = ["have", "send", "apply", "keep", "rollback", "operation"]
 
@@ -30,7 +31,7 @@ def check_grants(ctx: Context, rules: list[typing.Any], remote: bool) -> None:
                     verb,
                     ", ".join(["`%s`" % grant for grant in GRANTS]),
                 ))
-            elif remote and verb in ["push", "*"] and rule["from"].startswith("tag:"):
+            elif remote and verb in ["push", "install", "*"] and rule["from"].startswith("tag:"):
                 ctx.warn("agent.allow", ("`%s` gets `%s`, so whoever hands out that tag can " +
                                          "run any system here; name nodes, or a group from a " +
                                          "sign-in you trust") % (rule["from"], verb))
