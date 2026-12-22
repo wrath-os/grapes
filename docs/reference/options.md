@@ -87,6 +87,7 @@
 - `disks.<name>.devices.count`: an integer, default 1. How many such disks the machine has.
 - `disks.<name>.devices.kind`: one of "nvme", "sata", "virtio", "any", default "any". What kind of disk to look for, when the machine has several kinds.
 - `disks.<name>.devices.paths`: a list of items that are each a string, default []. The disks themselves, such as `/dev/disk/by-id/...`, for a machine that isn't a role. Instead of `count`, `kind` and `at_least`.
+- `disks.<name>.partitions.<name>.base`: a boolean, default false. Holds base: the machine's own configuration as a live system, a boot menu entry beside its generations that reinstalls it without a USB stick. `wrath install` and each switch write it, so give it room for a live system, such as `8G`. Only on the first disk, with no filesystem, mount or encryption of its own.
 - `disks.<name>.partitions.<name>.encrypt`: a boolean, default false. Encrypted with LUKS.
 - `disks.<name>.partitions.<name>.format`: one of "vfat", "ext4", "xfs", "btrfs", "swap", optional. A filesystem on just this partition. One on several is under `filesystems`.
 - `disks.<name>.partitions.<name>.mount`: an absolute path or one starting with `~/`, optional. Where the system mounts it, such as `/boot`.

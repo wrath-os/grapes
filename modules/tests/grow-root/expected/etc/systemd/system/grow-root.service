@@ -1,4 +1,5 @@
 [Unit]
+ConditionKernelCommandLine=!wrath.base
 ConditionVirtualization=!container
 Description=Grow the root to fill its disk
 

@@ -41,6 +41,14 @@ partition = types.record(
         default = "all",
         doc = "Whether every one of the disks gets the partition, or only the first.",
     ),
+    base = option(
+        types.bool,
+        default = False,
+        doc = "Holds base: the machine's own configuration as a live system, a boot menu entry " +
+              "beside its generations that reinstalls it without a USB stick. `wrath install` " +
+              "and each switch write it, so give it room for a live system, such as `8G`. Only " +
+              "on the first disk, with no filesystem, mount or encryption of its own.",
+    ),
 )
 
 disk = types.record(
@@ -212,6 +220,8 @@ def grow_root(ctx: Context) -> None:
         "Unit": {
             "Description": "Grow the root to fill its disk",
             "ConditionVirtualization": "!container",
+            # Base boots from a partition of an installed disk, which stays the size it is.
+            "ConditionKernelCommandLine": "!wrath.base",
         },
         "Service": {
             "Type": "oneshot",
@@ -231,6 +241,7 @@ def render(ctx: Context) -> None:
         return
     partitions = []
     mounts = []
+    bases = []
     used = {}
     # Each partition's devices once booted, one per disk that has it, by `<disk>.<partition>`.
     device_paths = {}
@@ -249,13 +260,21 @@ def render(ctx: Context) -> None:
             at = ["disks", name, "partitions", p["name"]]
             if p["size"] != "rest" and size_of(p["size"]) == None:
                 ctx.error(at + ["size"], "a size is like `1G`, or `rest`")
+            if p["base"]:
+                if "format" in p or "mount" in p or p["encrypt"]:
+                    ctx.error(at, "base is written whole by wrath, so its partition has no " +
+                                  "filesystem, mount or encryption of its own")
+                if p["size"] == "rest":
+                    ctx.error(at + ["size"], "base needs a fixed size, such as `8G`")
             if ("format" in p) != ("mount" in p) and p.get("format") != "swap":
                 ctx.error(at, "a partition with a filesystem needs a mount, and one with a " +
                               "mount needs its filesystem")
             ref = name + "." + p["name"]
             used[ref] = p
+            if p["base"]:
+                bases.append(ref)
             device_paths[ref] = []
-            for n in range(count if p["on"] == "all" else 1):
+            for n in range(count if p["on"] == "all" and not p["base"] else 1):
                 label = "%s%d-%s" % (name, n, p["name"])
                 device_paths[ref].append(device_path(p, label))
                 partitions.append({
@@ -265,6 +284,7 @@ def render(ctx: Context) -> None:
                     "size": p["size"],
                     "format": p.get("format", ""),
                     "encrypt": p["encrypt"],
+                    "base": p["base"],
                 })
             if "format" in p:
                 mounts.append({
@@ -273,6 +293,8 @@ def render(ctx: Context) -> None:
                     "format": p["format"],
                     "options": mount_options(p),
                 })
+    if len(bases) > 1:
+        ctx.error(["disks"], "only one partition holds base, not %s" % " and ".join(bases))
     spanning = []
     for name, fs in filesystems.items():
         at = ["filesystems", name]
@@ -281,6 +303,8 @@ def render(ctx: Context) -> None:
             if ref not in used:
                 ctx.error(at + ["on"], "there's no partition `%s`; partitions are named as " % ref +
                           "`<disk>.<partition>`")
+            if used[ref]["base"]:
+                ctx.error(at + ["on"], "`%s` holds base" % ref)
             if "format" in used[ref]:
                 ctx.error(at + ["on"], "`%s` has a filesystem of its own" % ref)
             members.extend(device_paths[ref])
@@ -367,6 +391,9 @@ def render(ctx: Context) -> None:
         ctx.set("zfs.enable", True)
     if "vfat" in formats_used:
         ctx.package("dosfstools")
+    if bases:
+        # What switches write base with.
+        ctx.package("e2fsprogs")
     # The system an image boots has only the image's root. It still has the tools above, which
     # `wrath install` lays the disks out with, and the checks above, as the configured system.
     if ctx.read("image.live"):
