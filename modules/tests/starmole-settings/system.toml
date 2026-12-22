@@ -1,5 +1,4 @@
-# Settings without an option of their own go into config.toml, in sections of their own and beside
-# what the options put there.
+# Settings without an option of their own go into config.toml, beside what the options put there.
 [system]
 hostname = "box"
 
@@ -13,7 +12,6 @@ network = { id = "9a41c7f2b0e6d3a8c5f1b7e4d2a9c6f3b8e5d1a7c4f2b9e6d3a8c5f1b7e4d2
 [services.starmole.settings]
 tun = { enable = true, accept_routes = ["10.0.0.0/8"] }
 expose = { forward = ["127.0.0.1:22"] }
-network = { ssh_ca = ["ssh-ed25519 AAAA ca"] }
 
 [[services.starmole.peers]]
 name = "nas"
