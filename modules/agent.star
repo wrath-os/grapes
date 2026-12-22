@@ -123,6 +123,9 @@ def render(ctx: Context) -> None:
         mode = "0660"
     front(ctx, "wrath-agent-local", LOCAL_SOCKET, mode, "local", local, nice)
     if remote:
+        # Whoever may read facts may have the TPM prove it's the one they show, with tpm2-tools.
+        if any([v in ["facts", "*"] for rule in rules for v in rule["verbs"]]):
+            ctx.package("tpm2-tools")
         front(ctx, "wrath-agent", STARMOLE_SOCKET, "0600", "starmole", {}, {})
         front(ctx, "wrath-agent-block", BLOCK_SOCKET, "0600", "block", {"MaxConnections": 16}, nice)
         ctx.set("services.starmole.services", {
@@ -143,12 +146,13 @@ module(
                     ),
                     "verbs": option(
                         types.list(types.str),
-                        doc = "What they may do: read `facts`, `status`, `plan`, `logs`, " +
-                              "`dmesg`, `units` or a `bundle` of them; `follow` to catch up " +
-                              "as upgrading would; `reboot`; `provide` and `store`; `push` " +
-                              "to run any system they send; `command:NAME` to run a command " +
-                              "a module adds; `get:KIND` to read how its services say they " +
-                              "are, such as `get:kubernetes`; or `*`.",
+                        doc = "What they may do: read `facts`, which lets them have the TPM " +
+                              "prove itself too, `status`, `plan`, `logs`, `dmesg`, `units` " +
+                              "or a `bundle` of them; `follow` to catch up as upgrading would; " +
+                              "`reboot`; `provide` and `store`; `push` to run any system they " +
+                              "send; `command:NAME` to run a command a module adds; `get:KIND` " +
+                              "to read how its services say they are, such as `get:kubernetes`; " +
+                              "or `*`.",
                     ),
                 })),
                 doc = "Who may use the agent, and for what, besides what `provide.people` allows.",
