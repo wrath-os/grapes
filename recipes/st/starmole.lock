@@ -1,7 +1,7 @@
 [starmole]
 style = "cargo"
 record = "27cbf2fcc30c0377c21cc1cdb80b59fa47062beb3c0c06c2cf2ba29274cf2f4e"
-from = "8df07a96ece62bec7292fea94559cb7e1ed9151845bda1796779503f4febedd6"
+from = "abecff9f83a36c2cd62128d4316aaf4ac4ff40eeb2af5f91d00ad0aea926edc9"
 deps = ["rust-bin"]
 
 [[starmole.sources]]
@@ -35,6 +35,10 @@ hash = "a9e5386b181f1dc85bf0012b4ac48dbd4546cc4cf1140e48f0f9944127490179"
 [[starmole.sources]]
 url = "git+https://github.com/starmole-dev/starmole#b805320c06986635c31512cdd91b8c55f33befc6"
 hash = "ddd0a7321992f0fc0e2c3338fd5c637461ccd3573b67e40614ec1c2be87686b3"
+
+[[starmole.sources]]
+url = "git+https://github.com/starmole-dev/starmole#ce64f94e8a38ce42b07575b4153b82d0c533e3a4"
+hash = "57a237c121249c5f130aea675a62a90ee97ee0c47aad5913ba5e8003bb1f3124"
 
 [[starmole.sources]]
 url = "git+https://github.com/starmole-dev/starmole#cedbbe7743b13ff472c8fd1d5f18ccf43966c15c"
