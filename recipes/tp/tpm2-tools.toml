@@ -1,0 +1,13 @@
+[[package]]
+id = "tpm2-tools"
+version = "5.7"
+description = "Command line tools for TPM 2.0 chips"
+scope = "runtime"
+deps = ["tpm2-tss", "openssl", "curl", "pkgconf"]
+sources = [{ url = "https://github.com/tpm2-software/tpm2-tools/releases/download/{version}/tpm2-tools-{version}.tar.gz" }]
+
+# wrath proves a machine's TPM with credential activation: `tpm2_makecredential` on the operator's
+# machine, which needs no TPM, and `tpm2_activatecredential` on the machine. The feature API isn't
+# in tpm2-tss here, so its tools are left out.
+[package.autotools]
+args = ["--disable-fapi", "--disable-unit", "--disable-hardening"]

@@ -1,0 +1,9 @@
+[tpm2-tools]
+style = "autotools"
+record = "8a55ce52382c06b35a26d41423558769820cf9db7fd151d2f3f33e0529faeb1f"
+from = "7ab0d4b2c1b8bf64e0ffaa8d43bb0ff35d4a8e904536ff34d44e409e849e7dd5"
+deps = []
+
+[[tpm2-tools.sources]]
+url = "https://github.com/tpm2-software/tpm2-tools/releases/download/5.7/tpm2-tools-5.7.tar.gz"
+hash = "3810d36b5079256f4f2f7ce552e22213d43b1031c131538df8a2dbc3c570983a"
