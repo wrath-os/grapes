@@ -9,10 +9,11 @@ BLOCK_SOCKET = "/run/wrath-agent-block.sock"
 LOCAL_SOCKET = "/run/wrath-agent-local.sock"
 
 # What a rule may allow. `push` is every verb that runs a system the caller chooses. `install`,
-# on a live system, is being sent a system and installing it onto the disks.
+# on a live system, is being sent a system and installing it onto the disks. `reset` is taking a
+# signed request to erase the disks through base.
 GRANTS = [
     "facts", "status", "plan", "logs", "dmesg", "units", "bundle", "follow", "reboot", "push",
-    "provide", "store", "install", "*",
+    "provide", "store", "install", "reset", "*",
 ]
 PUSHING = ["have", "send", "apply", "keep", "rollback", "operation"]
 
@@ -35,6 +36,11 @@ def check_grants(ctx: Context, rules: list[typing.Any], remote: bool) -> None:
                 ctx.warn("agent.allow", ("`%s` gets `%s`, so whoever hands out that tag can " +
                                          "run any system here; name nodes, or a group from a " +
                                          "sign-in you trust") % (rule["from"], verb))
+            elif remote and verb == "reset" and rule["from"].startswith("tag:"):
+                ctx.warn("agent.allow", ("`%s` gets `reset`, so whoever hands out that tag can " +
+                                         "pass on a signed request to erase this machine's " +
+                                         "disks; name nodes, or a group from a sign-in you " +
+                                         "trust") % rule["from"])
 
 def front(
         ctx: Context,

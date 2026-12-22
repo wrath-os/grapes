@@ -1,0 +1,16 @@
+# Base, as the live system on its partition boots: it acts on a reset request the agent left on
+# the ESP, before starmole starts, with the tools it erases the disks with.
+[system]
+hostname = "box"
+
+[disks.main]
+partitions.base = { size = "8G", base = true }
+partitions.esp = { size = "512M", format = "vfat", mount = "/boot" }
+partitions.system = { size = "rest", encrypt = true }
+
+[filesystems.root]
+on = ["main.system"]
+subvolumes."@root" = { mount = "/" }
+
+[image]
+live = true

@@ -233,6 +233,29 @@ def grow_root(ctx: Context) -> None:
         "Install": {"WantedBy": "multi-user.target"},
     })
 
+def reset_from_base(ctx: Context) -> None:
+    """Base, the live system on a partition of an installed disk, acts on a reset request the
+    agent left on the ESP as it starts: it checks it again, erases the data disks and joins
+    starmole as a pending machine with the invite that came with it, before starmole starts."""
+    ctx.package("cryptsetup")
+    ctx.package("util-linux")
+    # /boot is an automount systemd unmounts after two idle minutes. Requiring it would stop the
+    # unit then, in the middle of an install that takes longer, so it is only wanted.
+    ctx.unit("wrath-base.service", {
+        "Unit": {
+            "Description": "Act on a reset request left for base",
+            "ConditionKernelCommandLine": "wrath.base",
+            "ConditionPathExists": "/boot/EFI/base/reset/request",
+            "WantsMountsFor": "/boot",
+            "Before": ["starmole-join.service", "starmole.service"],
+        },
+        "Service": {
+            "Type": "oneshot",
+            "ExecStart": "/run/system/bin/wrath base",
+        },
+        "Install": {"WantedBy": "multi-user.target"},
+    })
+
 def render(ctx: Context) -> None:
     disks = ctx.read("disks")
     filesystems = ctx.read("filesystems")
@@ -398,6 +421,8 @@ def render(ctx: Context) -> None:
     # `wrath install` lays the disks out with, and the checks above, as the configured system.
     if ctx.read("image.live"):
         grow_root(ctx)
+        if bases:
+            reset_from_base(ctx)
         return
     ctx.base("storage", {
         "unlock": unlock,

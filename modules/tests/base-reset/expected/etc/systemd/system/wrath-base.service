@@ -1,0 +1,14 @@
+[Unit]
+Before=starmole-join.service
+Before=starmole.service
+ConditionKernelCommandLine=wrath.base
+ConditionPathExists=/boot/EFI/base/reset/request
+Description=Act on a reset request left for base
+WantsMountsFor=/boot
+
+[Service]
+ExecStart=/run/system/bin/wrath base
+Type=oneshot
+
+[Install]
+WantedBy=multi-user.target
