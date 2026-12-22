@@ -484,6 +484,9 @@
 - `services.starmole.services.<name>.connect`: a string, required. `IP:PORT` or a Unix socket's path.
 - `services.starmole.services.<name>.identity`: a boolean, default false. Start each connection with a line saying which machine calls.
 - `services.starmole.settings`: any value, default {}. Anything else starmole's config.toml takes, such as `tun = { enable = true }` or what `expose` lets others forward to.
+- `services.starmole.sign_in.addrs`: a list of items that are each a string, default []. `IP:PORT` addresses to reach it at, needed without `network.address_lookup`.
+- `services.starmole.sign_in.node`: a string, optional. The node id of the auth service to get this machine's certificate from by its identity, the SSH host key the fleet's repository has the public half of. The daemon signs in by itself when it has no certificate, and again before the one it got ends, so a machine just installed, reset with `--install` or off for longer than a certificate lasts joins with no invite. Once it has learned the network's policy, that says where the auth service is.
+- `services.starmole.sign_in_service`: an absolute path or one starting with `~/`, optional. Be the auth service machines sign in at by their identity, checked against the fleet's configuration at this path, such as `/etc/wrath`, with `machines.toml` and each machine's identity. Whoever holds the network key names this machine one with `starmole net auth add NAME --kinds wrath --names PATTERN --tags ROLES --max-ttl 1d`: a machine signing in gets its name and its role as its tag. It holds no key that decrypts secrets.
 
 ### state
 

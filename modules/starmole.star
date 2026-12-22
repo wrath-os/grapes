@@ -50,6 +50,7 @@ def render(ctx: Context) -> None:
 
     net = cfg["network"]
     check_settings(ctx, cfg["settings"], "id" in net)
+    check_sign_in(ctx, cfg, "id" in net)
     if "id" in net:
         ctx.file("/etc/starmole/config.toml", formats.toml(_config(ctx, cfg)))
     ctx.file("/etc/tmpfiles.d/starmole.conf", "d /etc/starmole 0700 root root -\n")
@@ -123,6 +124,27 @@ def check_settings(ctx: Context, settings: dict[str, typing.Any], written: bool)
                 "this has an option of its own, `services.starmole.%s`" % name,
             )
 
+def check_sign_in(ctx: Context, cfg: dict[str, typing.Any], written: bool) -> None:
+    sign_in = cfg["sign_in"]
+    if sign_in["addrs"] and "node" not in sign_in:
+        ctx.error(
+            ["services", "starmole", "sign_in", "addrs"],
+            "these are the auth service's; set `services.starmole.sign_in.node` to say which it is",
+        )
+    if written:
+        return
+    given = []
+    if "node" in sign_in:
+        given.append(["sign_in", "node"])
+    if "sign_in_service" in cfg:
+        given.append(["sign_in_service"])
+    for option in given:
+        ctx.error(
+            ["services", "starmole"] + option,
+            "signing in is set in config.toml, which is kept by hand until " +
+            "`services.starmole.network.id` is set",
+        )
+
 def _config(ctx: Context, cfg: dict[str, typing.Any]) -> dict[str, typing.Any]:
     net = cfg["network"]
     network = {
@@ -155,6 +177,16 @@ def _config(ctx: Context, cfg: dict[str, typing.Any]) -> dict[str, typing.Any]:
         config["services"] = cfg["services"]
     if cfg["peers"]:
         config["peer"] = cfg["peers"]
+    sign_in = cfg["sign_in"]
+    if "node" in sign_in:
+        config["credential"] = {
+            "helper": "/run/system/bin/wrath machines sign-in --prove",
+            "renew": True,
+            "service": {"node": sign_in["node"], "kinds": ["wrath"], "addrs": sign_in["addrs"]},
+        }
+    if "sign_in_service" in cfg:
+        verify = "/run/system/bin/wrath -C %s machines sign-in --verify" % cfg["sign_in_service"]
+        config["exchange"] = {"ttl": "1d", "verifiers": {"wrath": verify}}
     operators = cfg.get("operators")
     if operators == None:
         operators = [user for user, u in ctx.read("users").items() if "wheel" in u["extra_groups"]]
@@ -251,6 +283,39 @@ module(
                     ),
                 })),
                 doc = "Machines known by node id, without certificates.",
+            ),
+            sign_in = option(
+                types.record(
+                    node = option(
+                        types.str,
+                        optional = True,
+                        doc = "The node id of the auth service to get this machine's " +
+                              "certificate from by its identity, the SSH host key the fleet's " +
+                              "repository has the public half of. The daemon signs in by itself " +
+                              "when it has no certificate, and again before the one it got " +
+                              "ends, so a machine just installed, reset with `--install` or " +
+                              "off for longer than a certificate lasts joins with no invite. " +
+                              "Once it has learned the network's policy, that says where the " +
+                              "auth service is.",
+                    ),
+                    addrs = option(
+                        types.list(types.str),
+                        doc = "`IP:PORT` addresses to reach it at, needed without " +
+                              "`network.address_lookup`.",
+                    ),
+                ),
+                doc = "Sign in to starmole by this machine's identity.",
+            ),
+            sign_in_service = option(
+                types.path,
+                optional = True,
+                doc = "Be the auth service machines sign in at by their identity, checked " +
+                      "against the fleet's configuration at this path, such as `/etc/wrath`, " +
+                      "with `machines.toml` and each machine's identity. Whoever holds the " +
+                      "network key names this machine one with `starmole net auth add NAME " +
+                      "--kinds wrath --names PATTERN --tags ROLES --max-ttl 1d`: a machine " +
+                      "signing in gets its name and its role as its tag. It holds no key that " +
+                      "decrypts secrets.",
             ),
             operators = option(
                 types.list(types.str),

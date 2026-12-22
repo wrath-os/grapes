@@ -1,0 +1,6 @@
+error: signing in is set in config.toml, which is kept by hand until `services.starmole.network.id` is set
+ --> modules/tests/starmole-sign-in-no-network/system.toml:7:20
+  |
+7 | sign_in = { node = "51f8a2c9e3b7d4061f5a8c2e9b3d7046a1f8c5e2b9d6037a4f1c8e5b2d907c64", addrs = ["10.0.0.2:4433"] }
+  |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ `services.starmole.sign_in.node` is set here
+  = reported by modules/starmole.star

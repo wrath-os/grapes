@@ -1,0 +1,29 @@
+[credential]
+helper = "/run/system/bin/wrath machines sign-in --prove"
+renew = true
+
+[credential.service]
+addrs = ["10.0.0.2:4433"]
+kinds = ["wrath"]
+node = "51f8a2c9e3b7d4061f5a8c2e9b3d7046a1f8c5e2b9d6037a4f1c8e5b2d907c64"
+
+[exchange]
+ttl = "1d"
+
+[exchange.verifiers]
+wrath = "/run/system/bin/wrath -C /var/lib/fleet machines sign-in --verify"
+
+[network]
+address_lookup = true
+firewall = false
+id = "9a41c7f2b0e6d3a8c5f1b7e4d2a9c6f3b8e5d1a7c4f2b9e6d3a8c5f1b7e4d2a9"
+port = 7777
+relays = ["default"]
+
+[services.wrath]
+connect = "/run/wrath-agent.sock"
+identity = true
+
+[services.wrath-ui]
+connect = "/run/wrath-agent-block.sock"
+identity = true

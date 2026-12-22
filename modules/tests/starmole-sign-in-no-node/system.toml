@@ -1,0 +1,8 @@
+# Addresses to sign in at, without the node they're for.
+[system]
+hostname = "box"
+
+[services.starmole]
+enable = true
+network = { id = "9a41c7f2b0e6d3a8c5f1b7e4d2a9c6f3b8e5d1a7c4f2b9e6d3a8c5f1b7e4d2a9" }
+sign_in = { addrs = ["10.0.0.2:4433"] }

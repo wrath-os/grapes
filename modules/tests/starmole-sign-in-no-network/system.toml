@@ -1,0 +1,7 @@
+# Without the network's id config.toml is kept by hand, so signing in would go nowhere.
+[system]
+hostname = "box"
+
+[services.starmole]
+enable = true
+sign_in = { node = "51f8a2c9e3b7d4061f5a8c2e9b3d7046a1f8c5e2b9d6037a4f1c8e5b2d907c64", addrs = ["10.0.0.2:4433"] }
