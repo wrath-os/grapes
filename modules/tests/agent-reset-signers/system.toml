@@ -1,0 +1,6 @@
+# Only ed25519 keys sign requests to reset a machine.
+[system]
+hostname = "box"
+
+[agent]
+reset_signed_by = ["ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQC7 ann"]

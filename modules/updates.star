@@ -2,6 +2,8 @@
 # wrath reads `updates.from` from the running system: `wrath apply` with no configuration given
 # fetches the newest commit there.
 
+load("lib/signers.star", "check_signers")
+
 SCHEMES = ["github:", "https://", "path:"]
 
 def render(ctx: Context) -> None:
@@ -14,13 +16,7 @@ def render(ctx: Context) -> None:
     signed_by = ctx.read("updates.signed_by")
     if signed_by and not source:
         ctx.error("updates.signed_by", "following releases needs `updates.from` to follow")
-    for key in signed_by:
-        if not (key.startswith("ssh-ed25519 ") or key.startswith("sk-ssh-ed25519@openssh.com ")):
-            ctx.error(
-                "updates.signed_by",
-                "releases are signed with ed25519 keys, in a file or on a hardware key: " +
-                "`ssh-ed25519 AAAA...` or `sk-ssh-ed25519@openssh.com AAAA...`",
-            )
+    check_signers(ctx, "updates.signed_by", signed_by, "releases")
     signatures = ctx.read("updates.signatures")
     if signed_by and (signatures < 1 or signatures > len(signed_by)):
         ctx.error(

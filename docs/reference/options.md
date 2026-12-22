@@ -16,6 +16,7 @@
 - `agent.expose`: one of "remote", "local", "off", default "remote". Where the agent answers: `remote` on this machine and, with starmole running, from other machines; `local` only on this machine; `off` nowhere, so nobody gets packages or a home through it either.
 - `agent.provide.build`: one of "yes", "fetched", "system", default "yes". What the agent may do for them: `yes` builds what no cache this machine trusts has, in the sandbox; `fetched` only fetches from those caches; `system` only fetches packages the running system's grapes has.
 - `agent.provide.people`: a boolean, default true. Everyone the configuration declares, but system accounts, may get packages and keep a home of their own without sudo.
+- `agent.reset_signed_by`: a list of items that are each a string, default []. SSH keys that sign requests to reset or wipe this machine, as `ssh-ed25519 AAAA...` lines. Its agent and base take a request only signed by one of them, from a caller `allow` gives `reset`. With none listed, nothing erases it from the network. They're apart from the keys releases are signed with (`updates.signed_by`), so one that signs releases resets nothing unless it's here too.
 
 ### appearance
 

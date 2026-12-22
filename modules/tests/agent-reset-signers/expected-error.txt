@@ -1,0 +1,6 @@
+error: reset requests are signed with ed25519 keys, in a file or on a hardware key: `ssh-ed25519 AAAA...` or `sk-ssh-ed25519@openssh.com AAAA...`
+ --> modules/tests/agent-reset-signers/system.toml:6:19
+  |
+6 | reset_signed_by = ["ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQC7 ann"]
+  |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ `agent.reset_signed_by` is set here
+  = reported by modules/agent.star

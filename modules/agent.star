@@ -4,6 +4,8 @@
 # systemd starts one agent for each connection, and `agent.allow` says which callers may use
 # which verbs; starmole lets the callers it names on other machines reach the agent.
 
+load("lib/signers.star", "check_signers")
+
 STARMOLE_SOCKET = "/run/wrath-agent.sock"
 BLOCK_SOCKET = "/run/wrath-agent-block.sock"
 LOCAL_SOCKET = "/run/wrath-agent-local.sock"
@@ -90,6 +92,7 @@ def render(ctx: Context) -> None:
     expose = cfg["expose"]
     remote = ctx.read("services.starmole.enable") and expose == "remote"
     check_grants(ctx, cfg["allow"], remote)
+    check_signers(ctx, "agent.reset_signed_by", cfg["reset_signed_by"], "reset requests")
     if expose == "off":
         if cfg["allow"]:
             ctx.warn("agent.allow", "`agent.expose` is \"off\", so no rule lets anyone in")
@@ -162,6 +165,16 @@ module(
                 doc = "Who may run a command a module adds, by its name, besides what `allow` " +
                       "says. Every file and module that says so counts, such as " +
                       "`services.kubernetes.access` for signing in.",
+            ),
+            reset_signed_by = option(
+                types.list(types.str),
+                default = [],
+                doc = "SSH keys that sign requests to reset or wipe this machine, as " +
+                      "`ssh-ed25519 AAAA...` lines. Its agent and base take a request only " +
+                      "signed by one of them, from a caller `allow` gives `reset`. With none " +
+                      "listed, nothing erases it from the network. They're apart from the keys " +
+                      "releases are signed with (`updates.signed_by`), so one that signs " +
+                      "releases resets nothing unless it's here too.",
             ),
             expose = option(
                 types.one_of(["remote", "local", "off"]),
