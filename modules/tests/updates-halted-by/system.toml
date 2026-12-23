@@ -1,0 +1,6 @@
+[system]
+hostname = "box"
+
+[updates]
+from = "github:acme/fleet//box"
+halted_by = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIExHtD6X2+kYAufzn7scB7Srot8yOO/GTwzKaLD1Om9d oncall"]

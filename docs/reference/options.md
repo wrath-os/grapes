@@ -544,6 +544,7 @@
 - `updates.build`: a boolean, default true. Whether an automatic upgrade builds what no cache has. With `false` it waits, and upgrades once a cache has everything, which suits a machine that builds slowly or can't build at all.
 - `updates.clean`: a boolean, default true. Whether an automatic upgrade that worked then removes older generations, keeping `updates.keep`, and what only they used, as `wrath clean` does.
 - `updates.from`: a string, optional. Where machines running this configuration upgrade from, such as `github:owner/repo//dir`. `wrath apply` with no configuration given fetches the newest commit there.
+- `updates.halted_by`: a list of items that are each a string, default []. SSH keys that halt releases, as `ssh-ed25519 AAAA...` lines: this machine passes over a release one of them halted. Those in `updates.signed_by` can too. These sign nothing else, so they suit people on call and monitoring.
 - `updates.keep`: an integer, default 3. How many generations before the current one an automatic upgrade keeps when it cleans.
 - `updates.reboot`: a boolean, default false. Whether the machine reboots when an automatic upgrade has changes that wait for a boot. Modules with a say in it, such as Kubernetes, have it first.
 - `updates.release_warn`: an integer, default 30. After how many days without a new release a machine says so at login, since where releases are kept may be holding them back.

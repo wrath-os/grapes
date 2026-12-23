@@ -26,6 +26,10 @@ def render(ctx: Context) -> None:
                 len(signed_by),
             ),
         )
+    halted_by = ctx.read("updates.halted_by")
+    if halted_by and not signed_by:
+        ctx.error("updates.halted_by", "releases are followed once `updates.signed_by` lists keys")
+    check_signers(ctx, "updates.halted_by", halted_by, "halts")
     releases = ctx.read("updates.releases")
     if releases and not signed_by:
         ctx.error("updates.releases", "releases are followed once `updates.signed_by` lists keys")
@@ -147,6 +151,13 @@ module(
             doc = "How many of the keys in `updates.signed_by` must sign a release before " +
                   "this machine applies it. Roles can differ: test machines may take what CI " +
                   "signed, production what a person signed too.",
+        ),
+        "updates.halted_by": option(
+            types.list(types.str),
+            default = [],
+            doc = "SSH keys that halt releases, as `ssh-ed25519 AAAA...` lines: this machine " +
+                  "passes over a release one of them halted. Those in `updates.signed_by` can " +
+                  "too. These sign nothing else, so they suit people on call and monitoring.",
         ),
         "updates.releases": option(
             types.str,

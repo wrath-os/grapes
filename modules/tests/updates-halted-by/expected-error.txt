@@ -1,0 +1,6 @@
+error: releases are followed once `updates.signed_by` lists keys
+ --> modules/tests/updates-halted-by/system.toml:6:13
+  |
+6 | halted_by = ["ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIExHtD6X2+kYAufzn7scB7Srot8yOO/GTwzKaLD1Om9d oncall"]
+  |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ `updates.halted_by` is set here
+  = reported by modules/updates.star
