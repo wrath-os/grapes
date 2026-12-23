@@ -1,0 +1,5 @@
+[ipxe]
+
+[[ipxe.sources]]
+url = "https://github.com/ipxe/ipxe/archive/v2.0.0/ipxe-2.0.0.tar.gz"
+hash = "9ed6d029be901a0ccc87cb2e5f9c774620f30f84ebdd507c6dd3e1e6229b7bd5"

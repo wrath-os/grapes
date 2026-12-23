@@ -1,0 +1,18 @@
+# The network boot loader, as UEFI programs in share/ipxe for a TFTP or HTTP server to hand out:
+# snponly.efi, which uses the firmware's own network driver, and ipxe.efi, which brings drivers
+# and suits firmware whose own driver doesn't work.
+[[package]]
+id = "ipxe"
+version = "2.0.0"
+description = "Network boot loader"
+scope = "runtime"
+deps = ["perl"]
+sources = [{ url = "https://github.com/ipxe/ipxe/archive/v{version}/ipxe-{version}.tar.gz" }]
+script = '''
+# Without a git checkout, the version and time it shows and embeds are ours to say.
+make -C src -j$NPROC NO_WERROR=1 EXTRAVERSION= BUILD_TIMESTAMP=1 BUILD_ID=0x1 \
+    bin-x86_64-efi/ipxe.efi bin-x86_64-efi/snponly.efi
+mkdir -p $DEST$PREFIX/share/ipxe
+cp src/bin-x86_64-efi/ipxe.efi src/bin-x86_64-efi/snponly.efi $DEST$PREFIX/share/ipxe/
+'''
+smoke = ["sh: test $(stat -c %s $OUT/share/ipxe/snponly.efi) -gt 100000 && test -s $OUT/share/ipxe/ipxe.efi"]
