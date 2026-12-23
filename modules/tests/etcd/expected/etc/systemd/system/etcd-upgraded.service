@@ -1,0 +1,12 @@
+[Unit]
+After=etcd.service
+ConditionPathExists=/var/lib/etcd-member/assignment.json
+Description=Give up this etcd member's turn to restart, once it's well again
+
+[Service]
+ExecStart=/run/system/bin/wrath etcd after-upgrade --boot
+Restart=on-failure
+RestartSec=10s
+
+[Install]
+WantedBy=multi-user.target

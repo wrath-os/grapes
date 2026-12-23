@@ -43,6 +43,12 @@ def commands(ctx: Context, cfg: dict[str, typing.Any]) -> None:
     )
     script("forget", [], "Take a machine that's gone for good out of the cluster, by its name.")
     script("report", ["etcd"], "Keep what others see of this machine, or print it with `--show`.")
+    script(
+        "before-upgrade",
+        ["grep"],
+        "Take this member's turn to restart, or say why it waits. A switch runs it.",
+    )
+    script("after-upgrade", [], "Give up this member's turn once its etcd is well again.")
     script("status", [], "Show which cluster this machine is in, and how it and the others are.")
 
 def render(ctx: Context) -> None:
@@ -123,6 +129,21 @@ def render(ctx: Context) -> None:
             "tcp": ["2379-2380"],
         }})
     commands(ctx, cfg)
+    # One member at a time, whatever restarts it.
+    ctx.guard(["etcd.service"], before = "etcd before-upgrade", after = "etcd after-upgrade")
+    ctx.unit("etcd-upgraded.service", {
+        "Unit": {
+            "Description": "Give up this etcd member's turn to restart, once it's well again",
+            "After": "etcd.service",
+            "ConditionPathExists": STATE + "/assignment.json",
+        },
+        "Service": {
+            "ExecStart": BIN + "wrath etcd after-upgrade --boot",
+            "Restart": "on-failure",
+            "RestartSec": "10s",
+        },
+        "Install": {"WantedBy": "multi-user.target"},
+    })
 
 module(
     name = "etcd",

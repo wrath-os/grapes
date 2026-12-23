@@ -25,6 +25,9 @@ on another member then takes this one out"
             [ "$other" = "$id" ] || [ -z "$at" ] || echo "$at"
         done | paste -sd ,)
         export ETCDCTL_ENDPOINTS
+        # A turn it still has would hold the others up for good.
+        holder=$(etcdctl get wrath/turn --print-value-only) || holder=
+        [ "${holder%% *}" != "$NODE_NAME" ] || etcdctl del wrath/turn >/dev/null
         # etcd lets one go only once those it has have been connected for a few seconds.
         tries=0
         until why=$(etcdctl member remove "$id" 2>&1 >/dev/null); do
@@ -42,5 +45,6 @@ if [ -e "$data" ]; then
     mv "$data" "$aside"
     echo "its data is kept in $aside"
 fi
-rm -rf "${state:?}/assignment.json" "${state:?}/etcd.env" "${state:?}/pki"
+rm -rf "${state:?}/assignment.json" "${state:?}/etcd.env" "${state:?}/pki" "${state:?}/members" \
+    "${state:?}/upgrading"
 echo "$NODE_NAME left $cluster"

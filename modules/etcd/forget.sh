@@ -15,6 +15,10 @@ id=$(echo "$members" | sed 's/, /,/g' | while IFS=, read -r id _ name peer _; do
     if [ "$name" = "$1" ] || [ "$peer" = "https://$1:2380" ]; then echo "$id"; fi
 done)
 [ -n "$id" ] || fail "there's no member \`$1\`"
+# Nobody waits for one that won't be back.
+name=$(echo "$members" | sed -n "s/^$id, [^,]*, \([^,]*\),.*/\1/p")
+holder=$(etcdctl get wrath/turn --print-value-only) || holder=
+[ -z "$name" ] || [ "${holder%% *}" != "$name" ] || etcdctl del wrath/turn >/dev/null
 # etcd lets one go only once those that answer have been connected for a few seconds.
 tries=0
 until why=$(etcdctl member remove "$id" 2>&1 >/dev/null); do

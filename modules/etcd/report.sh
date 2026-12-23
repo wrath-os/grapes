@@ -38,6 +38,11 @@ members=$(etcdctl --command-timeout=3s member list --consistency=s -w json 2>&1)
             ;;
         *) say false "etcd doesn't answer here" ;;
     esac
+# Where the others are, for an upgrade while this etcd is down.
+if [ -z "${show:-}" ]; then
+    echo "$members" | jq -r '.members[].clientURLs[0] // empty' > "$state/members.new"
+    mv "$state/members.new" "$state/members"
+fi
 # One member at a time is asked, so each gets a short while.
 all=$(echo "$members" | jq -r '[.members[].clientURLs[0] // empty] | join(",")')
 answers=$(ETCDCTL_ENDPOINTS=$all etcdctl --command-timeout=1s endpoint status -w json \
