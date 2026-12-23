@@ -1,0 +1,6 @@
+error: a time such as `90s`, `15min` or `1h`
+ --> modules/tests/updates-checks-within/system.toml:6:10
+  |
+6 | within = "a while"
+  |          ^^^^^^^^^ `updates.checks.storage.within` is set here
+  = reported by modules/updates.star

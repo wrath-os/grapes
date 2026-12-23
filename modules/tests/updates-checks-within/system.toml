@@ -1,0 +1,6 @@
+[system]
+hostname = "box"
+
+[updates.checks.storage]
+run = "storage-synced"
+within = "a while"

@@ -1,0 +1,14 @@
+[system]
+hostname = "box"
+
+[updates]
+from = "github:acme/fleet//box"
+automatic = "hourly"
+reboot = true
+
+[updates.checks.storage]
+run = "storage-synced"
+within = "2h"
+
+[updates.checks.backup]
+run = "test -e /var/lib/backup/done"

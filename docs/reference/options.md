@@ -542,6 +542,8 @@
 
 - `updates.automatic`: a string, optional. When to upgrade from `updates.from` on its own, as a systemd calendar time such as `daily`, spread over an hour so machines don't all fetch at once.
 - `updates.build`: a boolean, default true. Whether an automatic upgrade builds what no cache has. With `false` it waits, and upgrades once a cache has everything, which suits a machine that builds slowly or can't build at all.
+- `updates.checks.<name>.run`: a string, required. A shell command, run as root with the new system's programs. It exits with 0 to go on, 75 for not yet and anything else for no, and the last line it prints says why. It may run many times, so it should change nothing. One that takes over a minute counts as not yet.
+- `updates.checks.<name>.within`: a string, default "30min". How long it may say not yet before the upgrade fails, such as `30min` or `2h`. The next upgrade asks again.
 - `updates.clean`: a boolean, default true. Whether an automatic upgrade that worked then removes older generations, keeping `updates.keep`, and what only they used, as `wrath clean` does.
 - `updates.from`: a string, optional. Where machines running this configuration upgrade from, such as `github:owner/repo//dir`. `wrath apply` with no configuration given fetches the newest commit there.
 - `updates.halted_by`: a list of items that are each a string, default []. SSH keys that halt releases, as `ssh-ed25519 AAAA...` lines: this machine passes over a release one of them halted. Those in `updates.signed_by` can too. These sign nothing else, so they suit people on call and monitoring.

@@ -1,0 +1,5 @@
+{
+  "run": "storage-synced",
+  "seconds": 7200,
+  "within": "2h"
+}

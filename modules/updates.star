@@ -2,11 +2,40 @@
 # wrath reads `updates.from` from the running system: `wrath apply` with no configuration given
 # fetches the newest commit there.
 
+load("lib/durations.star", "seconds")
 load("lib/signers.star", "check_signers")
 
 SCHEMES = ["github:", "https://", "path:"]
 
+def own_checks(ctx: Context) -> None:
+    """The checks in `updates.checks`, as one command, and a guard that asks it before a reboot."""
+    checks = ctx.read("updates.checks")
+    if not checks:
+        return
+    for name, check in sorted(checks.items()):
+        path = "updates.checks." + name
+        if not name.replace("-", "").isalnum():
+            ctx.error(path, "a check's name is letters, digits and `-`")
+        within = seconds(ctx, path + ".within", check["within"])
+        # A file for each, so the plan names it.
+        ctx.file(
+            "/etc/wrath/update-checks/%s.json" % name,
+            formats.json(check | {"seconds": within}),
+        )
+    ctx.command(
+        "updates check",
+        run = "updates/check.sh",
+        uses = ["coreutils", "jq", "sed"],
+        root = True,
+        doc = "Show how each check in `updates.checks` does now.",
+    )
+    # A Kubernetes node asks them in its own guard: once it has its turn, and before its pods
+    # move, which can itself be what a check waits for.
+    if not ctx.read("services.kubernetes.enable"):
+        ctx.guard([], before = "updates check")
+
 def render(ctx: Context) -> None:
+    own_checks(ctx)
     source = ctx.read("updates.from")
     if source and not any([source.startswith(scheme) for scheme in SCHEMES]):
         ctx.error(
@@ -117,6 +146,27 @@ module(
             default = False,
             doc = "Whether the machine reboots when an automatic upgrade has changes that wait " +
                   "for a boot. Modules with a say in it, such as Kubernetes, have it first.",
+        ),
+        "updates.checks": option(
+            types.map(types.record(
+                run = option(
+                    types.str,
+                    required = True,
+                    doc = "A shell command, run as root with the new system's programs. It exits " +
+                          "with 0 to go on, 75 for not yet and anything else for no, and the " +
+                          "last line it prints says why. It may run many times, so it should " +
+                          "change nothing. One that takes over a minute counts as not yet.",
+                ),
+                within = option(
+                    types.str,
+                    default = "30min",
+                    doc = "How long it may say not yet before the upgrade fails, such as `30min` " +
+                          "or `2h`. The next upgrade asks again.",
+                ),
+            )),
+            doc = "Checks of your own, by name, that have to pass before the machine reboots for " +
+                  "an automatic upgrade. A Kubernetes node also asks them before it restarts " +
+                  "its parts, once it's its turn.",
         ),
         "updates.token": option(
             types.path,
