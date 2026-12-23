@@ -540,6 +540,7 @@
 
 ### updates
 
+- `updates.after`: a list of items that are each a string, default []. Machines that go first, by name, such as `["test-1", "test-2"]`. This one takes a release on its own once more than half of them answer and none that does says it isn't good. They need `updates.soak`, and `get:release` in `agent.allow` for this machine. An urgent release doesn't wait.
 - `updates.automatic`: a string, optional. When to upgrade from `updates.from` on its own, as a systemd calendar time such as `daily`, spread over an hour so machines don't all fetch at once.
 - `updates.build`: a boolean, default true. Whether an automatic upgrade builds what no cache has. With `false` it waits, and upgrades once a cache has everything, which suits a machine that builds slowly or can't build at all.
 - `updates.checks.<name>.run`: a string, required. A shell command, run as root with the new system's programs. It exits with 0 to go on, 75 for not yet and anything else for no, and the last line it prints says why. It may run many times, so it should change nothing. One that takes over a minute counts as not yet.

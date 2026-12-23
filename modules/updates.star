@@ -54,9 +54,20 @@ def goes_first(ctx: Context) -> None:
         doc = "Say whether this machine is well, as it has to be before a release is good here.",
     )
 
+def goes_later(ctx: Context) -> None:
+    """What a machine with `updates.after` needs to ask the machines it waits for."""
+    if not ctx.read("updates.after"):
+        return
+    if not ctx.read("updates.signed_by"):
+        ctx.error("updates.after", "releases are followed once `updates.signed_by` lists keys")
+    elif not ctx.read("services.starmole.enable"):
+        ctx.error("updates.after", "it asks those machines over starmole, which isn't enabled")
+
+
 def render(ctx: Context) -> None:
     own_checks(ctx)
     goes_first(ctx)
+    goes_later(ctx)
     source = ctx.read("updates.from")
     if source and not any([source.startswith(scheme) for scheme in SCHEMES]):
         ctx.error(
@@ -176,6 +187,14 @@ module(
                   "`1d`. Until then the machine takes no newer one, unless something is wrong. A reboot starts the " +
                   "time over. `wrath status` says how it's going, and so does the agent to " +
                   "those allowed `get:release`.",
+        ),
+        "updates.after": option(
+            types.set(types.str),
+            default = [],
+            doc = "Machines that go first, by name, such as `[\"test-1\", \"test-2\"]`. This one " +
+                  "takes a release on its own once more than half of them answer and none that " +
+                  "does says it isn't good. They need `updates.soak`, and `get:release` in " +
+                  "`agent.allow` for this machine. An urgent release doesn't wait.",
         ),
         "updates.checks": option(
             types.map(types.record(

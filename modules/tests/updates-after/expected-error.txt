@@ -1,0 +1,6 @@
+error: it asks those machines over starmole, which isn't enabled
+ --> modules/tests/updates-after/system.toml:8:9
+  |
+8 | after = ["test-1", "test-2"]
+  |         ^^^^^^^^^^^^^^^^^^^^ `updates.after` is set here
+  = reported by modules/updates.star
