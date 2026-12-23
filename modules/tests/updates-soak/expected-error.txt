@@ -1,0 +1,6 @@
+error: releases are followed once `updates.signed_by` lists keys
+ --> modules/tests/updates-soak/system.toml:7:8
+  |
+7 | soak = "2h"
+  |        ^^^^ `updates.soak` is set here
+  = reported by modules/updates.star

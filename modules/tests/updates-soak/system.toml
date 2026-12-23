@@ -1,0 +1,7 @@
+[system]
+hostname = "box"
+
+[updates]
+from = "github:acme/fleet//box"
+automatic = "hourly"
+soak = "2h"

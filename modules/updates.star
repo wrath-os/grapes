@@ -34,8 +34,29 @@ def own_checks(ctx: Context) -> None:
     if not ctx.read("services.kubernetes.enable"):
         ctx.guard([], before = "updates check")
 
+def goes_first(ctx: Context) -> None:
+    """A machine with `updates.soak` runs each release that long before it calls it good."""
+    soak = ctx.read("updates.soak")
+    if not soak:
+        return
+    if not soak.strip("0secminhd"):
+        ctx.error("updates.soak", "a time longer than nothing, such as `2h`")
+    seconds(ctx, "updates.soak", soak)
+    if not ctx.read("updates.signed_by"):
+        ctx.error("updates.soak", "releases are followed once `updates.signed_by` lists keys")
+    elif not ctx.read("updates.automatic"):
+        ctx.error("updates.soak", "the machine looks how a release does each `updates.automatic`")
+    ctx.command(
+        "updates health",
+        run = "updates/health.sh",
+        uses = ["coreutils", "systemd"],
+        root = True,
+        doc = "Say whether this machine is well, as it has to be before a release is good here.",
+    )
+
 def render(ctx: Context) -> None:
     own_checks(ctx)
+    goes_first(ctx)
     source = ctx.read("updates.from")
     if source and not any([source.startswith(scheme) for scheme in SCHEMES]):
         ctx.error(
@@ -146,6 +167,15 @@ module(
             default = False,
             doc = "Whether the machine reboots when an automatic upgrade has changes that wait " +
                   "for a boot. Modules with a say in it, such as Kubernetes, have it first.",
+        ),
+        "updates.soak": option(
+            types.str,
+            optional = True,
+            doc = "For machines that go first: how long a release has to run here, with " +
+                  "no failed unit and everything well, before it's good, such as `2h` or " +
+                  "`1d`. Until then the machine takes no newer one, unless something is wrong. A reboot starts the " +
+                  "time over. `wrath status` says how it's going, and so does the agent to " +
+                  "those allowed `get:release`.",
         ),
         "updates.checks": option(
             types.map(types.record(

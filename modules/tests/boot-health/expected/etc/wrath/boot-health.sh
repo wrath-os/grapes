@@ -41,7 +41,7 @@ done
 
 [ -z "$failed" ] && exit 0
 echo "boot health check failed:$failed" >&2
-if [ -e "/sys/firmware/efi/efivars/LoaderBootCountPath-4a67b082-0a4c-41cf-b6c7-440b29bb8c4f" ]; then
+if [ -z "${ONLY_LOOK:-}" ] && [ -e "/sys/firmware/efi/efivars/LoaderBootCountPath-4a67b082-0a4c-41cf-b6c7-440b29bb8c4f" ]; then
     echo "rebooting, so this boot uses up a try" >&2
     systemctl reboot --no-block
 fi

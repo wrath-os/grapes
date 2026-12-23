@@ -15,7 +15,7 @@ FALLBACK = "/etc/wrath/boot-fallback.sh"
 COUNTING = "/sys/firmware/efi/efivars/LoaderBootCountPath-4a67b082-0a4c-41cf-b6c7-440b29bb8c4f"
 
 # Runs each check until all pass or the time runs out. A failure on a boot the boot loader counts
-# reboots, using up a try. Usage: boot-health.sh SECONDS CHECKS_JSON
+# reboots, using up a try, unless `ONLY_LOOK` is set. Usage: boot-health.sh SECONDS CHECKS_JSON
 CHECK = """#!/bin/sh
 set -u
 deadline=$(( $(date +%s) + $1 ))
@@ -59,7 +59,7 @@ done
 
 [ -z "$failed" ] && exit 0
 echo "boot health check failed:$failed" >&2
-if [ -e "@COUNTING@" ]; then
+if [ -z "${ONLY_LOOK:-}" ] && [ -e "@COUNTING@" ]; then
     echo "rebooting, so this boot uses up a try" >&2
     systemctl reboot --no-block
 fi
