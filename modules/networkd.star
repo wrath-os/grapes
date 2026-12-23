@@ -11,9 +11,12 @@ def render(ctx: Context) -> None:
             "Match": {"Type": "ether", "Kind": "!*"},
             "Network": dict({"DHCP": "yes"}, **lldp_keys(ctx.read("networking.lldp"))),
         }))
-    if dhcp or ctx.read("networking.networks"):
+    networks = ctx.read("networking.networks")
+    if dhcp or networks:
         ctx.enable("systemd-networkd.service")
-        ctx.enable("systemd-networkd-wait-online.service")
+        # With no network it needs, waiting for one would only time out and fail.
+        if dhcp or any([network["required_for_online"] for network in networks.values()]):
+            ctx.enable("systemd-networkd-wait-online.service")
         ctx.enable("network-online.target", wanted_by = "multi-user.target")
         # DHCP on whichever port has a cable, and wifi, are networks the machine uses one of:
         # it's online once any is. Networks described one by one are each needed, unless
