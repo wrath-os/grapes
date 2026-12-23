@@ -7,6 +7,9 @@ load("lib/signers.star", "check_signers")
 
 SCHEMES = ["github:", "https://", "path:"]
 
+# Times of `updates.automatic` too far apart to spread anything by.
+SELDOM = ["daily", "weekly", "monthly", "quarterly", "semiannually", "yearly", "annually"]
+
 def own_checks(ctx: Context) -> None:
     """The checks in `updates.checks`, as one command, and a guard that asks it before a reboot."""
     checks = ctx.read("updates.checks")
@@ -56,8 +59,22 @@ def goes_first(ctx: Context) -> None:
 
 def goes_later(ctx: Context) -> None:
     """What a machine with `updates.after` needs to ask the machines it waits for."""
+    over = ctx.read("updates.over")
+    if over:
+        if not over.strip("0secminhd"):
+            ctx.error("updates.over", "a time longer than nothing, such as `6h`")
+        seconds(ctx, "updates.over", over)
     if not ctx.read("updates.after"):
+        if over:
+            ctx.error("updates.over", "it spreads machines that wait for those in `updates.after`")
         return
+    when = ctx.read("updates.automatic")
+    if over and when in SELDOM:
+        ctx.warn(
+            "updates.over",
+            "the machine looks for releases " + when + " only, so it takes them then; `hourly` " +
+            "or more often spreads them",
+        )
     if not ctx.read("updates.signed_by"):
         ctx.error("updates.after", "releases are followed once `updates.signed_by` lists keys")
     elif not ctx.read("services.starmole.enable"):
@@ -195,6 +212,14 @@ module(
                   "takes a release on its own once more than half of them answer and none that " +
                   "does says it isn't good. They need `updates.soak`, and `get:release` in " +
                   "`agent.allow` for this machine. An urgent release doesn't wait.",
+        ),
+        "updates.over": option(
+            types.str,
+            optional = True,
+            doc = "How long to spread the machines with `updates.after` over, such as `6h`, from " +
+                  "when the last of those that go first called a release good. Each has a place of " +
+                  "its own in that time, another one for each release. An urgent release goes to " +
+                  "all of them at once.",
         ),
         "updates.checks": option(
             types.map(types.record(

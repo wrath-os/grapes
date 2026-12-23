@@ -549,6 +549,7 @@
 - `updates.from`: a string, optional. Where machines running this configuration upgrade from, such as `github:owner/repo//dir`. `wrath apply` with no configuration given fetches the newest commit there.
 - `updates.halted_by`: a list of items that are each a string, default []. SSH keys that halt releases, as `ssh-ed25519 AAAA...` lines: this machine passes over a release one of them halted. Those in `updates.signed_by` can too. These sign nothing else, so they suit people on call and monitoring.
 - `updates.keep`: an integer, default 3. How many generations before the current one an automatic upgrade keeps when it cleans.
+- `updates.over`: a string, optional. How long to spread the machines with `updates.after` over, such as `6h`, from when the last of those that go first called a release good. Each has a place of its own in that time, another one for each release. An urgent release goes to all of them at once.
 - `updates.reboot`: a boolean, default false. Whether the machine reboots when an automatic upgrade has changes that wait for a boot. Modules with a say in it, such as Kubernetes, have it first.
 - `updates.release_warn`: an integer, default 30. After how many days without a new release a machine says so at login, since where releases are kept may be holding them back.
 - `updates.releases`: a string, optional. Where releases are kept, when not on the `wrath-releases` branch of the GitHub repository `updates.from` names: `github:owner/repo/branch` or `path:DIR`.

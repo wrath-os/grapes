@@ -1,0 +1,6 @@
+error: it spreads machines that wait for those in `updates.after`
+ --> modules/tests/updates-over/system.toml:9:8
+  |
+9 | over = "6h"
+  |        ^^^^ `updates.over` is set here
+  = reported by modules/updates.star
