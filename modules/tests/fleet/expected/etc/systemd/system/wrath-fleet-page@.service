@@ -1,0 +1,20 @@
+[Unit]
+CollectMode=inactive-or-failed
+Description=The page of how the fleet's machines are, for a viewer
+
+[Service]
+CapabilityBoundingSet=
+ExecStart=/run/system/bin/wrath-fleet page
+NoNewPrivileges=yes
+PrivateDevices=yes
+PrivateNetwork=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+RestrictAddressFamilies=none
+RestrictSUIDSGID=yes
+RuntimeMaxSec=30s
+StandardError=journal
+StandardInput=socket
+StandardOutput=socket
+User=wrath-fleet

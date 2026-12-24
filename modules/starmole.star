@@ -171,6 +171,10 @@ def _config(ctx: Context, cfg: dict[str, typing.Any]) -> dict[str, typing.Any]:
                 "from": sorted(callers.keys()),
                 "caps": ["service:wrath", "service:wrath-ui"],
             })
+    if ctx.read("services.fleet.enable"):
+        viewers = ctx.read("services.fleet")["viewers"]
+        if viewers:
+            allow.append({"from": viewers, "caps": ["service:wrath-fleet"]})
     if allow:
         config["allow"] = allow
     if cfg["services"]:

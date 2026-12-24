@@ -1,3 +1,7 @@
+[[allow]]
+caps = ["service:wrath-fleet"]
+from = ["group:admins"]
+
 [daemon]
 operators = ["wrath-fleet"]
 
@@ -11,6 +15,10 @@ relays = ["default"]
 [services.wrath]
 connect = "/run/wrath-agent.sock"
 identity = true
+
+[services.wrath-fleet]
+connect = "/run/wrath-fleet-page.sock"
+identity = false
 
 [services.wrath-ui]
 connect = "/run/wrath-agent-block.sock"

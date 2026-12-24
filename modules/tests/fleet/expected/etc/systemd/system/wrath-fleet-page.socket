@@ -1,0 +1,11 @@
+[Unit]
+Description=The page of how the fleet's machines are
+
+[Socket]
+Accept=yes
+ListenStream=/run/wrath-fleet-page.sock
+MaxConnections=32
+SocketMode=0600
+
+[Install]
+WantedBy=sockets.target

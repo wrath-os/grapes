@@ -5,6 +5,8 @@
 
 load("lib/durations.star", "seconds")
 
+PAGE_SOCKET = "/run/wrath-fleet-page.sock"
+
 def render(ctx: Context) -> None:
     cfg = ctx.read("services.fleet")
     if not ctx.read("services.starmole.enable"):
@@ -60,6 +62,8 @@ def render(ctx: Context) -> None:
         "Timer": {"OnActiveSec": 5, "OnUnitInactiveSec": every, "AccuracySec": 1},
         "Install": {"WantedBy": "timers.target"},
     })
+    if cfg["viewers"]:
+        _page(ctx)
     for verb, doc in [
         ("status", "Show how every machine and cluster is, and since when."),
         ("changes", "Show what happened to the machines, or to the one you name."),
@@ -73,6 +77,46 @@ def render(ctx: Context) -> None:
             doc = doc,
         )
 
+def _page(ctx: Context) -> None:
+    """What `viewers` see over starmole: one process answers each connection from what the service
+    keeps, and can open no connection itself. starmole.star lets the viewers in."""
+    ctx.unit("wrath-fleet-page.socket", {
+        "Unit": {"Description": "The page of how the fleet's machines are"},
+        "Socket": {
+            "ListenStream": PAGE_SOCKET,
+            "Accept": True,
+            "SocketMode": "0600",
+            "MaxConnections": 32,
+        },
+        "Install": {"WantedBy": "sockets.target"},
+    })
+    ctx.unit("wrath-fleet-page@.service", {
+        "Unit": {
+            "Description": "The page of how the fleet's machines are, for a viewer",
+            # A viewer who hangs up or never asks is no failed unit, which would have this machine
+            # say it isn't well.
+            "CollectMode": "inactive-or-failed",
+        },
+        "Service": {
+            "ExecStart": "/run/system/bin/wrath-fleet page",
+            "StandardInput": "socket",
+            "StandardOutput": "socket",
+            "StandardError": "journal",
+            "RuntimeMaxSec": "30s",
+            "User": "wrath-fleet",
+            "ProtectSystem": "strict",
+            "ProtectHome": True,
+            "PrivateDevices": True,
+            "PrivateNetwork": True,
+            "PrivateTmp": True,
+            "NoNewPrivileges": True,
+            "RestrictSUIDSGID": True,
+            "RestrictAddressFamilies": "none",
+            "CapabilityBoundingSet": "",
+        },
+    })
+    ctx.set("services.starmole.services", {"wrath-fleet": {"connect": PAGE_SOCKET}})
+
 module(
     name = "fleet",
     options = {
@@ -81,6 +125,13 @@ module(
                 types.str,
                 default = "30s",
                 doc = "How long after one round of asking the next one starts.",
+            ),
+            viewers = option(
+                types.list(types.str),
+                doc = "Who may see the page of how the machines are, by starmole's selectors " +
+                      "such as `group:admins`: in its console, or with `starmole open " +
+                      "NAME/wrath-fleet --port 8000`. They see every machine's line, also of " +
+                      "one that wouldn't answer them itself. Without any there's no page.",
             ),
         ),
     },

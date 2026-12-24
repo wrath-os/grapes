@@ -179,6 +179,7 @@
 
 - `services.fleet.enable`: a boolean, default false. Whether it's on.
 - `services.fleet.every`: a string, default "30s". How long after one round of asking the next one starts.
+- `services.fleet.viewers`: a list of items that are each a string, default []. Who may see the page of how the machines are, by starmole's selectors such as `group:admins`: in its console, or with `starmole open NAME/wrath-fleet --port 8000`. They see every machine's line, also of one that wouldn't answer them itself. Without any there's no page.
 
 ### fonts
 
