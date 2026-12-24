@@ -67,6 +67,8 @@ def front(
             # A switch the agent runs can change this unit; restarting it would stop that
             # switch halfway.
             "X-RestartIfChanged": "false",
+            # One caller hanging up isn't something wrong with the machine.
+            "CollectMode": "inactive-or-failed",
         },
         "Service": {
             "ExecStart": "/run/system/bin/wrath agent --front " + opened,
