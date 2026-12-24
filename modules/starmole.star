@@ -194,11 +194,14 @@ def _config(ctx: Context, cfg: dict[str, typing.Any]) -> dict[str, typing.Any]:
     operators = cfg.get("operators")
     if operators == None:
         operators = [user for user, u in ctx.read("users").items() if "wheel" in u["extra_groups"]]
-    # The fleet service asks the other machines through the daemon, which only operators may.
-    if ctx.read("services.fleet.enable"):
-        operators = operators + ["wrath-fleet"]
+    daemon = {}
     if operators:
-        config["daemon"] = {"operators": sorted(operators)}
+        daemon["operators"] = sorted(operators)
+    # The fleet service asks the other machines' agents through the daemon, and nothing else.
+    if ctx.read("services.fleet.enable"):
+        daemon["open"] = {"wrath-fleet": ["wrath"]}
+    if daemon:
+        config["daemon"] = daemon
     return merge(config, cfg["settings"])
 
 def _rule(rule: dict[str, typing.Any]) -> dict[str, typing.Any]:

@@ -2,8 +2,8 @@
 caps = ["service:wrath-fleet"]
 from = ["group:admins"]
 
-[daemon]
-operators = ["wrath-fleet"]
+[daemon.open]
+wrath-fleet = ["wrath"]
 
 [network]
 address_lookup = true

@@ -1,7 +1,7 @@
 # The machine that keeps watch over the others: it asks each one starmole knows how it is, through
 # its agent, and remembers what changed. It holds no key and changes nothing, so machines are as
 # they were without it. The machines let it read, with `[agent] allow` on each. It has a user of its
-# own, which starmole.star makes one of the daemon's operators: only they may open streams.
+# own, which starmole.star lets open the machines' agents through the daemon, and nothing else.
 
 load("lib/durations.star", "seconds")
 
@@ -18,8 +18,8 @@ def render(ctx: Context) -> None:
     if "id" not in ctx.read("services.starmole.network"):
         ctx.warn(
             "services.fleet.enable",
-            "starmole's config.toml is kept by hand, so it can't ask anyone until \"wrath-fleet\" is " +
-            "among `operators` under `[daemon]` there",
+            "starmole's config.toml is kept by hand, so it can't ask anyone until that has " +
+            "`wrath-fleet = [\"wrath\"]` under `[daemon.open]`",
         )
     every = seconds(ctx, "services.fleet.every", cfg["every"])
     ctx.package("wrath-fleet")
