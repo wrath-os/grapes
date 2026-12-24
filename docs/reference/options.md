@@ -175,6 +175,11 @@
 - `networking.firewall.zones.<name>.tcp`: a list of items that are each any value, default []. TCP ports open in the zone: numbers, or ranges such as `"30000-32767"`.
 - `networking.firewall.zones.<name>.udp`: a list of items that are each any value, default []. UDP ports open in the zone, as `tcp` is.
 
+### fleet
+
+- `services.fleet.enable`: a boolean, default false. Whether it's on.
+- `services.fleet.every`: a string, default "30s". How long after one round of asking the next one starts.
+
 ### fonts
 
 - `fonts.emoji`: a string, default "Noto Color Emoji". The face programs get when they ask for `emoji`, and for emoji in any text. Its package goes in `packages`.

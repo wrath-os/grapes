@@ -1,0 +1,11 @@
+[[package]]
+id = "wrath-fleet"
+description = "Remembers how a fleet's machines have been, by asking them every so often"
+scope = "runtime"
+deps = ["rust-bin"]
+sources = [{ url = "tree:@wrath", include = ["Cargo.toml", "Cargo.lock", "crates"] }]
+smoke = ["bin/wrath-fleet --help"]
+
+[package.cargo]
+packages = ["wrath-fleet"]
+programs = ["wrath-fleet"]

@@ -1,0 +1,6 @@
+error: the machines are asked over starmole, so it needs `services.starmole.enable = true`
+ --> modules/tests/fleet-without-starmole/system.toml:6:10
+  |
+6 | enable = true
+  |          ^^^^ `services.fleet.enable` is set here
+  = reported by modules/fleet.star

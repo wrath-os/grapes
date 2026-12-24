@@ -190,6 +190,9 @@ def _config(ctx: Context, cfg: dict[str, typing.Any]) -> dict[str, typing.Any]:
     operators = cfg.get("operators")
     if operators == None:
         operators = [user for user, u in ctx.read("users").items() if "wheel" in u["extra_groups"]]
+    # The fleet service asks the other machines through the daemon, which only operators may.
+    if ctx.read("services.fleet.enable"):
+        operators = operators + ["wrath-fleet"]
     if operators:
         config["daemon"] = {"operators": sorted(operators)}
     return merge(config, cfg["settings"])

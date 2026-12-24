@@ -1,0 +1,10 @@
+[Unit]
+Description=Ask the fleet's machines how they are, every so often
+
+[Timer]
+AccuracySec=1
+OnActiveSec=5
+OnUnitInactiveSec=60
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,26 @@
+[Unit]
+After=starmole.service
+Description=Ask the fleet's machines how they are
+Wants=starmole.service
+
+[Service]
+CapabilityBoundingSet=
+Environment=PATH=/run/system/bin
+Environment=HOME=/var/lib/wrath-fleet
+ExecStart=/run/system/bin/wrath-fleet ask --wrath /run/system/bin/wrath
+LogLevelMax=notice
+NoNewPrivileges=yes
+PrivateDevices=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+RestrictAddressFamilies=AF_UNIX
+RestrictSUIDSGID=yes
+RuntimeDirectory=wrath-fleet
+RuntimeDirectoryPreserve=yes
+StateDirectory=wrath-fleet
+StateDirectoryMode=0700
+SyslogLevel=notice
+TimeoutStartSec=10min
+Type=oneshot
+User=wrath-fleet

@@ -1,0 +1,6 @@
+# Without starmole there is nobody to ask.
+[system]
+hostname = "watch"
+
+[services.fleet]
+enable = true
