@@ -1,0 +1,8 @@
+[Unit]
+Description=Notice when wrath-fleet has something to tell
+
+[Path]
+PathChanged=/run/wrath-fleet/machines_unwell.json
+
+[Install]
+WantedBy=paths.target

@@ -10,3 +10,9 @@ network = { id = "9a41c7f2b0e6d3a8c5f1b7e4d2a9c6f3b8e5d1a7c4f2b9e6d3a8c5f1b7e4d2
 enable = true
 every = "1min"
 viewers = ["group:admins"]
+tell = { after = "5min", tags = ["node"] }
+
+[notify.to.ops]
+kind = "webhook"
+url = "https://hooks.example.com/wrath"
+events = ["machines_unwell"]

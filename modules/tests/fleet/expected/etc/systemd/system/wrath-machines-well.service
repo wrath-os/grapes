@@ -1,0 +1,6 @@
+[Unit]
+Description=Start what tells of it
+
+[Service]
+ExecStart=/run/system/bin/systemctl start --no-block wrath-machines-well.target
+Type=oneshot

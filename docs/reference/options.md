@@ -179,6 +179,8 @@
 
 - `services.fleet.enable`: a boolean, default false. Whether it's on.
 - `services.fleet.every`: a string, default "30s". How long after one round of asking the next one starts.
+- `services.fleet.tell.after`: a string, default "10min". How long a machine or cluster has to be silent or not well before the places in `notify.to` hear `machines_unwell`. They hear `machines_well` once it's over.
+- `services.fleet.tell.tags`: a list of items that are each a string, default []. Tell only of machines with one of these tags in starmole, such as to leave laptops out, and of clusters. Without any, of every machine that has answered before.
 - `services.fleet.viewers`: a list of items that are each a string, default []. Who may see the page of how the machines are, by starmole's selectors such as `group:admins`: in its console, or with `starmole open NAME/wrath-fleet --port 8000`. They see every machine's line, also of one that wouldn't answer them itself. Without any there's no page.
 
 ### fonts
@@ -359,9 +361,9 @@
 ### notify
 
 - `notify.by`: one of "machine", "coordinator", "none", default "machine". Who sends them: the machine itself, a fleet's coordinator, or nobody. Without a place to send to, `status` and the login notice still say.
-- `notify.events`: a list of items that are each one of "boot_failed", "disk_failed", "upgrade_failed", default []. The events that are sent: `boot_failed`, `upgrade_failed`, `disk_failed`. Without any, all of them.
+- `notify.events`: a list of items that are each one of "boot_failed", "disk_failed", "machines_unwell", "machines_well", "upgrade_failed", default []. The events that are sent: `boot_failed`, `upgrade_failed`, `disk_failed`, and from the machine with `services.fleet`, `machines_unwell` and `machines_well`. Without any, all of them.
 - `notify.to.<name>.command`: a list of items that are each a string, default []. For `command`: a program and its arguments, given the event as JSON on stdin.
-- `notify.to.<name>.events`: a list of items that are each one of "boot_failed", "disk_failed", "upgrade_failed", default []. The events this place hears. Without any, those in `notify.events`.
+- `notify.to.<name>.events`: a list of items that are each one of "boot_failed", "disk_failed", "machines_unwell", "machines_well", "upgrade_failed", default []. The events this place hears. Without any, those in `notify.events`.
 - `notify.to.<name>.kind`: one of "webhook", "command", required. How events get there: posted to `url`, or given to `command`.
 - `notify.to.<name>.url`: a string, optional. For `webhook`: where the event is posted as JSON. It can be a secret.
 

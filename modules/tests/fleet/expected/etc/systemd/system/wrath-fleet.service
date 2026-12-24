@@ -7,7 +7,7 @@ Wants=starmole.service
 CapabilityBoundingSet=
 Environment=PATH=/run/system/bin
 Environment=HOME=/var/lib/wrath-fleet
-ExecStart=/run/system/bin/wrath-fleet ask --wrath /run/system/bin/wrath
+ExecStart=/run/system/bin/wrath-fleet ask --wrath /run/system/bin/wrath --tell-after 300 --tell-tag=node
 LogLevelMax=notice
 NoNewPrivileges=yes
 PrivateDevices=yes
